@@ -15,6 +15,7 @@
   },
   "enabledPlugins": {
     "ponytail@ponytail": true,
-    "caveman@caveman": true
+    "caveman@caveman": true,
+    "claude-md-management@anthropic-plugin-directory": true
   }
 }
