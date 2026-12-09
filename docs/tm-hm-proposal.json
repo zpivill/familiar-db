@@ -47,7 +47,6 @@
         "natsu": "'I'm all fired up!' before every fight.",
         "bakugo": "Builds up sweat and temper as a fight goes on.",
         "konohamaru": "Will of Fire speeches before he charges in.",
-        "mr-satan": "Plays to the crowd until he believes it himself.",
         "axel-blaze": "Hot-blooded striker firing himself up (gag).",
         "mark-evans": "Tyre training and a shout to the team (gag)."
       },
@@ -55,7 +54,8 @@
         "megumin": "Canon: every skill point goes into Explosion. She learns no Pattern except Protect.",
         "mob": "Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier.",
         "yamcha": "Balance: top quarter of its tier on the refreshed books (yamcha 41.5% picked, first-route, rank 205). Canon would fit: Psyches himself up before the Wolf Fang Fist.",
-        "koby": "Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford."
+        "koby": "Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford.",
+        "mr-satan": "Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (mr-satan 41.6% picked, first-route, rank 201; on the cut-off, within batch noise). Canon would fit: Plays to the crowd until he believes it himself."
       }
     },
     {
@@ -116,7 +116,6 @@
         "axel-blaze": "Fire Tornado off a teammate's pass (gag).",
         "shawn-frost": "The defender who feeds the strikers (gag).",
         "cole-palmer": "Assists (gag).",
-        "asuna": "'Switch!' Calls swaps for Kirito and leads the raid as vice-commander.",
         "emilia": "Backs her allies with spirit arts while Puck does the hitting.",
         "kazuma": "A party leader who wins through his party's skills.",
         "nanami": "The mentor who sets up Itadori's hits.",
@@ -137,7 +136,8 @@
         "rengoku": "Balance: top quarter of its tier on the refreshed books (rengoku 51.7% picked, mid, rank 77). Canon would fit: 'Set your heart ablaze': fires up the juniors on the Mugen Train.",
         "darkness": "Balance: top quarter of its tier on the refreshed books (darkness 58.1% picked, first-route, rank 29). Canon would fit: A crusader who takes the hits so the party can act.",
         "mikasa": "Balance: top quarter of its tier on the refreshed books (mikasa 53.8% picked, mid, rank 56). Canon would fit: Covers Eren and the squad.",
-        "kakashi": "Balance: top quarter of its tier on the refreshed books (kakashi/2 56.9% picked, post-mid, rank 33). Canon would fit: The bell test: teamwork above all."
+        "kakashi": "Balance: top quarter of its tier on the refreshed books (kakashi/2 56.9% picked, post-mid, rank 33). Canon would fit: The bell test: teamwork above all.",
+        "asuna": "Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (asuna 46.2% picked, pre-mid, rank 146; on the cut-off, within batch noise). Canon would fit: 'Switch!' Calls swaps for Kirito and leads the raid as vice-commander."
       }
     },
     {
@@ -263,8 +263,7 @@
         "guts": "Swinging a too-big sword since he was a child.",
         "toga": "Knife fighter.",
         "sanemi": "Wind Hashira swordsmanship.",
-        "arima": "IXA and Narukami: the CCG's undefeated quinque swordsman.",
-        "inuyasha/2": "Tessaiga."
+        "arima": "IXA and Narukami: the CCG's undefeated quinque swordsman."
       },
       "cannot": {
         "levi": "Balance: a meta regular (Speed 140) who would get setup on top.",
@@ -273,7 +272,8 @@
         "darkness": "Balance: best first-router by 12 points. Canon: can't hit a thing anyway.",
         "dante": "Balance: above the middle of his tier; setup is the highest-upside Pattern.",
         "rukia": "Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay.",
-        "shirou": "Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it."
+        "shirou": "Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it.",
+        "inuyasha": "Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (inuyasha/2 50.4% picked, mid, rank 89; on the cut-off, within batch noise). Canon would fit: Tessaiga."
       }
     },
     {

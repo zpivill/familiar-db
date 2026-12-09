@@ -1,339 +1,339 @@
 {
- "note": "Picked win rate (win rate when the draft picked the form) per form, the TM/HM rank snapshot used by `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json`. Plain 300k batches on seeds 1-2, comp --draft --hp=3 --forms=all, bring 8, the 4 build books refreshed 2026-11-16 (commit 75edf16). Re-make it after each balance patch.",
+ "note": "Picked win rate (win rate when the draft picked the form) per form, the TM/HM rank snapshot used by `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json`. Plain 300k batches on seeds 1-2, comp --draft --hp=3 --forms=all, bring 8, the 4 build books as of commit 4ab1bc3 (refreshed 2026-11-16, Lelouch re-fitted after Zero Requiem L3, 2026-12-09). Re-make it after each balance patch.",
  "date": "2026-12-09",
- "books": "engine/books/book-fit1..4.json as of commit 75edf16",
+ "books": "engine/books/book-fit1..4.json as of commit 4ab1bc3 on claude/brave-hopper-8k4ufi",
  "forms": {
-  "lelouch/3": {
-   "tier": "pseudo",
-   "picked": 83.8,
-   "rank": 1
-  },
   "aizen": {
    "tier": "legendary",
-   "picked": 77.5,
-   "rank": 2
+   "picked": 78,
+   "rank": 1
   },
   "pain": {
    "tier": "legendary",
-   "picked": 73,
-   "rank": 3
-  },
-  "lelouch/2": {
-   "tier": "pseudo",
-   "picked": 68.8,
-   "rank": 4
+   "picked": 73.2,
+   "rank": 2
   },
   "poseidon": {
    "tier": "legendary",
-   "picked": 68.2,
-   "rank": 5
-  },
-  "denji/3": {
-   "tier": "pseudo",
-   "picked": 65.8,
-   "rank": 6
+   "picked": 67.7,
+   "rank": 3
   },
   "goku/3": {
    "tier": "pseudo",
-   "picked": 65.8,
-   "rank": 7
+   "picked": 67,
+   "rank": 4
+  },
+  "denji/3": {
+   "tier": "pseudo",
+   "picked": 66.6,
+   "rank": 5
   },
   "sung-jin-woo/3": {
    "tier": "pseudo",
-   "picked": 65.3,
-   "rank": 8
+   "picked": 66.5,
+   "rank": 6
   },
   "gintoki/3": {
    "tier": "pseudo",
-   "picked": 64.7,
-   "rank": 9
+   "picked": 65.6,
+   "rank": 7
   },
   "whitebeard": {
    "tier": "legendary",
-   "picked": 64.5,
-   "rank": 10
+   "picked": 65.3,
+   "rank": 8
   },
   "escanor/3": {
    "tier": "post-mid",
-   "picked": 62.7,
-   "rank": 11
+   "picked": 63.7,
+   "rank": 9
+  },
+  "lelouch/3": {
+   "tier": "pseudo",
+   "picked": 63.4,
+   "rank": 10
   },
   "rukia/3": {
    "tier": "pseudo",
-   "picked": 62.3,
+   "picked": 63.3,
+   "rank": 11
+  },
+  "asta/3": {
+   "tier": "pseudo",
+   "picked": 63,
    "rank": 12
   },
   "gojo": {
    "tier": "legendary",
-   "picked": 62,
+   "picked": 62.6,
    "rank": 13
-  },
-  "all-might": {
-   "tier": "post-mid",
-   "picked": 61.8,
-   "rank": 14
-  },
-  "asta/3": {
-   "tier": "pseudo",
-   "picked": 61.5,
-   "rank": 15
   },
   "saitama": {
    "tier": "legendary",
-   "picked": 61.5,
-   "rank": 16
+   "picked": 62.3,
+   "rank": 14
   },
   "tatsumaki": {
    "tier": "post-mid",
-   "picked": 61.4,
-   "rank": 17
+   "picked": 62.2,
+   "rank": 15
+  },
+  "all-might": {
+   "tier": "post-mid",
+   "picked": 61.9,
+   "rank": 16
   },
   "naruto/3": {
    "tier": "pseudo",
-   "picked": 60.7,
+   "picked": 61.2,
+   "rank": 17
+  },
+  "sailor-moon": {
+   "tier": "legendary",
+   "picked": 61,
    "rank": 18
   },
   "eren/3": {
    "tier": "pseudo",
-   "picked": 60.1,
+   "picked": 60.9,
    "rank": 19
   },
-  "sailor-moon": {
-   "tier": "legendary",
-   "picked": 59.9,
+  "shanks": {
+   "tier": "post-mid",
+   "picked": 60.4,
    "rank": 20
   },
   "ayanokoji/3": {
    "tier": "starter",
-   "picked": 59.7,
+   "picked": 60.2,
    "rank": 21
+  },
+  "dio": {
+   "tier": "legendary",
+   "picked": 59.8,
+   "rank": 22
   },
   "kaido": {
    "tier": "legendary",
-   "picked": 59.5,
-   "rank": 22
-  },
-  "shanks": {
-   "tier": "post-mid",
-   "picked": 59,
+   "picked": 59.4,
    "rank": 23
-  },
-  "tsuna/3": {
-   "tier": "pseudo",
-   "picked": 58.8,
-   "rank": 24
-  },
-  "mahito": {
-   "tier": "mythical",
-   "picked": 58.7,
-   "rank": 25
   },
   "madara": {
    "tier": "legendary",
-   "picked": 58.6,
+   "picked": 59.4,
+   "rank": 24
+  },
+  "tsuna/3": {
+   "tier": "pseudo",
+   "picked": 59.2,
+   "rank": 25
+  },
+  "itadori/3": {
+   "tier": "pseudo",
+   "picked": 58.8,
    "rank": 26
   },
   "yamamoto": {
    "tier": "post-mid",
-   "picked": 58.5,
+   "picked": 58.7,
    "rank": 27
-  },
-  "dio": {
-   "tier": "legendary",
-   "picked": 58.1,
-   "rank": 28
   },
   "darkness": {
    "tier": "first-route",
-   "picked": 58.1,
-   "rank": 29
+   "picked": 58.2,
+   "rank": 28
   },
-  "zebra": {
-   "tier": "post-mid",
+  "mahito": {
+   "tier": "mythical",
    "picked": 58,
-   "rank": 30
-  },
-  "itadori/3": {
-   "tier": "pseudo",
-   "picked": 57.4,
-   "rank": 31
-  },
-  "kenpachi": {
-   "tier": "post-mid",
-   "picked": 56.9,
-   "rank": 32
+   "rank": 29
   },
   "kakashi/2": {
    "tier": "post-mid",
-   "picked": 56.9,
+   "picked": 57.9,
+   "rank": 30
+  },
+  "zebra": {
+   "tier": "post-mid",
+   "picked": 57.9,
+   "rank": 31
+  },
+  "luffy/3": {
+   "tier": "pseudo",
+   "picked": 57.4,
+   "rank": 32
+  },
+  "gon/3": {
+   "tier": "pseudo",
+   "picked": 57.3,
    "rank": 33
   },
-  "sukuna": {
-   "tier": "legendary",
-   "picked": 56.6,
+  "toshiro/3": {
+   "tier": "pseudo",
+   "picked": 57.2,
    "rank": 34
   },
   "kenpachi/2": {
    "tier": "post-mid",
-   "picked": 56.4,
+   "picked": 57.1,
    "rank": 35
   },
-  "toshiro/3": {
-   "tier": "pseudo",
-   "picked": 56.4,
+  "kenpachi": {
+   "tier": "post-mid",
+   "picked": 56.9,
    "rank": 36
   },
-  "gon/3": {
-   "tier": "pseudo",
-   "picked": 56.4,
+  "sukuna": {
+   "tier": "legendary",
+   "picked": 55.7,
    "rank": 37
   },
-  "luffy/3": {
-   "tier": "pseudo",
-   "picked": 56,
+  "seiya/2": {
+   "tier": "post-mid",
+   "picked": 55.7,
    "rank": 38
   },
   "yhwach": {
    "tier": "legendary",
-   "picked": 54.9,
+   "picked": 55.5,
    "rank": 39
-  },
-  "levi": {
-   "tier": "post-mid",
-   "picked": 54.7,
-   "rank": 40
-  },
-  "shigaraki": {
-   "tier": "legendary",
-   "picked": 54.6,
-   "rank": 41
   },
   "itachi/2": {
    "tier": "post-mid",
-   "picked": 54.6,
-   "rank": 42
+   "picked": 55.3,
+   "rank": 40
   },
   "zoro/2": {
    "tier": "post-mid",
-   "picked": 54.6,
+   "picked": 55.2,
+   "rank": 41
+  },
+  "vergil": {
+   "tier": "legendary",
+   "picked": 55.2,
+   "rank": 42
+  },
+  "ichigo/3": {
+   "tier": "pseudo",
+   "picked": 55.1,
    "rank": 43
   },
   "misaka": {
    "tier": "mid",
-   "picked": 54.6,
+   "picked": 55.1,
    "rank": 44
   },
-  "ichigo/3": {
-   "tier": "pseudo",
-   "picked": 54.4,
+  "shigaraki": {
+   "tier": "legendary",
+   "picked": 55.1,
    "rank": 45
-  },
-  "yuno/3": {
-   "tier": "post-mid",
-   "picked": 54.4,
-   "rank": 46
   },
   "frieren/2": {
    "tier": "post-mid",
-   "picked": 54.4,
+   "picked": 55.1,
+   "rank": 46
+  },
+  "levi": {
+   "tier": "post-mid",
+   "picked": 55,
    "rank": 47
   },
-  "seiya/2": {
+  "sasuke/2": {
    "tier": "post-mid",
-   "picked": 54.3,
+   "picked": 54.6,
    "rank": 48
   },
   "arthur/2": {
    "tier": "post-mid",
-   "picked": 54.2,
+   "picked": 54.6,
    "rank": 49
   },
   "gyomei": {
    "tier": "post-mid",
-   "picked": 54.2,
+   "picked": 54.5,
    "rank": 50
   },
-  "sasuke/2": {
+  "yuno/3": {
    "tier": "post-mid",
-   "picked": 54.1,
+   "picked": 54.4,
    "rank": 51
   },
-  "doma": {
-   "tier": "legendary",
-   "picked": 54.1,
+  "eren/2": {
+   "tier": "pseudo",
+   "picked": 54.3,
    "rank": 52
   },
-  "vergil": {
-   "tier": "legendary",
-   "picked": 54,
+  "yamamoto/2": {
+   "tier": "post-mid",
+   "picked": 54.2,
    "rank": 53
+  },
+  "sasuke/3": {
+   "tier": "post-mid",
+   "picked": 54.1,
+   "rank": 54
   },
   "toriko": {
    "tier": "mid",
    "picked": 54,
-   "rank": 54
-  },
-  "yamamoto/2": {
-   "tier": "post-mid",
-   "picked": 54,
    "rank": 55
   },
-  "mikasa": {
-   "tier": "mid",
-   "picked": 53.8,
+  "doma": {
+   "tier": "legendary",
+   "picked": 54,
    "rank": 56
-  },
-  "rimuru/2": {
-   "tier": "post-mid",
-   "picked": 53.7,
-   "rank": 57
-  },
-  "dante": {
-   "tier": "post-mid",
-   "picked": 53.7,
-   "rank": 58
-  },
-  "sasuke/3": {
-   "tier": "post-mid",
-   "picked": 53.6,
-   "rank": 59
   },
   "kagami": {
    "tier": "post-mid",
-   "picked": 53.5,
-   "rank": 60
-  },
-  "eren/2": {
-   "tier": "pseudo",
-   "picked": 53.2,
-   "rank": 61
-  },
-  "dante/2": {
-   "tier": "post-mid",
-   "picked": 53.2,
-   "rank": 62
+   "picked": 54,
+   "rank": 57
   },
   "frieza": {
    "tier": "legendary",
+   "picked": 53.9,
+   "rank": 58
+  },
+  "mikasa": {
+   "tier": "mid",
+   "picked": 53.9,
+   "rank": 59
+  },
+  "dante/2": {
+   "tier": "post-mid",
+   "picked": 53.7,
+   "rank": 60
+  },
+  "kaneki/2": {
+   "tier": "post-mid",
+   "picked": 53.7,
+   "rank": 61
+  },
+  "rimuru/2": {
+   "tier": "post-mid",
+   "picked": 53.3,
+   "rank": 62
+  },
+  "yami": {
+   "tier": "mid",
    "picked": 53.2,
    "rank": 63
   },
-  "kaneki/2": {
+  "dante": {
    "tier": "post-mid",
    "picked": 53.1,
    "rank": 64
   },
-  "yami": {
-   "tier": "mid",
-   "picked": 53,
-   "rank": 65
-  },
   "ainz": {
    "tier": "legendary",
-   "picked": 52.9,
+   "picked": 53.1,
+   "rank": 65
+  },
+  "tanjiro/3": {
+   "tier": "starter",
+   "picked": 52.8,
    "rank": 66
   },
-  "boros": {
+  "enel": {
    "tier": "legendary",
    "picked": 52.6,
    "rank": 67
@@ -343,264 +343,264 @@
    "picked": 52.5,
    "rank": 68
   },
-  "tanjiro/3": {
-   "tier": "starter",
+  "lucy": {
+   "tier": "post-mid",
    "picked": 52.5,
    "rank": 69
   },
-  "mob/2": {
-   "tier": "mid",
+  "metro-man": {
+   "tier": "pre-mid",
    "picked": 52.4,
    "rank": 70
   },
-  "lucy": {
-   "tier": "post-mid",
+  "ayanokoji/2": {
+   "tier": "starter",
    "picked": 52.4,
    "rank": 71
+  },
+  "boros": {
+   "tier": "legendary",
+   "picked": 52.4,
+   "rank": 72
+  },
+  "mob/2": {
+   "tier": "mid",
+   "picked": 52.2,
+   "rank": 73
   },
   "denji/2": {
    "tier": "pseudo",
    "picked": 52.2,
-   "rank": 72
-  },
-  "enel": {
-   "tier": "legendary",
-   "picked": 52.1,
-   "rank": 73
-  },
-  "metro-man": {
-   "tier": "pre-mid",
-   "picked": 52,
    "rank": 74
   },
-  "ayanokoji/2": {
-   "tier": "starter",
+  "rengoku": {
+   "tier": "mid",
    "picked": 51.9,
    "rank": 75
   },
   "sung-jinwoo": {
    "tier": "post-mid",
-   "picked": 51.8,
+   "picked": 51.9,
    "rank": 76
-  },
-  "rengoku": {
-   "tier": "mid",
-   "picked": 51.7,
-   "rank": 77
   },
   "jiraiya/2": {
    "tier": "post-mid",
+   "picked": 51.9,
+   "rank": 77
+  },
+  "shinra/3": {
+   "tier": "pseudo",
    "picked": 51.7,
    "rank": 78
   },
-  "spike": {
-   "tier": "mid",
-   "picked": 51.4,
-   "rank": 79
-  },
   "meliodas/2": {
    "tier": "post-mid",
-   "picked": 51.3,
+   "picked": 51.6,
+   "rank": 79
+  },
+  "hashirama/2": {
+   "tier": "post-mid",
+   "picked": 51.5,
    "rank": 80
   },
   "adam-smasher": {
    "tier": "legendary",
-   "picked": 51.2,
+   "picked": 51.4,
    "rank": 81
   },
   "sanji/2": {
    "tier": "mid",
-   "picked": 51,
+   "picked": 51.4,
    "rank": 82
   },
-  "hashirama/2": {
+  "guts/2": {
    "tier": "post-mid",
-   "picked": 50.8,
+   "picked": 51.3,
    "rank": 83
   },
-  "shinra/3": {
-   "tier": "pseudo",
-   "picked": 50.8,
+  "spike": {
+   "tier": "mid",
+   "picked": 51.2,
    "rank": 84
+  },
+  "saber": {
+   "tier": "mid",
+   "picked": 51,
+   "rank": 85
   },
   "itachi": {
    "tier": "post-mid",
-   "picked": 50.7,
-   "rank": 85
-  },
-  "yoruichi/3": {
-   "tier": "post-mid",
-   "picked": 50.7,
+   "picked": 51,
    "rank": 86
   },
   "deku/3": {
    "tier": "starter",
-   "picked": 50.7,
+   "picked": 50.9,
    "rank": 87
   },
-  "guts/2": {
+  "yoruichi/3": {
    "tier": "post-mid",
    "picked": 50.7,
    "rank": 88
   },
-  "cmvnn1tin": {
-   "tier": "pre-mid",
-   "picked": 50.6,
-   "rank": 89
-  },
-  "david-martinez": {
-   "tier": "post-mid",
-   "picked": 50.6,
-   "rank": 90
-  },
-  "saber": {
+  "inuyasha/2": {
    "tier": "mid",
    "picked": 50.4,
-   "rank": 91
+   "rank": 89
+  },
+  "kakashi": {
+   "tier": "post-mid",
+   "picked": 50.4,
+   "rank": 90
   },
   "minato": {
    "tier": "post-mid",
-   "picked": 50.3,
+   "picked": 50.4,
+   "rank": 91
+  },
+  "david-martinez": {
+   "tier": "post-mid",
+   "picked": 50.4,
    "rank": 92
   },
   "zero-two": {
    "tier": "mid",
-   "picked": 50.2,
+   "picked": 50.3,
    "rank": 93
+  },
+  "cmvnn1tin": {
+   "tier": "pre-mid",
+   "picked": 50.1,
+   "rank": 94
   },
   "sung-jin-woo/2": {
    "tier": "pseudo",
    "picked": 50,
-   "rank": 94
+   "rank": 95
+  },
+  "makima": {
+   "tier": "mythical",
+   "picked": 50,
+   "rank": 96
+  },
+  "emilia/2": {
+   "tier": "mid",
+   "picked": 49.9,
+   "rank": 97
   },
   "vegeta/2": {
    "tier": "post-mid",
    "picked": 49.9,
-   "rank": 95
-  },
-  "shirou/2": {
-   "tier": "mid",
-   "picked": 49.9,
-   "rank": 96
-  },
-  "inuyasha/2": {
-   "tier": "mid",
-   "picked": 49.8,
-   "rank": 97
-  },
-  "natsu/2": {
-   "tier": "post-mid",
-   "picked": 49.7,
    "rank": 98
   },
-  "emilia/2": {
+  "yor": {
    "tier": "mid",
-   "picked": 49.7,
+   "picked": 49.8,
    "rank": 99
   },
-  "yor": {
+  "nezuko/2": {
    "tier": "mid",
    "picked": 49.6,
    "rank": 100
   },
-  "kizaru": {
-   "tier": "mythical",
+  "vegeta/3": {
+   "tier": "post-mid",
    "picked": 49.6,
    "rank": 101
   },
   "obito/2": {
    "tier": "mythical",
-   "picked": 49.5,
-   "rank": 102
-  },
-  "sasuke": {
-   "tier": "post-mid",
    "picked": 49.4,
-   "rank": 103
-  },
-  "kakashi": {
-   "tier": "post-mid",
-   "picked": 49.3,
-   "rank": 104
-  },
-  "nezuko/2": {
-   "tier": "mid",
-   "picked": 49.3,
-   "rank": 105
-  },
-  "alucard": {
-   "tier": "legendary",
-   "picked": 49.2,
-   "rank": 106
-  },
-  "vegeta/3": {
-   "tier": "post-mid",
-   "picked": 49.2,
-   "rank": 107
-  },
-  "sanemi": {
-   "tier": "mid",
-   "picked": 49.1,
-   "rank": 108
-  },
-  "bocchi/2": {
-   "tier": "mid",
-   "picked": 49,
-   "rank": 109
-  },
-  "makima": {
-   "tier": "mythical",
-   "picked": 48.9,
-   "rank": 110
+   "rank": 102
   },
   "rem/2": {
    "tier": "mid",
-   "picked": 48.8,
+   "picked": 49.4,
+   "rank": 103
+  },
+  "muzan": {
+   "tier": "legendary",
+   "picked": 49.4,
+   "rank": 104
+  },
+  "sanemi": {
+   "tier": "mid",
+   "picked": 49.4,
+   "rank": 105
+  },
+  "natsu/2": {
+   "tier": "post-mid",
+   "picked": 49.3,
+   "rank": 106
+  },
+  "sasuke": {
+   "tier": "post-mid",
+   "picked": 49.3,
+   "rank": 107
+  },
+  "kizaru": {
+   "tier": "mythical",
+   "picked": 49.3,
+   "rank": 108
+  },
+  "yoruichi/2": {
+   "tier": "post-mid",
+   "picked": 49.2,
+   "rank": 109
+  },
+  "alucard": {
+   "tier": "legendary",
+   "picked": 49.1,
+   "rank": 110
+  },
+  "shirou/2": {
+   "tier": "mid",
+   "picked": 49.1,
    "rank": 111
   },
   "kirito/2": {
    "tier": "mid",
-   "picked": 48.8,
+   "picked": 49,
    "rank": 112
   },
-  "muzan": {
-   "tier": "legendary",
-   "picked": 48.7,
+  "inosuke": {
+   "tier": "mid",
+   "picked": 49,
    "rank": 113
   },
   "asta/2": {
    "tier": "pseudo",
-   "picked": 48.6,
+   "picked": 49,
    "rank": 114
   },
-  "inosuke": {
+  "bocchi/2": {
    "tier": "mid",
-   "picked": 48.5,
+   "picked": 48.8,
    "rank": 115
   },
-  "gilgamesh": {
-   "tier": "legendary",
-   "picked": 48.5,
+  "guts": {
+   "tier": "post-mid",
+   "picked": 48.7,
    "rank": 116
   },
-  "yoruichi/2": {
-   "tier": "post-mid",
-   "picked": 48.4,
+  "kakuzu": {
+   "tier": "legendary",
+   "picked": 48.7,
    "rank": 117
-  },
-  "rudeus/2": {
-   "tier": "pre-mid",
-   "picked": 48.3,
-   "rank": 118
-  },
-  "onoki": {
-   "tier": "mid",
-   "picked": 48.3,
-   "rank": 119
   },
   "ichigo/2": {
    "tier": "pseudo",
-   "picked": 48.3,
+   "picked": 48.7,
+   "rank": 118
+  },
+  "gilgamesh": {
+   "tier": "legendary",
+   "picked": 48.7,
+   "rank": 119
+  },
+  "yuno/2": {
+   "tier": "post-mid",
+   "picked": 48.2,
    "rank": 120
   },
   "zenitsu/2": {
@@ -608,64 +608,64 @@
    "picked": 48.1,
    "rank": 121
   },
-  "aqua": {
+  "rudeus/2": {
    "tier": "pre-mid",
    "picked": 48.1,
    "rank": 122
   },
-  "guts": {
-   "tier": "post-mid",
-   "picked": 48,
+  "onoki": {
+   "tier": "mid",
+   "picked": 48.1,
    "rank": 123
+  },
+  "aqua": {
+   "tier": "pre-mid",
+   "picked": 48.1,
+   "rank": 124
   },
   "rukia/2": {
    "tier": "pseudo",
-   "picked": 47.9,
-   "rank": 124
-  },
-  "giyu": {
-   "tier": "mid",
-   "picked": 47.9,
+   "picked": 48,
    "rank": 125
-  },
-  "kakuzu": {
-   "tier": "legendary",
-   "picked": 47.9,
-   "rank": 126
-  },
-  "nami/2": {
-   "tier": "pre-mid",
-   "picked": 47.8,
-   "rank": 127
   },
   "naruto/2": {
    "tier": "pseudo",
    "picked": 47.8,
+   "rank": 126
+  },
+  "giyu": {
+   "tier": "mid",
+   "picked": 47.7,
+   "rank": 127
+  },
+  "jiraiya": {
+   "tier": "post-mid",
+   "picked": 47.5,
    "rank": 128
+  },
+  "nami/2": {
+   "tier": "pre-mid",
+   "picked": 47.5,
+   "rank": 129
+  },
+  "unknown-light-glasses": {
+   "tier": "mythical",
+   "picked": 47.4,
+   "rank": 130
   },
   "shinra/2": {
    "tier": "pseudo",
-   "picked": 47.8,
-   "rank": 129
-  },
-  "yuno/2": {
-   "tier": "post-mid",
-   "picked": 47.7,
-   "rank": 130
-  },
-  "nessie": {
-   "tier": "mythical",
-   "picked": 47.6,
+   "picked": 47.4,
    "rank": 131
   },
-  "sung-jin-woo": {
-   "tier": "pseudo",
+  "cole-palmer": {
+   "tier": "mid",
    "picked": 47.4,
    "rank": 132
   },
-  "todoroki": {
-   "tier": "mid",
-   "picked": 47.4,
+  "shinji": {
+   "tier": "post-mid",
+   "picked": 47.3,
    "rank": 133
   },
   "anya": {
@@ -673,98 +673,98 @@
    "picked": 47.2,
    "rank": 134
   },
-  "jotaro": {
+  "killua/2": {
    "tier": "mid",
-   "picked": 47,
+   "picked": 47.1,
    "rank": 135
   },
-  "cole-palmer": {
-   "tier": "mid",
-   "picked": 47,
+  "nessie": {
+   "tier": "mythical",
+   "picked": 47.1,
    "rank": 136
   },
-  "luffy/2": {
-   "tier": "pseudo",
-   "picked": 46.9,
+  "todoroki": {
+   "tier": "mid",
+   "picked": 47,
    "rank": 137
   },
-  "bakugo/2": {
-   "tier": "mid",
-   "picked": 46.8,
+  "hinata": {
+   "tier": "pre-mid",
+   "picked": 46.7,
    "rank": 138
   },
-  "killua/2": {
+  "jotaro": {
    "tier": "mid",
    "picked": 46.6,
    "rank": 139
   },
-  "shinji": {
-   "tier": "post-mid",
-   "picked": 46.6,
+  "bakugo/2": {
+   "tier": "mid",
+   "picked": 46.5,
    "rank": 140
   },
-  "kazuma": {
-   "tier": "mid",
+  "hashirama": {
+   "tier": "post-mid",
    "picked": 46.5,
    "rank": 141
   },
-  "unknown-light-glasses": {
-   "tier": "mythical",
+  "sung-jin-woo": {
+   "tier": "pseudo",
    "picked": 46.5,
    "rank": 142
   },
-  "itadori/2": {
+  "luffy/2": {
    "tier": "pseudo",
-   "picked": 46.4,
+   "picked": 46.3,
    "rank": 143
   },
-  "ryo-yamada": {
-   "tier": "pre-mid",
-   "picked": 46.4,
+  "light-yagami": {
+   "tier": "mythical",
+   "picked": 46.3,
    "rank": 144
   },
-  "toshiro/2": {
+  "itadori/2": {
    "tier": "pseudo",
    "picked": 46.2,
    "rank": 145
   },
-  "hinata": {
+  "asuna": {
    "tier": "pre-mid",
    "picked": 46.2,
    "rank": 146
   },
-  "frieren": {
-   "tier": "post-mid",
-   "picked": 46.2,
+  "ryo-yamada": {
+   "tier": "pre-mid",
+   "picked": 46.1,
    "rank": 147
-  },
-  "jiraiya": {
-   "tier": "post-mid",
-   "picked": 45.9,
-   "rank": 148
-  },
-  "light-yagami": {
-   "tier": "mythical",
-   "picked": 45.9,
-   "rank": 149
-  },
-  "hashirama": {
-   "tier": "post-mid",
-   "picked": 45.9,
-   "rank": 150
   },
   "kaneki": {
    "tier": "post-mid",
-   "picked": 45.8,
-   "rank": 151
-  },
-  "patrick": {
-   "tier": "pre-mid",
-   "picked": 45.8,
-   "rank": 152
+   "picked": 46,
+   "rank": 148
   },
   "ace": {
    "tier": "mid",
+   "picked": 45.9,
+   "rank": 149
+  },
+  "kazuma": {
+   "tier": "mid",
+   "picked": 45.7,
+   "rank": 150
+  },
+  "frieren": {
+   "tier": "post-mid",
+   "picked": 45.7,
+   "rank": 151
+  },
+  "jinx": {
+   "tier": "mid",
+   "picked": 45.7,
+   "rank": 152
+  },
+  "vi": {
+   "tier": "pre-mid",
    "picked": 45.7,
    "rank": 153
   },
@@ -773,34 +773,34 @@
    "picked": 45.6,
    "rank": 154
   },
-  "vi": {
-   "tier": "pre-mid",
+  "toshiro/2": {
+   "tier": "pseudo",
    "picked": 45.5,
    "rank": 155
   },
-  "jinx": {
-   "tier": "mid",
-   "picked": 45.5,
-   "rank": 156
-  },
-  "asuna": {
+  "patrick": {
    "tier": "pre-mid",
-   "picked": 45.5,
-   "rank": 157
-  },
-  "meliodas": {
-   "tier": "post-mid",
    "picked": 45.4,
-   "rank": 158
-  },
-  "zoro": {
-   "tier": "post-mid",
-   "picked": 45.3,
-   "rank": 159
+   "rank": 156
   },
   "senku/3": {
    "tier": "pre-mid",
-   "picked": 45.1,
+   "picked": 45.3,
+   "rank": 157
+  },
+  "rudo": {
+   "tier": "pre-mid",
+   "picked": 45.2,
+   "rank": 158
+  },
+  "brook": {
+   "tier": "pre-mid",
+   "picked": 45,
+   "rank": 159
+  },
+  "megumin": {
+   "tier": "post-mid",
+   "picked": 45,
    "rank": 160
   },
   "mob": {
@@ -808,44 +808,44 @@
    "picked": 45,
    "rank": 161
   },
-  "lelouch": {
-   "tier": "pseudo",
-   "picked": 44.9,
+  "zoro": {
+   "tier": "post-mid",
+   "picked": 45,
    "rank": 162
   },
-  "megumin": {
+  "meliodas": {
    "tier": "post-mid",
-   "picked": 44.8,
+   "picked": 44.9,
    "rank": 163
   },
-  "tsuna/2": {
+  "lelouch/2": {
    "tier": "pseudo",
    "picked": 44.8,
    "rank": 164
   },
-  "brook": {
-   "tier": "pre-mid",
-   "picked": 44.6,
+  "tanjiro/2": {
+   "tier": "starter",
+   "picked": 44.7,
    "rank": 165
   },
-  "rudo": {
-   "tier": "pre-mid",
-   "picked": 44.5,
+  "tsuna/2": {
+   "tier": "pseudo",
+   "picked": 44.7,
    "rank": 166
+  },
+  "gon/2": {
+   "tier": "pseudo",
+   "picked": 44.5,
+   "rank": 167
+  },
+  "kurumi": {
+   "tier": "mythical",
+   "picked": 44.3,
+   "rank": 168
   },
   "komatsu": {
    "tier": "pre-mid",
-   "picked": 44.4,
-   "rank": 167
-  },
-  "shirou": {
-   "tier": "mid",
-   "picked": 44.4,
-   "rank": 168
-  },
-  "juvia": {
-   "tier": "pre-mid",
-   "picked": 44.2,
+   "picked": 44.1,
    "rank": 169
   },
   "kon": {
@@ -853,78 +853,78 @@
    "picked": 44.1,
    "rank": 170
   },
-  "kurumi": {
-   "tier": "mythical",
-   "picked": 44.1,
-   "rank": 171
-  },
-  "nanami": {
+  "shirou": {
    "tier": "mid",
    "picked": 44,
-   "rank": 172
-  },
-  "eren": {
-   "tier": "pseudo",
-   "picked": 44,
-   "rank": 173
-  },
-  "gintoki": {
-   "tier": "pseudo",
-   "picked": 43.9,
-   "rank": 174
-  },
-  "gintoki/2": {
-   "tier": "pseudo",
-   "picked": 43.9,
-   "rank": 175
+   "rank": 171
   },
   "inuyasha": {
    "tier": "mid",
    "picked": 43.8,
-   "rank": 176
-  },
-  "goku/2": {
-   "tier": "pseudo",
-   "picked": 43.8,
-   "rank": 177
-  },
-  "tanjiro/2": {
-   "tier": "starter",
-   "picked": 43.7,
-   "rank": 178
-  },
-  "nijika": {
-   "tier": "pre-mid",
-   "picked": 43.7,
-   "rank": 179
+   "rank": 172
   },
   "johan": {
    "tier": "mythical",
-   "picked": 43.7,
-   "rank": 180
+   "picked": 43.6,
+   "rank": 173
   },
-  "gon/2": {
+  "gintoki": {
    "tier": "pseudo",
    "picked": 43.6,
-   "rank": 181
+   "rank": 174
   },
-  "natsu": {
-   "tier": "post-mid",
+  "eren": {
+   "tier": "pseudo",
+   "picked": 43.6,
+   "rank": 175
+  },
+  "hisoka": {
+   "tier": "mythical",
+   "picked": 43.6,
+   "rank": 176
+  },
+  "nanami": {
+   "tier": "mid",
    "picked": 43.5,
-   "rank": 182
+   "rank": 177
+  },
+  "juvia": {
+   "tier": "pre-mid",
+   "picked": 43.5,
+   "rank": 178
+  },
+  "sunraku": {
+   "tier": "pre-mid",
+   "picked": 43.4,
+   "rank": 179
+  },
+  "goku/2": {
+   "tier": "pseudo",
+   "picked": 43.4,
+   "rank": 180
+  },
+  "gintoki/2": {
+   "tier": "pseudo",
+   "picked": 43.2,
+   "rank": 181
   },
   "emilia": {
    "tier": "mid",
-   "picked": 43.3,
-   "rank": 183
-  },
-  "ayanokoji": {
-   "tier": "starter",
-   "picked": 43.2,
-   "rank": 184
+   "picked": 43.1,
+   "rank": 182
   },
   "seiya": {
    "tier": "post-mid",
+   "picked": 43,
+   "rank": 183
+  },
+  "nijika": {
+   "tier": "pre-mid",
+   "picked": 43,
+   "rank": 184
+  },
+  "sanji": {
+   "tier": "mid",
    "picked": 42.9,
    "rank": 185
   },
@@ -933,218 +933,218 @@
    "picked": 42.8,
    "rank": 186
   },
-  "hisoka": {
-   "tier": "mythical",
-   "picked": 42.7,
+  "killua": {
+   "tier": "mid",
+   "picked": 42.8,
    "rank": 187
   },
-  "sunraku": {
-   "tier": "pre-mid",
+  "luffy": {
+   "tier": "pseudo",
    "picked": 42.7,
    "rank": 188
   },
-  "zenitsu": {
-   "tier": "pre-mid",
-   "picked": 42.5,
+  "natsu": {
+   "tier": "post-mid",
+   "picked": 42.7,
    "rank": 189
-  },
-  "rem": {
-   "tier": "mid",
-   "picked": 42.4,
-   "rank": 190
   },
   "deku/2": {
    "tier": "starter",
-   "picked": 42.4,
+   "picked": 42.7,
+   "rank": 190
+  },
+  "rem": {
+   "tier": "mid",
+   "picked": 42.6,
    "rank": 191
   },
-  "kirito": {
-   "tier": "mid",
-   "picked": 42.4,
+  "ayanokoji": {
+   "tier": "starter",
+   "picked": 42.5,
    "rank": 192
   },
-  "vegeta": {
-   "tier": "post-mid",
+  "zenitsu": {
+   "tier": "pre-mid",
    "picked": 42.4,
    "rank": 193
-  },
-  "sanji": {
-   "tier": "mid",
-   "picked": 42.4,
-   "rank": 194
-  },
-  "spongebob": {
-   "tier": "pre-mid",
-   "picked": 42.2,
-   "rank": 195
-  },
-  "coco": {
-   "tier": "pre-mid",
-   "picked": 42.1,
-   "rank": 196
-  },
-  "koby": {
-   "tier": "first-route",
-   "picked": 42.1,
-   "rank": 197
   },
   "fern": {
    "tier": "pre-mid",
    "picked": 42.1,
-   "rank": 198
+   "rank": 194
+  },
+  "kirito": {
+   "tier": "mid",
+   "picked": 42,
+   "rank": 195
   },
   "arima": {
    "tier": "legendary",
    "picked": 42,
-   "rank": 199
+   "rank": 196
   },
-  "killua": {
-   "tier": "mid",
-   "picked": 42,
-   "rank": 200
-  },
-  "denji": {
-   "tier": "pseudo",
-   "picked": 42,
-   "rank": 201
-  },
-  "luffy": {
-   "tier": "pseudo",
-   "picked": 42,
-   "rank": 202
-  },
-  "asta": {
-   "tier": "pseudo",
+  "coco": {
+   "tier": "pre-mid",
    "picked": 41.9,
-   "rank": 203
+   "rank": 197
+  },
+  "vegeta": {
+   "tier": "post-mid",
+   "picked": 41.8,
+   "rank": 198
+  },
+  "koby": {
+   "tier": "first-route",
+   "picked": 41.7,
+   "rank": 199
   },
   "rimuru": {
    "tier": "post-mid",
    "picked": 41.6,
+   "rank": 200
+  },
+  "mr-satan": {
+   "tier": "first-route",
+   "picked": 41.6,
+   "rank": 201
+  },
+  "spongebob": {
+   "tier": "pre-mid",
+   "picked": 41.6,
+   "rank": 202
+  },
+  "asta": {
+   "tier": "pseudo",
+   "picked": 41.6,
+   "rank": 203
+  },
+  "sunny": {
+   "tier": "pre-mid",
+   "picked": 41.2,
    "rank": 204
   },
   "yamcha": {
    "tier": "first-route",
-   "picked": 41.5,
-   "rank": 205
-  },
-  "baymax/2": {
-   "tier": "pre-mid",
-   "picked": 41.5,
-   "rank": 206
-  },
-  "doraemon": {
-   "tier": "mythical",
    "picked": 41.2,
-   "rank": 207
-  },
-  "mr-satan": {
-   "tier": "first-route",
-   "picked": 41.1,
-   "rank": 208
+   "rank": 205
   },
   "ichigo": {
    "tier": "pseudo",
    "picked": 41,
-   "rank": 209
+   "rank": 206
   },
   "nezuko": {
    "tier": "mid",
-   "picked": 40.8,
-   "rank": 210
+   "picked": 40.9,
+   "rank": 207
+  },
+  "doraemon": {
+   "tier": "mythical",
+   "picked": 40.7,
+   "rank": 208
   },
   "mark-evans": {
    "tier": "pre-mid",
    "picked": 40.7,
-   "rank": 211
+   "rank": 209
   },
   "sunthorn-phu": {
    "tier": "pre-mid",
-   "picked": 40.5,
-   "rank": 212
-  },
-  "itadori": {
-   "tier": "pseudo",
-   "picked": 40.4,
-   "rank": 213
-  },
-  "yoruichi": {
-   "tier": "post-mid",
-   "picked": 40.3,
-   "rank": 214
-  },
-  "sunny": {
-   "tier": "pre-mid",
-   "picked": 40.1,
-   "rank": 215
+   "picked": 40.6,
+   "rank": 210
   },
   "naruto": {
    "tier": "pseudo",
-   "picked": 40,
-   "rank": 216
+   "picked": 40.6,
+   "rank": 211
   },
-  "tsuna": {
+  "itadori": {
    "tier": "pseudo",
-   "picked": 40,
-   "rank": 217
-  },
-  "akainu": {
-   "tier": "mythical",
-   "picked": 40,
-   "rank": 218
+   "picked": 40.5,
+   "rank": 212
   },
   "unknown-beast-meme-face": {
    "tier": "first-route",
-   "picked": 40,
-   "rank": 219
+   "picked": 40.5,
+   "rank": 213
+  },
+  "denji": {
+   "tier": "pseudo",
+   "picked": 40.4,
+   "rank": 214
+  },
+  "baymax/2": {
+   "tier": "pre-mid",
+   "picked": 40.4,
+   "rank": 215
   },
   "takemichi": {
    "tier": "mid",
-   "picked": 39.9,
+   "picked": 40.4,
+   "rank": 216
+  },
+  "yoruichi": {
+   "tier": "post-mid",
+   "picked": 40.1,
+   "rank": 217
+  },
+  "lelouch": {
+   "tier": "pseudo",
+   "picked": 40,
+   "rank": 218
+  },
+  "shawn-frost": {
+   "tier": "first-route",
+   "picked": 39.7,
+   "rank": 219
+  },
+  "tsuna": {
+   "tier": "pseudo",
+   "picked": 39.7,
    "rank": 220
   },
   "axel-blaze": {
    "tier": "first-route",
-   "picked": 39.8,
+   "picked": 39.7,
    "rank": 221
   },
-  "gold-ship": {
+  "mumen-rider": {
    "tier": "first-route",
    "picked": 39.6,
    "rank": 222
   },
-  "reborn": {
-   "tier": "mythical",
-   "picked": 39.5,
+  "gold-ship": {
+   "tier": "first-route",
+   "picked": 39.6,
    "rank": 223
   },
-  "chiikawa-usagi": {
-   "tier": "first-route",
-   "picked": 39.3,
+  "bakugo": {
+   "tier": "mid",
+   "picked": 39.6,
    "rank": 224
   },
-  "hanako-kun": {
+  "akainu": {
    "tier": "mythical",
-   "picked": 39.3,
+   "picked": 39.5,
    "rank": 225
-  },
-  "pucci": {
-   "tier": "legendary",
-   "picked": 39.1,
-   "rank": 226
   },
   "toshiro": {
    "tier": "pseudo",
-   "picked": 39.1,
+   "picked": 39.3,
+   "rank": 226
+  },
+  "chiikawa-usagi": {
+   "tier": "first-route",
+   "picked": 39.2,
    "rank": 227
   },
-  "shawn-frost": {
-   "tier": "first-route",
+  "reborn": {
+   "tier": "mythical",
    "picked": 39.1,
    "rank": 228
   },
-  "happy": {
-   "tier": "first-route",
+  "gon": {
+   "tier": "pseudo",
    "picked": 39,
    "rank": 229
   },
@@ -1153,124 +1153,124 @@
    "picked": 39,
    "rank": 230
   },
-  "senku": {
-   "tier": "pre-mid",
-   "picked": 38.9,
+  "obito": {
+   "tier": "mythical",
+   "picked": 39,
    "rank": 231
-  },
-  "kita": {
-   "tier": "pre-mid",
-   "picked": 38.9,
-   "rank": 232
-  },
-  "bakugo": {
-   "tier": "mid",
-   "picked": 38.8,
-   "rank": 233
-  },
-  "mumen-rider": {
-   "tier": "first-route",
-   "picked": 38.5,
-   "rank": 234
-  },
-  "conan": {
-   "tier": "pre-mid",
-   "picked": 38.5,
-   "rank": 235
-  },
-  "nami": {
-   "tier": "pre-mid",
-   "picked": 38.5,
-   "rank": 236
-  },
-  "deku": {
-   "tier": "starter",
-   "picked": 38.4,
-   "rank": 237
   },
   "rukia": {
    "tier": "pseudo",
-   "picked": 38.4,
-   "rank": 238
+   "picked": 38.9,
+   "rank": 232
   },
-  "gon": {
-   "tier": "pseudo",
-   "picked": 38.3,
-   "rank": 239
+  "nami": {
+   "tier": "pre-mid",
+   "picked": 38.9,
+   "rank": 233
+  },
+  "happy": {
+   "tier": "first-route",
+   "picked": 38.9,
+   "rank": 234
+  },
+  "escanor": {
+   "tier": "post-mid",
+   "picked": 38.9,
+   "rank": 235
+  },
+  "kita": {
+   "tier": "pre-mid",
+   "picked": 38.8,
+   "rank": 236
   },
   "shinra": {
    "tier": "pseudo",
-   "picked": 38.3,
+   "picked": 38.6,
+   "rank": 237
+  },
+  "senku": {
+   "tier": "pre-mid",
+   "picked": 38.5,
+   "rank": 238
+  },
+  "deku": {
+   "tier": "starter",
+   "picked": 38.5,
+   "rank": 239
+  },
+  "pucci": {
+   "tier": "legendary",
+   "picked": 38.5,
    "rank": 240
   },
-  "obito": {
-   "tier": "mythical",
-   "picked": 38.1,
+  "conan": {
+   "tier": "pre-mid",
+   "picked": 38.4,
    "rank": 241
   },
-  "blackbeard": {
-   "tier": "legendary",
-   "picked": 38,
+  "hanako-kun": {
+   "tier": "mythical",
+   "picked": 38.3,
    "rank": 242
-  },
-  "hanataro": {
-   "tier": "first-route",
-   "picked": 38,
-   "rank": 243
-  },
-  "bocchi": {
-   "tier": "mid",
-   "picked": 37.8,
-   "rank": 244
-  },
-  "soma": {
-   "tier": "first-route",
-   "picked": 37.7,
-   "rank": 245
   },
   "yuno": {
    "tier": "post-mid",
-   "picked": 37.6,
+   "picked": 37.9,
+   "rank": 243
+  },
+  "blackbeard": {
+   "tier": "legendary",
+   "picked": 37.8,
+   "rank": 244
+  },
+  "murata": {
+   "tier": "first-route",
+   "picked": 37.5,
+   "rank": 245
+  },
+  "rudeus": {
+   "tier": "pre-mid",
+   "picked": 37.5,
    "rank": 246
   },
-  "homura": {
-   "tier": "legendary",
-   "picked": 37.3,
+  "hanataro": {
+   "tier": "first-route",
+   "picked": 37.4,
    "rank": 247
+  },
+  "soma": {
+   "tier": "first-route",
+   "picked": 37.4,
+   "rank": 248
   },
   "konohamaru": {
    "tier": "first-route",
    "picked": 37.2,
-   "rank": 248
-  },
-  "rudeus": {
-   "tier": "pre-mid",
-   "picked": 37.2,
    "rank": 249
-  },
-  "murata": {
-   "tier": "first-route",
-   "picked": 37.1,
-   "rank": 250
-  },
-  "goku": {
-   "tier": "pseudo",
-   "picked": 37.1,
-   "rank": 251
   },
   "tanjiro": {
    "tier": "starter",
-   "picked": 37,
-   "rank": 252
+   "picked": 37.1,
+   "rank": 250
   },
-  "escanor": {
-   "tier": "post-mid",
+  "homura": {
+   "tier": "legendary",
    "picked": 36.9,
-   "rank": 253
+   "rank": 251
   },
   "baymax": {
    "tier": "pre-mid",
-   "picked": 36.4,
+   "picked": 36.6,
+   "rank": 252
+  },
+  "bocchi": {
+   "tier": "mid",
+   "picked": 36.5,
+   "rank": 253
+  },
+  "goku": {
+   "tier": "pseudo",
+   "picked": 36.5,
    "rank": 254
   },
   "toga": {
@@ -1280,12 +1280,12 @@
   },
   "mineta": {
    "tier": "first-route",
-   "picked": 36,
+   "picked": 35.4,
    "rank": 256
   },
   "vergil-chair": {
    "tier": "mythical",
-   "picked": 33.9,
+   "picked": 33,
    "rank": 257
   }
  }

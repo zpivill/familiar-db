@@ -26,7 +26,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Two readings:** a Pattern is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Seam skills touch the device row.
 - **Rules (lean):** reusable, one copy each; no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
 - **List:** 16 Patterns, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
-- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 88 character-move pairs, plus Protect for 91 characters.
+- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
 - **Kept off Patterns for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
 - **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found was universal Protect, which mostly helps bulky legendaries; r chose to leave legendaries and mythicals out.**
 - **Decisions needed from r:** section 10, one at a time.
@@ -160,16 +160,16 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 |---|---|---|---|---|---|---|
 | P01 | Protect (basic) | Neutral | Blocks every move aimed at the user this turn. Likely to fail if used twice in a row. | 1 | Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle. | everyone |
 | P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.' | 5 |
-| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Reykjavík: sold at the Krusty Krab counter (gag). | 6 |
+| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Reykjavík: sold at the Krusty Krab counter (gag). | 5 |
 | P04 | Will-O-Wisp | Fire | Burns the target. | 1 | Hawaii: the forge master's reward. 'A blade is tested by the fire, not by the hammer.' | 6 |
 | P05 | Rock Tomb | Earth | Physical 60. Lowers the target's Speed by 1. | 1 | Hawaii: found in Megumin's craters on the route. | 5 |
-| P06 | Helping Hand (basic) | Neutral | Duos: the ally's move this turn does 1.5x damage. | 2 | Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.' | 11 |
+| P06 | Helping Hand (basic) | Neutral | Duos: the ally's move this turn does 1.5x damage. | 2 | Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.' | 10 |
 | P07 | Substitute | Neutral | Spends 1/4 of max Vitality on a decoy that takes hits for the user. | 2 | Akihabara: Kith's old terminals. A decoy render: a copy of a copy. | 7 |
 | P08 | Iron Head | Tech | Physical 80. 30% chance to make the target flinch. | 2 | Akihabara: the streamer Warden's reward, handed over live on stream. | 4 |
 | P09 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | 2 | Reykjavík: the far side of the Northern Plateau, reached once you can cross water. | 2 |
 | P10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | 3 | Kyoto: the shrine priestess's reward. A ward, in the old sense of the word. | 4 |
 | P11 | Shadow Ball | Spirit | Energy 80. 20% chance to lower the target's Will by 1. | 3 | Kyoto: a job reward at Spirits and Such on the route. | 4 |
-| P12 | Swords Dance (basic) | Neutral | Raises the user's Power by 2. | 3 | Kyoto: taught on the Seireitei training grounds. | 9 |
+| P12 | Swords Dance (basic) | Neutral | Raises the user's Power by 2. | 3 | Kyoto: taught on the Seireitei training grounds. | 8 |
 | P13 | Taunt | Dark | The target can only use attacking moves for 3 turns. | 3 | Prague: the aristocrat Warden's reward. 'Every Warden before you was a guard.' | 8 |
 | P14 | Rest (basic) | Neutral | Fully heals the user and cures its status, then it Sleeps for 2 turns. | 3 | Prague: with a coffee at Anteiku. | 6 |
 | P15 | Trick Room | Time | Field for 5 turns: slower characters move first. | 4 | The summit road, near the core. | 5 |
@@ -243,7 +243,6 @@ Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* R
 | Natsu | 'I'm all fired up!' before every fight. |
 | Bakugo | Builds up sweat and temper as a fight goes on. |
 | Konohamaru | Will of Fire speeches before he charges in. |
-| Mr. Satan | Plays to the crowd until he believes it himself. |
 | Axel Blaze | Hot-blooded striker firing himself up (gag). |
 | Mark Evans | Tyre training and a shout to the team (gag). |
 
@@ -253,6 +252,7 @@ Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* R
 | Mob | Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier. |
 | Yamcha | Balance: top quarter of its tier on the refreshed books (yamcha 41.5% picked, first-route, rank 205). Canon would fit: Psyches himself up before the Wolf Fang Fist. |
 | Koby | Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford. |
+| Mr. Satan | Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (mr-satan 41.6% picked, first-route, rank 201; on the cut-off, within batch noise). Canon would fit: Plays to the crowd until he believes it himself. |
 
 #### P04 Will-O-Wisp (Fire, status), band 1
 
@@ -306,7 +306,6 @@ Basic doubles support (ally's move does 1.5x). Team players only, not everyone: 
 | Axel Blaze | Fire Tornado off a teammate's pass (gag). |
 | Shawn Frost | The defender who feeds the strikers (gag). |
 | Cole Palmer | Assists (gag). |
-| Asuna | 'Switch!' Calls swaps for Kirito and leads the raid as vice-commander. |
 | Emilia | Backs her allies with spirit arts while Puck does the hitting. |
 | Kazuma | A party leader who wins through his party's skills. |
 | Nanami | The mentor who sets up Itadori's hits. |
@@ -329,6 +328,7 @@ Basic doubles support (ally's move does 1.5x). Team players only, not everyone: 
 | Darkness | Balance: top quarter of its tier on the refreshed books (darkness 58.1% picked, first-route, rank 29). Canon would fit: A crusader who takes the hits so the party can act. |
 | Mikasa | Balance: top quarter of its tier on the refreshed books (mikasa 53.8% picked, mid, rank 56). Canon would fit: Covers Eren and the squad. |
 | Kakashi | Balance: top quarter of its tier on the refreshed books (kakashi/2 56.9% picked, post-mid, rank 33). Canon would fit: The bell test: teamwork above all. |
+| Asuna | Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (asuna 46.2% picked, pre-mid, rank 146; on the cut-off, within batch noise). Canon would fit: 'Switch!' Calls swaps for Kirito and leads the raid as vice-commander. |
 
 #### P07 Substitute (Neutral, status), band 2
 
@@ -442,7 +442,6 @@ Basic move, raises Power by 2. Setup is the strongest thing in the sim, so only 
 | Toga | Knife fighter. |
 | Sanemi | Wind Hashira swordsmanship. |
 | Arima | IXA and Narukami: the CCG's undefeated quinque swordsman. |
-| Inuyasha (from form 2) | Tessaiga. |
 
 | Cannot | Why |
 |---|---|
@@ -453,6 +452,7 @@ Basic move, raises Power by 2. Setup is the strongest thing in the sim, so only 
 | Dante | Balance: above the middle of his tier; setup is the highest-upside Pattern. |
 | Rukia | Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay. |
 | Shirou | Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it. |
+| Inuyasha | Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (inuyasha/2 50.4% picked, mid, rank 89; on the cut-off, within batch noise). Canon would fit: Tessaiga. |
 
 #### P13 Taunt (Dark, status), band 3
 
@@ -752,7 +752,9 @@ Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59
 - No "Balance:" reason went stale (nobody on a cannot-list for balance fell below their tier's median). Seven reasons were reworded where a fact changed (All Might is now the second-best post-mid, not the best; Ultra Instinct Goku is now 7th, not 4th; Sasuke, Gyomei and Dante are above the middle of their tier but just under its top quarter).
 - Black Frieza rose from 42.6 to 53.2 and Kaido from 53.6 to 59.5, but neither crossed the legendary top quarter (59.9), so Frieza keeps Taunt. Kaido was on no list.
 - Some removals are strict: first-routers at 41.5 to 44 are in their tier's top quarter but weaker than most of the game. The rule is applied the same way everywhere; r can ask for a floor (for example "only above the roster median") if that feels too strict.
-- The lists now hold **88 pairs** plus Protect.
+- The lists then held 88 pairs plus Protect.
+
+**Again after r's Lelouch change (Zero Requiem L3, commit 4ab1bc3, 2026-12-09).** New snapshot from plain 300k batches on seeds 1-2 with that commit's data and books. Demon Emperor Lelouch fell from 83.8 to 63.4 and Zero from 68.8 to 44.8; nobody else moved more than 2 points. The cut-offs barely moved (legendary 61.0, mythical 49.3, pseudo 57.4, post-mid 54.6, mid 50.3, pre-mid 46.2, first-route 41.6, starter 52.8). Three pairs sat right on a cut-off and came off: Mr. Satan's Work Up (41.6), Asuna's Helping Hand (46.2), Tessaiga Inuyasha's Swords Dance (50.4). Those three are within batch noise (±0.5) of the line, so the next patch may put them back; r can ask for a noise margin if the churn is unwelcome. **85 pairs plus Protect.**
 
 ### 9.9 Protect options and the Trick Room Pattern, re-fitted (2026-12-09)
 
