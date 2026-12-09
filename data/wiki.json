@@ -2133,7 +2133,23 @@
               "s": "decided",
               "when": "Game start",
               "where": "Hometown school",
-              "who": "You, Sól, Kári, classmates"
+              "who": "You, Sól, Kári, classmates",
+              "shots": [
+                {
+                  "set": "school",
+                  "who": [
+                    "classmate",
+                    "you",
+                    "sol",
+                    "kari",
+                    "classmate2"
+                  ],
+                  "cap": "Last day of school. Class photo.",
+                  "fx": [
+                    "flash"
+                  ]
+                }
+              ]
             },
             {
               "t": "2. The trend you can't see",
@@ -2146,6 +2162,43 @@
                   "Sól",
                   "We promised."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "yard",
+                  "who": [
+                    "classmate",
+                    "classmate2"
+                  ],
+                  "fx": [
+                    "scorch"
+                  ],
+                  "cap": "They battle things you can't see.",
+                  "say": [
+                    [
+                      "classmate",
+                      "Go! Use your ultimate!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "yard",
+                  "who": [
+                    "kari",
+                    "sol"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "kari",
+                      "I want one so bad..."
+                    ],
+                    [
+                      "sol",
+                      "We promised."
+                    ]
+                  ]
+                }
               ]
             },
             {
@@ -2153,7 +2206,27 @@
               "n": "A classmate lets Sól hold their device. The parent pulls up, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
               "s": "decided",
               "where": "School gate",
-              "who": "Parent, Sól, a classmate"
+              "who": "Parent, Sól, a classmate",
+              "shots": [
+                {
+                  "set": "gate",
+                  "who": [
+                    "sol",
+                    "mentor",
+                    "classmate"
+                  ],
+                  "fx": [
+                    "shake"
+                  ],
+                  "say": [
+                    [
+                      "mentor",
+                      "Give me that. Now."
+                    ]
+                  ],
+                  "cap": "Rule: none of you touch a Kith device."
+                }
+              ]
             },
             {
               "t": "4. The parent's house",
@@ -2167,6 +2240,23 @@
                   "Parent",
                   "It isn't finished."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "house",
+                  "who": [
+                    "you",
+                    "mentor",
+                    "sol"
+                  ],
+                  "cap": "That evening.",
+                  "say": [
+                    [
+                      "mentor",
+                      "It isn't finished."
+                    ]
+                  ]
+                }
               ]
             },
             {
@@ -2174,20 +2264,62 @@
               "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it.",
               "s": "decided",
               "where": "Lighthouse hill",
-              "who": "You, both friends"
+              "who": "You, both friends",
+              "shots": [
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "fx": [
+                    "tear"
+                  ],
+                  "cap": "Patch day. Everyone can suddenly see them."
+                }
+              ]
             },
             {
               "t": "6. The first battle (tutorial)",
               "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. They get you home and leave town that night.",
               "s": "decided",
               "where": "Lighthouse hill",
-              "who": "Parent, a stray"
+              "who": "Parent, a stray",
+              "shots": [
+                {
+                  "set": "hill",
+                  "who": [
+                    "mentor",
+                    "fam:murata"
+                  ],
+                  "fx": [
+                    "tear",
+                    "static"
+                  ],
+                  "cap": "Tutorial: you play as the parent.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Get behind me!"
+                    ]
+                  ]
+                }
+              ]
             },
             {
               "t": "7. The havoc",
               "n": "Montage: Frays spread, cities tear and merge, code red on the news. The parent calls twice in three months and never says where they are.",
               "s": "decided",
-              "when": "3 months later"
+              "when": "3 months later",
+              "shots": [
+                {
+                  "set": "montage",
+                  "who": [],
+                  "fx": [],
+                  "cap": "3 months later. Frays everywhere. Code red."
+                }
+              ]
             },
             {
               "t": "8. The broadcast",
@@ -2200,6 +2332,22 @@
                   "Ward broadcast",
                   "We can stop the tears. We can't undo them. Own a familiar and help hold the world together."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "tv",
+                  "who": [
+                    "champion",
+                    "mentor"
+                  ],
+                  "say": [
+                    [
+                      "champion",
+                      "Own a familiar and help hold the world together."
+                    ]
+                  ],
+                  "cap": "The Ward goes public."
+                }
               ]
             },
             {
@@ -2207,14 +2355,63 @@
               "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did.",
               "s": "decided",
               "where": "Hometown booth",
-              "who": "You, both friends, booth staff"
+              "who": "You, both friends, booth staff",
+              "shots": [
+                {
+                  "set": "booth",
+                  "who": [
+                    "staff",
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "say": [
+                    [
+                      "staff",
+                      "Free devices! Help save the world!"
+                    ]
+                  ],
+                  "cap": "Breaking the promise, on purpose."
+                }
+              ]
             },
             {
               "t": "10. The coast road and your starter",
               "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
               "s": "decided",
               "where": "Coast road Fray",
-              "who": "You, both friends, three starter strays"
+              "who": "You, both friends, three starter strays",
+              "shots": [
+                {
+                  "set": "coast",
+                  "who": [
+                    "fam:tanjiro",
+                    "fam:deku",
+                    "fam:ayanokoji"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "Three strays step out of the fenced Fray."
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "sol",
+                    "you",
+                    "kari"
+                  ],
+                  "fx": [
+                    "thread"
+                  ],
+                  "say": [
+                    [
+                      "sol",
+                      "Lower its HP, then stitch the seams shut."
+                    ]
+                  ]
+                }
+              ]
             },
             {
               "t": "11. Cornering the parent",
@@ -2243,6 +2440,41 @@
                   "Parent",
                   "Strong Keepers are what keep cities from tearing."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "backstage",
+                  "who": [
+                    "sol",
+                    "mentor",
+                    "you",
+                    "kari"
+                  ],
+                  "say": [
+                    [
+                      "sol",
+                      "Is it safe now?"
+                    ],
+                    [
+                      "mentor",
+                      "It's as safe as it will ever be."
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "mentor",
+                      "Strong Keepers are what keep cities from tearing."
+                    ]
+                  ],
+                  "cap": "Every answer is a true half."
+                }
               ]
             },
             {
@@ -2250,7 +2482,24 @@
               "n": "On the Great Naruto Bridge Kári challenges you with their starter and Shawn Frost, an Ice familiar they caught on the coast road.",
               "s": "decided",
               "where": "Great Naruto Bridge",
-              "who": "Copycat"
+              "who": "Copycat",
+              "shots": [
+                {
+                  "set": "bridge",
+                  "who": [
+                    "kari",
+                    "fam:shawn-frost",
+                    "you"
+                  ],
+                  "say": [
+                    [
+                      "kari",
+                      "I picked a team that beats yours!"
+                    ]
+                  ],
+                  "cap": "First rival battle."
+                }
+              ]
             },
             {
               "t": "13. Exploring the city",
@@ -2263,6 +2512,52 @@
                   "Sól",
                   "How did they build an arena in weeks?"
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "canals",
+                  "who": [
+                    "w1",
+                    "you",
+                    "sol"
+                  ],
+                  "say": [
+                    [
+                      "w1",
+                      "The old harbour held when the city tore!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "krusty",
+                  "who": [
+                    "fam:spongebob",
+                    "you"
+                  ],
+                  "say": [
+                    [
+                      "fam:spongebob",
+                      "Welcome to the Krusty Krab!"
+                    ]
+                  ],
+                  "cap": "Heal. Buy Plain Threads."
+                },
+                {
+                  "set": "arena",
+                  "who": [
+                    "sol"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "sol",
+                      "How did they build an arena in weeks?"
+                    ]
+                  ]
+                }
               ]
             },
             {
@@ -2270,7 +2565,20 @@
               "n": "The ice-sliding floor over the lagoon, with two arena trainers to beat on the way. Your device fills with static on the glass over the node.",
               "s": "decided",
               "where": "League arena",
-              "who": "Arena trainers"
+              "who": "Arena trainers",
+              "shots": [
+                {
+                  "set": "arena",
+                  "who": [
+                    "you"
+                  ],
+                  "fx": [
+                    "static",
+                    "node"
+                  ],
+                  "cap": "Static on the glass over the node."
+                }
+              ]
             },
             {
               "t": "15. The harbour-master battle and first badge",
@@ -2283,6 +2591,22 @@
                   "Harbour-master",
                   "The lagoon has run colder since they built this place."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "arena",
+                  "who": [
+                    "w1",
+                    "you"
+                  ],
+                  "say": [
+                    [
+                      "w1",
+                      "The lagoon has run colder since they built this place."
+                    ]
+                  ],
+                  "cap": "First badge."
+                }
               ]
             },
             {
@@ -2290,7 +2614,18 @@
               "n": "After the badge, on your way out toward the Northern Plateau, you see figures leaving the Knot at the edge of the frozen forest. Nobody tells you who they are. City 1 ends on a question, not a win.",
               "s": "decided",
               "where": "Emilia's frozen forest edge",
-              "who": "Unbound (unnamed)"
+              "who": "Unbound (unnamed)",
+              "shots": [
+                {
+                  "set": "forest",
+                  "who": [
+                    "hooded",
+                    "hooded2",
+                    "you"
+                  ],
+                  "cap": "Who were they? City 1 ends on a question."
+                }
+              ]
             }
           ]
         },
