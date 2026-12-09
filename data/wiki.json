@@ -758,6 +758,11 @@
               "t": "2026-12-09",
               "n": "Plot hole #7 (why villains tear the render): a villain's source data is full of destroying worlds, so the copy carries that pressure. That is why a node can grab only villains.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #8 (legendaries only after the story): \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device's Threads, so when the core dies in the ending the cap goes too, and Kári can bind legendaries in the post-game.",
+              "s": "decided"
             }
           ]
         }
@@ -1393,7 +1398,7 @@
             "l": "main",
             "t": "Hold the world, not fix it",
             "n": "As Kári: bind the legendaries in the Knots so they stop pooling pressure.",
-            "tr": "With the core gone the merge speeds up. Binding is the last thing that anchors.",
+            "tr": "With the core gone the merge speeds up. Binding is the last thing that anchors. The core capped every device's Threads; with it gone, legendaries can be bound.",
             "holes": [
               8
             ]
@@ -1737,7 +1742,7 @@
           {
             "t": "Knots",
             "n": "Forbidden places.",
-            "tr": "Each city's hidden high-concentration Fray, where legendary strays form."
+            "tr": "Each city's hidden high-concentration Fray, where legendary strays form. Your device says your Threads can't hold that much yet; really the core caps every device, until it dies."
           },
           {
             "t": "Node lock",
@@ -1844,7 +1849,7 @@
             "fix": "2026-12-09, r chose A: a villain's source data is full of destroying worlds, so the copy carries that pressure with it and tears the render. That is why nodes can grab only villains."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 8,
             "t": "Why can you bind legendaries only after the story?",
             "q": "\"Your Threads can't hold that much data yet.\" What changes at the end?",
@@ -1852,7 +1857,8 @@
               "A. Dead nodes thin the pressure in the Knots, so legendaries become holdable.",
               "B. A late device update from Sól (not the Ward) gives stronger Threads.",
               "C. Familiar-you, rebuilt with the core's data, can hold them."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device so nobody outside the Ward can bind a legendary. When the core dies, the cap dies with it."
           },
           {
             "s": "open",
