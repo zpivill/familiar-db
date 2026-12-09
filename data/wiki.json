@@ -753,6 +753,11 @@
               "t": "2026-12-09",
               "n": "Plot hole #4 (wording): shutting the core \"lets every vent run uncontrolled\" and speeds up the merge, instead of \"releases the pressure\", so the spine matches the post-game.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #7 (why villains tear the render): a villain's source data is full of destroying worlds, so the copy carries that pressure. That is why a node can grab only villains.",
+              "s": "decided"
             }
           ]
         }
@@ -1050,7 +1055,7 @@
             "l": "main",
             "t": "First clash with the Unbound",
             "n": "A Fray tears open where the Unbound struck. The Ward blames them.",
-            "tr": "True: their villain attack spiked the pressure and the Ward vented it there.",
+            "tr": "True: a villain copy carries its world-destroying data as pressure; their attack spiked it and the Ward vented it there.",
             "holes": [
               7
             ]
@@ -1737,7 +1742,7 @@
           {
             "t": "Node lock",
             "n": "The Ward holds captured villains securely.",
-            "tr": "A node can only grab what is tearing it, and freezes it. Villain copies tear the render; frozen ones are anchored to the node."
+            "tr": "A node can only grab what is tearing it, and freezes it. Villain copies tear the render, because their source data is full of destroying worlds; frozen ones are anchored to the node."
           },
           {
             "t": "Evolution",
@@ -1829,13 +1834,14 @@
             "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 7,
             "t": "Why do villain copies tear the render?",
             "q": "The node lock and the Unbound's plan depend on villains being special, with no in-world reason.",
             "options": [
               "A. A villain's data is full of destroying worlds, so the copy carries that pressure. Lean."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: a villain's source data is full of destroying worlds, so the copy carries that pressure with it and tears the render. That is why nodes can grab only villains."
           },
           {
             "s": "open",
