@@ -164,7 +164,7 @@
             [
               "The Champion",
               "The strongest Keeper and the face of the Ward's \"own a familiar, save the world\" campaign",
-              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and Kári are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into",
+              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and Kári are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into. Holding the title anchors the core and slowly drains the holder; losing it moves the load to the winner.",
               "Beat them, then shut down the core",
               "Decided"
             ],
@@ -733,6 +733,16 @@
               "t": "2026-12-09",
               "n": "Plot hole #6 (were they real before patch day): trend-era characters were device projections, seen only by device owners. Each projection leaked a little data into the world, which is where the pressure came from. Patch day's vents overflowed and made every copy solid, so everyone sees them.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #1 (does the mentor know about the key): no. The Unbound leader slips the key into your device as data during the Kyoto duo battle, and nobody sees the hand-off.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #2 (what being Champion costs): the Champion's bond anchors the core and slowly drains them (\"kind, tired\"). Beating them moves the load to you, so the old Champion walks away free. Had you never turned the key, you would simply have been the next one drained.",
+              "s": "decided"
             }
           ]
         }
@@ -1125,7 +1135,7 @@
             "l": "champion",
             "t": "First meeting: kind, tired",
             "n": "\"I was like you once.\"",
-            "tr": "They are what you are being turned into.",
+            "tr": "They are what you are being turned into. The title anchors the core and slowly drains whoever holds it.",
             "holes": [
               2
             ]
@@ -1198,7 +1208,7 @@
             "c": "c5",
             "l": "main",
             "t": "Team-up: node attack, villains freeze",
-            "n": "The node freezes only the villains. The leader is taken and passes you the key.",
+            "n": "The node freezes only the villains. The leader is taken, but in the duo battle slipped the key into your device.",
             "tr": "A node can only grab what tears it. Frozen villains are anchored, not jailed.",
             "holes": [
               7,
@@ -1231,7 +1241,7 @@
             "l": "mentor",
             "t": "Arrives late, lets you go",
             "n": "Wants you to keep climbing.",
-            "tr": "Does the mentor know you have the key?",
+            "tr": "Never saw the hand-off. Has no idea you carry the key.",
             "holes": [
               1
             ]
@@ -1246,7 +1256,7 @@
             "c": "c5",
             "l": "unbound",
             "t": "Fights beside you, is taken",
-            "n": "Duo at the node. Passes you the shutdown key.",
+            "n": "Duo at the node. Slips the shutdown key into your device as data, unseen.",
             "tr": "Right that the Frays are on purpose, wrong that breaking the nodes frees the world.",
             "holes": [
               1,
@@ -1319,7 +1329,7 @@
             "l": "main",
             "t": "The Circle's four",
             "n": "The region's elite. Each sends you off: \"Champions don't step down. Make sure you're ready to stay.\"",
-            "tr": "Earlier recruits who lost to the Champion, kept near the core as spares. Every line is true and sends you to be consumed.",
+            "tr": "Earlier recruits who lost to the Champion, kept near the core as spares for when a Champion runs dry. Every line is true and sends you to be consumed.",
             "holes": [
               2,
               5
@@ -1357,7 +1367,7 @@
             "l": "champion",
             "t": "The talk never happens",
             "n": "Beaten.",
-            "tr": "Their message is never delivered.",
+            "tr": "Their message is never delivered: winning moves the drain onto you.",
             "holes": [
               2
             ]
@@ -1647,8 +1657,8 @@
             "who": {
               "you": "c5",
               "unbound": "c5",
-              "mentor": "?",
-              "champion": "?"
+              "mentor": "never",
+              "champion": "never"
             },
             "holes": [
               1
@@ -1741,7 +1751,7 @@
         ],
         "holes": [
           {
-            "s": "open",
+            "s": "settled",
             "n": 1,
             "t": "Does the mentor know you have the shutdown key?",
             "q": "The leader passes you the key in Kyoto, in front of the Ward. If the mentor knows, why let you climb with it? If not, how did the Ward miss it?",
@@ -1749,10 +1759,11 @@
               "A. They don't know: the leader hides the hand-off (the key is data passed into your device during the duo battle). Lean.",
               "B. They know but think the key is a myth or a fake.",
               "C. They know and want it turned (changes the mentor's whole truth)."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the mentor never knows. The leader slips the key into your device as data during the duo battle at the node; nobody sees the hand-off."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 2,
             "t": "What does being Champion cost?",
             "q": "Holding the title seems to tie you to the core, yet the beaten Champion walks away fine. What does it cost, and what did the Ward plan for you if you never turned the key?",
@@ -1760,7 +1771,8 @@
               "A. The Champion's bond is the core's anchor and slowly drains them (\"kind, tired\"). Winning moves the load to you, which is why they wanted to warn you.",
               "B. Holding the title costs nothing; only shutting it down consumes you. Then the four's lines need rewording.",
               "C. The Champion must live at the summit for good (a gilded cage)."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the Champion's bond anchors the core and slowly drains them, which is why they look kind but tired. Beating them moves the load to you, so they walk away free. If you never turned the key, the Ward's plan was simple: you become the next battery."
           },
           {
             "s": "open",
