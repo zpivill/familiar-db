@@ -122,7 +122,7 @@
             [
               "No-abandoning law",
               "Protects familiars",
-              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls",
+              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries",
               "Re-home familiars you don't want at Ward shelters for a small reward; there is no true release",
               "Decided"
             ],
@@ -646,7 +646,7 @@
             },
             {
               "t": "2026-11-05",
-              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls.",
+              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls, pooled next to the nodes as batteries.",
               "s": "decided"
             },
             {
@@ -762,6 +762,11 @@
             {
               "t": "2026-12-09",
               "n": "Plot hole #8 (legendaries only after the story): \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device's Threads, so when the core dies in the ending the cap goes too, and Kári can bind legendaries in the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #9 (why re-homing is sinister): Ward shelters pool re-homed familiars next to the nodes as batteries, the same rule as the Champion's drain at a smaller scale. That is why nobody sees one come out. The shelter sits next to the arena (over the node) in every city.",
               "s": "decided"
             }
           ]
@@ -1050,7 +1055,7 @@
             "l": "clue",
             "t": "The lagoon runs colder; shelter",
             "n": "\"The lagoon has run colder since they built this place.\" Familiars go into the Ward shelter; nobody sees one come out.",
-            "tr": "The node chills the vent. Re-homed familiars stay bound as anchors the Ward controls.",
+            "tr": "The node chills the vent. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries.",
             "holes": [
               9
             ]
@@ -1757,7 +1762,7 @@
           {
             "t": "No-abandoning law",
             "n": "Protects familiars.",
-            "tr": "Broken bindings become loose threads. Re-homed familiars stay bound as anchors the Ward controls."
+            "tr": "Broken bindings become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries."
           },
           {
             "t": "The device",
@@ -1861,13 +1866,14 @@
             "fix": "2026-12-09, r chose A: \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device so nobody outside the Ward can bind a legendary. When the core dies, the cap dies with it."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 9,
             "t": "Why is re-homing sinister if anchoring is good?",
             "options": [
               "A. Shelters pool familiars near the nodes to strengthen them: batteries. Lean.",
               "B. Leave it as a small grey note, not a twist."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: shelters pool re-homed familiars next to the nodes to power them, like batteries. Same rule as the Champion's drain, smaller scale: the Ward runs on bonds. Nobody sees one come out because none do."
           },
           {
             "s": "open",
