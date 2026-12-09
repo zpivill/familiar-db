@@ -16808,6 +16808,24 @@
             "move": "destiny-bond",
             "as": "Zero Requiem Plan"
           }
+        ],
+        "abilities": [
+          {
+            "name": "Geass",
+            "text": "When he enters battle, the foe facing him must repeat its last move for 3 turns. Once per foe.",
+            "like": "entry Encore"
+          },
+          {
+            "name": "Weak Body",
+            "text": "His Power is halved, but his status moves go first (gag: he can't run 100 meters).",
+            "like": "Prankster with drawback"
+          },
+          {
+            "name": "Zero Requiem",
+            "text": "When he is knocked out, the ally beside him gets +1 to all stats.",
+            "like": "faint trigger (ally)",
+            "hidden": true
+          }
         ]
       }
     ],
@@ -16821,12 +16839,6 @@
         "name": "Weak Body",
         "text": "His Power is halved, but his status moves go first (gag: he can't run 100 meters).",
         "like": "Prankster with drawback"
-      },
-      {
-        "name": "Zero Requiem",
-        "text": "When he is knocked out, all allies' stats rise by 1 and all foes' stats drop by 1.",
-        "like": "faint trigger",
-        "hidden": true
       }
     ],
     "roles": [

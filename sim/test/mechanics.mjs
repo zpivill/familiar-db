@@ -344,6 +344,13 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(seen[0] === 'None' && seen[1] === 'Fire Dragon Slayer', 'Hidden builds: an ability shows once it absorbs a hit', seen.join(' > '));
 }
 
+// Zero Requiem (r, 2026-12-09, option L3): only Demon Emperor Lelouch has it, and it boosts only the ally beside him.
+{
+  const ab = k => data.entrants.find(e => e.key === k).abilities.map(a => a.name);
+  ok(!ab('lelouch').includes('Zero Requiem') && !ab('lelouch/2').includes('Zero Requiem'), 'Lelouch and Zero have no Zero Requiem');
+  const zr = data.entrants.find(e => e.key === 'lelouch/3').abilities.find(a => a.name === 'Zero Requiem');
+  ok(zr && zr.ab.faint.some(o => o.op === 'requiemAlly') && !zr.ab.faint.some(o => o.op === 'requiem'), 'Demon Emperor Zero Requiem boosts the ally beside him');
+}
 // Sound moves are found by name: Zebra's Thunder Noise (Hurricane) is one, so Sound Knocking boosts it.
 {
   const zebra = data.entrants.find(e => e.key === 'zebra');

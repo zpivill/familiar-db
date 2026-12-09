@@ -798,3 +798,7 @@ At x3, per tier, the chance a full-Vitality character dies to the first hit is: 
 - **Easiest to one-shot** (share of first hits that KO): Yamcha 50%, Konohamaru 41%, Deku 39%, Kita 38%, Hanataro 37%, Kid Goku 37%, Mikasa 34%.
 
 **Decided by r (2026-12-09):** the game uses Vitality x3. It is now `COMPETITIVE.hpScale` in sim/rules.js and the default on the Play and Simulator pages, and a Vitality saved in Play before this resets once to x3. The balance runs already used x3, so no results change. Target: one-shots about 15% overall and no character above about 1 per battle. Poseidon and Gojo are the outliers to look at, and Aizen is covered by the Calm Mind decision.
+
+## Lelouch: Zero Requiem L3 (decided by r, 2026-12-09)
+
+r chose option L3 from the roster scan (re-fit numbers: Demon Emperor Lelouch 84.6% to 64.0%, Zero 69.0% to 43.4%, meta teams 47 to 15 of 48). Zero Requiem now belongs to Demon Emperor Lelouch only, as a form-level ability (`stages[2].abilities`): "When he is knocked out, the ally beside him gets +1 to all stats." Lelouch and Zero keep Geass and Weak Body. The new op `requiemAlly` is in sim/compile.js, sim/battle.js and engine/src/battle.rs, with a mechanics check. Parity is identical. The 3 Lelouch entries were taken out of the 4 books until their re-fit is installed (the old entries name an ability Lelouch and Zero no longer have).

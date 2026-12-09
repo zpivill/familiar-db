@@ -316,6 +316,7 @@ impl<'a> Battle<'a> {
                 for x in self.alive(ms) { self.add_pending(x, &[(0, 1), (1, 1), (2, 1), (3, 1), (4, 1)]); }
                 for f in self.foes_of(m) { self.boost(f, &[(0, -1), (1, -1), (2, -1), (3, -1), (4, -1)], Some(m), false); }
             }
+            if op.op == "requiemAlly" { if let Some(x) = self.ally_of(m) { self.add_pending(x, &[(0, 1), (1, 1), (2, 1), (3, 1), (4, 1)]); } }
             if op.op == "nextBoost" { self.sides[ms].gift = Some(Gift { heal: 0.0, stats: op.stats.clone() }); }
         }
         for x in self.alive(ms) {

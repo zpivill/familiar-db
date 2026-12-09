@@ -256,6 +256,7 @@ export function runBattle(data, teams, opts = {}) {
     }
     for (const op of a.faint) {
       if (op.op === 'requiem') { alive(m.side).forEach(x => addPending(x, { pow: 1, grd: 1, ene: 1, wil: 1, spe: 1 })); foesOf(m).forEach(f => boost(f, { pow: -1, grd: -1, ene: -1, wil: -1, spe: -1 }, m)); }
+      if (op.op === 'requiemAlly') { const x = allyOf(m); if (x) addPending(x, { pow: 1, grd: 1, ene: 1, wil: 1, spe: 1 }); }
       if (op.op === 'nextBoost') m.side.gift = { stats: op.stats };
     }
     alive(m.side).forEach(x => {
