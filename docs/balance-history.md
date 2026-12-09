@@ -912,3 +912,27 @@ Goku's and Jin-woo's options were not re-run on the new books.
 - Whitebeard, Poseidon and Kaido don't move under any of these (within 1 point).
 
 **What is noise:** meta-team counts under about 2x; the 2-3 point differences between Pain rows P1, P3, P3b and P4; Aizen's 75.7 in P1.
+
+## One-shot KOs: Poseidon and Gojo options (2026-12-09), nothing changed in data
+
+Run on the other balance session's branch (`claude/brave-hopper-8k4ufi`, commit ff52492: Lelouch L3 in, the refreshed books with Lelouch's entries out). A scratch build of the Rust sim counts **one-shots**: a hit on a foe at full Vitality that knocks it out, credited to the attacker and its move (the same rule as "One-shot KOs and Vitality x3" there). Target from r: one-shots about 15% of first hits overall, no character above about 1 per battle. Each option: Poseidon and Gojo re-fitted (2 fits against chains 31-33 / 34-36 on this data), 2 plain 300k batches (seeds 1-2). Two controls re-fitted on unchanged data with different fit seeds. One Poseidon option and one Gojo option shared each run (they can't be on the same team, but they compete for the legendary slot).
+
+**What drives the one-shots:** their +2 setup, not the signatures or stats. Every book build carries Silent Rage (Swords Dance) for Poseidon and Limitless Focus (Nasty Plot) for Gojo. Taking setup away cuts one-shots by 70-80%; a 15-20 point cut to the signature or the attack stat cuts them by 5-15%.
+
+| option | Poseidon picked (seed 1 / 2) | Poseidon one-shots / battle | Gojo picked (seed 1 / 2) | Gojo one-shots / battle |
+|---|---|---|---|---|
+| control re-fit A | 71.1 (71.1 / 71.1) | 1.23 | 68.4 (68.6 / 68.3) | 1.36 |
+| control re-fit B | 71.0 (70.8 / 71.2) | 1.16 | 63.8 (63.8 / 63.8) | 1.18 |
+| **no setup** (Poseidon loses Swords Dance, Gojo loses Nasty Plot) | **55.8** (56.1 / 55.5) | **0.31** | 44.8 (44.4 / 45.2) | 0.22 |
+| **setup +1 instead of +2** (both become Work Up, kept names) | 54.5 (54.8 / 54.2) | 0.61 | **49.3** (49.2 / 49.4) | **0.37** |
+| Amphitrite: no high crit / Purple 140 to 120 | 71.2 | 1.27 | 67.3 | 1.27 |
+| Amphitrite 140 to 120 / Gojo Energy 150 to 135 | 70.2 | 1.18 | 63.5 | 1.15 |
+| Poseidon Power 140 to 125 / Purple needs a charge turn | 69.7 | 1.17 | 65.4 | 1.22 |
+| both stat and signature cuts together | 67.1 | 1.11 | 63.7 | 1.10 |
+
+Legendary median picked: 54.0%. Overall share of first hits that KO stays 14-15% in every run (the target is already met overall; only these two are above 1 per battle).
+
+- **Poseidon:** without Swords Dance he drops to 0.31 one-shots and 55.8%, still just above the legendary median. With Work Up the books mostly don't take it, so it plays like no setup. Canon: Record of Ragnarok says Poseidon never trained or prepared, because a god is already perfect; a power-up move doesn't fit him anyway.
+- **Gojo:** without Nasty Plot he falls to 44.8%, well under the median. The +1 version keeps him at 49.3% with 0.37 one-shots. Smaller cuts (Energy 135, Purple 120 or a charge turn) leave him at 1.1-1.3 one-shots.
+- **Noise:** the two controls differ by 4.6 points for Gojo (68.4 vs 63.8: different fits), so Gojo's smaller options are inside that swing.
+- Aizen was not re-checked: the other session is testing a Calm Mind nerf for all learners instead.
