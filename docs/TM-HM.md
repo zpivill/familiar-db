@@ -773,7 +773,7 @@ Asked for by the first balance session before Q1 went to r. Refreshed books; the
 
 **Trick Room Pattern.** Its 5 learners re-fitted at `--per=2000`. The fits took it for Yhwach (both fits), Takemichi and Kurumi (one each), and never for Jotaro or Adam Smasher. Trick Room archetype, fast AI, 3 chains: 27.9 without the Pattern, 24.4 with it. Search AI: see the end of this section. **No sign that it helps.**
 
-Search-AI check of the Trick Room archetype: still running when this was written (one seed so far: 14%).
+Search AI (`--check=2000`, 4 chains, seeds 81-84), Trick Room archetype's final round robin: **26.5 without the Pattern, 24.6 with it** (seeds: 44, 29, 15, 19 against 14, 30, 36, 18). A new setter made the Trick Room team in 2 of the 4 chains (Yhwach once, Takemichi once). Under both AIs the Pattern does not lift Trick Room. It is harmless (the 5 learners did not get stronger either), so it can stay as a canon option, but it does not fix the archetype; that needs a stronger slow abuser or a sturdier setter, not another setter.
 
 ### 9.10 What these tests can't say
 
@@ -805,6 +805,8 @@ One at a time, in this order. Each has options and a lean.
 
 **Q7. Free relearning from the device anywhere, or only at Akihabara's terminals as part of Re-threading?** Lean anywhere: locking it until City 4 punishes experimenting in the first half of the game.
 
-**Q8. Where each Pattern comes from** (section 5, last column) is a first sketch written to fit each city's Warden. It belongs to the city pages when each city is built; nothing depends on it yet.
+**Q8. Keep the Trick Room Pattern?** It doesn't lift the Trick Room archetype under either AI (9.9) and doesn't make its learners stronger. Lean: keep it as a canon option for Takemichi, Jotaro, Kurumi, Adam Smasher and Yhwach, and stop counting it as a Trick Room fix.
+
+**Q9. Where each Pattern comes from** (section 5, last column) is a first sketch written to fit each city's Warden. It belongs to the city pages when each city is built; nothing depends on it yet.
 
 **Not asked, but flagged:** Megumin learns nothing but Protect (canon: every skill point goes into Explosion). If r dislikes a character being shut out, she is the one to change.
