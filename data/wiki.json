@@ -12,7 +12,7 @@
           "items": [
             {
               "t": "2026-12-09",
-              "n": "Story board built on the Story page (#story). Next: one day on the 11 open plot holes, one at a time, starting with #5 (League age vs the \"longest-serving\" Warden) and #6 (were characters real before patch day), then the plot freeze. Each settled hole: change its cards, add a log line here, turn the pin green."
+              "n": "All 12 plot holes are settled (see the decision log and the Story page's plot holes) and the plot is frozen: new story ideas go to the Later lane until VS1 is playable. Next: other cities get storyboard panels when their turn comes; the focus is a playable City 1."
             },
             {
               "t": "2026-12-09",
@@ -773,6 +773,16 @@
               "t": "2026-12-09",
               "n": "Plot hole #10 (which city was sacrificed): a lost seventh city, swallowed by a vent the Ward opened. It shows as a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is left for the Later lane.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #11 (why Kári if there are four spares): the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you and the best backup.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "All 12 plot holes settled in one session. The plot freeze starts now: new story ideas go to the Story page's Later lane and are reviewed once, after VS1 is playable.",
+              "s": "decided"
             }
           ]
         }
@@ -1127,7 +1137,7 @@
             "l": "main",
             "t": "Kári turns cold",
             "n": "The mentor starts nudging Kári.",
-            "tr": "The core is keyed to the Champion, and the Ward wants a spare with your team and habits.",
+            "tr": "The core is keyed to the Champion and holds best on the strongest bond. The four already lost; the Ward wants a near-copy of you as backup.",
             "holes": [
               11
             ]
@@ -1889,12 +1899,13 @@
             "fix": "2026-12-09, r chose A: a lost seventh city, swallowed by a vent the Ward opened. It is a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is picked later."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 11,
             "t": "Why does the Ward need Kári if it has four spares?",
             "options": [
               "A. The four lost; Kári trains on your team and habits, so they are a near-copy of you, the strongest bond. Lean."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you: the best backup if you fail."
           },
           {
             "s": "settled",
