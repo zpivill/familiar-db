@@ -12,7 +12,7 @@
           "items": [
             {
               "t": "2026-12-09",
-              "n": "All 12 plot holes are settled (see the decision log and the Story page's plot holes) and the plot is frozen: new story ideas go to the Later lane until VS1 is playable. Next: other cities get storyboard panels when their turn comes; the focus is a playable City 1."
+              "n": "All 12 plot holes have a first pick (see the decision log and the Story page's plot holes). r is re-reading them and may adjust some; the plot freeze starts once r signs them off. Then: a playable City 1."
             },
             {
               "t": "2026-12-09",
@@ -781,7 +781,7 @@
             },
             {
               "t": "2026-12-09",
-              "n": "All 12 plot holes settled in one session. The plot freeze starts now: new story ideas go to the Story page's Later lane and are reviewed once, after VS1 is playable.",
+              "n": "All 12 plot holes have a first pick. r is re-reading them and may adjust some; the plot freeze starts once r signs them off. After that, new story ideas go to the Story page's Later lane until VS1 is playable.",
               "s": "decided"
             }
           ]
