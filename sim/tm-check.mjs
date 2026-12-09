@@ -143,5 +143,31 @@ if (arg('md')) {
     if (cn.length) { console.log('| Cannot | Why |\n|---|---|'); for (const [id, why] of cn) console.log(`| ${nm(byId.get(id.split('/')[0]))} | ${why} |`); }
   }
 }
+// --ranks=docs/tm-hm-ranks.json: test 3 against a rank snapshot (picked win rate per form). A Pattern other than
+// Protect must not go to a character with a learning form in the top quarter of its tier, and a "Balance:" reason
+// on a cannot-list should name a character that is still above its tier's median. Prints a report, never fails.
+if (arg('ranks')) {
+  const R = JSON.parse(fs.readFileSync(path.resolve(String(arg('ranks'))))).forms;
+  const byTier = {};
+  for (const [k, v] of Object.entries(R)) (byTier[v.tier] = byTier[v.tier] || []).push(v.picked);
+  const cut = {};
+  for (const [t, a] of Object.entries(byTier)) { a.sort((x, y) => y - x); cut[t] = { quarter: a[Math.max(0, Math.floor(a.length / 4) - 1)], median: a[Math.floor(a.length / 2)] }; }
+  console.log('\nTier cut-offs (picked win rate): ' + Object.entries(cut).map(([t, c]) => `${t} top quarter >= ${c.quarter}, median ${c.median}`).join('; '));
+  const best = (c, from = 0) => c.stages.map((s, i) => keyOf(c, i)).filter((k, i) => i >= from && R[k]).sort((a, b) => R[b].picked - R[a].picked)[0];
+  let n = 0;
+  for (const { p, m, L } of table) {
+    if (p.move === 'protect') continue;
+    for (const l of L) {
+      const k = best(l.c, l.from); if (!k) continue;
+      if (R[k].picked >= cut[R[k].tier].quarter) { n++; console.log(`TOP QUARTER  P${p.no} ${m.name} on ${k}: ${R[k].picked} (${R[k].tier}, rank ${R[k].rank})`); }
+    }
+    for (const [id, why] of Object.entries(p.cannot || {})) {
+      if (!/^Balance/.test(why)) continue;
+      const k = best(byId.get(id.split('/')[0])); if (!k) continue;
+      if (R[k].picked < cut[R[k].tier].median) { n++; console.log(`NOW WEAK     P${p.no} ${m.name}: ${k} is ${R[k].picked} (${R[k].tier} median ${cut[R[k].tier].median}); its "Balance" reason may be stale`); }
+    }
+  }
+  console.log(n ? `${n} pairs to revisit` : 'every pair fits the rank rule');
+}
 if (bad) { console.log(`${bad} failed`); process.exit(1); }
 console.log('all pairs passed the learnset and near-copy check');

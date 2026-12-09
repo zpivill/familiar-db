@@ -26,7 +26,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Two readings:** a Pattern is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Seam skills touch the device row.
 - **Rules (lean):** reusable, one copy each; no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
 - **List:** 16 Patterns, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
-- **Who gets what:** Protect for everyone (see the open question). Every other Pattern is a hand-made canon list of 2 to 20 characters. The top quarter of each tier gets nothing else. 109 character-move pairs, plus Protect for the 133 characters who lack it.
+- **Who gets what:** Protect for everyone (see the open question). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 88 character-move pairs, plus Protect for the 133 characters who lack it.
 - **Kept off Patterns for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
 - **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found is universal Protect, which mostly helps bulky legendaries.**
 - **Decisions needed from r:** section 10, one at a time.
@@ -159,21 +159,21 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 | # | Pattern | Type | What it is | Band | Where it comes from | Learners |
 |---|---|---|---|---|---|---|
 | P01 | Protect (basic) | Neutral | Blocks every move aimed at the user this turn. Likely to fail if used twice in a row. | 1 | Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle. | everyone |
-| P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.' | 6 |
-| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Reykjavík: sold at the Krusty Krab counter (gag). | 8 |
+| P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.' | 5 |
+| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Reykjavík: sold at the Krusty Krab counter (gag). | 6 |
 | P04 | Will-O-Wisp | Fire | Burns the target. | 1 | Hawaii: the forge master's reward. 'A blade is tested by the fire, not by the hammer.' | 6 |
 | P05 | Rock Tomb | Earth | Physical 60. Lowers the target's Speed by 1. | 1 | Hawaii: found in Megumin's craters on the route. | 5 |
-| P06 | Helping Hand (basic) | Neutral | Duos: the ally's move this turn does 1.5x damage. | 2 | Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.' | 20 |
-| P07 | Substitute | Neutral | Spends 1/4 of max Vitality on a decoy that takes hits for the user. | 2 | Akihabara: Kith's old terminals. A decoy render: a copy of a copy. | 9 |
+| P06 | Helping Hand (basic) | Neutral | Duos: the ally's move this turn does 1.5x damage. | 2 | Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.' | 11 |
+| P07 | Substitute | Neutral | Spends 1/4 of max Vitality on a decoy that takes hits for the user. | 2 | Akihabara: Kith's old terminals. A decoy render: a copy of a copy. | 7 |
 | P08 | Iron Head | Tech | Physical 80. 30% chance to make the target flinch. | 2 | Akihabara: the streamer Warden's reward, handed over live on stream. | 4 |
-| P09 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | 2 | Reykjavík: the far side of the Northern Plateau, reached once you can cross water. | 3 |
-| P10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | 3 | Kyoto: the shrine priestess's reward. A ward, in the old sense of the word. | 5 |
+| P09 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | 2 | Reykjavík: the far side of the Northern Plateau, reached once you can cross water. | 2 |
+| P10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | 3 | Kyoto: the shrine priestess's reward. A ward, in the old sense of the word. | 4 |
 | P11 | Shadow Ball | Spirit | Energy 80. 20% chance to lower the target's Will by 1. | 3 | Kyoto: a job reward at Spirits and Such on the route. | 4 |
-| P12 | Swords Dance (basic) | Neutral | Raises the user's Power by 2. | 3 | Kyoto: taught on the Seireitei training grounds. | 10 |
-| P13 | Taunt | Dark | The target can only use attacking moves for 3 turns. | 3 | Prague: the aristocrat Warden's reward. 'Every Warden before you was a guard.' | 10 |
-| P14 | Rest (basic) | Neutral | Fully heals the user and cures its status, then it Sleeps for 2 turns. | 3 | Prague: with a coffee at Anteiku. | 7 |
+| P12 | Swords Dance (basic) | Neutral | Raises the user's Power by 2. | 3 | Kyoto: taught on the Seireitei training grounds. | 9 |
+| P13 | Taunt | Dark | The target can only use attacking moves for 3 turns. | 3 | Prague: the aristocrat Warden's reward. 'Every Warden before you was a guard.' | 8 |
+| P14 | Rest (basic) | Neutral | Fully heals the user and cures its status, then it Sleeps for 2 turns. | 3 | Prague: with a coffee at Anteiku. | 6 |
 | P15 | Trick Room | Time | Field for 5 turns: slower characters move first. | 4 | The summit road, near the core. | 5 |
-| P16 | Close Combat (basic) | Neutral | Physical 120. Lowers the user's Guard and Will by 1. | 4 | The summit road: a prize from the Circle's sparring hall. | 7 |
+| P16 | Close Combat (basic) | Neutral | Physical 120. Lowers the user's Guard and Will by 1. | 4 | The summit road: a prize from the Circle's sparring hall. | 6 |
 
 **Why so few.** Pokémon has 50 to 229 TMs. Familiar's learnsets were written move by move from canon, so almost every character already has the type moves that fit it. A 100-move list would be 90% empty. Thunderbolt and Flamethrower were dropped for that reason: only two characters each passed all three tests. Psychic was dropped after testing left it with one (Pucci). Seven more (Surf, Waterfall, Air Slash, Dark Pulse, Night Slash, X-Scissor, Earth Power) had nobody left to teach. What Patterns can add is narrow and worth having: Protect for everyone, a few tools and setup moves where canon backs them, and one missing move for characters who are weak for their tier.
 
@@ -219,7 +219,6 @@ Water, 60 power, the user switches out. No character has it yet. Teaches switchi
 | Can | Why |
 |---|---|
 | Giyu | Ninth Form: Splashing Water Flow, Turbulent: footwork that never stays where it lands. (Third Form is already his Aqua Step.) |
-| Tanjiro | Ninth Form: Splashing Water Flow, Turbulent, used in the drum house against Kyogai. |
 | Murata | Survives every mission by striking once and falling back. |
 | Catch the rainbow | Steps away across the raindrops held in the air (Rain Walker). |
 | SpongeBob | Jellyfishing hit-and-run (gag). |
@@ -229,6 +228,7 @@ Water, 60 power, the user switches out. No character has it yet. Teaches switchi
 |---|---|
 | Poseidon | Canon: never takes a step back from Sasaki. Balance: already a top legendary. |
 | Patrick | Canon: does not move. |
+| Tanjiro | Balance: top quarter of its tier on the refreshed books (tanjiro/3 52.5% picked, starter, rank 69). Canon would fit: Ninth Form: Splashing Water Flow, Turbulent, used in the drum house against Kyogai. |
 
 #### P03 Work Up (Neutral, status), band 1
 
@@ -238,17 +238,17 @@ Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* R
 |---|---|
 | Natsu | 'I'm all fired up!' before every fight. |
 | Bakugo | Builds up sweat and temper as a fight goes on. |
-| Yamcha | Psyches himself up before the Wolf Fang Fist. |
 | Konohamaru | Will of Fire speeches before he charges in. |
 | Mr. Satan | Plays to the crowd until he believes it himself. |
 | Axel Blaze | Hot-blooded striker firing himself up (gag). |
-| Koby | Shouts down his own fear at Marineford. |
 | Mark Evans | Tyre training and a shout to the team (gag). |
 
 | Cannot | Why |
 |---|---|
 | Megumin | Canon: every skill point goes into Explosion. She learns no Pattern except Protect. |
 | Mob | Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier. |
+| Yamcha | Balance: top quarter of its tier on the refreshed books (yamcha 41.5% picked, first-route, rank 205). Canon would fit: Psyches himself up before the Wolf Fang Fist. |
+| Koby | Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford. |
 
 #### P04 Will-O-Wisp (Fire, status), band 1
 
@@ -288,7 +288,7 @@ Earth, 60 power, lowers the target's Speed by 1. Only Mineta has it. *Source:* H
 | Hanami | Near-copy: Hanami already has Bulldoze. |
 | Whitebeard | Near-copy: already has Bulldoze. Balance: top legendary. |
 | Nijika | Near-copy: already has Bulldoze. |
-| Gyomei | Balance: top quarter of his tier. |
+| Gyomei | Balance: above the middle of his tier, near its top quarter. |
 
 #### P06 Helping Hand (Neutral, status), band 2
 
@@ -296,35 +296,35 @@ Basic doubles support (ally's move does 1.5x). Team players only, not everyone: 
 
 | Can | Why |
 |---|---|
-| Tanjiro | Carries Zenitsu and Inosuke through every fight and calls their openings. |
 | Deku | Calls plays for Class 1-A; a hero who reaches out a hand. |
-| Nami | The navigator calling the crew's moves. |
 | Senku | Fights by powering up the Kingdom of Science's fighters, never himself. |
 | Mark Evans | The captain: lifts the whole team (gag). |
 | Axel Blaze | Fire Tornado off a teammate's pass (gag). |
 | Shawn Frost | The defender who feeds the strikers (gag). |
 | Cole Palmer | Assists (gag). |
-| Ryo Yamada | The bassist holds the band's rhythm (gag). |
 | Asuna | 'Switch!' Calls swaps for Kirito and leads the raid as vice-commander. |
 | Emilia | Backs her allies with spirit arts while Puck does the hitting. |
-| Koby | His shout stops the Marineford war and steadies the men around him. |
-| Hinata | The ultimate decoy: draws the blockers so the ace scores. |
 | Kazuma | A party leader who wins through his party's skills. |
-| Rengoku | 'Set your heart ablaze': fires up the juniors on the Mugen Train. |
 | Nanami | The mentor who sets up Itadori's hits. |
 | Jiraiya | Teacher of Minato, Nagato and Naruto. |
-| Darkness | A crusader who takes the hits so the party can act. |
-| Mikasa | Covers Eren and the squad. |
-| Kakashi | The bell test: teamwork above all. |
 
 | Cannot | Why |
 |---|---|
-| All Might | Balance: best post-mid, and the ally boost on I Am Here! is already his edge (2026-11-07). |
+| All Might | Balance: second-best post-mid, and the ally boost on I Am Here! is already his edge (2026-11-07). |
 | Lelouch | Balance: the top character in the game. |
 | Tsuna | Balance: top pseudo; Sky Harmony already protects allies. |
-| Sailor Moon | Balance: top legendary support. |
+| Sailor Moon | Balance: top quarter of legendaries, and the team's healer already. |
 | Zenitsu | Canon: runs and cries; he only fights asleep and alone. |
 | Megumin | Canon: Explosion only. |
+| Tanjiro | Balance: top quarter of its tier on the refreshed books (tanjiro/3 52.5% picked, starter, rank 69). Canon would fit: Carries Zenitsu and Inosuke through every fight and calls their openings. |
+| Nami | Balance: top quarter of its tier on the refreshed books (nami/2 47.8% picked, pre-mid, rank 127). Canon would fit: The navigator calling the crew's moves. |
+| Ryo Yamada | Balance: top quarter of its tier on the refreshed books (ryo-yamada 46.4% picked, pre-mid, rank 144). Canon would fit: The bassist holds the band's rhythm (gag). |
+| Koby | Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: His shout stops the Marineford war and steadies the men around him. |
+| Hinata | Balance: top quarter of its tier on the refreshed books (hinata 46.2% picked, pre-mid, rank 146). Canon would fit: The ultimate decoy: draws the blockers so the ace scores. |
+| Rengoku | Balance: top quarter of its tier on the refreshed books (rengoku 51.7% picked, mid, rank 77). Canon would fit: 'Set your heart ablaze': fires up the juniors on the Mugen Train. |
+| Darkness | Balance: top quarter of its tier on the refreshed books (darkness 58.1% picked, first-route, rank 29). Canon would fit: A crusader who takes the hits so the party can act. |
+| Mikasa | Balance: top quarter of its tier on the refreshed books (mikasa 53.8% picked, mid, rank 56). Canon would fit: Covers Eren and the squad. |
+| Kakashi | Balance: top quarter of its tier on the refreshed books (kakashi/2 56.9% picked, post-mid, rank 33). Canon would fit: The bell test: teamwork above all. |
 
 #### P07 Substitute (Neutral, status), band 2
 
@@ -332,12 +332,10 @@ Neutral, spends 1/4 Vitality on a decoy. Clone, proxy and stand-in users only. *
 
 | Can | Why |
 |---|---|
-| Kon | A mod soul in a plushie: the body is the decoy. |
 | Minato | Shadow clones and marked kunai left behind. |
 | Jiraiya | Substitution jutsu, and his toads take hits for him. |
 | Light Yagami | Mikami and Misa act as Kira in his place. |
 | Johan | Never acts himself: others do it for him. |
-| Makima | Her contract passes her wounds on to someone else. |
 | Conan | Sleeping Kogoro is his stand-in for every deduction. |
 | Doraemon | Decoy gadgets from the 4D pocket (gag). |
 | Rimuru | Replication: a clone of himself (used against the Orc Lord). |
@@ -346,10 +344,12 @@ Neutral, spends 1/4 Vitality on a decoy. Clone, proxy and stand-in users only. *
 |---|---|
 | Itachi | Already built in: Crow Clone is his ability. |
 | Kurumi | Already built in: Past Selves is her ability. |
-| Sasuke | Balance: top quarter of his tier. |
-| Goku | Balance: Ultra Instinct Goku is the 4th best character (the afterimage would fit). |
+| Sasuke | Balance: above the middle of his tier, near its top quarter. |
+| Goku | Balance: Ultra Instinct Goku is in the top ten (the afterimage would fit). |
 | Lelouch | Balance: top character (Sayoko as his double would fit). |
 | Aizen | Balance: top legendary (Kyoka Suigetsu would fit). |
+| Kon | Balance: top quarter of its tier on the refreshed books (kon 44.1% picked, first-route, rank 170). Canon would fit: A mod soul in a plushie: the body is the decoy. |
+| Makima | Balance: top quarter of its tier on the refreshed books (makima 48.9% picked, mythical, rank 110). Canon would fit: Her contract passes her wounds on to someone else. |
 
 #### P08 Iron Head (Tech, physical 80), band 2
 
@@ -374,7 +374,6 @@ Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so th
 | Can | Why |
 |---|---|
 | Brook | Soul Solid's chill from the underworld: Song of Scratches, Blizzard Slice. |
-| Rudeus (from form 2) | Off-type (Ice): Ice Smash and Frost Nova, his everyday spells. |
 | Kazuma | Off-type (Ice): Freeze, usually after Create Water. |
 
 | Cannot | Why |
@@ -385,6 +384,7 @@ Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so th
 | Juvia | Canon: Juvia only makes ice together with Gray. |
 | Fern | Canon: she fights with the one basic attack spell, fast. |
 | Rimuru | Balance: on the refreshed books Demon Lord Rimuru is above the middle of his tier and gained +1.1 on both seeds (Icicle Lance would fit). |
+| Rudeus | Balance: top quarter of its tier on the refreshed books (rudeus/2 48.3% picked, pre-mid, rank 118). Canon would fit: Off-type (Ice): Ice Smash and Frost Nova, his everyday spells. |
 
 #### P10 Light Screen (Light, status), band 3
 
@@ -394,7 +394,6 @@ Light, cuts Energy damage to the team for 5 turns. Barrier casters only. *Source
 |---|---|
 | Fern | Standard defensive magic, the hexagon barrier every mage learns. |
 | Shinji | The A.T. Field. |
-| Aqua | Her blessings and holy barriers. |
 | Doraemon | Barrier Point gadget (gag). |
 | Homura | Her weapon is a shield. |
 
@@ -406,6 +405,7 @@ Light, cuts Energy damage to the team for 5 turns. Barrier casters only. *Source
 | Gojo | Already built in: Infinity is his ability. Balance: top legendary. |
 | Tatsumaki | Already built in: Esper Barrier is her ability. |
 | Mob | Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier. |
+| Aqua | Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Her blessings and holy barriers. |
 
 #### P11 Shadow Ball (Spirit, energy 80), band 3
 
@@ -438,7 +438,6 @@ Basic move, raises Power by 2. Setup is the strongest thing in the sim, so only 
 | Toga | Knife fighter. |
 | Sanemi | Wind Hashira swordsmanship. |
 | Arima | IXA and Narukami: the CCG's undefeated quinque swordsman. |
-| Shirou (from form 2) | Trace On: projects the blade and the skill of whoever wielded it. |
 | Inuyasha (from form 2) | Tessaiga. |
 
 | Cannot | Why |
@@ -447,8 +446,9 @@ Basic move, raises Power by 2. Setup is the strongest thing in the sim, so only 
 | Mikasa | Balance: top of mid tier. |
 | Kizaru | Balance: second-best mythical (his light sword would fit). |
 | Darkness | Balance: best first-router by 12 points. Canon: can't hit a thing anyway. |
-| Dante | Balance: top quarter of his tier. |
+| Dante | Balance: above the middle of his tier; setup is the highest-upside Pattern. |
 | Rukia | Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay. |
+| Shirou | Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it. |
 
 #### P13 Taunt (Dark, status), band 3
 
@@ -463,9 +463,7 @@ Dark, the target can only attack for 3 turns. Shuts down supports, so trash-talk
 | Jinx | Graffiti, laughter and 'Boo!'. |
 | Frieza | Polite, vicious mockery on Namek. |
 | Gold Ship | Trolls everyone (gag). |
-| Aqua | Provokes the undead and Kazuma alike. |
 | Sukuna | 'Know your place, fool.' |
-| Kon | A plushie with a big mouth. |
 
 | Cannot | Why |
 |---|---|
@@ -474,6 +472,8 @@ Dark, the target can only attack for 3 turns. Shuts down supports, so trash-talk
 | Escanor | Balance: top of his tier ('Who decided that?' would fit). |
 | Kenpachi | Balance: top of his tier. |
 | Gintoki | Balance: top pseudo. |
+| Aqua | Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Provokes the undead and Kazuma alike. |
+| Kon | Balance: top quarter of its tier on the refreshed books (kon 44.1% picked, first-route, rank 170). Canon would fit: A plushie with a big mouth. |
 
 #### P14 Rest (Neutral, status), band 3
 
@@ -484,7 +484,6 @@ Basic move: full heal, then 2 turns asleep. Tested as a near-universal Pattern f
 | Ace | Narcolepsy: falls asleep mid-meal and mid-sentence. |
 | Sunthorn Phu | Wine and Verse: sleeps it off (gag). |
 | Shinji | Lies on his bed with the SDAT player until it passes. |
-| Aqua | Sleeps in after every night out. |
 | Kazuma | A shut-in who sleeps all day when he can. |
 | Gold Ship | Naps wherever she likes (gag). |
 | Nanami | 'I hate overtime.' Clocks off. |
@@ -499,6 +498,7 @@ Basic move: full heal, then 2 turns asleep. Tested as a near-universal Pattern f
 | Luffy | Near-copy: already has Recover. |
 | Megumin | Canon: Explosion only (she collapses instead). |
 | Ainz Ooal Gown | Canon: the undead don't sleep. |
+| Aqua | Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Sleeps in after every night out. |
 
 #### P15 Trick Room (Time, status), band 4
 
@@ -527,18 +527,18 @@ Basic move: Neutral, 120 power, lowers the user's Guard and Will. For martial ar
 | Vegeta | A martial artist first: the brawls with Goku and Jiren. |
 | Yuta | Yuta's hand-to-hand, trained by Maki. |
 | Nezuko | Her frenzied kicks against Daki. |
-| Sanji | Black Leg Style, kicks only. |
 | Yoruichi (from form 2) | Hakuda master. |
 | Natsu | Fairy Tail's brawler. |
 | David Martinez | Gorilla Arms. |
 
 | Cannot | Why |
 |---|---|
-| All Might | Balance: best post-mid. |
+| All Might | Balance: second-best post-mid. |
 | Seiya | Near-copy: already has Double-Edge (Neutral, physical, 120). |
 | Toriko | Balance: top of mid tier. |
 | Killua | Canon: an assassin's single strikes, not brawling. |
 | Mr. Satan | Near-copy: the World Champion already has Double-Edge (Neutral, physical, 120). |
+| Sanji | Balance: top quarter of its tier on the refreshed books (sanji/2 51% picked, mid, rank 82). Canon would fit: Black Leg Style, kicks only. |
 
 ## 8. Field techniques (the HM replacement)
 
@@ -725,7 +725,32 @@ The first balance session refreshed the 4 build books (r approved; branch `claud
 - **Three pairs broke the rule on the new ranking and were removed:** Mob ???% is now 5th in mid tier, so Mob came off Work Up, Light Screen and Psychic; Demon Lord Rimuru is now above the middle of post-mid and gained +1.1 from Ice Beam on both seeds, so he came off Ice Beam. That left Psychic with one learner, so **Psychic is no longer a Pattern** (17 became 16). Sections 9.2 to 9.6 describe the 17-Pattern draft as it was tested.
 - This is the rule working as intended: the principle stays, the lists follow the ranking.
 
-### 9.8 What these tests can't say
+### 9.8 The lists re-derived from the refreshed books (2026-12-09)
+
+`docs/tm-hm-ranks.json` is a snapshot of every form's picked win rate on the refreshed books (the 2026-11-16 baseline above). `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json` applies test 3 to it: no Pattern but Protect may go to a character with a learning form in the top quarter of its tier, and every "Balance:" reason in a cannot-list should still name a character above its tier's median. Re-make the snapshot and re-run the check after every balance patch.
+
+Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59.9 and up (median 54.0), mythical 48.9 (43.7), pseudo 57.4 (47.8), post-mid 54.3 (50.8), mid 49.9 (47.4), pre-mid 46.2 (43.7), first-route 41.5 (39.1), starter 52.5 (43.7).
+
+**21 pairs failed and moved to the cannot-lists**, each with its picked win rate and its canon reason kept, so r can see what was given up:
+
+| Pattern | Removed (picked %, tier) |
+|---|---|
+| Flip Turn | Tanjiro (Sun Breathing 52.5, starter) |
+| Work Up | Yamcha (41.5), Koby (42.1), first-route |
+| Helping Hand | Tanjiro, Zeus Nami (47.8), Ryo Yamada (46.4), Hinata (46.2), Koby, Rengoku (51.7), Darkness (58.1), Mikasa (53.8), Perfect Susanoo Kakashi (56.9) |
+| Substitute | Kon (44.1, first-route), Makima (48.9, mythical) |
+| Ice Beam | Rudeus (48.3, pre-mid) |
+| Light Screen, Taunt, Rest | Aqua (48.1, pre-mid) |
+| Taunt | Kon |
+| Swords Dance | Unlimited Blade Works Shirou (49.9, mid) |
+| Close Combat | Ifrit Jambe Sanji (51.0, mid) |
+
+- No "Balance:" reason went stale (nobody on a cannot-list for balance fell below their tier's median). Seven reasons were reworded where a fact changed (All Might is now the second-best post-mid, not the best; Ultra Instinct Goku is now 7th, not 4th; Sasuke, Gyomei and Dante are above the middle of their tier but just under its top quarter).
+- Black Frieza rose from 42.6 to 53.2 and Kaido from 53.6 to 59.5, but neither crossed the legendary top quarter (59.9), so Frieza keeps Taunt. Kaido was on no list.
+- Some removals are strict: first-routers at 41.5 to 44 are in their tier's top quarter but weaker than most of the game. The rule is applied the same way everywhere; r can ask for a floor (for example "only above the roster median") if that feels too strict.
+- The lists now hold **88 pairs** plus Protect.
+
+### 9.10 What these tests can't say
 
 - **The screen is a lower bound.** It swaps one move into a build that was fitted without it, so it answers "is this move better than the build's fourth move", not "what is the best build now". Setup, Substitute, Rest and Trick Room can pay off more once the spread, item or partner change with them. "No strong character gains" is therefore safest for attacks and weakest for those four. Before any list is final, re-fit its 3 to 5 strongest learners against several control fits (the first balance session's challenge).
 - **Which number carries each claim:** the paired screen. Giyu's Flip Turn is "+1.9 on both seeds"; his +2.4 after a re-fit is inside that method's noise and proves nothing on its own. Only Shirou and Arima are large enough to read from the re-fit.

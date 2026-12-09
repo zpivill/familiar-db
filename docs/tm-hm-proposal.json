@@ -21,7 +21,6 @@
       "why": "Water, 60 power, the user switches out. No character has it yet. Teaches switching in City 1.",
       "can": {
         "giyu": "Ninth Form: Splashing Water Flow, Turbulent: footwork that never stays where it lands. (Third Form is already his Aqua Step.)",
-        "tanjiro": "Ninth Form: Splashing Water Flow, Turbulent, used in the drum house against Kyogai.",
         "murata": "Survives every mission by striking once and falling back.",
         "juvia": "Steps away across the raindrops held in the air (Rain Walker).",
         "spongebob": "Jellyfishing hit-and-run (gag).",
@@ -29,7 +28,8 @@
       },
       "cannot": {
         "poseidon": "Canon: never takes a step back from Sasaki. Balance: already a top legendary.",
-        "patrick": "Canon: does not move."
+        "patrick": "Canon: does not move.",
+        "tanjiro": "Balance: top quarter of its tier on the refreshed books (tanjiro/3 52.5% picked, starter, rank 69). Canon would fit: Ninth Form: Splashing Water Flow, Turbulent, used in the drum house against Kyogai."
       }
     },
     {
@@ -42,16 +42,16 @@
       "can": {
         "natsu": "'I'm all fired up!' before every fight.",
         "bakugo": "Builds up sweat and temper as a fight goes on.",
-        "yamcha": "Psyches himself up before the Wolf Fang Fist.",
         "konohamaru": "Will of Fire speeches before he charges in.",
         "mr-satan": "Plays to the crowd until he believes it himself.",
         "axel-blaze": "Hot-blooded striker firing himself up (gag).",
-        "koby": "Shouts down his own fear at Marineford.",
         "mark-evans": "Tyre training and a shout to the team (gag)."
       },
       "cannot": {
         "megumin": "Canon: every skill point goes into Explosion. She learns no Pattern except Protect.",
-        "mob": "Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier."
+        "mob": "Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier.",
+        "yamcha": "Balance: top quarter of its tier on the refreshed books (yamcha 41.5% picked, first-route, rank 205). Canon would fit: Psyches himself up before the Wolf Fang Fist.",
+        "koby": "Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford."
       }
     },
     {
@@ -95,7 +95,7 @@
         "kakuzu": "Near-copy: Hanami already has Bulldoze.",
         "whitebeard": "Near-copy: already has Bulldoze. Balance: top legendary.",
         "nijika": "Near-copy: already has Bulldoze.",
-        "gyomei": "Balance: top quarter of his tier."
+        "gyomei": "Balance: above the middle of his tier, near its top quarter."
       }
     },
     {
@@ -106,34 +106,34 @@
       "source": "Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.'",
       "why": "Basic doubles support (ally's move does 1.5x). Team players only, not everyone: see the tests.",
       "can": {
-        "tanjiro": "Carries Zenitsu and Inosuke through every fight and calls their openings.",
         "deku": "Calls plays for Class 1-A; a hero who reaches out a hand.",
-        "nami": "The navigator calling the crew's moves.",
         "senku": "Fights by powering up the Kingdom of Science's fighters, never himself.",
         "mark-evans": "The captain: lifts the whole team (gag).",
         "axel-blaze": "Fire Tornado off a teammate's pass (gag).",
         "shawn-frost": "The defender who feeds the strikers (gag).",
         "cole-palmer": "Assists (gag).",
-        "ryo-yamada": "The bassist holds the band's rhythm (gag).",
         "asuna": "'Switch!' Calls swaps for Kirito and leads the raid as vice-commander.",
         "emilia": "Backs her allies with spirit arts while Puck does the hitting.",
-        "koby": "His shout stops the Marineford war and steadies the men around him.",
-        "hinata": "The ultimate decoy: draws the blockers so the ace scores.",
         "kazuma": "A party leader who wins through his party's skills.",
-        "rengoku": "'Set your heart ablaze': fires up the juniors on the Mugen Train.",
         "nanami": "The mentor who sets up Itadori's hits.",
-        "jiraiya": "Teacher of Minato, Nagato and Naruto.",
-        "darkness": "A crusader who takes the hits so the party can act.",
-        "mikasa": "Covers Eren and the squad.",
-        "kakashi": "The bell test: teamwork above all."
+        "jiraiya": "Teacher of Minato, Nagato and Naruto."
       },
       "cannot": {
-        "all-might": "Balance: best post-mid, and the ally boost on I Am Here! is already his edge (2026-11-07).",
+        "all-might": "Balance: second-best post-mid, and the ally boost on I Am Here! is already his edge (2026-11-07).",
         "lelouch": "Balance: the top character in the game.",
         "tsuna": "Balance: top pseudo; Sky Harmony already protects allies.",
-        "sailor-moon": "Balance: top legendary support.",
+        "sailor-moon": "Balance: top quarter of legendaries, and the team's healer already.",
         "zenitsu": "Canon: runs and cries; he only fights asleep and alone.",
-        "megumin": "Canon: Explosion only."
+        "megumin": "Canon: Explosion only.",
+        "tanjiro": "Balance: top quarter of its tier on the refreshed books (tanjiro/3 52.5% picked, starter, rank 69). Canon would fit: Carries Zenitsu and Inosuke through every fight and calls their openings.",
+        "nami": "Balance: top quarter of its tier on the refreshed books (nami/2 47.8% picked, pre-mid, rank 127). Canon would fit: The navigator calling the crew's moves.",
+        "ryo-yamada": "Balance: top quarter of its tier on the refreshed books (ryo-yamada 46.4% picked, pre-mid, rank 144). Canon would fit: The bassist holds the band's rhythm (gag).",
+        "koby": "Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: His shout stops the Marineford war and steadies the men around him.",
+        "hinata": "Balance: top quarter of its tier on the refreshed books (hinata 46.2% picked, pre-mid, rank 146). Canon would fit: The ultimate decoy: draws the blockers so the ace scores.",
+        "rengoku": "Balance: top quarter of its tier on the refreshed books (rengoku 51.7% picked, mid, rank 77). Canon would fit: 'Set your heart ablaze': fires up the juniors on the Mugen Train.",
+        "darkness": "Balance: top quarter of its tier on the refreshed books (darkness 58.1% picked, first-route, rank 29). Canon would fit: A crusader who takes the hits so the party can act.",
+        "mikasa": "Balance: top quarter of its tier on the refreshed books (mikasa 53.8% picked, mid, rank 56). Canon would fit: Covers Eren and the squad.",
+        "kakashi": "Balance: top quarter of its tier on the refreshed books (kakashi/2 56.9% picked, post-mid, rank 33). Canon would fit: The bell test: teamwork above all."
       }
     },
     {
@@ -144,12 +144,10 @@
       "source": "Akihabara: Kith's old terminals. A decoy render: a copy of a copy.",
       "why": "Neutral, spends 1/4 Vitality on a decoy. Clone, proxy and stand-in users only.",
       "can": {
-        "kon": "A mod soul in a plushie: the body is the decoy.",
         "minato": "Shadow clones and marked kunai left behind.",
         "jiraiya": "Substitution jutsu, and his toads take hits for him.",
         "light-yagami": "Mikami and Misa act as Kira in his place.",
         "johan": "Never acts himself: others do it for him.",
-        "makima": "Her contract passes her wounds on to someone else.",
         "conan": "Sleeping Kogoro is his stand-in for every deduction.",
         "doraemon": "Decoy gadgets from the 4D pocket (gag).",
         "rimuru": "Replication: a clone of himself (used against the Orc Lord)."
@@ -157,10 +155,12 @@
       "cannot": {
         "itachi": "Already built in: Crow Clone is his ability.",
         "kurumi": "Already built in: Past Selves is her ability.",
-        "sasuke": "Balance: top quarter of his tier.",
-        "goku": "Balance: Ultra Instinct Goku is the 4th best character (the afterimage would fit).",
+        "sasuke": "Balance: above the middle of his tier, near its top quarter.",
+        "goku": "Balance: Ultra Instinct Goku is in the top ten (the afterimage would fit).",
         "lelouch": "Balance: top character (Sayoko as his double would fit).",
-        "aizen": "Balance: top legendary (Kyoka Suigetsu would fit)."
+        "aizen": "Balance: top legendary (Kyoka Suigetsu would fit).",
+        "kon": "Balance: top quarter of its tier on the refreshed books (kon 44.1% picked, first-route, rank 170). Canon would fit: A mod soul in a plushie: the body is the decoy.",
+        "makima": "Balance: top quarter of its tier on the refreshed books (makima 48.9% picked, mythical, rank 110). Canon would fit: Her contract passes her wounds on to someone else."
       }
     },
     {
@@ -190,7 +190,6 @@
       "why": "Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so the list is short.",
       "can": {
         "brook": "Soul Solid's chill from the underworld: Song of Scratches, Blizzard Slice.",
-        "rudeus/2": "Off-type (Ice): Ice Smash and Frost Nova, his everyday spells.",
         "kazuma": "Off-type (Ice): Freeze, usually after Create Water."
       },
       "cannot": {
@@ -199,7 +198,8 @@
         "aqua": "Canon: holy water only.",
         "cmvnn1tin": "Canon: Juvia only makes ice together with Gray.",
         "fern": "Canon: she fights with the one basic attack spell, fast.",
-        "rimuru": "Balance: on the refreshed books Demon Lord Rimuru is above the middle of his tier and gained +1.1 on both seeds (Icicle Lance would fit)."
+        "rimuru": "Balance: on the refreshed books Demon Lord Rimuru is above the middle of his tier and gained +1.1 on both seeds (Icicle Lance would fit).",
+        "rudeus": "Balance: top quarter of its tier on the refreshed books (rudeus/2 48.3% picked, pre-mid, rank 118). Canon would fit: Off-type (Ice): Ice Smash and Frost Nova, his everyday spells."
       }
     },
     {
@@ -212,7 +212,6 @@
       "can": {
         "fern": "Standard defensive magic, the hexagon barrier every mage learns.",
         "shinji": "The A.T. Field.",
-        "aqua": "Her blessings and holy barriers.",
         "doraemon": "Barrier Point gadget (gag).",
         "homura": "Her weapon is a shield."
       },
@@ -222,7 +221,8 @@
         "misaka": "Balance: best mid (her iron-sand shield would fit).",
         "gojo": "Already built in: Infinity is his ability. Balance: top legendary.",
         "tatsumaki": "Already built in: Esper Barrier is her ability.",
-        "mob": "Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier."
+        "mob": "Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier.",
+        "aqua": "Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Her blessings and holy barriers."
       }
     },
     {
@@ -260,7 +260,6 @@
         "toga": "Knife fighter.",
         "sanemi": "Wind Hashira swordsmanship.",
         "arima": "IXA and Narukami: the CCG's undefeated quinque swordsman.",
-        "shirou/2": "Trace On: projects the blade and the skill of whoever wielded it.",
         "inuyasha/2": "Tessaiga."
       },
       "cannot": {
@@ -268,8 +267,9 @@
         "mikasa": "Balance: top of mid tier.",
         "kizaru": "Balance: second-best mythical (his light sword would fit).",
         "darkness": "Balance: best first-router by 12 points. Canon: can't hit a thing anyway.",
-        "dante": "Balance: top quarter of his tier.",
-        "rukia": "Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay."
+        "dante": "Balance: above the middle of his tier; setup is the highest-upside Pattern.",
+        "rukia": "Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay.",
+        "shirou": "Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it."
       }
     },
     {
@@ -287,16 +287,16 @@
         "jinx": "Graffiti, laughter and 'Boo!'.",
         "frieza": "Polite, vicious mockery on Namek.",
         "gold-ship": "Trolls everyone (gag).",
-        "aqua": "Provokes the undead and Kazuma alike.",
-        "sukuna": "'Know your place, fool.'",
-        "kon": "A plushie with a big mouth."
+        "sukuna": "'Know your place, fool.'"
       },
       "cannot": {
         "dio": "Balance: top third of legendaries ('You approach me?' would fit).",
         "mahito": "Balance: best mythical.",
         "escanor": "Balance: top of his tier ('Who decided that?' would fit).",
         "kenpachi": "Balance: top of his tier.",
-        "gintoki": "Balance: top pseudo."
+        "gintoki": "Balance: top pseudo.",
+        "aqua": "Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Provokes the undead and Kazuma alike.",
+        "kon": "Balance: top quarter of its tier on the refreshed books (kon 44.1% picked, first-route, rank 170). Canon would fit: A plushie with a big mouth."
       }
     },
     {
@@ -314,13 +314,13 @@
         "doraemon": "Near-copy: already has Recover (naps in the closet would fit).",
         "luffy": "Near-copy: already has Recover.",
         "megumin": "Canon: Explosion only (she collapses instead).",
-        "ainz": "Canon: the undead don't sleep."
+        "ainz": "Canon: the undead don't sleep.",
+        "aqua": "Balance: top quarter of its tier on the refreshed books (aqua 48.1% picked, pre-mid, rank 122). Canon would fit: Sleeps in after every night out."
       },
       "can": {
         "ace": "Narcolepsy: falls asleep mid-meal and mid-sentence.",
         "sunthorn-phu": "Wine and Verse: sleeps it off (gag).",
         "shinji": "Lies on his bed with the SDAT player until it passes.",
-        "aqua": "Sleeps in after every night out.",
         "kazuma": "A shut-in who sleeps all day when he can.",
         "gold-ship": "Naps wherever she likes (gag).",
         "nanami": "'I hate overtime.' Clocks off."
@@ -357,17 +357,17 @@
         "vegeta": "A martial artist first: the brawls with Goku and Jiren.",
         "sung-jinwoo": "Yuta's hand-to-hand, trained by Maki.",
         "nezuko": "Her frenzied kicks against Daki.",
-        "sanji": "Black Leg Style, kicks only.",
         "yoruichi/2": "Hakuda master.",
         "natsu": "Fairy Tail's brawler.",
         "david-martinez": "Gorilla Arms."
       },
       "cannot": {
-        "all-might": "Balance: best post-mid.",
+        "all-might": "Balance: second-best post-mid.",
         "seiya": "Near-copy: already has Double-Edge (Neutral, physical, 120).",
         "toriko": "Balance: top of mid tier.",
         "killua": "Canon: an assassin's single strikes, not brawling.",
-        "mr-satan": "Near-copy: the World Champion already has Double-Edge (Neutral, physical, 120)."
+        "mr-satan": "Near-copy: the World Champion already has Double-Edge (Neutral, physical, 120).",
+        "sanji": "Balance: top quarter of its tier on the refreshed books (sanji/2 51% picked, mid, rank 82). Canon would fit: Black Leg Style, kicks only."
       }
     }
   ],
