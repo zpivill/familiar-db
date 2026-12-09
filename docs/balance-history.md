@@ -802,3 +802,19 @@ At x3, per tier, the chance a full-Vitality character dies to the first hit is: 
 ## Lelouch: Zero Requiem L3 (decided by r, 2026-12-09)
 
 r chose option L3 from the roster scan (re-fit numbers: Demon Emperor Lelouch 84.6% to 64.0%, Zero 69.0% to 43.4%, meta teams 47 to 15 of 48). Zero Requiem now belongs to Demon Emperor Lelouch only, as a form-level ability (`stages[2].abilities`): "When he is knocked out, the ally beside him gets +1 to all stats." Lelouch and Zero keep Geass and Weak Body. The new op `requiemAlly` is in sim/compile.js, sim/battle.js and engine/src/battle.rs, with a mechanics check. Parity is identical. The 3 Lelouch entries were taken out of the 4 books until their re-fit is installed (the old entries name an ability Lelouch and Zero no longer have).
+
+### Lelouch L3 re-fit installed (2026-12-09)
+
+The 3 Lelouch forms were re-fitted on the L3 data (2 fits, `--only=lelouch,lelouch/2,lelouch/3`, 3 new meta chains each, seeds 71-76, `--per=2000`; fit A in books 1-2, fit B in books 3-4). Both fits give Demon Emperor Zero Requiem, Flash Cannon, Dark Pulse, Hex and Encore (Focus Seal / Type Emblem Dark). Plain 300k, seeds 1-2:
+
+| | before | after L3 |
+|---|---|---|
+| Demon Emperor Lelouch | 83.8% (1) | 63.4% (10) |
+| Zero | 68.8% (4) | 44.8% (164) |
+| Lelouch | 44.9% (162) | 40.0% (218) |
+
+This matches the roster scan's 64.0 / 43.4. No other character moved more than 2 points. Top now: Aizen 78.0, Pain 73.2, Poseidon 67.7, UI Goku 67.0. best-builds-avg.md was regenerated.
+
+### Calm Mind: "Energy only" tested (2026-12-09), not adopted
+
+r asked whether Calm Mind itself can be nerfed. CM1, Calm Mind raising Energy only (no Will), plain 300k on 2 seeds with no re-fit: Aizen 77.8 to 75.0 (one-shots per battle 1.05 to 0.86), **Pain 73.7 to 73.5**, Ten-Tails Obito 49.7 to 46.2, the other 19 learners within ±1.3. Pain gains nothing from Will (Preta Path already turns Energy hits into healing), so the move nerf misses him and hurts Obito. Lean stays: Pain and Aizen lose Calm Mind (about 65-70%), and the other 20 learners keep it.
