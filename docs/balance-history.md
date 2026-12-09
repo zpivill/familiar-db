@@ -818,3 +818,35 @@ This matches the roster scan's 64.0 / 43.4. No other character moved more than 2
 ### Calm Mind: "Energy only" tested (2026-12-09), not adopted
 
 r asked whether Calm Mind itself can be nerfed. CM1, Calm Mind raising Energy only (no Will), plain 300k on 2 seeds with no re-fit: Aizen 77.8 to 75.0 (one-shots per battle 1.05 to 0.86), **Pain 73.7 to 73.5**, Ten-Tails Obito 49.7 to 46.2, the other 19 learners within ±1.3. Pain gains nothing from Will (Preta Path already turns Energy hits into healing), so the move nerf misses him and hurts Obito. Lean stays: Pain and Aizen lose Calm Mind (about 65-70%), and the other 20 learners keep it.
+
+## Pain and Aizen options, and setup moves at +1 (2026-12-09)
+
+Data from 4ab1bc3 (Lelouch L3) in scratch copies. The scratch Rust sim adds a once-per-battle move flag, a "foe facing him is Confused" entry and the one-shot counter. Pain and Aizen were re-fitted for every option (2 fits, `--only=pain,aizen`, chains 81-86, `--per=2000`), then plain 300k on 4 seeds. In the control, Pain's ability is unchanged, yet he reads 79.6-82.2 across runs, so re-fit noise is about ±2-3.
+
+| option | Pain picked | Aizen picked | one-shots per battle (Pain / Aizen) |
+|---|---|---|---|
+| control re-fit | 80.4 | 77.9 | 0.89 / 1.08 |
+| A: both lose Calm Mind | 70.8 | 75.0 | 0.10 / 0.33 |
+| A + H (Kyoka Suigetsu confuses only the foe facing him) | 74.2 | 70.4 | 0.15 / 0.36 |
+| G: Preta Path is immunity without healing | 79.6 | (79.5) | 0.89 / - |
+| E: Aizen's Calm Mind once per battle | (82.2) | 77.4 | - / 0.23 |
+| H alone | (82.1) | 77.6 | - / 1.08 |
+| G + E | 81.5 | 78.6 | 0.75 / 0.51 |
+
+- Only losing Calm Mind lowers their win rates. G and H alone do nothing. E cuts Aizen's one-shots to a fifth but not his win rate.
+- With A + H, both land at about 70-74% with low one-shot counts.
+
+### Swords Dance and Nasty Plot at +1 for every learner (r's idea, 2026-12-09)
+
+Both moves give +1 (1.5x) instead of +2 (2x). The 51 forms whose books use either were re-fitted (2 fits, chains 81-86, `--per=2000`) and compared with the control above, 4 seeds. Overall first-hit KO share went from 14.8% to 13.1%.
+
+| | before | after | one-shots per battle |
+|---|---|---|---|
+| Poseidon | 67.8 | 59.9 | 1.21 → 0.69 |
+| Shinfuku Gojo | 62.4 | 49.2 | 1.09 → 0.46 |
+| Black Frieza | 53.3 | 43.2 | 0.59 → 0.07 |
+| Ainz Ooal Gown | 53.1 | 41.8 | 0.54 → 0.03 |
+| other 47 learners | | mean -0.6, median 0.0, all within ±4.3 | |
+
+- It fixes Poseidon and Gojo's one-shots, but it also drops Black Frieza and Ainz, who were at the legendary median (54), 10-11 points below it. Tier medians stay within 0.7.
+- Not adopted unless r chooses it. A per-character change (Poseidon only) avoids the side effects.
