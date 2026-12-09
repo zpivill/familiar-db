@@ -859,3 +859,56 @@ Tiers are in order except mythicals (below mid) and legendaries (level with post
 - Test the opener rule: let the draft choose openers by matchup without preferring the legendary, and see whether Blackbeard, Pucci, Homura and Arima recover toward 45-49% with no data change. Needs the same change in `sim/draft.js` and `engine/src/draft.rs`, and parity.
 - Re-check Lelouch, Pain and the weak legendaries once on the refreshed books.
 - Not done here: search-AI checks of any option, and the other session's requests to re-test All Might's ally boost, fields at 1.5x and the Juvia options on fresh seeds.
+
+## Roster scan re-checked on the refreshed books; Lelouch and Pain/Aizen options (2026-12-09), nothing changed in data
+
+Same setup as the roster scan above, but on the **refreshed build books** (branch `claude/brave-hopper-8k4ufi`, commit 75edf16, "Build book refresh (2026-11-16)"), on the same data and sim code. New baseline: plain 300k on seeds 1-4, 12 meta chains (seeds 31-42). The re-fits for options used these new chains (31-33 for fit A, 34-36 for fit B). Each option: 2 fits of the changed characters, 2 plain batches (seeds 1-2) and 8 chains (35-42), compared with a control re-fit done the same way on unchanged data.
+
+**1. Main claims on the new books** (picked; seeds 1-2 vs seeds 3-4, so each number is repeated)
+
+| character | old books | new books, seeds 1-2 | seeds 3-4 | meta teams of 72 | claim |
+|---|---|---|---|---|---|
+| Demon Emperor Lelouch | 86.1 (1) | 83.8 (1) | 83.6 (1) | 72 (always) | **holds**: the one clear outlier |
+| Aizen | 74.3 (3) | 77.5 (2) | 77.1 (2) | 1 (rarely) | holds; now rank 2 |
+| Pain | 78.3 (2) | 73.0 (3) | 72.9 (3) | 36 (often) | holds, smaller; all 4 books now take Calm Mind |
+| Ultra Instinct Goku | 69.7 (4) | 65.8 (7) | 66.1 (6) | 21 (often) | smaller lead (+6 over pseudo median 59.9) |
+| Shadow Monarch Jin-woo | 63.6 (10) | 65.3 (8) | 65.5 (8) | 39 (often) | holds (+5.5) |
+| Kaido | 53.6 (56) | 59.5 (22) | 59.3 (22) | 1 (rarely) | **changed**: now +5.4 over the legendary median (54.0), 8th of 28 legendaries, but still almost never on a meta team. Every book now takes Thunder Bagua. Sim and r still disagree on how often top teams use him |
+| Black Frieza | 42.6 (189) | 53.2 (63) | 53.2 (61) | | was a book artifact, now at the median |
+| Blackbeard / Pucci / Homura / Arima | 38.9 / 39.0 / 39.4 / 40.5 | 38.0 / 39.1 / 37.3 / 42.0 | 38.5 / 39.5 / 36.9 / 42.3 | 0 | still the 4 weakest legendaries (the opener-rule test is in the other session) |
+
+Goku's and Jin-woo's options were not re-run on the new books.
+
+**2. Lelouch: options for Zero Requiem** (canon: he plans his own death so the world unites behind Zero, and Suzaku takes up the mask)
+
+| option | text | Demon Emperor picked (rank), seed 1 / seed 2 | Zero (form 2) | meta teams of 48 |
+|---|---|---|---|---|
+| control re-fit | "When he is knocked out, all allies' stats rise by 1 and all foes' stats drop by 1." | 84.6 (1): 84.4 / 84.9 | 69.0 (4) | 47 |
+| **L1** | "When he faints, the ally that replaces him gets +1 Power and +1 Energy." (Mumen Rider's existing text; Suzaku steps in as Zero) | 56.0 (37): 56.1 / 55.8 | 44.9 | 0 |
+| **L2** | only the ally on the field gets +1 Power and Energy and only foes on the field get -1 Power and Energy; forms 1 and 2 lose Zero Requiem (the plan is the Emperor's, at the parade, in front of those present) | 60.6 (19): 60.4 / 60.7 | 43.8 | 9 |
+| **L3** | only the ally on the field gets +1 to all stats, no drop for foes; forms 1 and 2 lose it | 64.0 (10): 64.1 / 64.0 | 43.4 | 15 |
+
+- All three end Lelouch's lock on the meta. With L1 the most common character is on 28 of 48 teams (Denji), with L2 31, with L3 39 (Jin-woo), against 47 for Lelouch now.
+- Pseudo median is 59.9. **L2 lands him at the median, L3 a bit above, L1 a bit below.**
+- Zero (435 total) drops to about 44% under every option; it was rank 4 only because of Zero Requiem.
+- Ayanokoji keeps 60% picked under every option, Mikasa 54%. Their meta share moves (Ayanokoji 21 to 3-10 of 48) but that is inside chain noise.
+- L2 and L3 need a new ability rule (only the field ally / field foes): today the text patterns can't express them. L1 works with existing text.
+
+**3. Pain and Aizen: Calm Mind** (canon: Pain's Human Path reads and rips out souls, and Aizen's Thinking Ahead is a stand-in; neither is shown as a self-boost)
+
+| option | Pain picked | Aizen picked | notes |
+|---|---|---|---|
+| control re-fit, fits 101/102 (all 4 fits take Calm Mind) | 74.9 (3): 75.0 / 74.8 | 78.3 (2): 78.1 / 78.5 | |
+| control re-fit, fits 103/104 (one Pain fit drops Calm Mind) | 71.1 (3) | 77.3 (2) | the re-fit swing is the Calm Mind choice again |
+| **P1**: Pain loses Human Path (Calm Mind) | 65.5 (8): 65.8 / 65.1 | 75.7 | |
+| **P2**: Aizen loses Thinking Ahead (Calm Mind) | 74.6 | 70.1 (3): 70.2 / 69.9 | |
+| **P3**: both lose Calm Mind | 65.4 (7) | 69.9 (2) | Aizen becomes the top legendary |
+| P3 again, fits 103/104 | 67.5 (3) | 64.1 (10) | |
+| **P4**: both lose Calm Mind, Kurohitsugi needs a charge turn (the full incantation) | 65.8 (6) | 59.1 (26) | |
+
+- **Without Calm Mind Pain is 65-68% in 3 fits** (control 71-75): about 7-9 points, the same size as on the old books. He stays on 13-21 of 48 meta teams, the top legendary on meta teams.
+- **Aizen loses 8-14 points without Calm Mind** (64-70%), but stays the highest-rated legendary by picked rate unless his signature is slowed too (P4: 59%, about Kaido's level).
+- Cutting Pain alone hands nothing to Aizen (75.7 vs 78.3, inside the re-fit swing).
+- Whitebeard, Poseidon and Kaido don't move under any of these (within 1 point).
+
+**What is noise:** meta-team counts under about 2x; the 2-3 point differences between Pain rows P1, P3, P3b and P4; Aizen's 75.7 in P1.

@@ -348,6 +348,8 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 
 **Roster scan 2026-11-15:** every entrant ranked by tier, with options for the 5 strongest and 5 weakest, in balance-history ("Roster scan"); nothing changed in data. Demon Emperor Lelouch is the one clear outlier (86% picked, on 71 of 72 meta teams) and Zero Requiem is all of it. Pain and Aizen are Calm Mind + Recover walls. Kaido is at the legendary median in the sim (rank 56, 1 of 72 teams), which disagrees with r's play. The weak legendaries (Blackbeard, Pucci, Homura, Arima) lose mostly when they lead, and legendaries lead 87% of games, so test the draft's opener rule before buffing them. Meta-team counts swing 2x or more from a re-fit alone; only Lelouch's is steady. All options wait on r.
 
+**Re-check on the refreshed books 2026-12-09:** the roster scan's main claims hold on the new books (balance-history, "Roster scan re-checked"). Lelouch 84% (always on meta teams), Aizen 77%, Pain 73%; Kaido rose to 59% (rank 22) but is still almost never on a meta team. Options waiting on r: Zero Requiem L1 / L2 / L3 (Lelouch 56 / 61 / 64%), and Calm Mind off Pain (about 66%) and Aizen (about 67%), plus a charge turn on Kurohitsugi (Aizen 59%).
+
 **Possible next tooling:**
 - Opener rule test: openers by matchup, without preferring the legendary (see the roster scan).
 - Team-aware builds: search a build per core or team, not per character.
