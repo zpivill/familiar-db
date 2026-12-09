@@ -767,3 +767,17 @@ Question from the roster pass: the draft leads legendaries 77-95% of the time, a
 | bonus 0.3 for legendary leads | 49.4 | 49.2 |
 
 - **Conclusion:** no lead rule beats the current one by more than noise (±0.2), and banning legendary leads costs 0.5. The draft AI is left as is. Weak legendaries (Blackbeard, Pucci, Homura, Arima) are weak for their own reasons, so they go to r's queue as buff candidates.
+
+### Juvia options re-checked on the refreshed books (2026-12-09): no change
+
+Same options as 2026-11-15, on fresh seeds and the refreshed books (75edf16): per option 4 search-checked chains (seeds 61-64, `--check=2000`), 4 more fast chains (65-68) and 2 plain batches. Data patched in a scratch copy only.
+
+| option | Juvia picked (rank) | Water field, fast (8 seeds) | Water field, search (4 seeds) |
+|---|---|---|---|
+| baseline | 50.6% (89) | 34.4 (all 36.8) | 33.8 [26, 37, 46, 26] (all 38.7) |
+| J1: Vit 65→80, Ene 90→105, Spe 70→80 | 54.3% (49) | 32.2 (all 34.7) | 27.5 [16, 46, 17, 31] (all 37.8) |
+| J2: Rain Woman also halves physical damage | 50.6% (89) | 32.4 (all 36.8) | 23.5 [20, 17, 29, 28] (all 37.4) |
+| J3: J1 + J2 | 54.3% (49) | 32.9 (all 35.1) | 28.8 [36, 41, 26, 12] (all 38.5) |
+
+- **The 2026-11-15 result doesn't repeat.** On the new books the baseline Water field is 33.8 under search (was 25.0), within 5 points of the archetype average, and no Juvia option lifts it. Water field is not clearly weak any more, so Juvia stays as she is.
+- J1 still lifts Juvia herself by about 4 points (rank 89 to 49), but that is a Juvia buff, not a Water field fix.
