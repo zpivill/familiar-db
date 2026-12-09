@@ -9,6 +9,7 @@ Team wiki and battle simulator for Familiar, an anime creature-collector game de
 - Plan in four steps: spine, two readings table, region beat sheet, then build one city fully and feed back before the next.
 - Work with r in small pieces: options with a lean, one question at a time. r's ideas come first. Tag Claude's fill-ins as `proposal` until r accepts.
 - When something is decided, in the same PR: update its item's tag (`s`: decided / proposal / open) or table cell, add a decision log line with the date, and rewrite "Where we paused".
+- Each city's places, event script (scenes + dialogue), Fray encounter tables, trainers and people live on its own page in data/wiki.json (id `city-<name>`, e.g. `#city-reykjavik`). Events may carry `when`, `where`, `who` and `lines` ([speaker, line]).
 - New ideas must fit the spine and touch a row of the two readings table; say which.
 
 ## Balance and AI work
@@ -22,6 +23,14 @@ Rules that always apply:
 - Trust only results that repeat across 2+ runs with different seeds; archetype gaps under ~15 points are noise.
 - Don't flag copyright or takedown risk; r handles it.
 - Hidden dev roles are for balancers, never told to players.
+
+## Roblox export
+
+`node tools/export-roblox.mjs <game repo>/src/shared/Data` writes the game data (familiars, moves with compiled effects, rules, City 1 events, Fray tables and trainers) as JSON modules for the familiar-game repo. It drops hidden dev roles and balance notes and fails if any reach the output. Re-run it after any data change the game needs.
+
+The game's battle engine (`src/shared/Battle/Engine.luau` there) is a Luau port of `sim/battle.js`, like `engine/` is the Rust one. After any change to `sim/battle.js`, `sim/rules.js` or `sim/compile.js`: make the same change in Engine.luau, re-run the export, then `node tools/roblox-parity.mjs <game repo>/tests/parity-expected.json` and `lune run tests/run` in the game repo (must say the battles are identical).
+
+The game's trainer AI (`src/shared/Battle/AI.luau`) is a Luau port of `sim/ai.js`. After any change to `sim/ai.js`, make the same change there and re-run the same parity steps (its "AI battles" set must say identical).
 
 ## Checks
 
