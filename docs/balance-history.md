@@ -750,3 +750,20 @@ The 4 books (engine/books/book-fit1..4.json, best-builds-avg.md) were re-fitted 
 | Ultra Instinct Goku | 69.8% (5) | 65.9% (6) | same build |
 
 Top 3 now: Demon Emperor Lelouch 84.4%, Hogyoku Aizen 77.1%, Pain 73.1% (best-builds-avg). Lelouch remains the outlier, and Kaido's sim-vs-r gap shrinks (59.4%, rank 22).
+
+## Draft opener rule test (2026-12-09): no change
+
+Question from the roster pass: the draft leads legendaries 77-95% of the time, and weak ones (Blackbeard, Pucci, Homura) win about 35% leading vs 46-48% not. Is the draft's lead choice hurting them?
+
+- **The lead-vs-not gap is a counting effect.** On the refreshed books (300k, seed 1), every tier shows it: legendary 55.6 leading vs 57.5 not, post-mid 48.9 vs 53.0, mid 42.4 vs 49.8. So it doesn't show the lead choice is wrong.
+- **A/B test** (scratch build only): side A's draft takes a penalty per legendary/mythical in its lead pair and side B drafts as now. Side A win rate, 300k × 2 seeds, refreshed books:
+
+| side A lead rule | seed 1 | seed 2 |
+|---|---|---|
+| as now (control) | 49.4 | 49.5 |
+| penalty 0.15 | 49.3 | 49.5 |
+| penalty 0.4 | 49.7 | 49.6 |
+| never lead a legendary (penalty 2) | 48.9 | 48.9 |
+| bonus 0.3 for legendary leads | 49.4 | 49.2 |
+
+- **Conclusion:** no lead rule beats the current one by more than noise (±0.2), and banning legendary leads costs 0.5. The draft AI is left as is. Weak legendaries (Blackbeard, Pucci, Homura, Arima) are weak for their own reasons, so they go to r's queue as buff candidates.
