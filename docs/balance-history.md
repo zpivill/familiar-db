@@ -781,3 +781,20 @@ Same options as 2026-11-15, on fresh seeds and the refreshed books (75edf16): pe
 
 - **The 2026-11-15 result doesn't repeat.** On the new books the baseline Water field is 33.8 under search (was 25.0), within 5 points of the archetype average, and no Juvia option lifts it. Water field is not clearly weak any more, so Juvia stays as she is.
 - J1 still lifts Juvia herself by about 4 points (rank 89 to 49), but that is a Juvia buff, not a Water field fix.
+
+## One-shot KOs and Vitality x3 (2026-12-09)
+
+r: "in game play i dont want the character hit in one shot and die in same level ... one-shot can happen but not that much." Measured with a scratch build of the Rust sim that counts KOs from full Vitality in one hit (one attack on a foe at full Vitality that faints it). Refreshed books, all at level 50, 300k competitive draft battles, seed 1:
+
+| Vitality | first hit on a full-Vitality foe KOs it | one-shots as a share of KOs | turns per battle |
+|---|---|---|---|
+| x1 | 43.6% | 44.0% | 6.3 |
+| x2 (old Play default) | 24.3% | 25.2% | 8.3 |
+| x3 | 15.1% | 16.4% | 10.5 |
+
+At x3, per tier, the chance a full-Vitality character dies to the first hit is: legendary 5.5%, mythical 10.1%, pseudo 15.0%, post-mid 14.8%, mid 17.3%, pre-mid 17.9%, first-route 24.8%, starter 19.1%.
+
+- **Most one-shots per battle:** Poseidon 1.21, Shinfuku Gojo 1.08, Hogyoku Aizen 1.04, Hybrid Kaido 0.93, Pain 0.81, Saitama 0.72, Whitebeard 0.67.
+- **Easiest to one-shot** (share of first hits that KO): Yamcha 50%, Konohamaru 41%, Deku 39%, Kita 38%, Hanataro 37%, Kid Goku 37%, Mikasa 34%.
+
+**Decided by r (2026-12-09):** the game uses Vitality x3. It is now `COMPETITIVE.hpScale` in sim/rules.js and the default on the Play and Simulator pages, and a Vitality saved in Play before this resets once to x3. The balance runs already used x3, so no results change. Target: one-shots about 15% overall and no character above about 1 per battle. Poseidon and Gojo are the outliers to look at, and Aizen is covered by the Calm Mind decision.

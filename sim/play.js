@@ -26,9 +26,14 @@ const P = {
   data: null, src: null, battle: null, preview: null, target: null, msg: '',
   // comp: the brought teams for Competitive doubles, kept apart from the singles/duos teams; arch: the
   // archetype each was built from (the AI plays its plan while the team still fits it)
-  opts: { format: 'singles', size: 3, forms: 'final', level: 100, hpScale: 2, teams: [[], []], bring: COMPETITIVE.bring, comp: [[], []], arch: [null, null] },
+  opts: { format: 'singles', size: 3, forms: 'final', level: 100, hpScale: COMPETITIVE.hpScale, teams: [[], []], bring: COMPETITIVE.bring, comp: [[], []], arch: [null, null] },
 };
-try { Object.assign(P.opts, JSON.parse(localStorage.getItem(STORE)) || {}); } catch {}
+try {
+  const saved = JSON.parse(localStorage.getItem(STORE)) || {};
+  // Vitality x3 became the game's setting (2026-12-09): drop a Vitality saved before that
+  if (saved.v !== 2) { delete saved.hpScale; saved.v = 2; }
+  Object.assign(P.opts, saved);
+} catch {}
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(P.opts)); } catch {} };
 
 // ---- data ----
