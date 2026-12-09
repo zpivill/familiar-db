@@ -718,6 +718,11 @@
               "t": "2026-12-09",
               "n": "Plot holes: one day of effort on all 12 (starting with #5, #6 and #12, which touch the prologue and City 1); anything still open after that is marked Later. Then a plot freeze: new story ideas go to the board's Later lane and are reviewed once, after VS1 is playable. Only a real contradiction found while building VS1 gets fixed, smallest fix, logged. Hole #12 (stale Lore page) was fixed by building the board.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "The story board gets a storyboard: each scene drawn as simple comic panels from data (sets, cast faces, roster pictures, speech bubbles from the script). Low detail on purpose, no generated art. City 1 is done (key scenes get 2 to 4 panels); the rest of the story gets panels once the plot holes are settled. City 1 panels double as the VS1 cutscene shot list.",
+              "s": "decided"
             }
           ]
         }
@@ -2148,6 +2153,15 @@
                   "fx": [
                     "flash"
                   ]
+                },
+                {
+                  "set": "school",
+                  "who": [
+                    "sol",
+                    "kari"
+                  ],
+                  "close": true,
+                  "cap": "You design yourself, then your two friends."
                 }
               ]
             },
@@ -2211,9 +2225,22 @@
                 {
                   "set": "gate",
                   "who": [
+                    "classmate",
+                    "sol"
+                  ],
+                  "cap": "A classmate lets Sól hold their device.",
+                  "say": [
+                    [
+                      "classmate",
+                      "Go on, try it!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "gate",
+                  "who": [
                     "sol",
-                    "mentor",
-                    "classmate"
+                    "mentor"
                   ],
                   "fx": [
                     "shake"
@@ -2223,8 +2250,15 @@
                       "mentor",
                       "Give me that. Now."
                     ]
+                  ]
+                },
+                {
+                  "set": "gate",
+                  "who": [
+                    "mentor"
                   ],
-                  "cap": "Rule: none of you touch a Kith device."
+                  "close": true,
+                  "cap": "Rule: none of you touch a Kith device. No reason given."
                 }
               ]
             },
@@ -2252,6 +2286,20 @@
                   "cap": "That evening.",
                   "say": [
                     [
+                      "you",
+                      "Why won't you tell us?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "house",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "cap": "Tonight is the night they planned for.",
+                  "say": [
+                    [
                       "mentor",
                       "It isn't finished."
                     ]
@@ -2273,10 +2321,57 @@
                     "sol",
                     "kari"
                   ],
+                  "cap": "Sunset on the lighthouse hill.",
+                  "say": [
+                    [
+                      "kari",
+                      "Last summer before everything changes!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "fx": [
+                    "flash",
+                    "static"
+                  ],
+                  "cap": "A Fray opens in the square below."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "fam:murata",
+                    "fam:koby",
+                    "fam:mr-satan"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "Everyone can suddenly see them."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "kari",
+                    "you",
+                    "sol"
+                  ],
                   "fx": [
                     "tear"
                   ],
-                  "cap": "Patch day. Everyone can suddenly see them."
+                  "close": true,
+                  "cap": "Across the bay, the sky over Reykjavík tears.",
+                  "say": [
+                    [
+                      "kari",
+                      "Is that... a city falling?"
+                    ]
+                  ]
                 }
               ]
             },
@@ -2290,12 +2385,25 @@
                 {
                   "set": "hill",
                   "who": [
+                    "you",
+                    "sol",
+                    "kari",
+                    "fam:murata"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "A stray crawls toward you."
+                },
+                {
+                  "set": "hill",
+                  "who": [
                     "mentor",
                     "fam:murata"
                   ],
                   "fx": [
                     "tear",
-                    "static"
+                    "thread"
                   ],
                   "cap": "Tutorial: you play as the parent.",
                   "say": [
@@ -2304,6 +2412,14 @@
                       "Get behind me!"
                     ]
                   ]
+                },
+                {
+                  "set": "house",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "cap": "They get you home, and leave town that night."
                 }
               ]
             },
@@ -2337,16 +2453,31 @@
                 {
                   "set": "tv",
                   "who": [
-                    "champion",
-                    "mentor"
+                    "champion"
                   ],
+                  "close": true,
+                  "cap": "The Ward goes public, live from the new arena.",
                   "say": [
                     [
                       "champion",
                       "Own a familiar and help hold the world together."
                     ]
+                  ]
+                },
+                {
+                  "set": "tv",
+                  "who": [
+                    "champion",
+                    "mentor",
+                    "sol"
                   ],
-                  "cap": "The Ward goes public."
+                  "cap": "The parent stands among the founders.",
+                  "say": [
+                    [
+                      "sol",
+                      "That's... my parent?"
+                    ]
+                  ]
                 }
               ]
             },
@@ -2398,18 +2529,39 @@
                   "set": "coast",
                   "who": [
                     "sol",
-                    "you",
-                    "kari"
-                  ],
-                  "fx": [
-                    "thread"
+                    "you"
                   ],
                   "say": [
                     [
                       "sol",
                       "Lower its HP, then stitch the seams shut."
                     ]
-                  ]
+                  ],
+                  "cap": "From the prototype's manual."
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "you",
+                    "fam:tanjiro"
+                  ],
+                  "fx": [
+                    "thread"
+                  ],
+                  "close": true,
+                  "cap": "Your first bind. (Tanjiro, Deku or Ayanokoji.)"
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "kari",
+                    "fam:deku"
+                  ],
+                  "fx": [
+                    "thread",
+                    "static"
+                  ],
+                  "cap": "Kári binds the next. The third escapes."
                 }
               ]
             },
@@ -2450,14 +2602,11 @@
                     "you",
                     "kari"
                   ],
+                  "cap": "Backstage after the launch.",
                   "say": [
                     [
                       "sol",
-                      "Is it safe now?"
-                    ],
-                    [
-                      "mentor",
-                      "It's as safe as it will ever be."
+                      "You made us promise."
                     ]
                   ]
                 },
@@ -2470,10 +2619,36 @@
                   "say": [
                     [
                       "mentor",
+                      "I asked you to wait until it was safe."
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "sol"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "sol",
+                      "Is it safe now?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "mentor",
+                    "you"
+                  ],
+                  "cap": "Every answer is a true half.",
+                  "say": [
+                    [
+                      "mentor",
                       "Strong Keepers are what keep cities from tearing."
                     ]
-                  ],
-                  "cap": "Every answer is a true half."
+                  ]
                 }
               ]
             },
@@ -2488,14 +2663,24 @@
                   "set": "bridge",
                   "who": [
                     "kari",
-                    "fam:shawn-frost",
                     "you"
                   ],
+                  "cap": "The Great Naruto Bridge.",
                   "say": [
                     [
                       "kari",
                       "I picked a team that beats yours!"
                     ]
+                  ]
+                },
+                {
+                  "set": "bridge",
+                  "who": [
+                    "fam:shawn-frost",
+                    "fam:tanjiro"
+                  ],
+                  "fx": [
+                    "flash"
                   ],
                   "cap": "First rival battle."
                 }
@@ -2599,13 +2784,24 @@
                     "w1",
                     "you"
                   ],
+                  "fx": [
+                    "flash"
+                  ],
+                  "cap": "The harbour-master battle."
+                },
+                {
+                  "set": "arena",
+                  "who": [
+                    "w1"
+                  ],
+                  "close": true,
+                  "cap": "First badge, and a clue in passing.",
                   "say": [
                     [
                       "w1",
                       "The lagoon has run colder since they built this place."
                     ]
-                  ],
-                  "cap": "First badge."
+                  ]
                 }
               ]
             },
@@ -2619,10 +2815,17 @@
                 {
                   "set": "forest",
                   "who": [
-                    "hooded",
-                    "hooded2",
                     "you"
                   ],
+                  "cap": "On the way to the Northern Plateau."
+                },
+                {
+                  "set": "forest",
+                  "who": [
+                    "hooded",
+                    "hooded2"
+                  ],
+                  "close": true,
                   "cap": "Who were they? City 1 ends on a question."
                 }
               ]
