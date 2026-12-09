@@ -66,12 +66,13 @@ export function pairProblem(c, moveId) {
   }
   return null;
 }
-const HEALS = c => [...known(c).keys()].some(id => data.moves.get(id)?.fx?.heal);
 
 // the pairs of a Pattern: [{ c, from, why }]
 function learners(p) {
-  if (p.rule === 'all' || p.rule === 'rest') {
-    return chars.filter(c => !(p.cannot || {})[c.id] && !pairProblem(c, p.move) && !(p.rule === 'rest' && HEALS(c))).map(c => ({ c, from: 0, why: p.rule === 'all' ? 'universal' : 'by rule' }));
+  if (p.rule === 'all' || p.rule === 'non-legendary') {
+    // 'non-legendary': everyone except legendaries and mythicals (r, 2026-12-09)
+    const ok = c => p.rule === 'all' || !['legendary', 'mythical'].includes(c.rarity);
+    return chars.filter(c => ok(c) && !(p.cannot || {})[c.id] && !pairProblem(c, p.move)).map(c => ({ c, from: 0, why: 'by rule' }));
   }
   return Object.entries(p.can || {}).map(([k, why]) => { const [id, f] = k.split('/'); return { c: byId.get(id), id, from: f ? +f - 1 : 0, why }; });
 }
@@ -137,7 +138,7 @@ if (arg('md')) {
   for (const { p, m, L } of table) {
     console.log(`\n#### P${String(p.no).padStart(2, '0')} ${m.name} (${m.type}${m.power ? ', ' + m.category.toLowerCase() + ' ' + m.power : ', status'}), band ${p.band}\n`);
     console.log(`${p.why} *Source:* ${p.source}\n`);
-    if (p.rule) console.log(`**Can:** ${p.rule === 'all' ? 'everyone who does not already have it' : 'everyone except characters with a healing move and the ones below'} (${L.length} characters).\n`);
+    if (p.rule) console.log(`**Can:** ${p.rule === 'all' ? 'everyone who does not already have it' : 'every character except legendaries and mythicals, unless it already has Protect or a near-copy'} (${L.length} characters).${p.decided ? ` **Decided by r, ${p.decided}.**` : ''}\n`);
     else { console.log('| Can | Why |\n|---|---|'); for (const l of L) console.log(`| ${nm(l.c)}${l.from ? ` (from form ${l.from + 1})` : ''} | ${l.why} |`); console.log(''); }
     const cn = Object.entries(p.cannot || {});
     if (cn.length) { console.log('| Cannot | Why |\n|---|---|'); for (const [id, why] of cn) console.log(`| ${nm(byId.get(id.split('/')[0]))} | ${why} |`); }

@@ -26,9 +26,9 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Two readings:** a Pattern is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Seam skills touch the device row.
 - **Rules (lean):** reusable, one copy each; no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
 - **List:** 16 Patterns, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
-- **Who gets what:** Protect for everyone (see the open question). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 88 character-move pairs, plus Protect for the 133 characters who lack it.
+- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 88 character-move pairs, plus Protect for 91 characters.
 - **Kept off Patterns for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
-- **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found is universal Protect, which mostly helps bulky legendaries.**
+- **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found was universal Protect, which mostly helps bulky legendaries; r chose to leave legendaries and mythicals out.**
 - **Decisions needed from r:** section 10, one at a time.
 
 ## 2. How Pokémon did it, and the lean for Familiar
@@ -207,10 +207,14 @@ Generated from [tm-hm-proposal.json](tm-hm-proposal.json) by `node sim/tm-check.
 
 #### P01 Protect (Neutral, status), band 1
 
-Basic move (no rename needed). Doubles is built around it, and only 40 of 175 characters have it today. *Source:* Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle.
+Basic move (no rename needed). Doubles is built around it, and only 40 of 175 characters have it. Decided by r 2026-12-09 (option B): every character except legendaries and mythicals. In the tests the build search chose Protect mostly for bulky legendaries, and it barely helped anyone else. *Source:* Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle.
 
-**Can:** everyone who does not already have it (133 characters).
+**Can:** every character except legendaries and mythicals, unless it already has Protect or a near-copy (91 characters). **Decided by r, 2026-12-09.**
 
+| Cannot | Why |
+|---|---|
+| Giyu | Near-copy: his signature Dead Calm already blocks every move aimed at him. |
+| Mark Evans | Near-copy: his signature God Hand already blocks. |
 
 #### P02 Flip Turn (Water, physical 60), band 1
 
@@ -750,6 +754,27 @@ Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59
 - Some removals are strict: first-routers at 41.5 to 44 are in their tier's top quarter but weaker than most of the game. The rule is applied the same way everywhere; r can ask for a floor (for example "only above the roster median") if that feels too strict.
 - The lists now hold **88 pairs** plus Protect.
 
+### 9.9 Protect options and the Trick Room Pattern, re-fitted (2026-12-09)
+
+Asked for by the first balance session before Q1 went to r. Refreshed books; the 151 forms that can gain Protect re-fitted with Protect available, against a control re-fit of the same forms on unchanged data (fast fits for the deadline: `--per=1000`, 1 pass, 2 fits each against chains 61-63 and 64-66). Options composed from those fits, then plain 200k batches on seeds 1 and 2.
+
+| Option | Legendary | Mythical | Pseudo | Post-mid | Mid | Top 25 change |
+|---|---|---|---|---|---|---|
+| No Protect Pattern (control) | 53.7 | 45.1 | 50.5 | 51.1 | 47.0 | |
+| A. Everyone | 53.7 | 44.6 | 50.1 | 50.9 | 46.9 | -1.3 |
+| **B. No legendaries or mythicals (decided)** | 53.7 | 45.1 | 50.2 | 50.9 | 47.0 | +0.1 |
+| C. Homura, Gilgamesh, Doraemon, Reborn | 53.7 | 45.2 | 50.6 | 50.9 | 47.0 | 0.0 |
+
+- **No tier average moves under any option.** Protect for everyone is not a format-wide shift in this sim.
+- **The build search takes Protect mostly on legendaries and mythicals:** 8-9 of 27 legendary forms and 5 of 15 mythical forms, 0 to 3 forms in every other tier.
+- **Per-character numbers in A are fit noise.** A reshuffles legendaries (Vergil +12, Ainz +11, Frieza +8, Yhwach +8; Poseidon -17, Whitebeard -11), but none of the 151 re-fitted builds matched its control, Vergil and Poseidon never took Protect, and the non-legendaries who did take it lost 1 to 4 points on fresh battles (the fast fits over-fit). These fits can't confirm or refute a 1-3 point effect; the paired screen (9.2, 9.7) stays the evidence for that.
+- Archetypes, fast AI, 3 chains: control against A: Tailwind 46.5 to 34.2, Snow 31.8 to 20.5, Balance 50.4 to 43.4, the rest within 3. All under the 15-point line.
+- Giyu and Mark Evans can't get Protect: test 1 finds a near-copy in their signatures (Dead Calm, God Hand), so C is 4 characters, not 6.
+
+**Trick Room Pattern.** Its 5 learners re-fitted at `--per=2000`. The fits took it for Yhwach (both fits), Takemichi and Kurumi (one each), and never for Jotaro or Adam Smasher. Trick Room archetype, fast AI, 3 chains: 27.9 without the Pattern, 24.4 with it. Search AI: see the end of this section. **No sign that it helps.**
+
+Search-AI check of the Trick Room archetype: still running when this was written (one seed so far: 14%).
+
 ### 9.10 What these tests can't say
 
 - **The screen is a lower bound.** It swaps one move into a build that was fitted without it, so it answers "is this move better than the build's fourth move", not "what is the best build now". Setup, Substitute, Rest and Trick Room can pay off more once the spread, item or partner change with them. "No strong character gains" is therefore safest for attacks and weakest for those four. Before any list is final, re-fit its 3 to 5 strongest learners against several control fits (the first balance session's challenge).
@@ -766,12 +791,7 @@ Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59
 
 One at a time, in this order. Each has options and a lean.
 
-**Q1. Who gets Protect?**
-- A. Everyone (the Pokémon rule).
-- B. Everyone except legendaries and mythicals. **(lean)** In the tests Protect did nothing measurable for the story cast and lifted bulky legendaries (Ainz, Saitama, Whitebeard, Kaido, Yhwach). In-world it fits: the story already says your Threads "can't hold that much data" for a legendary.
-- C. Only characters with a guard or barrier in canon who are weak for their tier (the first balance session's suggestion). Safest, but doubles without Protect on most of the cast stays as it is today.
-- The first balance session argues for C: the tests ran with an AI and books tuned in a world without Protect, so the real effect of A or B may be larger than measured.
-- Either way: re-check on the refreshed books, with every book re-fitted and under the search AI, before it is final.
+**Q1. Who gets Protect? Decided by r, 2026-12-09: B.** Every character except legendaries and mythicals (91 characters), skipping Giyu and Mark Evans, whose signatures already block. The tests behind it are in 9.9.
 
 **Q2. Reusable Patterns, one copy each?** Lean yes. The other option is Scarlet and Violet's: single-use, crafted from stray drops.
 

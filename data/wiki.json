@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-09",
   "pages": [
     {
       "id": "design",
@@ -11,8 +11,8 @@
           "title": "Where we paused",
           "items": [
             {
-              "t": "2026-11-05",
-              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii)."
+              "t": "2026-12-09",
+              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Patterns and Seam skills): proposal in docs/TM-HM.md; r decided Protect goes to everyone except legendaries and mythicals. Next questions, one at a time: reusable Patterns, Seam skills with no move slot, the names; it comes last in the balance queue."
             }
           ]
         },
@@ -171,8 +171,8 @@
               "Patterns (TMs)",
               "A Warden's reward: a technique their city is known for. 'It will make your familiar more itself'",
               "Every line is true. A Pattern fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
-              "Stitch a Pattern into any familiar whose source already holds that move; reusable; 16 proposed",
-              "Proposal (2026-11-15): rules, list, who can learn what and sim tests in docs/TM-HM.md"
+              "Stitch a Pattern into any familiar whose source already holds that move; reusable; 16 proposed. Protect goes to every character except legendaries and mythicals",
+              "Proposal, except who gets Protect (decided 2026-12-09); rules, lists and sim tests in docs/TM-HM.md"
             ],
             [
               "Seam skills (HMs)",
@@ -437,6 +437,11 @@
         {
           "title": "Decision log",
           "items": [
+            {
+              "t": "2026-12-09",
+              "n": "TM/HM (Patterns): the Protect Pattern goes to every character except legendaries and mythicals (r: B). The rest of the TM/HM proposal (rules, names, the other 15 Patterns, Seam skills) is still a proposal in docs/TM-HM.md.",
+              "s": "decided"
+            },
             {
               "t": "2026-11-05",
               "n": "Shutting the core kills the nodes: the vents run uncontrolled, but bindings still anchor copies. The frozen Unbound are released; the leader realises they were half wrong and helps the copycat in the Knots.",

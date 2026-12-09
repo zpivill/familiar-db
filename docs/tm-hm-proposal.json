@@ -8,9 +8,13 @@
       "band": 1,
       "kind": "universal",
       "source": "Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle.",
-      "why": "Basic move (no rename needed). Doubles is built around it, and only 40 of 175 characters have it today.",
-      "rule": "all",
-      "cannot": {}
+      "why": "Basic move (no rename needed). Doubles is built around it, and only 40 of 175 characters have it. Decided by r 2026-12-09 (option B): every character except legendaries and mythicals. In the tests the build search chose Protect mostly for bulky legendaries, and it barely helped anyone else.",
+      "rule": "non-legendary",
+      "cannot": {
+        "giyu": "Near-copy: his signature Dead Calm already blocks every move aimed at him.",
+        "mark-evans": "Near-copy: his signature God Hand already blocks."
+      },
+      "decided": "2026-12-09"
     },
     {
       "no": 2,
