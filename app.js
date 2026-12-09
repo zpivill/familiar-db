@@ -364,7 +364,7 @@ $('#clear').addEventListener('click', () => {
 
 // ---- pages: home hub, roster tabs, wiki pages ----
 
-// Every page has its own link: #home, #roster, #roster-types, #lore and so on.
+// Every page has its own link: #home, #roster, #roster-types, #story and so on.
 const TABS = [
   ['roster', 'Characters'], ['roster-types', 'Types'], ['roster-anime', 'Anime'],
   ['roster-villains', 'Villains & gags'], ['roster-rarity', 'Rarity'], ['roster-stats', 'Stats'],
@@ -379,7 +379,8 @@ const animeList = () => {
 };
 
 function route() {
-  const id = location.hash.slice(1) || 'home';
+  let id = location.hash.slice(1) || 'home';
+  if (id === 'lore') id = 'story';  // the Lore page was retired into the Story board
   const page = wiki.pages.find(p => p.id === id);
   const tab = TABS.find(t => t[0] === id);
   // A character's page is #c/<id>, or #c/<id>/<form> for a later form.
@@ -508,7 +509,7 @@ document.addEventListener('click', e => {
   if (b) openDetail(b.dataset.editChar);
 });
 
-const written = p => p.sections.reduce((n, s) => n + (s.rows || s.items.filter(i => i.n)).length, 0);
+const written = p => p.board ? p.board.cards.length : p.sections.reduce((n, s) => n + (s.rows || s.items.filter(i => i.n)).length, 0);
 
 function renderHome() {
   const tile = (href, title, sub, meta) => `<a class="tile" href="#${href}"><strong>${esc(title)}</strong><span>${esc(sub)}</span><small>${esc(meta)}</small></a>`;
@@ -527,6 +528,7 @@ function renderHome() {
 }
 
 function renderPage(p) {
+  if (p.board) return renderBoard(p);  // board.js
   const slug = s => p.id + '-' + s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   // A section is a list of items, or a table (cols + rows) on the Design page.
   const table = s => `<div class="scroll"><table class="design"><thead><tr>${s.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead>
