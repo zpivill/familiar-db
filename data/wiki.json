@@ -44,7 +44,7 @@
             },
             {
               "t": "The one premise",
-              "n": "Kith's tech turns data into matter: characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
+              "n": "Kith's tech turns data into matter (in the trend era only as device projections, solid since patch day): characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
               "s": "decided"
             },
             {
@@ -114,7 +114,7 @@
             ],
             [
               "Wardens and the League",
-              "Strong Keepers holding each city stable. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
+              "Strong Keepers holding each city stable. The League began as Kith's trend-era tournament circuit; the Ward took it over. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
               "Each arena caps the city's main vent, the high-concentration source sealed under the floor with the node (no encounters inside); the node hums under glass, a clue in plain sight. Separate from the Knot, where pressure pools on its own",
               "A short type-themed challenge, then the Warden",
               "Decided"
@@ -258,7 +258,7 @@
               "Prague",
               "Dark + Blood",
               "Hellsing Manor (Hellsing), the Infinity Castle (Demon Slayer), Kinderheim 511 (Monster), the Great Tomb of Nazarick (Overlord), Anteiku (Tokyo Ghoul)",
-              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden",
+              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden, since Kith's trend-era League",
               "Revenants, tougher aggressive strays in Prague's Frays; binding one calms it. Arena challenge: a dark maze where your device's static guides you to the node",
               "Big moment: alone again and angrier; the darkest city before the Circle",
               "the Warden half-knows the truth: 'Every Warden before you was a guard, not a champion'",
@@ -723,6 +723,16 @@
               "t": "2026-12-09",
               "n": "The story board gets a storyboard: each scene drawn as simple comic panels from data (sets, cast faces, roster pictures, speech bubbles from the script). Low detail on purpose, no generated art. City 1 is done (key scenes get 2 to 4 panels); the rest of the story gets panels once the plot holes are settled. City 1 panels double as the VS1 cutscene shot list.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #5 (League age): the League is Kith's trend-era tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over and rebuilt the arenas over the vents. The Champion and the four are trend-era stars, and Prague's aristocrat has held that seat since the Kith days, hence \"longest-serving\". The time skip stays 3 months.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #6 (were they real before patch day): trend-era characters were device projections, seen only by device owners. Each projection leaked a little data into the world, which is where the pressure came from. Patch day's vents overflowed and made every copy solid, so everyone sees them.",
+              "s": "decided"
             }
           ]
         }
@@ -835,8 +845,8 @@
             "c": "trend",
             "l": "main",
             "t": "Kith launches the device",
-            "n": "A fun, Pokémon Go-style trend. Only device owners can see the characters.",
-            "tr": "Kith's tech turns data into matter. The characters are copies rebuilt from everything that exists about them.",
+            "n": "A fun, Pokémon Go-style trend with its own League: Wardens, the four and a Champion. Only device owners can see the characters.",
+            "tr": "Kith's device projects copies rebuilt from everything that exists about the characters. Projections only, but each one leaks a little data into the world: the pressure starts here.",
             "holes": [
               6
             ]
@@ -852,7 +862,7 @@
             "c": "trend",
             "l": "champion",
             "t": "Groomed as the trend era's best",
-            "n": "The trend era's best battler.",
+            "n": "The trend-era League's Champion.",
             "tr": "The mentor's earlier recruit, groomed before patch day exactly as you and Kári are now.",
             "holes": [
               5
@@ -873,7 +883,7 @@
             "l": "main",
             "t": "Patch day: everyone sees them",
             "n": "Class photo, then the trend you can't see. At sunset a Fray opens below the lighthouse, everyone can suddenly see the characters, and Reykjavík tears.",
-            "tr": "Patch day is the night the founders opened the vents on purpose.",
+            "tr": "Patch day is the night the founders opened the vents on purpose. The overflow turns every projection into matter.",
             "holes": [
               6
             ],
@@ -910,8 +920,8 @@
             "c": "skip",
             "l": "main",
             "t": "The Ward's live debut",
-            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone: own a familiar, help hold the world.",
-            "tr": "Every word is true. Each binding is one more anchor.",
+            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone and takes over Kith's League: own a familiar, help hold the world.",
+            "tr": "Every word is true. Each binding is one more anchor. The \"new\" League is Kith's old one with nodes under the arenas.",
             "holes": [
               5
             ],
@@ -1263,7 +1273,7 @@
             "l": "you",
             "t": "Prague badge from the aristocrat",
             "n": "\"Every Warden before you was a guard, not a champion.\"",
-            "tr": "The longest-serving Warden half-knows the truth.",
+            "tr": "The longest-serving Warden (held the seat since Kith's League) half-knows the truth.",
             "holes": [
               5
             ]
@@ -1577,7 +1587,7 @@
             "id": "w6",
             "name": "The aristocrat",
             "role": "Warden 6, Prague (Dark + Blood)",
-            "seems": "Old money, the longest-serving Warden.",
+            "seems": "Old money, the longest-serving Warden: held the Prague seat since Kith's trend-era League.",
             "true": "Half-knows the truth: \"Every Warden before you was a guard.\"",
             "face": {
               "skin": "#ead2c4",
@@ -1676,7 +1686,7 @@
           {
             "t": "The one premise",
             "n": "Kith's device lets you see and battle anime characters.",
-            "tr": "Kith's tech turns data into matter. Characters are copies rebuilt from episodes, art, scripts and fan data, so duplicates exist, and myth characters too."
+            "tr": "Kith's tech turns data into matter. Before patch day the copies were only device projections that leaked data (the pressure); the vents' overflow made them solid. Characters are copies rebuilt from episodes, art, scripts and fan data, so duplicates exist, and myth characters too."
           },
           {
             "t": "Why worlds merge",
@@ -1771,7 +1781,7 @@
             ]
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 5,
             "t": "The League is 3 months old, but Prague's Warden is \"longest-serving\"",
             "q": "The Ward builds arenas in weeks, yet the Champion and the four were groomed and beaten before you start, and Prague's Warden has history.",
@@ -1779,17 +1789,19 @@
               "A. A trend-era League existed under Kith (tournaments, a Champion, the four) and the Ward took it over. Prague's aristocrat held the trend-era seat. Lean.",
               "B. Stretch the skip (r chose 3 months on 2026-11-04).",
               "C. Reword Prague's lines."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the League is Kith's. In the trend era Kith ran it as a fun tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over, rebuilt the arenas over the vents in weeks and relaunched it as its own. The Champion and the four are trend-era stars; Prague's aristocrat has held that seat since the Kith days."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 6,
             "t": "Before patch day, were the characters real?",
             "q": "Only device owners could see them. Were they matter and invisible, or projections? Why does opening the vents make everyone see them?",
             "options": [
               "A. Trend-era copies were projections through the device; patch day's overflow made them matter. Simple, but where did pressure come from before patch day?",
               "B. They were always matter but phased out of view; the vents \"finished the render\"."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them."
           },
           {
             "s": "open",
@@ -2439,11 +2451,15 @@
             },
             {
               "t": "8. The broadcast",
-              "n": "The Ward goes public live from the new Reykjavík arena. The Champion fronts it; the parent stands among the unnamed founders.",
+              "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; the parent stands among the unnamed founders.",
               "s": "decided",
               "where": "TV, hometown",
               "who": "Champion, parent (on screen)",
               "lines": [
+                [
+                  "Champion",
+                  "The League is back, and now it matters."
+                ],
                 [
                   "Ward broadcast",
                   "We can stop the tears. We can't undo them. Own a familiar and help hold the world together."
@@ -2460,7 +2476,7 @@
                   "say": [
                     [
                       "champion",
-                      "Own a familiar and help hold the world together."
+                      "The League is back, and now it matters. Own a familiar and help hold the world together."
                     ]
                   ]
                 },
