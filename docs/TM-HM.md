@@ -773,6 +773,26 @@ Asked for by the first balance session before Q1 went to r. Refreshed books; the
 - Archetypes, fast AI, 6 chains: control against A: Tailwind 43.8 to 35.9, Snow 30.8 to 25.7, Water field 26.4 to 22.7, Screens 30.1 to 33.1, the rest within 2.5. All under the 15-point line. Tailwind dropping is the one sign that Protect on everyone hurts a fast plan (Tailwind turns get blocked).
 - Giyu and Mark Evans can't get Protect: test 1 finds a near-copy in their signatures (Dead Calm, God Hand), so C is 4 characters, not 6.
 
+**The Pattern lists on their strongest learners (the first balance session's challenge: the paired screen is a lower bound).** The 3 to 5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the screen's gainers (28 forms), re-fitted at full precision (`--per=2000`, 2 passes, 2 fits) with the Patterns available, against **two** independent control fits of the same forms on unchanged data. Refreshed books, plain 300k on seeds 1-2. The two controls differ by 0.8 points for the median form (4.3 at most), so a change counts only when it falls outside both.
+
+| Form | Tier | Control 1 / 2 | With Patterns | Outside both | Took |
+|---|---|---|---|---|---|
+| Arima | legendary | 45.1 / 43.2 | 52.5 | **+7.3** | Swords Dance |
+| Nanami | mid | 47.1 / 45.2 | 50.8 | **+3.7** | Rest |
+| Hisoka | mythical | 41.8 / 42.6 | 45.1 | **+2.6** | Taunt |
+| Aqua (since removed) | pre-mid | 47.0 / 47.8 | 50.2 | +2.4 | Rest, Light Screen |
+| Shinji | post-mid | 47.7 / 47.0 | 49.7 | +2.1 | Iron Head, Rest, Shadow Ball |
+| Adam Smasher | legendary | 48.0 / 46.7 | 50.0 | +2.0 | nothing (so +2 is still noise) |
+| Shirou form 2 (since removed) | mid | 51.9 / 51.7 | 53.6 | +1.8 | Swords Dance |
+| Demon Lord Rimuru | post-mid | 52.4 / 51.3 | 53.8 | +1.4 | Substitute |
+| 17 others | | | | -0.8 to +1.1 | |
+| Takemichi / Giyu / Yhwach | | | | -1.2 / -2.4 / -2.4 | Trick Room / Flip Turn / Trick Room |
+
+- **The strongest learners do not get stronger.** Swords Dance on Guts, Sanemi and Inuyasha; Close Combat on Yuta, Sanji, Yoruichi and David; Substitute on Jiraiya, Minato and Makima: all inside the two controls. Only Demon Lord Rimuru (+1.4, Substitute) edges up, still under his tier's top quarter (54.6).
+- **The lifts go where the rule wants them:** Arima from a bottom-five legendary to just under the legendary median (54.0), Hisoka and Shinji from below their tier's median toward it.
+- **One lift goes a little too far:** Nanami (Rest) reaches 50.8, just over the mid top quarter (50.3). Within batch noise of the line; lean: keep him, and recheck at the next balance patch.
+- Trick Room lowered both Takemichi and Yhwach a little, and Giyu's Flip Turn cost 2.4. The fast AI under-rates pivots, so Flip Turn needs a search-AI check before it is judged.
+
 **Trick Room Pattern.** Its 5 learners re-fitted at `--per=2000`. The fits took it for Yhwach (both fits), Takemichi and Kurumi (one each), and never for Jotaro or Adam Smasher. Trick Room archetype, fast AI, 6 chains: 28.3 without the Pattern, 26.2 with it. Search AI: see the end of this section. **No sign that it helps.**
 
 Search AI (`--check=2000`, 4 chains, seeds 81-84), Trick Room archetype's final round robin: **26.5 without the Pattern, 24.6 with it** (seeds: 44, 29, 15, 19 against 14, 30, 36, 18). A new setter made the Trick Room team in 2 of the 4 chains (Yhwach once, Takemichi once). Under both AIs the Pattern does not lift Trick Room. It is harmless (the 5 learners did not get stronger either), so it can stay as a canon option, but it does not fix the archetype; that needs a stronger slow abuser or a sturdier setter, not another setter.
