@@ -350,7 +350,7 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 
 1. **Refresh the build books first.** Done 2026-11-16 (balance-history, "Build book refresh"). Next: re-check the main claims once on the new books (Lelouch, Pain, Juvia/Water field). A fit takes about 100 minutes on 4 cores, so run one fit per background job. A fit can pick a build that wins fewer random games than the old one (3 did, by 4-9 points), so after a refresh compare each changed character against its old entry and keep the better one.
 2. **Fix the tools before the characters.**
-   - Opener rule: the draft leads legendaries 77-95% of the time, and Blackbeard, Pucci and Homura win about 35% leading and 49% not. Test a draft change (draft.js and draft.rs, parity must hold) before buffing any weak legendary.
+   - Opener rule: done 2026-12-09, no change. Leaders win less than back-liners in every tier, and in an A/B test no lead rule beat the current one (balance-history, "Draft opener rule test").
    - Pivot moves are under-valued by the fast AI (+4, or +18 under threat), so judge switch-out moves with the search AI.
    - Report meta-team share only as always / often / rarely: counts swing 2-4x between runs with nothing relevant changed. Picked win rate is the steady number (±0.5).
 3. **Bring r the decisions one at a time, biggest first.** Each has tested options in balance-history:
@@ -358,7 +358,7 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
    2. Pain (about 83%) and Aizen: Calm Mind is the lever (Pain without it about 70%).
    3. Ultra Instinct Goku (70%) and Jin-woo (64%).
    4. Juvia's Rain Woman also halving physical damage (Water field), once it repeats on fresh seeds.
-   5. Weak legendaries (Blackbeard, Pucci, Homura, Arima), only after the opener test.
+   5. Weak legendaries (Blackbeard, Pucci, Homura, Arima): buff candidates (the opener test cleared the draft AI).
    6. Kaido: the sim says average (54%), r's play says top. r plays him on `#play`, or names the team he wins with, so the sim can be checked against it.
    7. The TM/HM proposal, after the items above, since strong characters get no TMs.
 4. **One patch at a time.** Per decision: one PR, before and after numbers on 2+ seeds, the changed character re-fitted against a control re-fit (a re-fit alone moves a character about 3 points). After every 3-5 accepted changes: refresh the books, rerun the roster baseline (plain 300k on 2 seeds, 12 chains), and save the per-character picked win rate table in balance-history so each patch can be compared with the last. A change is only done when nobody new has jumped more than about 5 points for a reason nobody intended.
