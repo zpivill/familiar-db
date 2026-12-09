@@ -768,6 +768,11 @@
               "t": "2026-12-09",
               "n": "Plot hole #9 (why re-homing is sinister): Ward shelters pool re-homed familiars next to the nodes as batteries, the same rule as the Champion's drain at a smaller scale. That is why nobody sees one come out. The shelter sits next to the arena (over the node) in every city.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #10 (which city was sacrificed): a lost seventh city, swallowed by a vent the Ward opened. It shows as a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is left for the Later lane.",
+              "s": "decided"
             }
           ]
         }
@@ -907,7 +912,7 @@
             "c": "trend",
             "l": "unbound",
             "t": "Works for the Ward, sees half",
-            "tr": "A Ward worker who saw half the truth and left, stealing the founders' emergency off switch for the core: the shutdown key. Their city was later sacrificed to a vent.",
+            "tr": "A Ward worker who saw half the truth and left, stealing the founders' emergency off switch for the core: the shutdown key. Their home, a seventh city, was later sacrificed to a vent: now a dead Fray at the edge of the map.",
             "holes": [
               3,
               10
@@ -1876,11 +1881,12 @@
             "fix": "2026-12-09, r chose A: shelters pool re-homed familiars next to the nodes to power them, like batteries. Same rule as the Champion's drain, smaller scale: the Ward runs on bonds. Nobody sees one come out because none do."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 10,
             "t": "Which city did the Ward sacrifice?",
             "q": "The leader's backstory needs a place. A lost seventh city? Visible on the map?",
-            "options": []
+            "options": [],
+            "fix": "2026-12-09, r chose A: a lost seventh city, swallowed by a vent the Ward opened. It is a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is picked later."
           },
           {
             "s": "open",
@@ -1903,6 +1909,11 @@
           {
             "t": "Opening length (time to first bind)",
             "n": "Class photo, patch day and the 3-month skip all come before your first bind. Review once VS1 is playable and the minutes can be timed.",
+            "at": "2026-12-09"
+          },
+          {
+            "t": "Name the lost seventh city, and maybe enter it",
+            "n": "Hole #10 settled that the lost city is seen, never entered. Its name, and whether the post-game lets you walk in, wait until VS1 is playable.",
             "at": "2026-12-09"
           }
         ]
