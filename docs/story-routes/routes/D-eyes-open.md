@@ -210,7 +210,7 @@ One addition, VS1-safe:
 - **The download** = A v3: it cuts at 60%. The last 40% arrives **scrambled**, locked by the Ward's node-powered locks (the same locks as Wren's cells later). `[D13]` Sól, on the train out: "Scrambled. I'll do it by hand. Page by page."
 40. **Kári refuses the proof** = A40 (the first cold Kári: "You just want them to be villains. You always say you'll win.").
     - **Knot chance K3**: Kári loses; their team is down. Use one of your heal items on Kári's team. Kári: "I don't need your help." Kári ties a knot anyway, hard, not looking at you. (The contradiction is the point.)
-42. **Ari's broadcast** = A42 (stability numbers, all true). Greyer again `[v3:N14]`. A v3's off-mic line, caught as the feed cuts: Ari: "Three months. Feels like ten years." (Seeds rule 1; pays off at Seam stop 1.)
+42. **Ari's broadcast** = A42 (stability numbers, all true). Greyer again `[v3:N14]`. A v3's off-mic line, caught as the feed cuts: Ari: "Five months. Feels like ten years." (Seeds rule 1; pays off at Seam stop 1.)
 
 ## Chapter 7: City 5, Kyoto (Light + Spirit), the key
 
@@ -575,7 +575,7 @@ Not in Half-open: Hrafn in the Seam (D4), CLOSE (D5), the Loom (D7), rule 8 (the
 |---|---|---|---|
 | ~20% Hawaii | The Ward's blame is true | Villains are villains | = A |
 | ~35% Cape Town | Kári is being shaped by Hrafn; legends don't run out | Coaching; a celebrity joke | Private training; Ari at night; the patch note |
-| ~55% Akihabara | **False victory**: the vents were opened on purpose | We were right | = A ("Bleed site 7" only); "Three months. Feels like ten years." |
+| ~55% Akihabara | **False victory**: the vents were opened on purpose | We were right | = A ("Bleed site 7" only); "Five months. Feels like ten years." |
 | ~70% Kyoto | You hold the weapon; the street tears | Villains did it; shut the core and the vents close (Sól) | = A v3 staging |
 | ~93% Circle | Teo cracks | A nervous loser | The four's lines |
 | ~95% Seam | **The real twist, told to the hero**: the title is the battery, the key takes you, the core was the brake (attributed), Kári is next, and Hrafn is holding one thing back | (the truth arrives) | Seventh city, Kyoto, "They didn't let go.", Ari's grey, the four, 9b |
@@ -687,5 +687,5 @@ r hasn't re-read the 11 picks. If one changes, everything in its row moves.
 - **N9:** Kári after beating Hrafn: "I'll take it. You don't get to give it to me."
 - **N10:** K2 earns the knot read or not. **N11:** checkpoint text "Checkpoint. The ending begins here." (both versions). **N12:** rule 7 says legendary or mythical; Nessie is a Loom legend; the gate is any six non-villains. **N13:** shared box cut; Kári uses their own mirror team. **N14:** drain shown as colour and a grey streak, never "thinner" (Ari and hero). **N15:** chair wear decided (Hrafn, pre-holder), scorch mark planted. **N16:** title-defence ladder cut; any ladder is "Exhibitions".
 - **HO-1:** Ari's knowledge from Ari's own job and Kyoto ("Wren's? I saw your face in Kyoto." / "That's why I couldn't quit."). **HO-2:** Sól's call icon swallowed by the static at HO-70. **HO-3:** "Ari says they knew that part." **HO-4:** stated at the top and in the variant; build note (delay, never refuse). **HO-5:** cost re-counted at +33 boxes. **HO-6:** knots kept, N10 applied.
-- **Mirrored from A v3:** Kyoto staged as Sukuna and Aizen's tear, node flicker in shot; Sól's wrong theory at 52 (taken back in the Seam); static rule 8 amended (the pulse is the core's pressure travelling with the holder); prototype exception cut (patch-day bind is clean because the core wasn't running); people-copy rule, Prague's Revenant and "Nothing answers."; Akihabara 60% cut with a scrambled 40% (D13: Sól grinds pages by hand in D); Ari's photo note paid off ("My note said after the ceremony."), Ari's off-mic "Three months. Feels like ten years."; Hrafn's "We were nearly there."; the player performs the tutorial bind; Gojo forms in the summit Knot (CLOSE: after the Loom); familiar-you's top-pick lines; Sól's on-screen skim line.
+- **Mirrored from A v3:** Kyoto staged as Sukuna and Aizen's tear, node flicker in shot; Sól's wrong theory at 52 (taken back in the Seam); static rule 8 amended (the pulse is the core's pressure travelling with the holder); prototype exception cut (patch-day bind is clean because the core wasn't running); people-copy rule, Prague's Revenant and "Nothing answers."; Akihabara 60% cut with a scrambled 40% (D13: Sól grinds pages by hand in D); Ari's photo note paid off ("My note said after the ceremony."), Ari's off-mic "Five months. Feels like ten years."; Hrafn's "We were nearly there."; the player performs the tutorial bind; Gojo forms in the summit Knot (CLOSE: after the Loom); familiar-you's top-pick lines; Sól's on-screen skim line.
 - **Protected and kept:** the Seam, Teo's crack, "Ask me the right question", the reversed "It's finished." shot (both endings and Half-open), Sól at the glass doors.

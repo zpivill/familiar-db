@@ -6,7 +6,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 
 **Shot notation** follows the board's `shots` field: `set / who / fx / cap / say / close`. Sets and effects that exist in board.js today: sets `arena`, `hill`, `tv`, `backstage`, `forest`; fx `static`, `thread`, `node`, `flash`, `tear`, `shake`. **New sets this part needs** `[P]`: `summit` (switchback road, dead city on the horizon), `lodge` (warm Ward lodge interior), `circle` (a ring room with a window onto the core), `hall` (the Champion's hall under the core), `map` (Sól's paper map, full frame). **New fx** `[P]`: `core` (the core's ring of light, lit or dark), `gold` (gold flecks in the static), `dissolve` (gold thread lifting into light).
 
-**Level assumption** `[P]`. No later city has fixed levels yet. This part assumes the route A curve "Warden ace +8-10 a city": Warden aces 14 / 23 / 32 / 41 / 50 / 58. If the Prague page lands a different ace level, shift every number here by the same amount.
+**Level assumption.** The consistency curve: Warden aces 14 / 22-23 / 33 / 42 / 51 / 58, the four 59-64, Ari 65-69. Prague's last wilds are 54-57, so the summit road starts at 55.
 
 ---
 
@@ -43,7 +43,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 - **What it is.** A Ward checkpoint at the foot of the summit road, past the Prague gatehouse (where Hrafn hugged you, beat 60). Glass, white stone, the Ward logo carved over the arch: six dots in a ring, lines to the centre, the seventh outer dot scratched off `[P][H#10]`.
 - **Badge scan** `[P]`. The clerk asks for your badge case. The six badges sit in the ring; as the scanner passes, **the empty centre slot glows for a second** (perception hook 14). The clerk doesn't comment.
 - **Poster on the wall** `[P]`: "NEXT CORONATION: 23:07". No date (perception hook 16).
-- **Heal and shop.** No heal. A Ward vending machine sells Threads (all tiers sold so far) and healing items. The lodge further up has the full heal.
+- **Heal and shop.** No heal. A Ward vending machine sells Threads (Plain and Silk, the only tiers) and healing items. The lodge further up has the full heal.
 - **NPC.** The gate clerk (section 7).
 
 ### 2.2 The summit road `[C][A#61]`
@@ -76,7 +76,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 
 - **What it is.** A warm wooden Ward lodge just below the Circle: the last full heal, the last shop, a storage terminal (box access), and the Ward broadcast crew setting up. The atmosphere is a green room before a final: coffee, cables, people in headsets.
 - **Heal.** The lodge nurse.
-- **Shop.** Every Thread tier sold so far plus top healing items. Nothing new to buy (the story doesn't need a new item here).
+- **Shop.** Plain and Silk Threads plus top healing items. Nothing new to buy (the story doesn't need a new item here).
 - **Posters.** "CORONATION 23:07" again, larger, with the Champion's silhouette left blank.
 - **The four's lounge door** `[P]`. A half-open door off the lodge, marked "Circle staff only". You can't enter, but the camera can see in:
   - **A table with five chairs.** Four are worn. The fifth is new, and a new League jacket hangs on it in Kári's colours (green), the number patch left blank. Sound-off clue: someone is joining the four. On the first reading: a new staff member. On the second: Kári, the fifth spare `[P][H#11]`.
@@ -87,6 +87,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 ### 2.6 The Circle `[C][A#62]`
 
 - **Shape** `[P]`. A ring-shaped building around the summit's peak. A ramp spirals up inside the ring; four rooms sit on it at the four compass points, each one higher than the last. The core hangs above the centre of the ring.
+- **Checkpoints** `[P]`. The game saves after each room. Between rooms you may walk back down to the shared lodge (a Roblox player gets called to dinner). Re-entering resumes at the next unbeaten room. From the antechamber on, the Ari battle and the ceremony are one unbroken run.
 - **Every room has one window onto the centre.** In each room the core is bigger in the window: a distant light in room 1, filling the window in room 4. Each send-off line is said closer to it (canon: "each gets closer to the core").
 - **The four live here** `[P]`. Each room has a side door ajar onto private quarters: a bed, a kettle, years of small things. Nobody visits the region's elite at home because their home is here. On the second reading: they are kept.
 - **Each room has the trend-era League bracket** `[P][H#5]` from the season that person lost to Ari, framed on the wall, their name crossed by Ari's in the final line.
@@ -100,7 +101,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 ### 2.8 The Champion's hall `[C][A#63-66]`
 
 - **What it is.** A round vaulted hall directly beneath the core. The floor is glass over a deep shaft of light; you can see the core's underside reflected in it. Broadcast screens ring the upper wall, each showing one of the six arena crowds watching live. A stage balcony on the north side, where Hrafn watches the battle `[C]`.
-- **The core** `[P]`: a ring of white-gold light the size of a house, turning slowly, with six faint lines running down and out of the hall, one to each arena. It pulses on the region's beat.
+- **The core** `[P]`: a ring of **cyan-white** light the size of a house (cyan is the node and Ward colour; gold means binding and the key only, and touches the core only in shot 16), turning slowly, with six faint lines running down and out of the hall, one to each arena. It pulses on the region's beat.
 - **After the battle** the hall is reset for the ceremony: crowd stands fill in on the lower ring, a dais rises in the centre of the glass floor directly under the core, and a board over the stage reads "CORONATION 23:07".
 - **No encounters, no wild area.** Solo place.
 
@@ -175,7 +176,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
 **Ásdís** `[name]`: first of the four, first recruit after Ari, the steadiest. Lost the first trend-era final to Ari. Ace: Jotaro (Time/Spirit).
 
 - **Personality** `[P]`. Calm, slow to speak, protective. Sighs before answering, like their ace. Has held this room longer than anyone and treats it like a post they can't leave. Kind to you in the way a tired adult is kind to a kid about to do their job.
-- **Room concept** `[P]`: **the still room.** A tall stone hall where a thousand raindrops hang in mid-air, frozen. Up close they're glass beads, each hung on a near-invisible gold thread from the ceiling. From the doorway it looks like time has stopped (Jotaro's stopped time). Walking through, you brush the threads and the beads chime. Ásdís stands at the far end, under the window, which shows the core as a distant point.
+- **Room concept** `[P]`: **the still room.** A tall stone hall where raindrops hang in mid-air, frozen. Up close they're glass beads strung on near-invisible gold thread from the ceiling (built as 3-4 mesh strands with a particle sparkle, not single beads). From the doorway it looks like time has stopped (Jotaro's stopped time). Walking through a strand zone sets off a chime. Ásdís stands at the far end, under the window, which shows the core as a distant point.
   - **Gimmick** `[P]`: none mechanical; the room is the gimmick. The bead curtain thins along one path to Ásdís: the path you take is the one other challengers took before you.
   - **Second reading.** It isn't stopped time. It's held time: someone hung every drop by hand, on gold thread. That's the four's whole job.
 - **Their side door:** a cot, a kettle, a calendar with no days crossed off, a trend-era jersey with "02" on it.
@@ -243,7 +244,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
 
 **Teo** `[name]`: fourth of the four, last trend-era finalist before patch day, closest to the core. Ace: Lelouch (Dark/Spirit, the one who planned his own end).
 
-- **Personality** `[P]`. Quiet, polite, precise. Plays chess against themself. Has worked out what the title costs (they've watched Ari for three months) and decided it's worth it, the same way Hrafn decides things. Doesn't know about the key. Speaks as if every move was expected, because most were.
+- **Personality** `[P]`. Quiet, polite, precise. Plays chess against themself. Has worked out what the title costs (they've watched Ari for months) and decided it's worth it, the same way Hrafn decides things. Doesn't know about the key. Speaks as if every move was expected, because most were.
 - **Room concept** `[P]`: **the board.** The highest room, open to the sky on one side. The floor is a giant chessboard of black and white glass. The window here is the whole north wall: the core fills it, close enough to hear it hum.
   - **Gimmick** `[P]`: giant pieces block the board. You cross it moving like a king (one square any way); some squares are "attacked" (glowing red lines from the pieces) and push you back. A one-minute puzzle with one clean route.
   - **The table** `[P]`. Beside Teo, a small real chessboard with a problem set up: a lone white pawn on the far rank, just promoted, a tiny gold crown balanced on it, and every black piece aimed at that square. Sound-off clue: the pawn that reaches the end becomes the piece everyone takes. Never mentioned.
@@ -275,7 +276,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
 
 ### Scene 11. The Champion `[C][P][A#63][H#2]`
 
-**Ari** `[name]`: the trend-era Champion, from your hometown school, groomed by Hrafn, holding the core's bond for three months. Washed-out colour, a grey streak in their hair (route A beats 21, 42). Ace: Ultra Instinct Goku (Cosmic, pseudo). Voiced.
+**Ari** `[name]`: the trend-era Champion, from your hometown school, groomed by Hrafn, holding the core's bond since the arenas went live. Washed-out colour, a grey streak in their hair (route A beats 21, 42). Ace: Ultra Instinct Goku (Cosmic, pseudo). Voiced.
 
 - **When:** after the antechamber. **Where:** Champion's hall. **Who:** you, Ari, Goku, Hrafn (stage balcony, silent), the six arena crowds on the screens. **Solo place.**
 - **Shots (before)**
@@ -323,7 +324,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
 
 Fully shot-listed in section 6. Summary of the lines:
 
-- Hrafn: "Three months ago, the world tore. Tonight it holds."
+- Hrafn: "Half a year ago, the world tore. Tonight it holds."
 - Hrafn: "Every bond you made ends up here. Thank you for them."
 - Hrafn: "Step up. The region is yours to hold."
 - (If the player waits at OPEN for 60 seconds) Ari, whispered: "...after the ceremony."
@@ -337,36 +338,35 @@ Fully shot-listed in section 6. Summary of the lines:
 
 Rules checked against canon and characters.json: the summit road is "the endgame Fray route with Cosmic and Time strays" `[C]`, leaning to Cosmic + Time plus Neutral. Tiers climb to post-mid and pseudo. No legendary or mythical in the main game; villains only post-game.
 
-**Form rule** `[P]`: a wild stray appears in the form its level allows (forms evolve at the level in characters.json). This is new: City 1 never needed it. Lean: yes, because a Lv 52 base-form wild would be weaker than its evolved route trainers. Open question 3.
+**Form rule:** wild strays appear only in their first form (settled rule, every city; scripted story familiars are the only exception). They evolve by level once bound. The "Form" column below is the first form.
 
 ### 4.1 Lower summit road (crossings 1-3, Time-lean)
 
 | Character | Form at these levels | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|---|
-| Takemichi | Takemichi | Time, Neutral | Mid | Common | 51-55 | 10 | `[P]` |
-| Conan | Conan | Time, Neutral | Pre-mid | Common | 51-55 | 10 | `[P]` |
-| Spike Spiegel | Spike Spiegel | Neutral, Tech | Mid | Common | 51-55 | 8 | `[P]` |
-| Jotaro | Jotaro | Time, Spirit | Mid | Uncommon | 51-55 | 5 | `[P]` |
-| Vegeta | Super Saiyan Vegeta | Neutral, Lightning | Post-mid | Uncommon | 51-55 | 4 | `[P]` |
-| Minato | Minato | Lightning, Time | Post-mid | Rare | 52-55 | 2 | `[P]` |
+| Takemichi | Takemichi | Time, Neutral | Mid | Common | 55-59 | 10 | `[P]` |
+| Conan | Conan | Time, Neutral | Pre-mid | Common | 55-59 | 10 | `[P]` |
+| Spike Spiegel | Spike Spiegel | Neutral, Tech | Mid | Common | 55-59 | 8 | `[P]` |
+| Jotaro | Jotaro | Time, Spirit | Mid | Uncommon | 55-59 | 5 | `[P]` |
+| Vegeta | Vegeta | Neutral | Post-mid | Uncommon | 55-59 | 4 | `[P]` |
+| Minato | Minato | Lightning, Time | Post-mid | Rare | 56-59 | 2 | `[P]` |
 
 ### 4.2 Upper summit road (crossings 4-6, Cosmic-lean)
 
 | Character | Form at these levels | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|---|
-| Kazuma | Kazuma | Cosmic | Mid | Common | 54-58 | 10 | `[P]` |
-| Takemichi | Takemichi | Time, Neutral | Mid | Common | 54-58 | 8 | `[P]` |
-| Zoro | King of Hell Zoro | Neutral, Dark | Post-mid | Uncommon | 54-58 | 4 | `[P]` |
-| Jotaro | Jotaro | Time, Spirit | Mid | Uncommon | 54-58 | 4 | `[P]` |
-| Vegeta | Super Saiyan Vegeta | Neutral, Lightning | Post-mid | Uncommon | 54-58 | 4 | `[P]` |
-| Minato | Minato | Lightning, Time | Post-mid | Rare | 54-58 | 2 | `[P]` |
-| Goku | Super Saiyan Goku | Neutral | Pseudo | Rare find (the only one) | **54 exactly** | 1 | `[P]` |
+| Kazuma | Kazuma | Cosmic | Mid | Common | 57-61 | 10 | `[P]` |
+| Takemichi | Takemichi | Time, Neutral | Mid | Common | 57-61 | 8 | `[P]` |
+| Zoro | Zoro | Neutral | Post-mid | Uncommon | 57-61 | 4 | `[P]` |
+| Jotaro | Jotaro | Time, Spirit | Mid | Uncommon | 57-61 | 4 | `[P]` |
+| Vegeta | Vegeta | Neutral | Post-mid | Uncommon | 57-61 | 4 | `[P]` |
+| Minato | Minato | Lightning, Time | Post-mid | Rare | 57-61 | 2 | `[P]` |
 
 **Why these** `[P]`
 
 - **Cosmic is thin on purpose.** The only non-legendary, non-villain Cosmic characters are Kazuma (mid) and Goku's and Senku's final forms. Senku stays out of the wild: Hrafn's Senku's Rocket in the post-game should be the first one players see. That leaves Kazuma as the common Cosmic, which fits a gag-adjacent character on the road to the most serious scene in the game.
-- **Vegeta and Zoro: the eternal seconds.** Both are famous for never quite beating the one above them. On a road that leads to four people who lost to Ari, that's the joke and the point. Nobody will be told.
-- **Goku is always Lv 54** `[P]`, one level below Ultra Instinct (55). The same level as Ásdís's Goku (section 5). Players who bind it and level it once get Ultra Instinct on the summit road: you can have Ari's ace before you meet Ari. Talking point: "the summit Goku is always 54. So is Ásdís's. Why?"
+- **Vegeta and Zoro: the eternal seconds** (seen in first form, so the road's strays look ordinary). Both are famous for never quite beating the one above them. On a road that leads to four people who lost to Ari, that's the joke and the point. Nobody will be told.
+- **No wild Goku on the summit road.** Ari's ace stays Ari's: Ásdís's Lv 54 copy is the only Goku before the Champion. Ultra Instinct's first wild sighting is post-game.
 - **Takemichi in the wild** gives players a way to carry Wren's ace into the ending. A quiet kindness for players who liked Wren.
 - **Left out:** Metro Man (Time gag) is saved for his post-game egg on this road (perception egg 29). Doraemon (Time/Tech mythical gag) is the post-game desk-drawer egg. Deku's Full Cowl form (Wind/Time) is a starter.
 
@@ -398,13 +398,13 @@ Rules checked against canon and characters.json: the summit road is "the endgame
 
 | Trainer | Where | Personality (one line) | Team | Line |
 |---|---|---|---|---|
-| Fan in an Ari jersey | Lower road, crossing 1 | Has every trend-era card; bookends the kid in the Mr. Satan T-shirt (City 1). | Takemichi 53, Super Saiyan Vegeta 54 | "I've seen every one of Ari's finals. Live!" |
-| Ward courier | Lower road, crossing 3 | Running coronation posters up the mountain; speed-obsessed, out of breath. | Minato 54, Conan 53 | "Posters for 23:07. Can't be late. Never late." |
-| Trend-era finalist | Upper road, crossing 4 | Lost a semi-final to Teo years ago; still training on this road, never called up. | King of Hell Zoro 56, Super Saiyan Vegeta 56 | "I came second to the one who came second." |
-| Observatory keeper | Observatory spur | Ex-Kith stargazer who stayed when the Ward came. Gentle, odd hours. | Kazuma 55, Jotaro 56, Older Senku 55 | "Kith built it for stars. Now it watches a clock." |
-| Duo: two League hopefuls (double battle) | Upper road, crossing 6 | Siblings who swore they'd make the Circle together; argue mid-battle. | Takemichi 56 + Kazuma 56 / Spike Spiegel 56 + Jotaro 57 | "Two of us. Only four seats. We'll sort it out." |
+| Fan in an Ari jersey | Lower road, crossing 1 | Has every trend-era card; bookends the kid in the Mr. Satan T-shirt (City 1). | Takemichi 57, Super Saiyan Vegeta 58 | "I've seen every one of Ari's finals. Live!" |
+| Ward courier | Lower road, crossing 3 | Running coronation posters up the mountain; speed-obsessed, out of breath. | Minato 58, Conan 57 | "Posters for 23:07. Can't be late. Never late." |
+| Trend-era finalist | Upper road, crossing 4 | Lost a semi-final to Teo years ago; still training on this road, never called up. | King of Hell Zoro 59, Super Saiyan Vegeta 59 | "I came second to the one who came second." |
+| Observatory keeper | Observatory spur | Ex-Kith stargazer who stayed when the Ward came. Gentle, odd hours. | Kazuma 58, Jotaro 59, Armored Baymax 58 | "Kith built it for stars. Now it watches a clock." |
+| Duo: two League hopefuls (double battle) | Upper road, crossing 6 | Siblings who swore they'd make the Circle together; argue mid-battle. | Takemichi 59 + Kazuma 59 / Spike Spiegel 59 + Jotaro 60 | "Two of us. Only four seats. We'll sort it out." |
 
-- **Older Senku** (Earth/Tech, stage 2) on the observatory keeper: a Kith engineer's Senku that never reached the rocket. A small echo of Hrafn's partner, kept below Senku's Rocket (Lv 45 evolves) by pinning the form. If trainer data can't pin forms, swap for Baymax (Armored Baymax, Tech) and keep the line. Open question 3.
+- **Armored Baymax** on the observatory keeper: a Kith-era carer still on duty. (An Older Senku would need a pinned form; no new rule, so Baymax it is.)
 
 ### 5.3 The Circle's four `[C][P][A#62]`
 
@@ -415,7 +415,7 @@ Rules checked against canon and characters.json: the summit road is "the endgame
 | Ásdís | most-used familiar (Goku) | Cape Town | A copy of the ace that never became the ace |
 | Lio | lead's type (All Might: Wind/Light) | Akihabara | A whole team bent to someone else's opener |
 | Mara | type spread (every type on Ari's team) | Kyoto | Covering everything Ari covers, with nobody of their own except the ace |
-| Teo | party and most-used moves | Prague | Ari's own familiars with Ari's exact movesets |
+| Teo | party and most-used moves | Prague | Two of Ari's own familiars with Ari's exact movesets |
 
 Each of the four keeps exactly one thing of their own: their ace. That's what Kári hasn't got yet (Kári's Prague line, "I copied everything. I still can't be you.").
 
@@ -470,13 +470,13 @@ Levels `[P]`: the four go 59-64 (Warden 6's ace assumed 58). Every familiar is f
 |---|---|---|---|---|
 | Yami | Yami | Dark | 62 | Teo's own, opener |
 | Itachi | Susanoo Itachi | Fire, Spirit | 62 | Teo's own: the other one who planned his own end |
-| **Nanami** | Nanami | Neutral | 63 | **Ari's species, Ari's exact moveset** |
+| Killua | Godspeed Killua | Lightning, Dark | 63 | Teo's own: raised from childhood for one role |
 | **Rengoku** | Rengoku | Fire | 63 | **Ari's species, Ari's exact moveset** |
 | **Gyomei** | Gyomei | Earth, Spirit | 63 | **Ari's species, Ari's exact moveset** |
 | **Lelouch (ace)** | Demon Emperor Lelouch | Dark, Spirit | 64 | Planned his own end, for everyone else |
 
-- **Gimmick:** the copied three use Ari's movesets move-for-move. The device "sees double" when they're out. Players meet the same three, with the same moves, ten minutes later in Ari's hands: a deliberate déjà vu. Teo's copies are two levels lower than Ari's.
-- **Risk:** fighting three species twice in a row could feel repetitive. Alternative: Teo keeps only Gyomei and Rengoku (two copies), adds Sung Jin-woo (Shadow Monarch, Dark/Spirit). Lean: keep three; the repetition is the message, and it's ten minutes, not an hour.
+- **Gimmick:** the copied two use Ari's movesets move-for-move. The device "sees double" when they're out. Players meet the same two, with the same moves, ten minutes later in Ari's hands: a deliberate déjà vu. Teo's copies are two levels lower than Ari's.
+- **Two copies, not three** (critique): Teo copies Gyomei and Rengoku and keeps Yami, Itachi and Killua as their own. The repetition still lands without three species in a row. (Shadow Monarch was not used: it's the Prague Warden's ace.)
 
 ### 5.4 The Champion: Ari `[C][P][A#63][H#2][H#5][K2]`
 
@@ -517,8 +517,8 @@ Times are from the end of the interval (scene 12). **The OPEN wait (shot 14) is 
 | 4 | 0:13 | 4 s | `who: [sol]` Sól in the crowd, front row, holding nothing. Sól catches your eye and points up, once, at the core. A small, sure gesture. | Theme drops a little for crowd murmur. | none | `[C][P]` Sól's wound: "I told you where to open it." |
 | 5 | 0:17 | 3 s | `who: [kari]` close. Kári, looking at you. Holds. Looks away. | Theme. | none | `[C]` "no line" |
 | 6 | 0:20 | **input** | Player control: walk from the hall's edge to the dais, about 12 seconds of walking. The crowd parts. Camera follows low. Your starter walks at your heel. Your static meter rises with every step; it's never been this loud. | Theme loops quietly; static rising in the mix. | none | `[P]` (act within 20 s) |
-| 7 | ~0:32 | 5 s | `who: [mentor]` Hrafn steps down from the stage balcony onto the dais, holding the Champion's emblem: a small white-gold shard of the core, glowing. Hrafn's Senku (stage 1 still, Senku; it evolves only in the post-game) at their side. | Theme fades under speech. | none | `[C][P]` |
-| 8 | ~0:37 | 7 s | `who: [mentor]` Hrafn to the hall, not to you. | Room tone, crowd hush. | **Hrafn: "Three months ago, the world tore. Tonight it holds."** | `[C]` true |
+| 7 | ~0:32 | 5 s | `who: [mentor]` Hrafn steps down from the stage balcony onto the dais, holding the Champion's emblem: a small cyan-white shard of the core, glowing. Hrafn's Senku (stage 1 still, Senku; it evolves only in the post-game) at their side. | Theme fades under speech. | none | `[C][P]` |
+| 8 | ~0:37 | 7 s | `who: [mentor]` Hrafn to the hall, not to you. | Room tone, crowd hush. | **Hrafn: "Half a year ago, the world tore. Tonight it holds."** | `[C]` true |
 | 9 | ~0:44 | 7 s | `who: [mentor, you]` Hrafn turns to you. | Hush. | **Hrafn: "Every bond you made ends up here. Thank you for them."** | `[C][H#8]` true: the skim |
 | 10 | ~0:51 | 6 s | `who: [mentor]` close. Hrafn holds out the emblem. | Hush. The board clicks to 23:07. | **Hrafn: "Step up. The region is yours to hold."** | `[C][H#2]` true: the drain |
 | 11 | ~0:57 | **input** | Player control: one step up onto the dais, directly under the core. | The moment your foot lands: **the coronation fanfare starts** (the full League theme, scheduled for 23:07; the stage manager's "Nobody touch it"). | none | `[P]` the wrong fanfare begins |
@@ -544,9 +544,9 @@ Times are from the end of the interval (scene 12). **The OPEN wait (shot 14) is 
 | 16 | T+0:02 | 3 s | `who: [] / fx: [core, thread]` The core: the gold thread stitches into it like a seam. Gold kintsugi lines race round the ring. | Fanfare peak. | none | `[P]` |
 | 17 | T+0:05 | 2 s | `who: [] / fx: [core]` **The core goes dark.** Not an explosion: the light simply stops, like a switch. The six lines running out of the hall go dark from the centre outward. | **Hard cut to silence.** Every sound bus muted: music, crowd, static, UI, footsteps. | none | `[C][P]` the silence |
 | 18 | T+0:07 | 4 s | `who: [you] / close` Your face, looking up at the dark core. It reads as relief: the static is gone for the first time since the coast road. Your hero smiles, small. | Silence. | none | `[C]` they believe they won |
-| 19 | T+0:11 | 2 s | UI only: **your static meter empties to zero**, for the first time in the game. The signal icon greys out. | Silence. | none | `[P]` |
+| 19 | T+0:11 | 2 s | UI only: the static meter's sound is gone, but **its bar stays pinned at max**. The gold drains out of it, leaving grey. | Silence. | none | `[P]` readable with sound off; sets up PG-1 |
 | 20 | T+0:13 | 6 s | `who: [you] / fx: [dissolve]` **The dissolve** (Mild/Moderate): gold thread lifts from the edges of your hero, hair and sleeves first, like a stitch being drawn out, then the outline becomes soft light. No body, no pain, no fall. Your hero is still looking up, still calm. | Silence. | none | `[C][P]` rating |
-| 21 | T+0:19 | 3 s | `who: [] / close` The device drops from where your hand was. It lands on the glass, screen dark. | Silence (the landing makes no sound). | none | `[C]` "the device dies with them" |
+| 21 | T+0:19 | 3 s | `who: [] / close` The device drops from where your hand was. It lands screen up on the glass. Grey static still crawls across it, no gold. We hear none of it. | Silence (the landing makes no sound). | none | `[C]` device survives (consistency) |
 | 22 | T+0:22 | 4 s | `who: [fam:starter]` Your starter steps over the device and stands guard, facing out, the way Goku stands over Ari. Never scared. | Silence. | none | `[P]` familiars guard, never cower |
 | 23 | T+0:26 | 5 s | `who: [] / fx: [dissolve]` The last of the gold thread rises into the dark ring of the core and is gone. Hold on the dark core. | Silence. | none | `[P]` |
 | 24 | T+0:31 | 3 s | **Cut to black.** | Silence continues 2 s into the black. | none | `[C]` |
@@ -555,7 +555,7 @@ Times are from the end of the interval (scene 12). **The OPEN wait (shot 14) is 
 
 | # | Time | Length | Shot | Sound | Text | Tags |
 |---|---|---|---|---|---|---|
-| 25 | T+0:34 | 5 s | **Kári's eyes** (first-person, slightly lower than yours was). The hall, wrong: every light out, the screens dead, the crowd standing in the dark. In the centre, where you were: your starter guarding your device on the glass. | Sound comes back, muffled, as if underwater: a few voices, no words you can make out. No music. | none | `[C][A#67]` |
+| 25 | T+0:34 | 5 s | **Kári's eyes** (first-person, slightly lower than yours was). The hall, wrong: every light out, the screens dead, the crowd standing in the dark. In the centre, where you were: your starter guarding your device on the glass, its screen roaring grey. | Sound comes back, muffled, as if underwater: a few voices, no words you can make out. No music. | none | `[C][A#67]` |
 | 26 | T+0:39 | 3 s | Kári's eyes, turning: Hrafn on the dais, the emblem in their hand now a dark, cracked stone. Hrafn lowers it. Their face: understanding. No line. | Muffled. | none | `[P]` (no blame) |
 | 27 | T+0:42 | 3 s | Kári's eyes: the board over the stage, frozen on 23:07. | Muffled. | none | `[P]` hook 16 |
 | 28 | T+0:45 | 8 s | Kári's eyes, out through the hall's great west window: **the six arena lights on the horizon, in a ring.** They pulse once together (the last beat), then go out one by one, clockwise, starting with the one that points at the dead city. | Wind only. | none | `[C][P]` hook 15 |
@@ -624,7 +624,7 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 11. **Ari's team are all sacrifices.** All Might, Rengoku, Nanami, Gyomei, Jiraiya, Goku: every one gave themselves up for the next generation in their own story. Never mentioned. **Talking point:** "Every familiar on Ari's team died or burned out protecting someone. The Champion's team was the spoiler." This is the kind of thing anime fans spot in a day and post as a thread; the game's name sits next to six famous anime names in the title. Zero cost.
 12. **Jiraiya and the coded message.** Jiraiya's death in Naruto ends with a message his student only decodes after he's gone. Ari's note is found after the ceremony. Anime fans will connect it. Zero cost.
-13. **Ásdís's Goku is Lv 54. So is the wild Goku.** One level short of Ultra Instinct. Players who catch it can evolve it on the next level-up and own Ari's ace before meeting Ari. **Talking point:** "Why is every Goku at the summit stuck at 54?" Answer: a copy without the bond never becomes the original (evolution is bond, canon). The wild one gets there because *you* bond with it.
+13. **Ásdís's Goku is Lv 54. One short, forever.** One level below Ultra Instinct. **Talking point:** "Why is Ásdís's Goku stuck at 54?"
 14. **The four battle like Kári.** Most-used, lead type, type spread, party and moves: the same four rules as Kári's last four rival fights, in the same order. Players who noticed Kári's mirror will spot it. **Talking point:** "The Circle are what Kári becomes." Zero cost (team design only).
 15. **The five chairs and the blank jacket.** Lodge lounge, then Kári wearing it at the ceremony. First: a new hire. Second: Kári, the fifth spare `[H#11]`.
 16. **The cork board: five photos, five circles; then four.** Each of the four and Ari were circled kids, like Ari in your hallway photo. After the four, Ari's photo is gone, with a torn corner under the pin. Post-game, the photo Kári finds in your bag has a torn corner that matches `[K7]`. **Talking point:** "Who circled the kids?" (hook 11), now with a pattern of five.
@@ -660,6 +660,10 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 | The Circle (four rooms), antechamber | Solo instance per player |
 | Champion's hall, interval, ceremony, outside view, credits | Solo place (separate Roblox place), then teleport into the post-game state as Kári |
 
+**Ari's note stays hidden** `[P]`. The photo is a hidden item until the post-game flag: the bag shows no new item after scene 10. The bag menu is locked from scene 11 to the credits. (If a curious player could read "The title is the core..." before OPEN, the hero would learn part of the truth, which breaks "never learns".)
+
+**Circle checkpoints** `[P]`. Save after each of the four rooms; leaving to the shared lodge between rooms is allowed; re-entry resumes at the next unbeaten room. The antechamber, the Ari battle and the ceremony are one unbroken run (the shot 11 checkpoint stays only as crash/idle-kick recovery).
+
 **Cutscenes**
 
 | # | Scene | Length | Skippable | Voiced boxes |
@@ -680,16 +684,16 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 **VFX list**
 
-- The core: a turning ring of white-gold light, pulsing on the shared 90 s beat; a "dark" state.
+- The core: a turning ring of cyan-white light, pulsing on the shared 90 s beat; a "dark" state. Gold touches it only in shot 16.
 - The six seam lines out of the hall; going dark centre-outward.
-- Static meter states: max (shot 12), gold flecks, empty (shot 19), Ari's meter stopping.
+- Static meter states: max (shot 12), gold flecks, muted-but-pinned grey with the gold draining out (shot 19), Ari's meter stopping.
 - OPEN glyph assembly from the static (reuses the stitch-glyph sheet from perception §4.1).
 - Gold thread draw (reuse the bind VFX; new origin at the sleeve).
 - The dissolve: thread lifting from edges into soft light. Must read as calm. No particles that look like ash or blood.
 - Six arena lights on the horizon going out in a ring (billboards in the summit skybox; also used on the road while lit).
 - Sól's map animation: dots going dark, ink-bleed Fray marks, one dot staying lit (2D UI animation).
 - Title thread-stitch (2D UI).
-- Glass bead curtain (Ásdís), teleport marks (Lio), candle pulse (Mara), chessboard attack lines (Teo).
+- Bead strands (Ásdís: 3-4 mesh strands with a particle sparkle; chimes trigger by zone, not per bead), teleport marks (Lio), candle pulse (Mara), chessboard attack lines (Teo).
 
 **Audio**
 
@@ -701,8 +705,8 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 1. **Rating.** The dissolve must stay Mild/Moderate: light and thread, no body, no pain, no fall, no blood, no scream. Review the shot with the rating questionnaire wording in mind ("light unrealistic violence", "mild fear").
 2. **"It froze."** The silence plus black could read as a crash. Mitigation in section 6 accessibility notes; watch for it in playtests.
-3. **Players skipping the four's text.** The four's send-offs are the best replay lines and they're text-only. If r can afford it, voice the four send-offs only (4 boxes): open question 1.
-4. **Teo/Ari repetition** (section 5.3).
+3. **Players skipping the four's text.** The four's send-offs are the best replay lines and they're text-only (voice rule). For skimmers, each send-off also shows as a full-screen caption card over the core window, which reads well with sound off.
+4. **Teo/Ari repetition** (section 5.3): cut to two copied species.
 5. **Shared-server leak.** Other players must never see the ceremony. The summit lodge shows other players walking into the Circle and not coming out; that's fine (they're in their instance).
 6. **Datamining.** Ceremony scripts and post-game assets stay server-side until unlocked (perception §6.1 rule 7).
 7. **The OPEN wait on mobile.** A phone left idle may dim or disconnect during the wait. Roblox idle kick is 20 minutes; the wait beats end at 120 s, so a player who walks away for 20 minutes gets kicked and resumes at the dais (save a checkpoint at shot 11).
@@ -712,9 +716,9 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 ## 10. Open questions for r
 
-1. **Voice the four's send-offs?** Lean: yes, the four send-off lines only (4 boxes), because they're the replay's best lines. Otherwise text with a voiced greeting, per the current voice rule.
+1. **Voice the four's send-offs?** Answered no (voiced cast is only Sól, Kári, Hrafn, Ari, Wren). Text with a voiced greeting, plus a full-screen caption card for each send-off.
 2. **The four copy Ari by Kári's rules** (most-used, lead type, type spread, party and moves). Lean: yes; it makes the Circle Kári's future without a word.
-3. **Pinned forms.** Ásdís's Goku at Lv 54 (Super Saiyan) works without pinning. The observatory keeper's Older Senku and wild forms by level need a rule: wild strays appear in the form their level allows. Lean: yes.
+3. **Pinned forms.** None needed. Ásdís's Goku at Lv 54 (Super Saiyan) is its normal form for the level. The observatory keeper uses Armored Baymax instead of an Older Senku. Wild strays are first form only (settled).
 4. **Unassigned Cosmic/Time legendary villains** (Madara, Pain, Boros, Frieza, Vergil, Dio, Pucci, Yhwach, Ainz, Shigaraki, Obito): should any join the dead city's rim in the post-game? Lean: not in this part; decide with the post-game page.
 5. **Ari's team theme** (everyone who gave themselves up for the next generation). Lean: yes. Balance fallback: Kakashi for Rengoku.
 6. **A last tallied pick at the Champion** ("Why do you want it?"). Lean: yes; it's the last thing your hero says, and familiar-you inherits it.
@@ -723,7 +727,29 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 9. **Sól's gesture** at the ceremony (pointing up at the core). Lean: yes; it sets up "I told you where to open it" in the post-game without a line.
 10. **Hrafn's reaction** after the core goes dark (shot 26: lowers the dead emblem, no line). Lean: yes; any line would be blame.
 11. **Names**: Ásdís, Lio, Mara, Teo, Ari, the seventh city (Greenwich lean). The bird-name pattern (perception hook 4) stays almost-complete on purpose.
-12. **23:07** depends on patch day's season and sunset (route A open question 5). Every 23:07 here moves with it.
+12. **23:07**: settled in the consistency pass.
 13. **Perception hook 10** still gives Ari Gojo; route A v3 gives Ari Goku. This file follows route A. Update perception.md?
+14. **Credits placement** (critique, not applied). The critique asks to cut the 2:30 credits here and roll the full credits after PG-22, because a young player who sees credits may quit before the post-game. The current decision keeps route A's order (credits after the ending, then straight into the post-game, unskippable once), so this file keeps them. Move them?
+15. **Hrafn's Senku stage.** This file keeps Senku at stage 1 through the ceremony (the decision); the critique wanted Older Senku to match Akihabara and Kyoto. Kyoto is now stage 1 too; Akihabara still needs the same fix (hand-off).
 
 **Stems from plot-hole picks in this part** (r hasn't re-read them): the drain and no-forfeit `[H#2]`; the gold key and OPEN `[H#1]`; Kári as the fifth spare, Mara's line, the blank jacket `[H#11]`; the dead city, 23:07, the rim, the telescope `[H#10]`; Ultra Instinct Goku as the strongest non-legendary and Hrafn's "Thank you for them" `[H#8][K2]`; the four's trend-era brackets `[H#5]`. If any of those picks change, those items move.
+
+---
+
+## Changes in v2
+
+- 1: The device survives. Shot 19: the meter's sound is gone but its bar stays pinned at max, the gold drains to grey. Shot 21: the device lands screen up, grey static, no gold, silent; retagged "device survives (consistency)". Shot 25: its screen roaring grey.
+- 2: Not applied (the decision wins): Hrafn's Senku stays stage 1 through the ceremony (shot 7, clue 27 unchanged). Akihabara must match (hand-off); OQ 15.
+- 3: Partly applied. Credits stay where route A puts them (decision); the critique's move is OQ 14. Part C and card 33 kept. The PG-1 trim (start on "Pick up.") is done in the post-game file.
+- 4: Ari's note is a hidden item until the post-game flag; the bag menu is locked from scene 11 to the credits (build notes).
+- 5: Bag on the antechamber bench and the cork-board copy kept here; the post-game file now matches.
+- 6: Wild Goku removed from the upper road table; clue 13 is now "Ásdís's Goku is Lv 54. One short, forever."
+- 7: Checkpoint after each Circle room; leaving to the lodge between rooms is allowed; antechamber, Ari and the ceremony are one unbroken run (places 2.6, build notes).
+- 8: OQ 1 answered no; the four's send-offs get full-screen caption cards (risk 3).
+- 9: The core and the emblem are cyan-white; gold touches the core only in shot 16 (places 2.8, shot 7, VFX).
+- 10: Teo copies two of Ari's species (Gyomei, Rengoku); Nanami replaced by Teo's own Godspeed Killua.
+- 11: Level assumption uses the consistency curve (14 / 22-23 / 33 / 42 / 51 / 58); summit wilds raised (lower 55-59, upper 57-61) to sit above Prague's 54-57; route trainers raised to 57-60.
+- 12: Ásdís's bead curtain is 3-4 mesh strands with a particle sparkle; chimes trigger by zone.
+- Brief: wild strays first form only (form rule, Vegeta and Zoro rows); observatory keeper's Older Senku swapped for Armored Baymax (no pinned forms; OQ 3 closed).
+- Brief: Hrafn's ceremony line is "Half a year ago, the world tore. Tonight it holds." (Prague is +6 months); Ari "holding the core's bond since the arenas went live" and Teo "watched Ari for months" (no "three months").
+- Brief: Thread tiers named Plain and Silk (gatehouse machine, lodge shop); OQ 12 (23:07) closed.

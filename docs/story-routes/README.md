@@ -6,6 +6,7 @@ Visual board (comparison, detail behind clicks): https://claude.ai/artifact/WytZ
 - `routes/`: five full routes, round 3. A = canon sharpened (the base, its "Rules" section is shared). B = the villain's name. C = release (A + epilogue). D = eyes open (two endings, plus Half-open). E = the copy (plus E-lite).
 - `cities/`: route A, city by city, as production plans (scenes, shots, every line, Fray tables, trainers, side quests, clues, eggs, open questions).
 - `compare/judge.md`: scores, drop-in modules M1-M16, recommendation, decide-first list, chapter grid. `compare/consistency.md`: facts unified across files.
+- `lore/bible.md`: lore bible (timeline, cast, factions, glossary, places, seventh city).
 - `holes.md`: re-check of the 11 plot-hole picks plus new holes N1-N13.
 - `critique/`: two devil's-advocate rounds per route.
 - `research/`: cited craft research. `community/perception.md`: theory hooks, easter eggs, cipher plan.

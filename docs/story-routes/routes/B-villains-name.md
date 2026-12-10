@@ -24,7 +24,7 @@ A player who holds these nine can explain every beat from the key turn to the la
 
 | # | Rule | Taught on screen | Tag |
 |---|---|---|---|
-| 1 | **The Champion's title is the core's bond.** It drains whoever holds it; every bond anyone makes takes a little weight off the top. Only a real defeat moves it (a thrown match doesn't). | Ari's shaking hand (21), "Three months. Feels like ten years." (42), Lio (62), "Don't hold back." (63), Hrafn (92) | `[H#2]` |
+| 1 | **The Champion's title is the core's bond.** It drains whoever holds it; every bond anyone makes takes a little weight off the top. Only a real defeat moves it (a thrown match doesn't). | Ari's shaking hand (21), "Five months. Feels like ten years." (42), Lio (62), "Don't hold back." (63), Hrafn (92) | `[H#2]` |
 | 2 | **The core holds the vents.** Kill it and they run wild. | The seventh city (8, 61, 72), the ring of dark arenas (68) | `[H#4][H#10]` |
 | 3 | **The key shuts the core, only at the core.** Whoever holds the core's bond when it snaps goes with it. | Wren's callout (47), the slot's engraving (69), the 40% (74) | `[H#3]` |
 | 4 | **A loose bond can be caught.** Released or snapped, any working device can catch it, and the catcher holds it. A held bond can't be pulled away ("Only if you let go."). | Shelter (11), Kyoto (47) | `[H#9]` B1 |
@@ -59,7 +59,7 @@ A player who holds these nine can explain every beat from the key turn to the la
 
 **Inherited from A unchanged:** K1 (Kári warm-secretive in Cape Town, cold in Akihabara), K2 (the core skims every bond, the Ward included), K3 (seams are spokes), K4 (Wren first in person in Akihabara).
 
-**Mirrored from A v3 (being updated at the same time):** Kyoto's street tear reads as Sukuna and Aizen's doing, the node's flicker in shot but not the focus, and Sól's wrong theory over the map ("The core keeps the vents open. Shut it, and they close."); rule 8 amended (the core's pressure travels with its holder); the prototype "no skim" exception cut (Hrafn's patch-day bind is clean because the core wasn't running yet; the Unbound herd villains with flares and lures); one rule for people-copies ("a person's copy only answers someone they bonded with"; the aristocrat's rival: "They never let anyone close."; dead-city townsfolk: "Nothing answers."); the Akihabara download cuts at 60% and the scrambled 40% unlocks when the dead nodes kill the Ward's locks (the same rule that opens Wren's cell); Ari's future-tense note on the class photo and off-mic "Three months. Feels like ten years."; Hrafn's "Every bond took weight off the top. We were nearly there."; the tutorial bind's flick-draw-stitch motion reused at OPEN; Sól's on-screen skim line. **Not mirrored:** Ari alive in the post-game (B's D3 is Ari's death); Gojo forming in the summit Knot (B's summit Knot is Yhwach, the villain who absorbs everything; Gojo stays on the summit road after the finale); familiar-you's spoken tally line (B puts the tally in familiar-Unraveller's dex entry instead).
+**Mirrored from A v3 (being updated at the same time):** Kyoto's street tear reads as Sukuna and Aizen's doing, the node's flicker in shot but not the focus, and Sól's wrong theory over the map ("The core keeps the vents open. Shut it, and they close."); rule 8 amended (the core's pressure travels with its holder); the prototype "no skim" exception cut (Hrafn's patch-day bind is clean because the core wasn't running yet; the Unbound herd villains with flares and lures); one rule for people-copies ("a person's copy only answers someone they bonded with"; the aristocrat's rival: "They never let anyone close."; dead-city townsfolk: "Nothing answers."); the Akihabara download cuts at 60% and the scrambled 40% unlocks when the dead nodes kill the Ward's locks (the same rule that opens Wren's cell); Ari's future-tense note on the class photo and off-mic "Five months. Feels like ten years."; Hrafn's "Every bond took weight off the top. We were nearly there."; the tutorial bind's flick-draw-stitch motion reused at OPEN; Sól's on-screen skim line. **Not mirrored:** Ari alive in the post-game (B's D3 is Ari's death); Gojo forming in the summit Knot (B's summit Knot is Yhwach, the villain who absorbs everything; Gojo stays on the summit road after the finale); familiar-you's spoken tally line (B puts the tally in familiar-Unraveller's dex entry instead).
 
 **Pillars kept:** 1. catch, battle, climb (the main game is unchanged). 2. Every clue is true, the conclusion is wrong, kept and then turned on you: the world draws the wrong conclusion about *you* from true facts. 3. Anime made real; here it becomes a rule that matters (the world's story about you becomes a familiar). 4. Depth to discover. Also kept: the Pokémon loop is the conspiracy, Hrafn never lies and never learns about the key before the ceremony, Ari is the earlier recruit, the Circle are spares, hold the world rather than fix it, and no fix at the end.
 
@@ -213,7 +213,7 @@ The box "Rules this ending needs" at the top is the player-facing list (9). This
     - Ugla, very quietly, from the door: "Now you know who the villain is." (Second reading: Ugla is passing a role along and doesn't know yet to whom.)
 40. **Kári refuses to believe it** = A beat 40 `[K1]`, the first cold Kári: "You just want them to be villains. You always say you'll win." Kári's battle uses your lead's type.
 41. **Hrafn deletes the alert** = A beat 41. `[P][D#2]` On the monitor, the alert's header reads "forwarded by: U. (KTH ops)". Ugla let you in, then did their job. Concealment, not a lie.
-42. **Ari's broadcast** = A beat 42 (stability numbers, all true). The holder line is visible on Ari's kit for anyone who freezes the frame. As the feed cuts to Hrafn, Ari, off-mic, to nobody (= A v3): **"Three months. Feels like ten years."** `[H#2]`
+42. **Ari's broadcast** = A beat 42 (stability numbers, all true). The holder line is visible on Ari's kit for anyone who freezes the frame. As the feed cuts to Hrafn, Ari, off-mic, to nobody (= A v3): **"Five months. Feels like ten years."** `[H#2]`
 43. **The streamer's arena** = A beat 43. Badge.
 
 ## Chapter 7: City 5, Kyoto (Light + Spirit)
@@ -554,7 +554,7 @@ Rules that stop Kári becoming a cartoon (research: the Jack Marston risk, the K
 ## Player perception
 
 **What players will argue about (Discord, YouTube, TikTok):**
-1. **"Was Ari right?"** Ari died thinking the switch was good. Was the key a mistake, or would the core have eaten a new Champion every few months? Hrafn says "We were nearly there." Ari's off-mic "Three months. Feels like ten years." says otherwise. Both sides have true evidence.
+1. **"Was Ari right?"** Ari died thinking the switch was good. Was the key a mistake, or would the core have eaten a new Champion every few months? Hrafn says "We were nearly there." Ari's off-mic "Five months. Feels like ten years." says otherwise. Both sides have true evidence.
 2. **"Ari decided for you."** Ari and Hrafn did the same thing: decided for a child. Is Ari a hero or a second Hrafn? Expect "Ari is the real villain" videos, and replies quoting "If I told you, you'd stop."
 3. **"Is familiar-Ari really Ari?"** The slogans say no. "I was like you once" says some of Ari survived because you remembered. Expect "Familiar-Ari is REAL Ari (proof)".
 4. **"What does your Unraveller's dex say?"** Three versions, one per top pick. Players will post theirs and compare: a personal, spoiler-light screenshot that carries the game's name ("my Familiar's dex").
@@ -661,7 +661,7 @@ Critique IDs are from `/tmp/story/critique/B-round2.md`. **`[H#n]`** marks a cha
 
 **Minors applied:**
 - **P10:** a run of prototypes, seven to the League, the rest in a site store. The Unbound carry kits because they are off the network.
-- **P11:** no tenure numbers ("since patch day"; Wren: "You get used to the posters. Not the rest."). The one number left is A v3's mirrored "Three months. Feels like ten years."
+- **P11:** no tenure numbers ("since patch day"; Wren: "You get used to the posters. Not the rest."). The one number left is A v3's mirrored "Five months. Feels like ten years."
 - **P12:** the hall's lights run on the core. The catch happens in the dark, and only you, Kári and Sól see it.
 - **P13:** "Where did you get that?" is mouthed behind a covered mic, subtitles only.
 - **P15:** the circled photo is the school's famous-alumni tradition. It adds a blank brass plate, and Ari's hook is empty.
@@ -682,7 +682,7 @@ Critique IDs are from `/tmp/story/critique/B-round2.md`. **`[H#n]`** marks a cha
 - The prototype no-skim exception is cut. Hrafn's bind is clean because the core wasn't running, and the Unbound use flares and lures.
 - One copy rule: "They never let anyone close." (56) and "Nothing answers." (61, 99).
 - The 60%/40% download. The 40% unlocks when the nodes die (74).
-- Ari's future-tense note on the class photo (69) and the off-mic "Three months. Feels like ten years." (42).
+- Ari's future-tense note on the class photo (69) and the off-mic "Five months. Feels like ten years." (42).
 - "Every bond took weight off the top. We were nearly there." (92).
 - Tutorial flick-draw-stitch at minute 4. OPEN stops before the stitch, and the finale completes it (5, 65, 94).
 - Sól's skim line (74).

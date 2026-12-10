@@ -427,7 +427,7 @@ Format: **what players see / theories it will spawn / the true answer / the beat
 
 **20. The Revenant in a League jacket.**
 
-- **Players see:** In Prague's dark maze, a Revenant wearing a trend-era League jacket `[P][N#2]`. The aristocrat: "He was a person. Then he was a story about a person."
+- **Players see:** In Prague's dark maze, a Revenant wearing a trend-era League jacket `[P][N#2]`. The aristocrat: "They were a person. Then they were a story about a person."
 - **Theories:**
   - "Fan-made OC copy."
   - "A dead player."
@@ -662,7 +662,7 @@ The name is still a proposal (lean: Greenwich; alternative: Giza) `[H#10][name]`
 
 1. **The letters.** Each arena's glass floor, over the node, has a stitch-glyph inscription you can only read from above (the arena's camera angle at the badge moment, or by looking down while sliding). Each holds 1 or 2 letters of the name.
    - Greenwich split: Reykjavík **GR**, Hawaii **EE**, Cape Town **N**, Akihabara **W**, Kyoto **IC**, Prague **H**.
-2. **The order.** The order is **not** the visit order. It follows the seam lines clockwise on Sól's map, starting from the line that points at the dead city. A small second step, matching the "bottleneck" advice (§0.5).
+2. **The order.** Settled in the consistency pass: the letters come in **visit order** (Reykjavík GR, Hawaii EE, Cape Town N, Akihabara W, Kyoto IC, Prague H = GREENWICH). Simpler for young players; the puzzle is in noticing the letters, not ordering them.
 3. **Where you enter it.** At the summit road, there's an old Ward observatory telescope pointed at the dead city. It takes a typed name.
    - Correct: the label "Site 7" on your map is crossed out and replaced with the real name, in Sól's handwriting. You get a Roblox badge. Badge name: "You said its name."
    - Wrong: "No record."

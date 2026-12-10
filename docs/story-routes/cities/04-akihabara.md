@@ -45,7 +45,7 @@ The midpoint is built so the win is real (`[C]` every fact found is true) and th
 
 | # | Place | What's there | People | Services |
 |---|---|---|---|---|
-| 1 | **Route 4: the Shimokita strip** `[P]` | An elevated rail line with a narrow street of live houses under it. Power cables run along every pole toward Akihabara and hum on the region's beat. **STARRY** (Bocchi the Rock!, gag landmark) is a basement live house with a cardboard box on stage. The Fray sits where the line crosses Cape Town's spoke: neon static and scanlines, electric arcs crawling into the space texture `[C]`. On the horizon, the dead seventh city glows `[H#10]`. | Live-house roadie, courier (route trainers) | STARRY sells drinks (small heals) |
+| 1 | **Route 4: the Shimokita strip** `[P]` | An elevated rail line with a narrow street of live houses under it. Power cables run along every pole toward Akihabara and hum on the region's beat. **STARRY** (Bocchi the Rock!, gag landmark) is a basement live house with a soundproof practice booth beside the stage, its door shut and a guitar playing inside. The Fray sits where the line crosses Cape Town's spoke: neon static and scanlines, electric arcs crawling into the space texture `[C]`. On the horizon, the dead seventh city glows `[H#10]`. | Live-house roadie, courier (route trainers) | STARRY sells drinks (small heals) |
 | 2 | **San Fransokyo** (Big Hero 6) `[C]` | The bay gate: a red bridge whose towers are torii. Koi-shaped wind kites. The **Lucky Cat Café** is the rest stop. | Robotics student (trainer); café owner | Heal (a Baymax-style kiosk), shop (Threads, Kith tokens) |
 | 3 | **Academy City** (Railgun) `[C]` | Wind turbines, school gates, a Level 5 board with the #3 slot reading "out" `[egg]`, and the vending machine you can kick (egg 15). Esper students. | Level 0 student (trainer) | none |
 | 4 | **Electric Town** (centre) `[P]` | Arcades and neon. Banners read "FREE POWER: courtesy of your League arena" `[C]`. Fat cable trunks run out from under the arena down every street and pulse with light. Every ~90 seconds the whole district's neon dips together (the region's heartbeat, hook 15). Giant screens show Ping's stream. | Arcade regular (trainer), Nori at the Kith help desk | **Kith terminals** (Re-threading) |
@@ -61,6 +61,7 @@ The midpoint is built so the win is real (`[C]` every fact found is true) and th
 ### Re-threading at Kith's terminals (the mechanic) `[C][A#37]`
 
 - **What it does `[C]`:** rebuilds part of a familiar's copy from its source data. Two options: **move its trained stat spread** (attunement points from Cape Town) between stats, or **switch its ability** to another of its own.
+- **Fixed ability (r's design call before VS4) `[P]`:** "switch its ability" only means something if a familiar keeps one ability. Lean: roll the ability once at bind, store it on the familiar like Fidelity, and pass it to the engine as an input. `sim/battle.js`'s `makeMon` already takes `build.ability` as an input, so this looks like save data plus the battle setup, not a new engine rule; confirm before building.
 - **Limits `[C]` (canon proposal, kept):** it never changes what the familiar was **caught with**:
   - its **Fidelity** (per-stat render quality, like IVs)
   - its **source arc** (which version of the character it was rendered from)
@@ -71,7 +72,7 @@ The midpoint is built so the win is real (`[C]` every fact found is true) and th
 - **Cost `[P]`:** Kith tokens, old arcade tokens with the Kith logo. The first Re-thread is free. After that, tokens come from trainers, Frays and the café, and from side quests. **Never sold for Robux** (hard rule: no pay to win).
 - **On screen, every time `[P]`:** "Fetching source data from KITH-GF-01..." GF stands for GeoFront. That's how Sól finds the servers (scene 4.4).
 - **Second reading `[P]`:** the terminals run on the arena's free power, so the mechanic itself runs on the vent.
-- **Post-game:** the nodes die and Akihabara goes dark. Nori keeps one terminal running on a bike generator, which Mumen Rider pedals (gag). Re-threading still works. (Open question 8.)
+- **Post-game:** the nodes die and Akihabara goes dark. Nori keeps one terminal running on **the streamer's generator** (Ping's backup rig for the stream). Re-threading still works. (Open question 8.)
 
 ---
 
@@ -106,14 +107,14 @@ Word counts: every voiced box is 15 words or fewer.
 - **What we see:**
   - Banners: "FREE POWER: courtesy of your League arena." Cables pulse out from under the dome.
   - Every ~90 seconds every sign dips at once, then comes back (hook 15).
-  - At the arena doors your device **overloads** `[C]`. The static fills the whole screen. The screen goes black, then reboots: **"Familiar v0.9 (launch)"** (perception hook, v0.9 to v1.0).
+  - At the arena doors your device **overloads** `[C]`. The static fills the whole screen. The screen goes black, then reboots: **"Familiar v0.9.1"**, the same version Cape Town installed (perception hook: it stays v0.9.1 until v1.0 in the post-game).
   - Ward app popup `[P]`: "Signal: launch noise (high-density area). Please ignore."
   - Cipher line 5 flashes for 3 frames in the static: **SITE 7 OPEN SINCE T0** (stitch glyphs) `[H#10]`.
 - **Lines:**
   - Local (text): "Haven't paid a power bill since the arena opened. Nobody has."
   - Sól: "Free power. From an arena. Nothing's free."
   - Shelter clerk (text, if you talk): "Every one of them is still helping. Look at that meter go." `[H#9]`
-- **Shots:** `{set: arena, who: [you, sol], cap: "FREE POWER: courtesy of your League arena.", fx: [node, static]}` · `{set: arena, who: [you], close: true, cap: "Familiar v0.9 (launch)", fx: [static, shake]}`
+- **Shots:** `{set: arena, who: [you, sol], cap: "FREE POWER: courtesy of your League arena.", fx: [node, static]}` · `{set: arena, who: [you], close: true, cap: "Familiar v0.9.1", fx: [static, shake]}`
 - **Clue, readable with sound off:** the cables run from the arena to every lit sign, and the signs dip together.
 
 ### 4.4 Kith's last help desk (Re-threading) `[A#37][C]`
@@ -147,26 +148,26 @@ Word counts: every voiced box is 15 words or fewer.
 - **Replay reading:** Hrafn kept the drawing; the founders protected their own staff; "It isn't finished" was literal.
 
 ### 4.6 The standoff, then the truce `[A#38][C][K4]` `[solo]`
-- **When:** at the bottom of the service lift. **Where:** the HQ sub-basement, a maintenance hall to Night City's security floor. **Who:** you, Sól, the Unbound lieutenant, Wren, two hooded Unbound.
-- **What we see.** The lift opens. The Unbound are already there: the lieutenant from Fire Mountain `[A#20]`, and the member from Skypiea `[A#31]`, who gives you a nod. Standoff. The lieutenant battles you (battle 2). Then a figure steps from behind a pillar.
+- **When:** at the bottom of the service lift. **Where:** the HQ sub-basement, a maintenance hall to Night City's security floor. **Who:** you, Sól, Kestrel (the Unbound lieutenant), Swift (the Skypiea scout), Wren.
+- **What we see.** The lift opens. The Unbound are already there: **Kestrel**, the lieutenant from Fire Mountain `[A#20]`, and **Swift**, the scout from Skypiea `[A#31]`, who gives you a nod. Standoff. Kestrel battles you (battle 2). Then a figure steps from behind a pillar.
 - **What Wren looks like `[P]`:**
   - a surveyor's hi-vis jacket, faded grey
-  - a pre-launch Ward patch: seven outer dots, the seventh drawn **hollow** rather than scratched off `[egg][H#10]`
+  - the Unbound patch (the same one Kestrel wears): the seven-dot logo, the seventh drawn **hollow** rather than scratched off `[egg][H#10]`
   - a prism pole slung like a staff
   - a wristwatch stopped at **23:07** `[egg]`
 - **Lines:**
-  - Lieutenant (text): "The Ward's poster Keeper. Thought so."
+  - Kestrel (text): "The Ward's poster Keeper. Thought so."
   - (Battle 2.)
   - Wren: "Enough. You'll wake the whole floor."
   - Sól: "You tore Hawaii open."
   - Wren: "Hawaii went wrong. That's on me."
   - Wren: "I surveyed sites for them. I saw my city marked 'no node'. So I ran." `[C]` (15 words)
-  - Sól: "What city?"
+  - Sól: "The one we saw from Skypiea?"
   - Wren (nods at the window, where the dead city glows): "The one nobody looks at."
   - Wren: "We want the same servers. Two teams get caught. One doesn't."
   - Wren: "Call me Wren."
 - **Shots:** `{set: hq, who: [hooded, unbound, hooded2], cap: "The Unbound got here first."}` · `{set: hq, who: [unbound], close: true, cap: "Wren, in person.", say: [[unbound, "I saw my city marked 'no node'."]]}` · `{set: hq, who: [sol, unbound, you], say: [[unbound, "Two teams get caught. One doesn't."]]}`
-- **Note:** this is Wren's first time on screen `[K4]`, ten scenes before Kyoto takes them. The lieutenant heads back up the lift to keep watch, so the truce is three people.
+- **Note:** this is Wren's first time on screen `[K4]`, ten scenes before Kyoto takes them. Kestrel and Swift head back up the lift to keep watch, so the truce is three people.
 
 ### 4.7 The security floor (duo beside Wren) `[A#38][C]` `[solo]`
 - **When:** straight after. **Where:** a Night City megabuilding floor the Ward now runs as security for the GeoFront. **Who:** you, Wren, two Ward security Keepers. Sól hangs back at the door.
@@ -210,27 +211,26 @@ Word counts: every voiced box is 15 words or fewer.
   - These words come back in cipher lines 7 and 8 ("HOLDER LOAD 94%", "HOLDER: CHANGED").
   - They open in the post-game when the nodes die `[A#76]`: the core spec, the key's cost page, and the founders' note.
   - (Open question 6.)
-- **Optional `[P]` (perception hook 17):** a margin note in Hrafn's hand, visible only if you pause on the sign-off page: "If the core fails, all six become site 7." It's the ending, stated plainly. Lean: include it at 2 frames' worth of screen time, so Sól plausibly never read it. (Open question 5.)
+- **Optional `[P]` (perception hook 17):** a margin note in Hrafn's hand, visible only if you pause on the sign-off page: **"Centre first. Always the centre. H."** First reading: the Ward guards its machine. Second: the centre is what holds. (The old note, "If the core fails, all six become site 7.", stated the ending; it moves into the scrambled 40%, post-game truth layer 2. Open question 5 answered no.)
 
 ### 4.9 The rooftop `[A#39][P]` `[solo]`
 - **When:** dawn, straight after the escape. **Where:** the roof of Megabuilding H6, Night City. **Who:** you, Sól, Wren.
 - **What we see.** The city's neon fades as the sun comes up. The dead city glows on the horizon. A Kith terminal printer by the roof access spits out pages. Sól pins the printed schematic next to the map, and the vent sites line up with the three pencil lines. Sól writes on the map, next to line 3: **"OK."** (perception egg 32).
 - **Lines:**
   - Sól: "Paper. They can't read paper." (Why print it: K7, the Ward reads devices.)
-  - Sól: "Not posting yet. Sixty percent is a rumour. I want all of it."
   - Wren: "Then we make them show it themselves. Live." (seeds Kyoto `[A#46]`)
   - Wren: "Sól, right? You've got their eyes when you're angry."
   - Sól: "Don't."
-  - Sól (to you): "So. What now?"
 - **Tallied pick `[P]`.** Route A lists no pick for Akihabara; this adds one (open question 2). Reactions are text-only.
   - **"We stop them."** (Resolve). Wren: "Good. Same side, then."
   - **"I'll win."** (Pride). Sól laughs again: "Of course you will."
   - **"Trust me."** (Bond). Sól: "Always have. Always will."
-- **Then:** Sól sends the photos to one person, Kári. "They have to see this."
+- **Then:** Sól calls one person, Kári, and sends nothing over the network.
+  - Sól: "I told Kári to come up. No photos. Paper only."
 - **Shots:** `{set: rooftop, who: [sol, you, unbound], cap: "Dawn over Akihabara. The proof, on paper."}` · `{set: rooftop, who: [sol], close: true, cap: "On the map, by line 3: OK."}`
 
 ### 4.10 Kári refuses `[A#40][C][K1][H#11]` `[solo]`
-- **When:** ten minutes later. **Where:** the same rooftop. **Who:** you, Sól, Kári. Wren has left to rejoin the lieutenant.
+- **When:** ten minutes later. **Where:** the same rooftop. **Who:** you, Sól, Kári. Wren has left to rejoin Kestrel.
 - **What we see.** Kári comes up the stairs fast, in a new Ward-issue jacket, with a Ward keycard on a lanyard. Kári reads Sól's printouts and barely looks at them.
 - **Context the player has:** the screens all morning showed **yesterday's challenger: Kári, a perfect run** at Ping's arena. Kári finally made the arena screens, like Ari. Kári's dream `[C]`, and nobody they love watched.
 - **Lines:**
@@ -258,7 +258,7 @@ Word counts: every voiced box is 15 words or fewer.
 - **Lines:**
   - Tech (text): "Intrusion in the vault. Dispatch security?"
   - Hrafn: "No. I've seen it. Leave it with me." (true)
-  - (The tech leaves. Hrafn deletes the alert. Hrafn's Senku, at stage 2 (Older Senku), looks up at Hrafn. Hrafn touches the rooftop monitor, where Sól is.)
+  - (The tech leaves. Hrafn deletes the alert. Hrafn's Senku (still stage 1; it evolves only in the post-game) looks up at Hrafn. Hrafn touches the rooftop monitor, where Sól is.)
 - **Shots:** `{set: control, who: [mentor, fam:senku], cap: "TRANSFER TERMINATED AT 60%. AUTH: H."}` · `{set: control, who: [mentor], close: true, cap: "Delete."}`
 - **First reading:** the villain covers their tracks. **Second reading:** the parent protects their child, keeps the cost pages hidden, and needs you climbing more than the secret `[C][A#51]`.
 
@@ -271,10 +271,10 @@ Word counts: every voiced box is 15 words or fewer.
 - **Payoff:** in the post-game Kári rebinds the re-homed `[A#71]`, and this one is theirs. (Open question 3.)
 
 ### 4.13 Ari's broadcast `[A#42][C][H#2]`
-- **When:** the next morning, triggered when you enter Electric Town. It plays on the giant screens and on your device; others in the server see the same feed on their screens. **Where:** Electric Town. **Who:** Ari, Ping (host), Ari's Goku; a crowd.
+- **When:** the next morning, triggered when you enter Electric Town. **Client-side only** `[solo]`: it plays on your giant screens and your device. Other players' screens loop Ping's normal stream, so nobody before the servers sees it and nobody past it sees it twice. **Where:** Electric Town. **Who:** Ari, Ping (host), Ari's Goku; a crowd.
 - **What we see.**
   - A stream layout: viewer count, chat ticker, Ping's face-cam.
-  - Ari is washed of colour, with a grey streak in their hair `[P]`. Make-up doesn't hide it (hook 9). Stylised: tired eyes, a looser jacket, never gaunt.
+  - Ari is washed of colour, with a grey streak in their hair `[P]`. Make-up doesn't hide it (hook 9). Stylised: tired eyes, never gaunt. Colour loss and the grey streak only.
   - Ari's Goku stands just off camera, facing the crowd, not Ari `[A#21]`.
   - Each time Ari speaks, the stream overlay flashes **"AUDIO: INTERFERENCE"**: Ari's static, readable with sound off (rule 8).
 - **Lines:**
@@ -284,10 +284,10 @@ Word counts: every voiced box is 15 words or fewer.
   - Ping (text): "And you? How are you holding up?"
   - Ari: "Holding. That's the job." (true: the holder)
   - Ping (text): "That's the stream! Back after the break."
-  - Ari, off mic, but the mic is still hot: "Three months. Feels like ten years." `[C]`
+  - Ari, off mic, but the mic is still hot: "Five months. Feels like ten years." `[C]` (the count changed from "Three" to fit the timeline: City 1 is already +3 months; open question 13)
 - **Chat ticker (text-only, scripted):** "ten years lol" / "ari ok??" / "champion grind is real" / **no_node: ask them about site 7** / *no_node was timed out* `[egg]`
 - **Ping (text, recovering):** "Champion's been grinding, chat. Respect."
-- **Shots:** `{set: tv, who: [champion, fam:goku], cap: "AUDIO: INTERFERENCE", fx: [static]}` · `{set: tv, who: [champion], close: true, cap: "Three months. Feels like ten years."}`
+- **Shots:** `{set: tv, who: [champion, fam:goku], cap: "AUDIO: INTERFERENCE", fx: [static]}` · `{set: tv, who: [champion], close: true, cap: "Five months. Feels like ten years."}`
 - **Sól (after, beside you):** "Ten years. They look it."
 
 ### 4.14 The streamer's arena: the circuit `[A#43][C]`
@@ -321,13 +321,13 @@ Word counts: every voiced box is 15 words or fewer.
 
 ### 4.16 Line 4 `[A#43][P][K3]`
 - **When:** at the Kyoto gatehouse, after the ridge. **Where:** the gatehouse. **Who:** you, Sól.
-- **What we see.** Sól pins the map on the wall and draws line 4 from the arena through the ridge Fray and on. Four lines now, all leaning the same way. Sól writes "OK." again and underlines it. Out the window, the ridge towers sink on the beat.
+- **What we see.** Sól pins the map on the wall. **You draw line 4** with the ruler toy (the bind's draw motion, as in Hawaii and Cape Town) from the arena through the ridge Fray and on. Four lines now, all leaning the same way. Sól writes "OK." again and underlines it. Out the window, the ridge towers sink on the beat.
 - **Lines:**
   - Sól: "Four lines. Same direction. And now we know why."
   - Sól: "Kyoto next. Wren said they'd find us."
 - **Shots:** `{set: booth, who: [sol, you], cap: "Line 4. OK.", fx: [thread]}`
 
-**Scene count:** 16 (12 on the main path, 4 short or optional). Voiced boxes: Sól 28, Kári 6 (+2 variants), Wren 11, Hrafn 1, Ari 4. **50 voiced boxes in all.**
+**Scene count:** 16 (12 on the main path, 4 short or optional). Voiced boxes: Sól 27, Kári 6 (+2 variants), Wren 11, Hrafn 1, Ari 4. **49 voiced boxes in all.**
 
 ---
 
@@ -335,14 +335,14 @@ Word counts: every voiced box is 15 words or fewer.
 
 Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's commons are pre-mid, uncommons are mid, rare finds are mid or post-mid. Weights work like City 1 (10 common, 3-4 uncommon, 1 rare).
 
-`[P]` **Wild form rule:** a wild above a species' evolve level appears in its later form. This matters for Zenitsu (34), Baymax (30), Bocchi (35) and Kirito (38).
+`[P]` **Wild form rule:** wild strays appear **only in their first form**, whatever their level (scripted story familiars excepted). Zenitsu (evolves 34), Baymax (30), Bocchi (35) and Kirito (38) are met wild in their first form. Trainers can field later forms. This is spawn-side data, not engine work.
 
 ### Route 4: Shimokita strip Fray (crosses Cape Town's spoke), Lv 29-33
 
 | Character | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
 | Zenitsu | Lightning | Pre-mid | Common | 29-33 | 10 | P |
-| Baymax | Tech/Neutral (Armored at 30+: Tech) | Pre-mid (gag) | Common | 29-33 | 10 | P |
+| Baymax | Tech/Neutral (first form only) | Pre-mid (gag) | Common | 29-33 | 10 | P |
 | Rudo | Tech/Earth | Pre-mid | Common | 29-33 | 10 | P |
 | Mumen Rider | Neutral | First route | Common | 29-33 | 8 | P |
 | Koby | Neutral | First route | Common | 29-33 | 6 | P |
@@ -357,9 +357,9 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 |---|---|---|---|---|---|---|
 | Sunraku | Tech/Wind | Pre-mid | Common | 35-38 | 10 | P |
 | Asuna | Tech/Lightning | Pre-mid | Common | 35-38 | 10 | P |
-| Zenitsu (Thunder God) | Lightning/Neutral | Pre-mid | Common | 35-38 | 8 | P |
+| Zenitsu | Lightning (first form only) | Pre-mid | Common | 35-38 | 8 | P |
 | Spike Spiegel | Neutral/Tech | Mid | Uncommon | 35-38 | 4 | P |
-| Kirito | Tech (Black Swordsman at 38: Tech/Spirit) | Mid | Uncommon | 35-38 | 4 | P |
+| Kirito | Tech (first form only) | Mid | Uncommon | 35-38 | 4 | P |
 | Jinx | Tech/Fire | Mid | Uncommon | 35-38 | 4 | P |
 | Zero Two | Tech/Beast | Mid | Uncommon | 35-38 | 3 | P |
 | Nanami | Neutral | Mid | Uncommon | 35-38 | 3 | P |
@@ -376,7 +376,7 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 
 ## 5. Trainers and battles
 
-**Level frame `[P]`:** Warden 1's ace is 14. At about +9 per city, Warden 4's ace is 42. Check this against whoever writes Cities 2 and 3.
+**Level frame:** Warden aces 14 / 23 / 33 / 42, matching Hawaii and Cape Town and the consistency pass.
 
 ### Rival: Kári (rival 4), the rooftop `[A#40][C]`
 - **Mirror rule for City 4 `[C]`:** Kári's ace matches **your lead's type** (your party slot 1's first type). It's built from your save: species you've bound minus starters, of that type. If there's none, it falls back by type (table below).
@@ -418,11 +418,11 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 | # | Battle | Team | Gimmick |
 |---|---|---|---|
 | 1 | **Ward night tech** (HQ service lift) | Zenitsu 34, Vi 35 | None. "I just watch the lift. Please go home." |
-| 2 | **Unbound lieutenant** (sub-basement) | Rudo 35, Jinx 36 | None. Jinx is Unbound and Vi is Ward: the Arcane sisters on opposite sides, a quiet mirror of Sól and Hrafn `[P][egg]`. |
-| 3 | **Duo: you + Wren vs two Ward security Keepers** (Night City floor) | Wren: **Takemichi 38**, **Nanami 37**. Guard A: Vi 36, Zero Two 36. Guard B: Killua (Nen) 37, Spike Spiegel 36. | 2v2. Wren is AI-controlled and plays to protect your side (lean: the AI prefers hitting whoever hit your familiar last). No rule changes. |
+| 2 | **Kestrel, the Unbound lieutenant** (sub-basement) | Rudo 35, Jinx 36 | None. Jinx is Unbound and Vi is Ward: the Arcane sisters on opposite sides, a quiet mirror of Sól and Hrafn `[P][egg]`. |
+| 3 | **Duo: you + Wren vs two Ward security Keepers** (Night City floor) | Wren: **Takemichi 38**, **Nanami 37**. Guard A: Vi 36, Zero Two 36. Guard B: Killua (Nen) 37, Spike Spiegel 36. | 2v2. Wren is controlled by the **standard battle AI** (no new AI rule). Takemichi fights without Time Leap (unsimulated); his signature slot stays empty in this battle. |
 
 - **Why Nanami for Wren `[P]`:** he quit a corporate job and came back to fight on his own terms, like Wren.
-- **Takemichi's signature Time Leap is unsimulated** in sim/ (BALANCE.md). Kyoto's hand-off depends on it, so build it before Kyoto.
+- **Takemichi's signature Time Leap is unsimulated** in sim/ (BALANCE.md). It stays out of Wren's battle moveset. Kyoto's hand-off is a cutscene, so it doesn't need Time Leap simulated.
 
 ### Arena trainers
 
@@ -452,7 +452,7 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 - **Script:**
   - Old tenant (text): "Someone used to sit here every night. Just staring at that moon."
   - Old tenant (text): "Go see the real one. From the ridge. It's huge up there."
-- **Do:** visit the Tokyo-3 ridge at night (server clock). Lucy appears as a rare find on the ridge at night from then on. The first encounter is guaranteed, standing on the ridge rail looking up.
+- **Do:** visit the Tokyo-3 ridge top, which is **always night** (a lighting zone, so nobody waits for the server clock). Lucy appears as a rare find on the ridge at night from then on. The first encounter is guaranteed, standing on the ridge rail looking up.
 - **Reward:** the Lucy encounter, plus 3 Kith tokens.
 - **Talking point:** Lucy's ability "Moon Dreamer" is on the roster `[C]`.
 
@@ -465,12 +465,13 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 - **Reward:** Conan.
 - **Why it matters:** the game's two-readings thesis, said as a gag. It will be quoted.
 
-### 6.3 "Kessoku reunion" (Bocchi, STARRY) `[P]`
-- **Hook:** STARRY's manager says the band split when the cities tore. Only a cardboard box on stage remains, and it trembles.
-- **Do:** bring **Kita**, **Nijika** and **Ryo** (pre-mid gags) in your party, or show them from your box.
-  - Dependency: they need places in earlier cities' Frays. Lean: Kita in Cape Town, Nijika in Hawaii, Ryo in Reykjavík's Northern Plateau (a rare, post-badge). Coordinate with those city plans.
-- **Payoff:** Bocchi climbs out of the box and plays one chord. A guaranteed Bocchi at Lv 33, plus a STARRY wristband cosmetic.
-- **Script:** Manager (text): "Full band? Then the box can come out."
+### 6.3 "Kessoku reunion" (Bocchi, STARRY) `[P]` (part 2: the payoff of Cape Town SQ5)
+- **Hook:** STARRY's practice booth. A guitar solo plays inside, nonstop.
+- **Needs:** the Guitar pick from Cape Town SQ5, and **Kita**, **Nijika** and **Ryo** in your party (or shown from your box). They're already placed: Kita and Nijika in Cape Town (Nijika also in Hawaii), Ryo in Cape Town's Skypiea Fray. Nothing is needed from Reykjavík.
+- **Payoff:** the booth door opens. Bocchi walks out mid-riff, takes her pick back and plays one chord with the band. A guaranteed Bocchi (first form) at Lv 33, plus a STARRY wristband cosmetic.
+- **Script:**
+  - STARRY manager (text): "She's mid-solo in there. She'll come out for a full band."
+  - STARRY manager (text, end): "Kessoku Band. Together again. Don't tell her I cried."
 
 ### 6.4 "Rate your pain" (San Fransokyo) `[egg 16]`
 - **Do:** the café's heal kiosk asks "On a scale of 1 to 10, how would you rate your pain?" every time. Your answer does nothing. Answer **10** five times.
@@ -489,16 +490,16 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 | Name | Role | Look | Signature line |
 |---|---|---|---|
 | **Ping** `[P]` (handle; real name never given) | Warden 4, pro-gamer streamer `[C]` | Headset always on, a hoodie covered in sponsor patches, face-cam drone hovering at their shoulder | "Stay familiar, chat." |
-| **Wren** `[P]` | Unbound leader, first time in person `[K4]` | Faded hi-vis surveyor jacket, a pre-launch Ward patch with a hollow seventh dot, a watch stopped at 23:07 | "I saw my city marked 'no node'." |
+| **Wren** `[P]` | Unbound leader, first time in person `[K4]` | Faded hi-vis surveyor jacket, the Unbound patch with a hollow seventh dot, a watch stopped at 23:07 | "I saw my city marked 'no node'." |
 | **Nori** `[P]` | Last Kith help-desk tech, runs the terminals | Kith Support lanyard, a cardigan with token pockets | "Kith's gone. The help desk isn't." |
-| **Unbound lieutenant** (from Hawaii) | Wren's muscle | Ash-grey hood with flare canisters on the belt | "The Ward's poster Keeper. Thought so." |
-| **Skypiea member** (from Cape Town) | Unbound | Hooded; no lines; nods at you | (nod) |
+| **Kestrel** (from Hawaii) | Unbound lieutenant, Wren's muscle | Ash-grey hood with flare canisters on the belt, the Unbound patch | "The Ward's poster Keeper. Thought so." |
+| **Swift** (from Cape Town) | The Unbound's Skypiea scout | Glider pack, scarf and goggles; patch with the seventh dot circled in red; no lines here, nods at you | (nod) |
 | **Ward night tech** | Lift guard | Ward cap, thermos | "Please go home." |
 | **Shelter clerk** | Ward shelter | Ward polo, very cheerful | "Look at that meter go." |
-| **STARRY manager** | Live house | Tired, tattooed, kind | "Full band? Then the box can come out." |
+| **STARRY manager** | Live house | Tired, tattooed, kind | "She'll come out for a full band." |
 | **Old tenant** | Night City | Slippers, a cup of noodles | "Go see the real one." |
 | **Café owner** | Lucky Cat Café | Apron, cat mug | "Eat something. You look like a Keeper." |
-| **Hrafn** (cutaway only) | The mentor | Ward coat; Older Senku at their side | "I've seen it. Leave it with me." |
+| **Hrafn** (cutaway only) | The mentor | Ward coat; Senku (stage 1) at their side | "I've seen it. Leave it with me." |
 | **Ari** (screen only) | The Champion | Grey streak, washed of colour, Goku facing the crowd | "Holding. That's the job." |
 
 ---
@@ -508,17 +509,17 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 | # | What players see | What it means | Source |
 |---|---|---|---|
 | 1 | Cables from the arena to every sign; "FREE POWER" banners | The vent powers the city | `[C]` city clue |
-| 2 | Device overload and reboot "Familiar v0.9 (launch)" | The device reads pressure; v1.0 arrives only in the post-game | `[C]` + hook v0.9 |
+| 2 | Device overload and reboot "Familiar v0.9.1" | The device reads pressure; v1.0 arrives only in the post-game | `[C]` + hook v0.9 |
 | 3 | Neon dips every ~90 s, in step with the other cities | Every node pulses on the core's single beat | hook 15 `[P]` |
 | 4 | Cipher line 5: SITE 7 OPEN SINCE T0 | The seventh city's open vent | §4.2 `[H#10]` |
 | 5 | Circuit traces form glyph W from above | A letter of the seventh city's name | §4.3 `[P]` |
 | 6 | "Bleed site 7: no node." and T0 = 23:07 | The dead city was left uncapped on purpose, at patch day's minute | `[C]` + hook 16-17 `[H#10]` |
-| 7 | The schematic's missing centre | The core, which is the brake | `[P][H#3]` |
+| 7 | The schematic's missing centre; the margin note "Centre first. Always the centre. H." | The core, which is the brake | `[P][H#3]` |
 | 8 | Scrambled file names decode to CORE / FAILSAFE / HOLDER | The truth layers waiting in the 40% | `[P]` |
 | 9 | Hrafn's sticky note "It isn't finished. H." on the v1.0 board | The prologue line was about the product, too | `[P]` |
-| 10 | Kith staff memo: home by 19:00 on patch day | The founders knew the minute | `[P]` hook 16 |
+| 10 | Kith staff memo: home by 19:00 on patch day | The founders knew the day; they sent their own staff home | `[P]` hook 16 |
 | 11 | Sól's crayon lighthouse at Hrafn's desk | Hrafn kept it; the parent is real | `[P]` |
-| 12 | Wren's patch: seven dots, the seventh hollow | Before it fell, the seventh site was planned with no node; the scratch came later | `[P]` hook 13 `[H#10]` |
+| 12 | Wren's and Kestrel's Unbound patch: seven dots, the seventh hollow (Swift's is circled red) | The Unbound keep the seventh city as a hole, not a scratch: the Ward erased it, they remember it | `[P]` hook 13 `[H#10]` |
 | 13 | Wren's watch stopped at 23:07 | Wren relives the minute (Takemichi) | `[P]` |
 | 14 | Takemichi's "Never Runs Away" beside Wren, who ran | Character irony | `[P]` |
 | 15 | Ari's "AUDIO: INTERFERENCE" overlay | The holder carries the core's pressure | rule 8 `[H#2]` |
@@ -549,7 +550,8 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 
 ## 9. Build notes
 
-- **Solo scenes:** 4.5 to 4.11 run as one solo stretch: HQ, sub-basement, security floor, GeoFront, rooftop, cutaway. Lean: a **separate solo place** (like the prologue), entered at the HQ doors and returning you to Electric Town after 4.11. That avoids hiding other players on a rooftop. 4.13 (broadcast) is shared: one server-wide screen feed on a per-player trigger.
+- **Solo scenes:** 4.5 to 4.11 run as one solo stretch: HQ, sub-basement, security floor, GeoFront, rooftop, cutaway. Lean: a **separate solo place** (like the prologue), entered at the HQ doors and returning you to Electric Town after 4.11. That avoids hiding other players on a rooftop. 4.13 (broadcast) is client-side only: the shared screens loop Ping's normal stream for everyone else.
+- **Pacing:** a checkpoint and a goal line every 15-20 minutes, and a "Story so far" card on rejoin built from the last three recap cards. Sól's map line 4 is drawn by the player (the ruler toy).
 - **Cutscenes:** 7 in all.
   - 4.2 pan: 20 s, skippable
   - 4.6 Wren: about 40 s
@@ -559,8 +561,8 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
   - 4.11 Hrafn: about 25 s
   - 4.13 broadcast: about 40 s
   - The other scenes play in-world with text boxes.
-- **Dialogue budget:** big beats are 4.8 (8 boxes) and 4.10 (7 boxes). Every other scene has 6 boxes or fewer, except 4.6 (8, Wren's introduction; trim the "Call me Wren" box if needed). Every voiced box is 15 words or fewer.
-- **Voiced boxes:** about 50 (Sól 28, Wren 11, Kári 6+2, Ari 4, Hrafn 1). Ping, Nori and the locals are text with a voiced greeting.
+- **Dialogue budget:** big beats are 4.8 (8 boxes) and 4.10 (7 boxes). Every other scene has 6 boxes or fewer, except 4.6 (8, Wren's introduction; trim the "Call me Wren" box if needed). 4.9 is down to 5 boxes plus the pick. Every voiced box is 15 words or fewer.
+- **Voiced boxes:** about 49 (Sól 27, Wren 11, Kári 6+2, Ari 4, Hrafn 1). Ping, Nori and the locals are text with a voiced greeting.
 - **VFX:**
   - device overload and reboot screen
   - city-wide neon dip on the shared beat timer
@@ -578,11 +580,11 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
   - `kari_rehomed_shawn` (post-game payoff)
 - **Risks:**
   1. The proof can read as a loss if the alarm comes too soon. Hold the music peak and the high-five for at least 8 seconds before 60%.
-  2. Ari's look must stay stylised, never ill (hook 9 watch-out).
+  2. Ari's look must stay stylised, never ill (hook 9 watch-out): colour loss and the grey streak only, no loose clothes or weight.
   3. The chat handles must never be real Roblox users. Reserve or check the names.
-  4. Wild form rules (evolve-level wilds) need an engine flag.
-  5. The game needs a fixed ability per familiar for ability Re-threading to mean anything, but the sim rolls one per battle (BALANCE.md §2). That's a design decision before the build.
-  6. Takemichi's Time Leap is unsimulated.
+  4. Wild strays are first form only: spawn-side data, no engine flag.
+  5. The game needs a fixed ability per familiar for ability Re-threading to mean anything, but the sim rolls one per battle (BALANCE.md §2). r's design call before VS4 (lean in section 2). `makeMon` already accepts `build.ability`; confirm before calling it an engine change.
+  6. Takemichi's Time Leap is unsimulated, so it is left out of Wren's battle moveset.
 
 ---
 
@@ -591,15 +593,17 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 1. **The streamer's handle "Ping"** and the sign-off **"Stay familiar, chat."** OK? (Alternatives: "Lagless", "1UP".)
 2. **Add a tallied pick in Akihabara** (rooftop, 4.9)? Route A lists none here. Lean: yes, because Kári quotes it two minutes later.
 3. **Kári re-homes Shawn Frost** (4.12)? Lean: yes; it shows the cold turn without a line and pays off in the post-game.
-4. **Kyoto says "four lines now" `[A#52]`**, but this plan draws line 4 here, so Kyoto would have five. Fix Kyoto's count, or skip a line here? Lean: fix Kyoto to five.
-5. **Hrafn's margin note** "If the core fails, all six become site 7": include it as a 2-frame, pause-only texture? Lean: yes. It's the fairest clue in the game, and it's on screen too briefly for Sól to have read it.
+4. **Map lines:** settled in the consistency pass (line 4 here, line 5 in Kyoto). Kyoto's text should match.
+5. **Hrafn's margin note:** answered no in v2. The note that stated the ending moves into the scrambled 40%. The pause-only note is now "Centre first. Always the centre. H." OK?
 6. **Scrambled file names** decode to CORE / FAILSAFE / HOLDER? Lean: yes. Decoders earn a real spoiler, and it matches cipher lines 7 and 8.
 7. **Re-threading limits:** keep the hidden ability out of reach, along with Fidelity and source arc? And should abilities be fixed per familiar in the game (the sim rolls them per battle)?
-8. **Post-game Re-threading** when Akihabara goes dark: the bike-generator gag, or let terminals die?
-9. **Kessoku reunion** needs Kita, Nijika and Ryo placed in Cities 1 to 3. OK to ask those plans?
+8. **Post-game Re-threading** when Akihabara goes dark: one terminal on the streamer's generator (decided), or let terminals die?
+9. **Kessoku reunion** is now one quest across Cape Town (SQ5, set-up) and here (6.3, payoff). Kita, Nijika and Ryo are already placed in Hawaii and Cape Town. OK?
 10. **Ari's ace:** I used Goku (Route A v3). Perception's egg 20 still says Gojo; that should be updated there.
-11. **Level frame:** Warden 4's ace at 42 (+9 per city). Confirm against Cities 2 and 3.
+11. **Level frame:** Warden 4's ace at 42; it matches Hawaii (23), Cape Town (33) and the consistency pass.
 12. **Wren's line "Hawaii went wrong. That's on me."** makes Wren the leader behind Fire Mountain. OK, or should Wren stay unaware of the lieutenant's strike?
+13. **Ari's off-mic line** was "Three months. Feels like ten years." `[C]`. City 1 alone is already +3 months, so v2 makes it "Five months." Keep the canon wording somewhere else, or accept the count change?
+14. **Exit direction:** this plan exits north-west up the Tokyo-3 ridge; Kyoto's file enters from an "east exit". Lean: Kyoto changes to match (north-west).
 
 ---
 
@@ -612,3 +616,24 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 - **#9** (shelters as batteries): the shelter load meter and its cables; Shawn Frost.
 - **#10** (seventh city): Bleed site 7, Wren's patch and watch, cipher line 5, glyph W, no_node.
 - **#11** (Kári the spare): Kári's keycard and jacket; ravenwatch's "proud of you".
+
+---
+
+## Changes in v2
+
+- 4.1: The pause-only margin note is now "Centre first. Always the centre. H."; "If the core fails, all six become site 7." moves into the scrambled 40%; open question 5 answered no; clue 7 updated.
+- 4.2: Sól no longer sends photos over the network: "I told Kári to come up. No photos. Paper only."
+- 4.3: Ari's broadcast is client-side only; other players' screens loop Ping's normal stream; build notes updated.
+- 4.4: Bocchi is one quest across two cities (Cape Town SQ5 set-up, 6.3 payoff); the box is now a practice booth ("She's mid-solo in there. She'll come out for a full band."); the stale Reykjavík dependency note is removed.
+- 4.5 (changed by the brief): the overload reboot shows "Familiar v0.9.1", not v0.9.2 or v0.9 (launch); clue 2 updated.
+- 4.6: Sól's "What city?" is now "The one we saw from Skypiea?"
+- 4.7: Wren uses the standard battle AI; Time Leap is left out of Takemichi's battle moveset; the Kyoto hand-off is a cutscene.
+- 4.8: Re-threading's fixed ability is flagged as r's design call before VS4, with the lean (roll once at bind, store it) and the note that `makeMon` already takes `build.ability`.
+- 4.9: Cut "Not posting yet. Sixty percent is a rumour." and "So. What now?"; Wren's "their eyes" exchange stays.
+- 4.10: The lieutenant is named Kestrel throughout; the nodding Skypiea figure is kept but named Swift (the brief makes Swift a separate person).
+- 4.11 (changed by the brief): the variants stay as the brief sets them: Ward logo with the seventh scratched off, Kith poster with seven filled, Unbound patches (Wren, Kestrel) with it hollow, Swift's circled red. Wren's patch is now described as the standard Unbound patch, not a "pre-launch Ward patch"; clue 12 rewritten.
+- 4.12: Clue 10 now reads "The founders knew the day; they sent their own staff home."
+- 4.13: Cut "a looser jacket"; colour loss and the grey streak only.
+- 4.14: The ridge top is always night (6.1); the wild-form note is spawn-side, not engine work. The east/north-west exit mismatch is an open question and a hand-off to Kyoto.
+- Brief: wild strays are first form only (the "wild form rule" replaced; Baymax, Zenitsu and Kirito wild entries set to first form); the post-game terminal runs on the streamer's generator (no bike); Hrafn's Senku is stage 1 in the cutaway; Ari's "Three months" became "Five months" to fit the timeline (open question 13); open questions 4, 9 and 11 updated as settled.
+- Cross-city E and F: the player draws line 4 with the ruler toy; build notes add checkpoints, goal lines and a "Story so far" card; voiced boxes now 49.

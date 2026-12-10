@@ -15,6 +15,8 @@ Draft for r. Nothing here is final. Built on route A v3 (`routes/A-canon.md`), c
 **First reading:** the lonely, angry last stretch before the summit. You get stronger, you finish the map, you beat Kári for good, and the mentor finally admits you're the best.
 **Second reading:** every scene is a rehearsal of your death. The Revenant in the League jacket is you, later. Kári's "backup" line is the plan. Hrafn's hug is a farewell to the anchor.
 
+**Story time:** about +6 months after patch day: late November, cold. Breath fogs, frost on the cobbles, lamps lit by four. No day counts on screen.
+
 **Target playtime:** 2.5 to 3.5 hours (route in about 40 min, city and side quests about 90 min, arena about 30 min, bridge and gatehouse about 15 min). It is the last full city, so it can be longer than the others, but no single talk scene runs over about 90 seconds.
 
 **Mood curve.**
@@ -39,10 +41,10 @@ Prague sits at the end of the region's ring, before the summit road. Its Knot is
 
 | # | Place | What's there | Tag |
 |---|---|---|---|
-| 1 | **Kyoto's north gatehouse** | Where Sól turns back (scene 6.1). Shared boundary with the Kyoto page. | `[A#54]` |
+| 1 | **The Kyoto-Prague gatehouse** | Where Sól turns back (scene 6.1). Shared boundary with the Kyoto page (same name there). | `[A#54]` |
 | 2 | **The Bohemian road** (route in) | Pine forest and grassland in red dusk. Four route trainers. One Fray where the road crosses Prague's spoke (the seam to the summit). First Revenant (scripted). | `[P][K3]` |
-| 3 | **Carne Village** (rest stop on the road) | A small walled farm village (Overlord's Carne, merged). Heal, shop (Strong Threads, Revenant Threads `[P]`). A gag: the villagers' "very polite goblins" are three Gobta. | `[P]` |
-| 4 | **The Great Tomb of Nazarick** | A grass mound with a vast sealed gate, behind a Ward seal like Loch Ness. Static is thick at the seal. Seen, never entered before the post-game. The escaped starter's first sighting is on its crest. | `[C]` landmark, seal `[P]` |
+| 3 | **Carne Village** (rest stop on the road) | A small walled farm village (Overlord's Carne, merged). Heal, shop (Silk Threads, Revenant Threads `[P]`). A gag: the villagers' "very polite goblins" are three Gobta. | `[P]` |
+| 4 | **The Great Tomb of Nazarick** | A grass mound with a vast sealed gate, behind a Ward seal like Loch Ness. Static is thick at the seal. Seen, never entered in the main game. In the post-game the seal is dead (it ran on node power, like Loch Ness's), and after Knot 6 Ainz waits inside as Prague's first Knot echo. The escaped starter's first sighting is on its crest. | `[C]` landmark, seal `[P]` |
 | 5 | **Old Town** (Prague proper) | Cobbles, spires, the astronomical clock (the Orloj), a big Ward screen showing Ari, the marionette theatre, Unbound graffiti. Main city Fray on the Kampa side streets. Ward shelter (doors open inward, as everywhere). | `[P]` |
 | 6 | **Anteiku** | The Prague café and rest stop: heal, shop, the "Hand-dripped coffee" item. A Kaneki stray sits in the corner booth (side quest). | `[C]` landmark, details `[P]` |
 | 7 | **Hellsing Manor** | The aristocrat's family house next to the arena grounds. Trend-era League trophies, the ranking board, the ornate chair, a sealed coffin in the basement. Gatehouse-style front desk where the arena is registered. | `[C]` landmark, merges with the aristocrat's house `[P]` |
@@ -51,9 +53,9 @@ Prague sits at the end of the region's ring, before the summit road. Its Knot is
 | 10 | **Charles Bridge and the Vltava Fray** | The stone bridge with its statues, lamps lit, red mist over the river. The newest Fray opened under its arches last week. The final rival battle. | `[C]` battle, bridge `[P]` |
 | 11 | **Prague gatehouse** | The exit to the summit road. Sól's map goes on the wall table. Hrafn waits here. | `[A#60]` |
 
-**Heal points:** Carne Village, Anteiku, Hellsing Manor front desk. **Shops:** Carne Village, Anteiku. **Gatehouses:** Kyoto north (in), Prague (out).
+**Heal points:** Carne Village, Anteiku, Hellsing Manor front desk. **Shops:** Carne Village, Anteiku. **Gatehouses:** Kyoto-Prague (in), Prague (out).
 
-**Threads in Prague** `[P]`: Strong Threads (from Cape Town's update) as normal. **Revenant Threads**: a dark-red spool, a small bonus against Revenants only. Patch-note text in the shop: "Steadies unstable copies." Second reading: the Ward knows exactly what a Revenant is.
+**Threads in Prague** `[P]`: Silk Threads (from Cape Town's update, device v0.9.1) as normal. **Revenant Threads**: a dark-red spool, a small bonus against Revenants only. Patch-note text in the shop: "Steadies unstable copies." Second reading: the Ward knows exactly what a Revenant is. (A bind-odds item, not a battle rule.)
 
 ---
 
@@ -63,9 +65,9 @@ Scene numbers are Prague-local (6.x). The route A beat is in the tag.
 
 ### 6.1 The split `[A#54][C][P]` **SOLO**
 
-- **When:** right after the Kyoto badge. **Where:** Kyoto's north gatehouse, dawn. **Who:** you, Sól.
+- **When:** right after the Kyoto badge. **Where:** the Kyoto-Prague gatehouse, dawn. **Who:** you, Sól.
 - **Shots.**
-  1. `set: gatehouse` The gatehouse bench. Sól sits with the paper map on their knees. Five lines on it; the fifth (Kyoto's) is fresh pencil. Cap: "Kyoto's north gate. Morning."
+  1. `set: gatehouse` The gatehouse bench. Sól sits with the paper map on their knees. Five lines on it; the fifth (Kyoto's) is fresh pencil. **One crow (not two) sits on the gatehouse roof** (Kyoto egg 5: two always sat on Hikawa's gate). Cap: "The Kyoto-Prague gate. Morning."
   2. Close on Sól's hands folding the map. They don't look up.
   3. Sól stands, presses the map into your hands. Cap: "Sól gives you the map."
   4. Wide: two roads. The Bohemian road north into red dusk; the long road home west, toward the sea. Sól walks west.
@@ -96,11 +98,11 @@ Scene numbers are Prague-local (6.x). The route A beat is in the tag.
 - **Ward app, after the bind** (text): "Revenant steadied. Thank you for helping hold the world together."
 - **Rule shown, not told:** red thread = loose. Gold thread = bound. Every later Revenant uses the same grammar `[P]`.
 
-**Revenant rules** `[C]` mechanic, specifics `[P]` (needs a familiar-db sim change first, see build notes):
-- About 1 in 5 Prague Fray encounters is a Revenant: the same species, +3 levels, red-mist look.
+**Revenant rules** `[C]` mechanic, specifics `[P]` (no battle-rule change: everything below lives in encounters, visuals and the overworld):
+- About 1 in 5 Prague Fray encounters is a Revenant: the same species, +3 levels, red-mist look, **always first stage** (they're loose, unfinished copies; like every wild stray).
 - Revenants **come to you** in the overworld: a visible mist trail, walking pace, always in front of you, never from behind or off-screen. You can walk away.
-- In battle, a Revenant only uses attacking moves and can't be fled from once engaged (it follows you). Binding works with normal odds once its HP is low; Revenant Threads add a small bonus.
-- **Binding one calms it** `[C]`: the mist peels off and it joins as a normal familiar with a bond head start `[P]` (it evolves a little sooner). Reading: a bond is exactly what it was missing.
+- Once engaged, you **can't flee**: an encounter flag set outside the battle engine, the same way trainer battles block running. Battle AI and rules are the normal wild ones. Binding works with normal odds once its HP is low; Revenant Threads add a small bonus.
+- **Binding one calms it** `[C]`: the mist peels off and it joins as a normal familiar. Reading: a bond is exactly what it was missing.
 - **Why Prague** `[P][H#6]`: Prague's Knot is the deepest. Strays near it pull in more of their own data than a copy can hold. Data can't be deleted, only anchored, so they stay loose and angry until something holds them.
 
 ### 6.3 Carne Village and the tomb `[P]`
@@ -114,13 +116,13 @@ Scene numbers are Prague-local (6.x). The route A beat is in the tag.
   - Villager: "Our goblins are very polite. Mostly."
   - Seal inspector: "Ten floors down, they say. The Ward says don't knock."
   - Seal inspector: "Static's worse at night. Like something down there is breathing."
-- **Mystery left open on purpose** `[P]`: Nazarick is sealed and nobody tells you why. It opens in the post-game (section 4). This is the chapter's "truck": a real, visible oddity with a real answer later.
+- **Mystery left open on purpose** `[P]`: Nazarick is sealed and nobody tells you why. The answer, stated plainly: the seal ran on node power and is dead in the post-game; after Knot 6 (PG-17) Ainz waits ten floors down as **Prague's first Knot echo** (the echo update, `later` lane). This is the chapter's "truck": a real, visible oddity with a real answer later.
 
 ### 6.4 Arrival: Old Town `[P]`
 
 - **When:** entering Prague. **Where:** Old Town square. **Who:** townsfolk, Ari on a screen, the clock-keeper.
 - **Shots.**
-  1. Wide: spires in red mist, lamps on in the daytime. The Orloj on the old town hall. Cap: "Prague."
+  1. Wide: spires in red mist, lamps on in the daytime, frost on the cobbles, breath fogging. The Orloj on the old town hall. Cap: "Prague. Late November."
   2. The Orloj: the skeleton figure turns its hourglass. The mist in the square thickens for two seconds, then thins. (It does this on the region's shared heartbeat, about every 90 seconds `[P]`, perception hook 15.)
   3. The Ward screen: Ari, mid-interview, muted, captions only: "CHAMPION ARI: STABILITY AT RECORD HIGHS." The grey streak in Ari's hair is wider than in Akihabara. Ari's Goku stands at the edge of the frame, facing out `[H#2]`.
   4. A wall by the shelter: Unbound graffiti, a small stitched wren and a line of stitch glyphs. Decoded: **THEY LET IT FALL** (true) `[P]`.
@@ -138,14 +140,14 @@ The escaped third starter from the coast road `[C]` returns as a Revenant `[P]`.
 - **Which one:** the one neither of you took. You Tanjiro, Kári Deku, it's Ayanokoji. You Deku, Kári Ayanokoji, it's Tanjiro. You Ayanokoji, Kári Tanjiro, it's Deku.
 - **Shots.**
   1. Second sighting: the Anteiku roof, red mist, the same small shape. It runs along the gutters ahead of you, then drops into the Kampa streets.
-  2. Kampa: a dead-end courtyard. It turns. Red thread pours off it. It is still in its **first stage** at Lv 50.
+  2. Kampa: a dead-end courtyard. It turns. Red thread pours off it. It is still in its **first stage** at Lv 54.
   3. Battle (Revenant rules; it opens with the first move it would have learned at Lv 1).
   4. The bind. The red unpicks; gold stitches. It sits down in the courtyard.
   5. Your starter (the one you took on the coast road) walks over and sits beside it. Two of the three. Hold four seconds. No music swell; a soft version of the coast road theme.
   6. Dex entry fills.
-- **Dex entry** (text) `[P]`: "First seen: coast road. Bound: Prague. It never bonded, so it never grew. It seems to find you familiar."
+- **Dex entry** (text) `[P]`: "First seen: coast road. Bound: Prague. It never grew. It seems to find you familiar."
 - **Device prompt** `[P]`: "Send photo to Sól?" Yes sends it. Sól (text, a minute later): "The coast road one?! Viti says hi to it."
-- **After the bind** `[P]`: it has the levels of a Lv 50 but the bond of a newborn, so it evolves twice in quick succession as the bond fills. Players will say "it grew up all at once." Theory hook: strays can't evolve without a bond, so every evolved familiar you ever fought was held by someone.
+- **After the bind** `[P]`: it is Lv 54 in its first form, so it evolves on its next two level-ups by the normal level rule. Players will say "it grew up all at once."
 
 ### 6.6 Hellsing Manor: the aristocrat `[P][H#5]`
 
@@ -168,24 +170,24 @@ The escaped third starter from the coast road `[C]` returns as a Revenant `[P]`.
 
 The seed for the ending: a person becomes a copy, and nobody can hold it.
 
-- **When:** straight after 6.6. **Where:** the Infinity Castle's lower floors, the old trend-era seat. **Who:** you, the aristocrat, two Revenants, the aristocrat's Revenant.
-- **Part 1: the stair (duo battle)** `[P]`. Two Revenants come up the stair: Yor and Guts, Lv 52. Duo battle, you beside the aristocrat (their Yami Lv 54 and Kaneki Lv 54). Teaches double Revenant pressure and shows the Warden can fight before you fight them. Aristocrat after: "They come up toward the node. Everything down here does."
-- **Part 2: the old seat. Shots.**
+- **When:** straight after 6.6. **Where:** the Infinity Castle's lower floors, the old trend-era seat. **Who:** you, the aristocrat, the aristocrat's Revenant.
+- **The old seat. Shots.**
   1. A round hall, the room upside down above you, mist knee-high. In the middle, old Kith arena benches. On the lowest bench sits a figure in a **trend-era League jacket, number 2**. Dark-red thread drifts off it toward the ceiling, toward the node.
   2. It stands. It doesn't charge. It looks at the aristocrat, then at you, the way a stray looks at anyone: like nobody.
   3. Prompt: THREAD. The player performs the bind motion (flick open, draw the thread). The gold thread reaches it **and slides off**, like rain off glass. Device text: "No bond found."
   4. The aristocrat sets a small radio on the bench. It plays the trend-era League theme, tinny. The Revenant sits back down and taps the rhythm on the bench.
   5. Close on the aristocrat's gloved hand on the radio. Close on the jacket's number 2. Cut to the stair.
-- **Lines** (text; the big beat, 8 boxes):
+- **Lines** (text; the big beat, 9 boxes):
   - Aristocrat: "Mind the mist. It's thicker near the old seat."
   - Aristocrat: "They were a person. Then a story about one." `[C]` route A
   - (after the thread slides off) Aristocrat: "They never let anyone close. Nobody can hold them now." `[C]`
+  - Aristocrat: "I try every night. It slides off me too." `[P]` (sets up PG-17: with the skim gone, it holds)
   - Aristocrat: "Patch day, they walked into the Knot to bind something huge."
-  - Aristocrat: "The Threads couldn't hold it. They didn't let go." `[C][H#8]`
+  - Aristocrat: "Their old Kith device couldn't hold it. They didn't let go." `[C][H#8]` (a trend-era toy, not a Thread: nothing was skimming on patch day, rule 2)
   - Aristocrat: "Only the deep places take people." `[C][N#2]`
   - Aristocrat: "Their face is still familiar. That's all that's left." `[P]` (title drop)
   - Aristocrat: "I come down most nights. They still like the old theme."
-- **First reading:** a ghost story and a sad Warden. **Second reading:** this is exactly what happens to you at the core: too much data to hold, you don't let go, you become a copy. And a person's copy answers only someone they bonded with (rule 6): Dalibor let nobody close, so nothing can hold them. You bonded with Kári, so familiar-you will answer Kári.
+- **First reading:** a ghost story and a sad Warden. **Second reading:** this is exactly what happens to you at the core: too much data to hold, you don't let go, you become a copy. And a person's copy answers only someone they bonded with (rule 6): Dalibor let nobody close, so nothing can hold them. You bonded with Kári, so familiar-you will answer Kári. **Rule 6 extension** `[P]`, r to approve: a person's copy also needs an un-skimmed thread. That's why the aristocrat's nightly tries slide off until the core is dead (PG-17), and why familiar-you can only be bound after the core dies.
 - **The something huge** `[P]`: the Knot-born stray Dalibor tried to bind was Johan. Not said here; the Knot keeper says it in 6.8.
 
 ### 6.8 Kinderheim 511: Johan, watched `[A#57][P]`
@@ -196,7 +198,7 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
   2. At the end, one door with no number. A Ward Keeper sits on a folding chair facing it with a flask and a logbook.
   3. The door has a small window. You look through. Long corridor beyond, red mist low on the floor. At the far end, a pale figure sits on a child's bed reading a picture book.
   4. He looks up. He smiles. He turns a page. He doesn't move toward you; the camera doesn't move either. Your static climbs one notch; the gold in it brightens.
-  5. Back on the keeper, writing in the logbook. The page header: "Watch log, day 104" (one entry per day since patch day; the number tracks real days in story time `[P]`).
+  5. Back on the keeper, writing in the logbook. The page header: "Watch log. November." One line per day since patch day, and the book is thick `[P]`.
 - **Lines** (text):
   - Keeper: "Every door says 511. Except that one."
   - Keeper: "We watch him. We don't bind him. Nobody can."
@@ -263,7 +265,7 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
   - The sixth line runs north and meets the other five at one point: the summit. The map does nothing else. No sound, no fanfare, no text. It just meets.
   - Sól's last note under the five lines is "OK." You can't write anything.
 - **Part 2: Hrafn. Shots.**
-  1. The door opens. Hrafn, travel coat, Senku at their side. Cap: none.
+  1. The door opens. Hrafn, travel coat, Senku (stage 1) at their side. Cap: none.
   2. Hrafn looks at the badge case. A small, real smile.
   3. Hrafn's eyes pass over the map on the table. No reaction at all. (Hrafn never lies and never tells.)
   4. Hrafn glances at your device, at the gold-flecked static.
@@ -272,7 +274,7 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
 - **Lines** (voiced, Hrafn):
   - Hrafn: "Six badges. I watched every one."
   - Hrafn: "You'll be the strongest Keeper in the region. The world needs that." `[C]`
-  - (at the device) Hrafn: "Strong reading. Good." `[P]` (round 2 critique N10: Hrafn sees your reading and takes it for the strongest anchor they've measured. Optional, r to decide.)
+  - (at the device) Hrafn: "Strong reading. Good." `[C]` (consistency pass: Hrafn sees your reading and takes it for the strongest anchor they've measured.)
   - (after the hug) Hrafn: "Sól will be at the ceremony. So will I."
 - **First reading:** the mentor finally proud of you, a reconciliation. **Second reading:** the founder hugging the next anchor, reading your pressure as strength, standing in front of the diagram of the machine that will kill you.
 
@@ -280,56 +282,56 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
 
 ## 4. Fray encounter tables
 
-**Rules used.** Each table leans Dark + Blood plus Neutral, with a little Light/Spirit spill from Kyoto on the road in. Tiers climb as in Pokémon: City 1 was first-route plus rare pre-mid; Prague is mid common, post-mid uncommon, pseudo rare. **Strays appear at their first stage** `[P]` (evolution needs a bond, canon's evolution row); "Types" below are first-stage types. Levels assume the Kyoto Warden ace near Lv 50 and Prague's near 58 (+8-9 per city). All ids checked against `characters.json`. Legendaries and mythical villains: post-game only.
+**Rules used.** Each table leans Dark + Blood plus Neutral, with a little Light/Spirit spill from Kyoto on the road in. Tiers climb as in Pokémon: City 1 was first-route plus rare pre-mid; Prague is mid common, post-mid uncommon, pseudo rare. **Wild strays appear only in their first form** (settled rule, every city; scripted story familiars are the only exception). They evolve by the normal level rule once bound. "Types" below are first-form types. Levels follow the consistency curve: Kyoto Warden ace 51, Prague's 58. All ids checked against `characters.json`. Legendaries and mythical villains: post-game only.
 
-**Revenant variant** (any non-scripted row): about 1 in 5 encounters in the Old Town and Vltava Frays, 1 in 8 on the road; +3 levels; red-mist look.
+**Revenant variant** (any non-scripted row): about 1 in 5 encounters in the Old Town and Vltava Frays, 1 in 8 on the road; +3 levels; red-mist look; always first stage; can't flee (encounter flag).
 
 ### The Bohemian road Fray (where the road crosses Prague's spoke)
 
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
-| Yor (`yor`) | Blood, Dark | Mid | Common | 44-48 | 10 | `[P]` |
-| Yami (`yami`) | Dark | Mid | Common | 44-48 | 10 | `[P]` |
-| Nanami (`nanami`) | Neutral | Mid | Common | 44-48 | 10 | `[P]` |
-| Nezuko (`nezuko`) | Blood | Mid | Common | 44-48 | 8 | `[P]` |
-| Coco (`coco`) | Blood | Pre-mid | Common | 44-48 | 8 | `[P]` |
-| Sanemi (`sanemi`) | Wind, Blood | Mid | Common | 44-48 | 6 | `[P]` |
-| Hinata (`hinata`) | Blood, Light | Pre-mid | Uncommon | 44-48 | 4 | `[P]` Kyoto spill |
-| Anya (`anya`) | Spirit | Mid | Uncommon | 44-48 | 4 | `[P]` Kyoto spill |
-| Guts (`guts`) | Blood | Post-mid | Uncommon | 45-48 | 3 | `[P]` |
-| Dante (`dante`) | Dark | Post-mid | Uncommon | 45-48 | 3 | `[P]` |
-| Sung Jin-Woo (`sung-jin-woo`) | Neutral | Pseudo | Rare find | 46-48 | 1 | `[P]` near the tomb: the Shadow Monarch by the tomb of the dead |
+| Yor (`yor`) | Blood, Dark | Mid | Common | 49-53 | 10 | `[P]` |
+| Yami (`yami`) | Dark | Mid | Common | 49-53 | 10 | `[P]` |
+| Nanami (`nanami`) | Neutral | Mid | Common | 49-53 | 10 | `[P]` |
+| Nezuko (`nezuko`) | Blood | Mid | Common | 49-53 | 8 | `[P]` |
+| Coco (`coco`) | Blood | Pre-mid | Common | 49-53 | 8 | `[P]` |
+| Sanemi (`sanemi`) | Wind, Blood | Mid | Common | 49-53 | 6 | `[P]` |
+| Hinata (`hinata`) | Blood, Light | Pre-mid | Uncommon | 49-53 | 4 | `[P]` Kyoto spill |
+| Anya (`anya`) | Spirit | Mid | Uncommon | 49-53 | 4 | `[P]` Kyoto spill |
+| Guts (`guts`) | Blood | Post-mid | Uncommon | 50-53 | 3 | `[P]` |
+| Dante (`dante`) | Dark | Post-mid | Uncommon | 50-53 | 3 | `[P]` |
+| Sung Jin-Woo (`sung-jin-woo`) | Neutral | Pseudo | Rare find | 51-53 | 1 | `[P]` near the tomb: the Shadow Monarch by the tomb of the dead |
 
-Scripted: the first Revenant (Yor, Lv 47) in 6.2.
+Scripted: the first Revenant (Yor, Lv 52) in 6.2.
 
 ### Old Town Fray (the Kampa side streets)
 
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
-| Yor (`yor`) | Blood, Dark | Mid | Common | 47-51 | 10 | `[P]` |
-| Yami (`yami`) | Dark | Mid | Common | 47-51 | 10 | `[P]` |
-| Nezuko (`nezuko`) | Blood | Mid | Common | 47-51 | 8 | `[P]` |
-| Nanami (`nanami`) | Neutral | Mid | Common | 47-51 | 8 | `[P]` |
-| Kaneki (`kaneki`) | Blood | Post-mid | Uncommon | 48-51 | 5 | `[P]` Anteiku's district |
-| Guts (`guts`) | Blood | Post-mid | Uncommon | 48-51 | 4 | `[P]` |
-| Zoro (`zoro`) | Neutral | Post-mid | Uncommon | 48-51 | 4 | `[P]` "lost" egg: always found in the wrong street |
-| Meliodas (`meliodas`) | Neutral | Post-mid | Uncommon | 48-51 | 3 | `[P]` |
-| Kenpachi (`kenpachi`) | Spirit, Blood | Post-mid | Uncommon | 48-51 | 3 | `[P]` |
-| Denji (`denji`) | Blood | Pseudo | Rare find | 49-51 | 1 | `[P]` |
+| Yor (`yor`) | Blood, Dark | Mid | Common | 51-55 | 10 | `[P]` |
+| Yami (`yami`) | Dark | Mid | Common | 51-55 | 10 | `[P]` |
+| Nezuko (`nezuko`) | Blood | Mid | Common | 51-55 | 8 | `[P]` |
+| Nanami (`nanami`) | Neutral | Mid | Common | 51-55 | 8 | `[P]` |
+| Kaneki (`kaneki`) | Blood | Post-mid | Uncommon | 52-55 | 5 | `[P]` Anteiku's district |
+| Guts (`guts`) | Blood | Post-mid | Uncommon | 52-55 | 4 | `[P]` |
+| Zoro (`zoro`) | Neutral | Post-mid | Uncommon | 52-55 | 4 | `[P]` "lost" egg: always found in the wrong street |
+| Meliodas (`meliodas`) | Neutral | Post-mid | Uncommon | 52-55 | 3 | `[P]` |
+| Kenpachi (`kenpachi`) | Spirit, Blood | Post-mid | Uncommon | 52-55 | 3 | `[P]` |
+| Denji (`denji`) | Blood | Pseudo | Rare find | 53-55 | 1 | `[P]` |
 
-Scripted: the one that ran (your missing starter, first stage, Lv 50, always a Revenant) in 6.5. Side quest: Kaneki in Anteiku (section 6).
+Scripted: the one that ran (your missing starter, first stage, Lv 54, always a Revenant) in 6.5. Side quest: Kaneki in Anteiku (section 6).
 
 ### Vltava Fray (under Charles Bridge; the newest Fray, opens after the badge)
 
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
-| Yor (`yor`) | Blood, Dark | Mid | Common | 50-53 | 8 | `[P]` |
-| Rem (`rem`) | Water | Mid | Common | 50-53 | 8 | `[P]` river; later Water/Blood |
-| Kaneki (`kaneki`) | Blood | Post-mid | Common | 50-53 | 6 | `[P]` |
-| Dante (`dante`) | Dark | Post-mid | Uncommon | 50-53 | 5 | `[P]` |
-| Kagami (`kagami`) | Ice, Blood | Post-mid | Uncommon | 50-53 | 4 | `[P]` |
-| Zoro (`zoro`) | Neutral | Post-mid | Uncommon | 50-53 | 4 | `[P]` |
-| Asta (`asta`) | Neutral | Pseudo | Rare find | 51-53 | 1 | `[P]` Yami's squad egg: Asta only here, Yami in every Prague Fray |
+| Yor (`yor`) | Blood, Dark | Mid | Common | 54-57 | 8 | `[P]` |
+| Rem (`rem`) | Water | Mid | Common | 54-57 | 8 | `[P]` river; later Water/Blood |
+| Kaneki (`kaneki`) | Blood | Post-mid | Common | 54-57 | 6 | `[P]` |
+| Dante (`dante`) | Dark | Post-mid | Uncommon | 54-57 | 5 | `[P]` |
+| Kagami (`kagami`) | Ice, Blood | Post-mid | Uncommon | 54-57 | 4 | `[P]` |
+| Zoro (`zoro`) | Neutral | Post-mid | Uncommon | 54-57 | 4 | `[P]` |
+| Asta (`asta`) | Neutral | Pseudo | Rare find | 55-57 | 1 | `[P]` Yami's squad egg: Asta only here, Yami in every Prague Fray |
 
 ### Kinderheim 511 (the Knot), post-game only
 
@@ -359,8 +361,8 @@ Johan's move list has **"Nameless Monster" at Lv 55** in the data. Fitting, and 
   1. Kári's own starter (the next on the cycle from yours), final stage, at the level of your highest familiar.
   2-6. Your other five party species, in your party order, each with the four moves **you** used most on that species, at the same level as yours. Starters are skipped (route A rule), so if your party holds a starter (including the one that ran), Kári fills that slot from the fallback.
   - Level clamp: 52 to 60 per familiar.
-  - **Fallback** (type-matched to Prague, used if your party has fewer than six non-starters): Yor 56, Dante 56, Kaneki 56, Guts 57, Denji 57.
-- **Example** (you Tanjiro; party of Tanjiro, the one that ran (Ayanokoji), Nami, Yami, Kaneki, Rem, all near 56): Kári has Deku (final, Wind/Dark) 58, fallback Yor 56 (in place of Ayanokoji), plus your Nami, Yami, Kaneki, Rem with your moves, levels matched.
+  - **Fallback:** the one 15-type table from the Akihabara file (also used in Kyoto), matched to the type of the slot it fills. For example Neutral `zoro`, Dark `yami`, Blood `nezuko`, Fire `rengoku`.
+- **Example** (you Tanjiro; party of Tanjiro, the one that ran (Ayanokoji), Nami, Yami, Kaneki, Rem, all near 56): Kári has Deku (final, Wind/Dark) 58, fallback Zoro 56 (Neutral, in place of Ayanokoji), plus your Nami, Yami, Kaneki, Rem with your moves, levels matched.
 - **Gimmick:** the fight you'd have against yourself. Kári leads with your lead.
 - **Static line 4 echo** `[P]`: if frame-stepped, the device shows MATCH 100%: BACKUP. (Line 4 in Cape Town read 71%. Uses the real match value; in Prague it is always 100% by construction.)
 
@@ -368,41 +370,37 @@ Johan's move list has **"Nameless Monster" at Lv 55** in the data. Fitting, and 
 
 | Trainer (id) | Where | Personality, one line | Team | Tag |
 |---|---|---|---|---|
-| Night-shift Keeper (`night-keeper`) | Bohemian road | Tired, by the book. "Overtime again. The tomb hums louder at night." | Nanami 45, Yami 46 | `[P]` |
-| Goblin wrangler (`goblin-wrangler`) | Carne Village gate | Cheerful, gag. "They're very polite. Mostly." | Gobta 44, Gobta 44, Gobta 45 | `[P]` gag |
-| Trend-era veteran (`trend-veteran`) | Bohemian road | Nostalgic, old Kith League jacket. "Back then losing was fun. Nobody tore." | Coco 45, Sanemi 46, Yor 47 | `[P]` |
-| Seal inspector (`seal-inspector`) | Nazarick seal | Curious, a bit spooked. "Ten floors down, they say." | Hinata 45, Anya 46, Dante 47 | `[P]` |
-| Puppeteer's apprentice (`puppet-apprentice`) | Old Town, theatre steps | Theatrical, talks to their strings. "Every story needs someone pulling." | Nezuko 48, Meliodas 49 | `[P]` |
-| Off-duty barista (`anteiku-barista`) | Kampa, near Anteiku | Quiet, polite, stronger than they look. "Order first. Then we fight." | Kaneki 49, Yor 49, Nanami 50 | `[P]` |
+| Night-shift Keeper (`night-keeper`) | Bohemian road | Tired, by the book. "Overtime again. The tomb hums louder at night." | Nanami 50, Yami 51 | `[P]` |
+| Goblin wrangler (`goblin-wrangler`) | Carne Village gate | Cheerful, gag. "They're very polite. Mostly." | Gobta 49, Gobta 49, Gobta 50 | `[P]` gag |
+| Trend-era veteran (`trend-veteran`) | Bohemian road | Nostalgic, old Kith League jacket. "Back then losing was fun. Nobody tore." | Coco 50, Sanemi 51, Yor 52 | `[P]` |
+| Seal inspector (`seal-inspector`) | Nazarick seal | Curious, a bit spooked. "Ten floors down, they say." | Hinata 50, Anya 51, Dante 52 | `[P]` |
+| Puppeteer's apprentice (`puppet-apprentice`) | Old Town, theatre steps | Theatrical, talks to their strings. "Every story needs someone pulling." | Nezuko 52, Meliodas 53 | `[P]` |
+| Off-duty barista (`anteiku-barista`) | Kampa, near Anteiku | Quiet, polite, stronger than they look. "Order first. Then we fight." | Kaneki 53, Yor 53, Nanami 54 | `[P]` |
 
 ### Arena trainers (the maze)
 
 | Trainer (id) | Personality | Team | Tag |
 |---|---|---|---|
-| Manor footman (`manor-footman`) | Never speaks; bows before and after. Text: "(The footman bows.)" | Yami 52, Yor 52 | `[P]` |
-| Lantern keeper (`lantern-keeper`) | Carries a lantern that never lights. "The Warden says we don't need it. Your noise is enough." | Guts 53, Kenpachi 53 | `[P]` |
+| Manor footman (`manor-footman`) | Never speaks; bows before and after. Text: "(The footman bows.)" | Yami 55, Yor 55 | `[P]` |
+| Lantern keeper (`lantern-keeper`) | Carries a lantern that never lights. "The Warden says we don't need it. Your noise is enough." | Guts 56, Kenpachi 56 | `[P]` |
 
 ### The aristocrat (Warden 6) `[C]` team `[P]`
 
-Fully evolved, as every Warden's team is `[C]`. About +8 levels over Kyoto's ace.
+Fully evolved, as every Warden's team is `[C]`. Ace 58, +7 over Kyoto's ace of 51 (consistency curve).
 
 | Slot | Familiar (id), final stage | Types | Level | Note |
 |---|---|---|---|---|
-| 1 | Yor (`yor`) | Blood, Dark | 54 | Opener, just past her Lv 45 move |
-| 2 | Sin Devil Trigger Dante (`dante`) | Dark, Lightning | 55 | Lands on his Lv 55 move |
-| 3 | Centipede Kaneki (`kaneki`) | Blood, Beast | 55 | Anteiku's own |
-| 4 | Berserker Armour Guts (`guts`) | Blood, Dark | 56 | Just past his Lv 55 move |
+| 1 | Yor (`yor`) | Blood, Dark | 55 | Opener, just past her Lv 45 move |
+| 2 | Sin Devil Trigger Dante (`dante`) | Dark, Lightning | 56 | Just past his Lv 55 move |
+| 3 | Centipede Kaneki (`kaneki`) | Blood, Beast | 56 | Anteiku's own |
+| 4 | Berserker Armour Guts (`guts`) | Blood, Dark | 57 | Just past his Lv 55 move |
 | 5 | Shadow Monarch Jin-woo (`sung-jin-woo`) | Dark, Spirit | 58 | Ace. A king who raises the dead as loyal shadows: a Warden who keeps the dead close `[P]` |
 
 Battle gimmick: none in the rules; the maze is the challenge. Levels should be checked in the sim against the move list (Fern rule from City 1).
 
-### Duo battle `[P]`
-
-- **The stair, 6.7:** you + the aristocrat (Yami 54, Kaneki 54) against Revenant Yor 52 and Revenant Guts 52. Teaches Revenants in doubles and lets the Warden fight before their own battle. Optional to keep; cut it if Prague runs long.
-
 ### Story battle: the one that ran (6.5)
 
-- Your missing starter, first stage, Lv 50, Revenant rules. Opens with its Lv 1 move (for Tanjiro, "Water Breathing, Seventh Form: Drop Ripple Thrust"). Bind it to finish the trio.
+- Your missing starter, first stage, Lv 54, Revenant rules (+ the no-flee flag). Opens with its Lv 1 move (for Tanjiro, "Water Breathing, Seventh Form: Drop Ripple Thrust"). Bind it to finish the trio.
 
 ---
 
@@ -421,25 +419,20 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
   - Puppeteer: "One night the master rubbed out a letter, to let it rest."
   - Puppeteer: "The guardian slept. The children cheered. Then the river rose." (curtain)
   - The brow word is in stitch glyphs. Decoded: **TRUTH**. After the master's thumb: **RUTH** (an old word for sorrow).
-- **Reward:** marionette-string cosmetic; 5 Strong Threads.
+- **Reward:** marionette-string cosmetic; 5 Silk Threads.
 - **Meaning:** the whole ending as a children's show. Taking the word out (turning the key) stops the guardian (the core), and that's when the city floods. "Every clue is true; the conclusion is wrong" in one letter. Expect the decoded TRUTH/RUTH pair to become a pinned post.
 - **Note:** retold secular and original (clay guardian, English word), no religious imagery.
 
 ### SQ3. "The corner booth" (Anteiku) `[P]`
 - **Tied to:** Anteiku `[C]`, Kaneki, perception egg 25.
-- **Script:** Kaneki sits in the corner booth and won't battle. Buy a Hand-dripped coffee, sit opposite. Wait one heartbeat (the mist outside thickens once). Kaneki finishes the coffee and walks out to the Kampa Fray; battle and bind there (Lv 51).
+- **Script:** Kaneki sits in the corner booth and won't battle. Buy a Hand-dripped coffee, sit opposite. Wait one heartbeat (the mist outside thickens once). Kaneki finishes the coffee and walks out to the Kampa Fray; battle and bind there (Lv 53, first form, Eyepatch Kaneki).
   - Owner (text): "He's been coming in since patch day. Never orders."
   - Owner, after: "First cup he's finished. Look after him."
 - **Reward:** Kaneki (or, if declined, 3 Hand-dripped coffee).
 - **Meaning:** a stray that wanted something before it would be held. Soft echo of rule 6 (things answer who they bonded with).
 
-### SQ4. "Number two" (Hellsing Manor) `[P]`
-- **Tied to:** perception hook 20 note (the jacket number matches the board), the aristocrat `[C]`.
-- **Script:** after 6.7, read the ranking board, then a framed trend-era photo upstairs: the aristocrat and Dalibor shaking hands at a Kith League final, both in jackets, Dalibor's number 2. Bring the old radio's spare battery (found in the maze) back to the aristocrat.
-  - Aristocrat: "They lost to me nine times. Came back every week."
-  - Aristocrat: "Keep the battery. They'd want the theme loud."
-- **Reward:** a trend-era League jacket cosmetic (number 2, account-wide). Players wearing it in shared servers is free marketing for the lore, and in the post-game Kári can wear it too.
-- **Egg:** sitting in the chair by the fireplace: emote "Motivated" (perception 26).
+### SQ4. Cut `[P]`
+- Cut (Prague is overloaded). The trend-era League jacket cosmetic (number 2) moves to the PG-17 reward. The chair emote stays in 6.6.
 
 ### SQ5. "The Monster Without a Name" (Kinderheim 511) `[P]`
 - **Tied to:** Kinderheim 511 `[C]`, Johan, the seventh city's name (perception 4.3).
@@ -462,9 +455,9 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 | **Dalibor** `[name]` | The aristocrat's trend-era rival; now a Revenant copy in the old seat | Trend-era League jacket number 2, dark-red thread drifting off it | (none; taps the League theme on the bench) | `[P][N#2]`; name after Prague's Daliborka tower, a prisoner who stayed |
 | **Sól** | Your best friend, gone home | Travel bag, the map left behind | "I'll be at the ceremony." | `[C]` |
 | **Kári** | Rival, the backup | Looks like you; grey static, no gold | "They told me I'm the backup. In case you don't make it." | `[C]` line `[P]` |
-| **Hrafn** | The mentor | Travel coat, Senku at their side | "You'll be the strongest Keeper in the region. The world needs that." | `[C]` |
+| **Hrafn** | The mentor | Travel coat, Senku (stage 1) at their side | "You'll be the strongest Keeper in the region. The world needs that." | `[C]` |
 | **Knot keeper** | Ward Keeper on watch at Kinderheim 511 | Folding chair, flask, a logbook full of "No change." | "We watch him. We don't bind him. Nobody can." | `[P]` |
-| **Anteiku owner** | Café owner, heal and shop | Old, gentle, always drying a cup | "Sit. Everyone who comes this far looks like that." | `[P]` |
+| **Anteiku owner** | Café owner, heal and shop | Gentle, always drying a cup | "Sit. Everyone who comes this far looks like that." | `[P]` |
 | **Clock-keeper** | Old Town; looks after the Orloj | Oil can, pocket full of cogs | "It turns the glass every minute and a half. Not on the hour." | `[P]` |
 | **Puppeteer** | Runs the marionette theatre (SQ2) | Black gloves, strings on every finger | "Take the word out, and the guardian sleeps." | `[P]` |
 | **Seal inspector** | Ward worker at the Nazarick seal | Clipboard, ear defenders | "Static's worse at night. Like something down there is breathing." | `[P]` |
@@ -477,7 +470,7 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 | # | What players see | What it means | Source | Tag |
 |---|---|---|---|---|
 | 1 | Revenants: red thread pours off; binding swaps it for gold | Red = loose, gold = anchored. At the ending you dissolve into gold: you become the anchor | new | `[P][H#6]` |
-| 2 | The one that ran, still first stage at Lv 50 | Strays can't grow without a bond; every evolved familiar was held by someone | perception 22 | `[P]` |
+| 2 | The one that ran, still first stage at Lv 54 | Wild strays never grow; only held ones do (every wild is first form; it evolves by level once bound) | perception 22 | `[P]` |
 | 3 | The League jacket #2 and the ranking board's #2 | The Revenant was the aristocrat's rival, a real person | perception 20 note | `[P][N#2]` |
 | 4 | "They didn't let go." / "Only the deep places take people." | The holder goes with it; the core is a deep place | route A 56 | `[C][H#8][N#2]` |
 | 5 | Threads slide off the jacket Revenant: "No bond found." | A person's copy answers only someone they bonded with; familiar-you will answer Kári | route A rule 6 | `[P]` |
@@ -487,12 +480,12 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 | 9 | The aristocrat's pocket watch stopped at 23:07 | The minute the vents opened and Dalibor was taken. A sixth place for the number | perception 16 + new | `[P]` |
 | 10 | The Orloj turns its hourglass every ~90 s; the mist thickens; the maze rooms turn on the same beat | Every node pulses on the core's one beat | perception 15 | `[P]` |
 | 11 | Kinderheim 511: all doors 511 but one | The Knot door | perception 24 | `[P]` |
-| 12 | The watch log "day 104" and "Unbound not seen since Kyoto" | Story time is real; the Unbound are scattered | new | `[P]` |
+| 12 | The thick watch log ("November") and "Unbound not seen since Kyoto" | Story time is real: months, not days; the Unbound are scattered | new | `[P]` |
 | 13 | The picture book, 5 pages | Johan, and the city nobody names | new | `[P][H#10]` |
 | 14 | TRUTH / RUTH on the clay guardian's brow | The ending as a puppet show: take one letter out and the guardian sleeps | new | `[P][H#3]` |
 | 15 | Anteiku coffee: "Tastes like the only thing that tastes right." | Kaneki egg; also loneliness | perception 25 | `[P]` |
 | 16 | The chair, emote "Motivated"; bindable in the post-game | Vergil gag | perception 26 | `[P]` |
-| 17 | The Nazarick seal: sealed, static-heavy, unexplained | A "truck" mystery with a post-game answer | new | `[P]` |
+| 17 | The Nazarick seal: sealed, static-heavy, unexplained | A "truck" mystery: the seal ran on node power; Ainz is Prague's first Knot echo after PG-17 | new | `[P]` |
 | 18 | "FREE WREN"-style graffiti in stitch glyphs: THEY LET IT FALL | The Unbound slogan, and it's true | new | `[P][H#10]` |
 | 19 | Ari on the muted screen, the grey streak wider; Goku faces the crowd | The drain, on schedule | route A | `[P][H#2]` |
 | 20 | Sól's texts never mention the case | Sól knows the Ward reads devices | new | `[P][K7]` |
@@ -517,17 +510,17 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 
 ## 9. Build notes
 
-**Solo scenes:** 6.1 (gatehouse split), 6.7 (the old seat), 6.10 (the arena maze), 6.11 (the bridge: hide other players on your client), 6.12 (the gatehouse). All fit the round 2 critique's single "story instance" place with swappable sets. 6.5 and 6.8 run in the shared world with client-side props (the starter and Johan exist only for you).
+**Solo scenes:** 6.1 (the Kyoto-Prague gatehouse split), 6.7 (the old seat), 6.10 (the arena maze), 6.11 (the bridge: hide other players on your client), 6.12 (the gatehouse). All fit the round 2 critique's single "story instance" place with swappable sets. 6.5 and 6.8 run in the shared world with client-side props (the starter and Johan exist only for you).
 
 **Cutscenes:** 7 (6.1 about 60 s, 6.2 about 20 s, 6.5 about 30 s, 6.7 about 90 s, 6.8 about 40 s, 6.11 about 70 s including the bark, 6.12 about 80 s). About 6.5 minutes in all, across 3 hours.
 
 **Voiced boxes** (voice only Sól, Kári, Hrafn; Ari and Wren have none in Prague):
 - Sól: 5 (6.1). Pick reactions text-only.
 - Kári: 5 per playthrough (2 before, 1 pick variant, 2 after); 7 recordings (3 variants).
-- Hrafn: 4 (3 if "Strong reading. Good." is cut).
+- Hrafn: 4.
 - Total: 14 boxes heard, 16 recordings. All 15 words or fewer. The aristocrat and everyone else: text with a voiced greeting.
 
-**Box budget:** biggest scene is 6.7 with 8 text boxes (big-beat cap 10). 6.11 has 5 voiced boxes plus 1 bark.
+**Box budget:** biggest scene is 6.7 with 9 text boxes (big-beat cap 10). 6.11 has 5 voiced boxes plus 1 bark.
 
 **VFX:**
 - Red mist (Fray, Revenant aura): particle fog, dark red, low; never splatter, drip or liquid `[P]`.
@@ -538,7 +531,7 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 - Stitch-glyph decals: node floor "H", graffiti, the guardian's brow.
 
 **Systems needed:**
-1. **Revenant battle rules** (attack-only, no flee, +3 levels, bond head start). This is a rule change, so it starts in familiar-db `sim/battle.js`, then Engine.luau, then the parity runs (CLAUDE.md). Fallback if r wants no rule change: Revenants are just +3 levels and the red look.
+1. **Revenants without a rule change:** +3 levels, red look, always first stage (encounter data), a no-flee encounter flag set outside the battle engine (like trainer battles), and the overworld walk-toward. No `sim/battle.js` or Engine.luau change, no parity run. Revenant Threads are a bind-odds item.
 2. Kári's mirror build for Prague: party species, per-species move-use counts (needs a small save table: move uses per familiar; the City 3 "most-used familiar" counter may already cover it).
 3. Map drawing prompt (one constrained drag, snap to the true line).
 4. Overworld chaser AI for Revenants (walk-toward, visible, interruptible).
@@ -550,8 +543,8 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 - The old seat scene: sad, not scary. Warm radio music.
 
 **Other risks:**
-- Prague was "overloaded" in round 1. This plan keeps route A's seven beats and puts the extras (SQ2-SQ5) off the critical path. If it runs long, cut the duo on the stair and SQ4 first.
-- The map-drawing moment relies on the Kyoto page leaving the map at five lines. Check with the Kyoto writer.
+- Prague was "overloaded" in round 1. This plan keeps route A's seven beats and puts the extras (SQ2, SQ3, SQ5) off the critical path. The stair duo and SQ4 are cut.
+- The map-drawing moment relies on the Kyoto page leaving the map at five lines (it does; Kyoto scene 17 draws line 5).
 - Kári's mirror can be very hard for players with unbalanced parties. Keep the 52-60 clamp, and let Kári's AI avoid your exact switch habits.
 
 ---
@@ -561,14 +554,15 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 1. **The aristocrat's name:** Strakoš (magpie), or keep them nameless as "the aristocrat"? `[name]`
 2. **The rival's name and number:** Dalibor, jacket number 2? Or a number tied to something else?
 3. **Johan as the stray Dalibor tried to bind** `[P]`: it links 6.7 and 6.8 in one line. OK?
-4. **Revenant rules:** a real battle-rule change (attack-only, no flee, bond head start), or only +3 levels and the look? Lean: the rule change, done in familiar-db first.
-5. **Strays at first stage only** `[P]`: canon's evolution row implies it, but it's not written down. If yes, the escaped starter's "never grew" works; if no, change its dex line.
+4. **Revenant rules:** settled with no battle-rule change (+3 levels, look, first stage, no-flee encounter flag).
+5. **Strays at first stage only:** settled (every city). The escaped starter's "never grew" works; it evolves by level once bound.
 6. **Post-game extras in Prague:** lean Alucard (coffin) and the chair; Ainz and Muzan to `later`. Or none beyond Johan?
 7. **The player draws the sixth line** instead of Sól: OK? (It needs the Kyoto page to end with five lines.)
-8. **"Strong reading. Good."** at the gatehouse (round 2 critique N10): keep or cut? It's not in route A v3's beat 60.
+8. **"Strong reading. Good."** at the gatehouse: settled in the consistency pass (route A beat 60 now has it).
 9. **Tallied pick #6 at Sól's goodbye**, and no pick on the bridge on purpose: OK?
 10. **The clay guardian puppet show** (TRUTH to RUTH): fine as a secular retelling of the Prague legend?
-11. **Level curve:** assumes the Kyoto Warden ace near 50 and Prague's at 58. Confirm, so the other city pages line up.
+11. **Level curve:** set to the consistency curve (Kyoto ace 51, Prague ace 58; road 49-53, Old Town 51-55, Vltava 54-57).
+12. **Rule 6 extension** `[P]`: a person's copy needs an un-skimmed thread (why the aristocrat's nightly tries fail until the core is dead, and why familiar-you can only be bound after it). Approve?
 
 **Inconsistencies found in the source files** (for whoever edits them):
 - `design.json` decision 426 still says the Prague maze is guided by "your starter's unease". Decision 666 replaced that with the device static. Prague follows 666.
@@ -576,3 +570,19 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 - `perception.md` egg 20 calls Gojo Ari's ace; route A says Goku. Not used here.
 - `characters.json` has `sung-jinwoo` (anime "Jujutsu Kaisen", post-mid, Spirit/Neutral) and `sung-jin-woo` (Solo Leveling, pseudo). The first looks like a mislabelled entry. Prague uses `sung-jin-woo`.
 - Story board card c6/champion ("Message: talk after the ceremony") and c6/unbound ("A member blames you") are cut by K7 and K8 but still on the board.
+
+---
+
+## Changes in v2
+
+- 1: Dalibor's patch-day line is "Their old Kith device couldn't hold it. They didn't let go." (a trend-era toy, not a Thread; rule 2 holds).
+- 2: Added "I try every night. It slides off me too." to 6.7 (9 boxes); rule 6 extension proposed (a person's copy needs an un-skimmed thread), OQ 12; PG-17's matching line is in the post-game file.
+- 3: No bond-gated evolution. Wild strays stay first form (the brief's rule, which wins over the critique's "by level"); the one that ran evolves on its next two level-ups; dex line now "It never grew. It seems to find you familiar."; clue 2 reworded without "needs a bond".
+- 4: Revenants need no engine change: +3 levels, red look, always first stage, overworld walk-toward, no-flee as an encounter flag; attack-only AI and the bond head start dropped (build notes, OQ 4).
+- 5: Levels raised: road 49-53, Old Town 51-55, Vltava 54-57, Revenant Yor 52, the one that ran 54; route and arena trainers, Kaneki and the Warden team (55-58) raised to match.
+- 6: Opening place renamed "the Kyoto-Prague gatehouse"; one crow on the roof in 6.1 shot 1 (from Kyoto).
+- 7: Nazarick answered plainly: the seal ran on node power; Ainz is Prague's first Knot echo after PG-17 (places, 6.3, clue 17).
+- 8: Stair duo cut (6.7 and section 5); SQ4 cut, its jacket cosmetic moved to the PG-17 reward.
+- 9: "Old" dropped from the Anteiku owner.
+- Kyoto 11: Kári's fallback is Akihabara's 15-type table (example now uses Zoro).
+- Brief: Threads are "Silk" (shop, SQ2 reward); "Watch log, day 104" is now "Watch log. November." (clue 12); story time "+6 months, late November, cold" added to the summary and 6.4; Hrafn's Senku noted as stage 1; "Strong reading. Good." marked settled (OQ 8).

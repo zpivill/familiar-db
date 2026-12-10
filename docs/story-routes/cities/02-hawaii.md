@@ -51,7 +51,7 @@ On a replay the same city reads differently:
 **Mood curve `[P]`.**
 1. **Bright and silly.** Explosions on the horizon, a guild tent, a village of science signs.
 2. **Swagger.** The forge master's test; Kári a day ahead with the badge.
-3. **Curiosity.** The watchmaker; locals who say "see you in three breaths".
+3. **Curiosity.** The watchmaker's wall of watches, all chiming on the mountain's breath.
 4. **Spectacle and shock.** Akainu in the crater; the magma tears the sky.
 5. **Triumph.** Your starter evolves mid-crisis.
 6. **Unease.** Kári's face; the sirens went off *before* the tear; Ari pale under a bright old poster; Hrafn calm.
@@ -64,7 +64,7 @@ On a replay the same city reads differently:
 
 The map runs south from Reykjavík's Northern Plateau. Ward signs name the city "Hawaii". Locals call it "the island", though it is no longer one. Fire Mountain sits at the centre. The three villages ring it, and the arena crowns its crater rim.
 
-1. **Northern Plateau gatehouse, south door `[C]`.** You leave the City 1 section here. Sól's map is already pinned on the wall (A#15). Sól takes it down, folds it and keeps it. It's the first loader.
+1. **Northern Plateau gatehouse, south door `[C]`.** You leave the City 1 section here, with Sól beside you (City 1 R8: "Someone has to keep the map."). It's the first loader. No scene plays here (the old H1 was cut in v2).
 2. **Crater Road `[C]` (the route).**
    - **What it is.** A black-sand and pumice road that drops from the plateau's snow into lava country. It's lined with perfectly round, still-smoking explosion craters (KonoSuba). Snow gives way to ash halfway, which is the merge seam made visible.
    - **Route Fray `[P][K3]`.** The Crater Road Fray sits where the road crosses Hawaii's spoke. Players don't know that yet; in scene H11 it becomes the third point on Sól's line.
@@ -108,15 +108,6 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 **Who is voiced.** Only Sól, Kári, Hrafn, Ari and Wren are voiced; Wren doesn't appear in Hawaii. Everyone else is text with a voiced greeting.
 
 **Shot format** (for `board.js`): `set | who | fx | caption`. New sets are listed in §9.
-
-### H1. Leaving Reykjavík `[A#15→16][P]`
-- **When / where / who:** after the City 1 badge and the glimpse. Northern Plateau gatehouse. You, Sól.
-- **What we see:**
-  - `gatehouse | sol, you | - |` Sól unpins the map: one pencil line, arena to coast-road Fray, running on inland.
-  - `gatehouse | sol | - | close |` Sól folds the map into their bag.
-- **Lines:**
-  - Sól: "Probably nothing. I'm keeping it anyway."
-- **Recap card:** "Sól kept the map."
 
 ### H2. Crater Road: once a day `[A#16][C][P]`
 - **When / where / who:** the first time you step onto Crater Road. You, Sól, Kári (by message only).
@@ -185,7 +176,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - Kári: "Look. I have your team now. Kind of." `[C]` (sends out the mirror species)
   - (battle)
   - Kári: "Okay, okay. You still had to sweat."
-  - Kári, to their starter: "Fifteen. One more and you're glowing, right?"
+  - Kári, to their starter: "One more push and you're glowing, right?"
   - Sól: "Since when do you train this hard?"
   - Kári: "Since Ari was on the screens. Obviously."
 - **Mirror rule (A, City 2):** one of your bound species (see §5).
@@ -195,16 +186,14 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 - **What we see:**
   - `village | pua | - |` A wall of watches, all ticking in sync. Outside, Fire Mountain exhales a long plume, and every watch chimes once.
   - `village | you | - |` You're given the **Breath Watch** (key item; a HUD ring that fills and empties with each breath).
-- **Lines:**
+- **Lines (3 boxes; the chiming wall says the rest):**
   - Pua (text): "Ninety seconds, in and out. Every breath, since the arena."
   - Pua (text): "Before that? She pleased herself. Now she keeps time."
-  - Pua (text): "Folks say 'see you in three breaths'. Means four and a half minutes."
-  - Sól: "Mountains don't keep time."
-  - Pua (text): "This one does now. Sell a lot of watches."
+  - Pua (text): "Sell a lot of watches."
 - **System `[P]`:** the breath is one shared server clock (perception hook 15). The arena's platforms run on it. The same beat drives Reykjavík's lagoon creak, which players won't notice yet.
 
 ### H9. The Unbound strike Fire Mountain `[A#20][C][H#7][SOLO]`
-**The big beat, run as a solo place.** You teleport into "Fire Mountain: the attack" and back out to the phased world afterwards. Running time is about 4 minutes of scene around one battle, with 10 boxes or fewer in each block.
+**The big beat, run client-side** in the arena-gate courtyard with other players hidden (the way Cape Town stages scenes 7, 9, 11 and 12). No separate place, so no load screens. If a story place is built later, it shares City 1's one "story instance" place. Running time is about 4 minutes of scene around one battle, with 10 boxes or fewer in each block.
 
 **When / where / who.** The next morning, at the arena gate on the crater rim. Present:
 - you, Sól, Kári;
@@ -217,7 +206,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 - `volcano | you, sol, kari | static |` Your static climbs fast. The Breath Watch stutters: the exhale comes early.
 - `volcano | fam:akainu | tear |` In the crater, a huge silhouette in magma, driven up out of the lava tubes by flares and lures. Unbound figures on ropes, herding. Nobody binds it.
 - `volcano | fam:akainu | tear, node |` Akainu's fist of magma strikes the arena's glass. The sky above District 4, down the slope, **tears like cloth** (the render tearing, `[H#7]`).
-- Ward sirens. **Note `[P]`:** the District 4 sirens started *before* the exhale. They're audible in the opening second of 9a, under the music. This is the most important sound cue in the city.
+- Ward sirens. **Note `[P]`:** the District 4 sirens start the moment the magma silhouette rises, which is still *before* the tear. Visual twin: the Ward warning lights in District 4 flash red in the far background of the same shot. This is the most important cue in the city. (They don't start earlier: sirens before Akainu even appears would mean the Ward knew the strike was coming.)
 
 **9b. Hrafn picks the slot `[P]`**
 - `volcano | mentor, kari, you, noe | - |` A Ward helicopter lands. Hrafn steps out with the response team, and Senku is at their heel.
@@ -245,7 +234,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 - Ward app pop-up (text, on screen) `[P]`: **"Congratulations! A stronger bond holds the world tighter."** Every word is true `[C]` (evolution makes a more complete anchor).
 
 **9e. The node reaches `[P][H#7]`**
-- `volcano | fam:akainu | node, thread |` Gold threads lash up out of the glass, reaching for Akainu's arm. Kestrel sees it.
+- `volcano | fam:akainu | node, thread |` Pale blue threads (the colour of City 1's node ring, never the gold of your bind) lash up out of the glass, reaching for Akainu's arm. Kestrel sees it.
 - Kestrel (text): "It's grabbing! Pull it back! BACK!"
 - The Unbound drag Akainu down into the lava tubes. The threads close on empty air and sink.
 - **Two readings:**
@@ -270,7 +259,6 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 **Before the cameras.**
 - `district | you, sol | tear |` A Fray where a market terrace was: lava-crust seams, ash glitching into space. Shops are gone. **No people hurt.** The district was empty.
 - Ward officer (text, through a megaphone): "The Unbound attacked Fire Mountain. Fray opened in District 4. Residents safe."
-- Sól: "Safe. Because they cleared it first."
 
 **Ari's photo op.**
 - `district | champion, fam:goku | - |` Ari steps up to the mic.
@@ -287,8 +275,6 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 - Sól: "The sirens went before the tear. Not after."
 - Sól: "You knew where it would open." `[C]`
 - Hrafn: "We knew where it could open. That's our job." `[C]` (true)
-- Sól: "And you just... let it?"
-- Hrafn: "We chose an empty street over a full one." (true)
 - Hrafn leaves with the crew. Kári follows them to the car, stops, and comes back.
 - **Recap card:** "The Ward blamed the Unbound. It was true."
 
@@ -297,13 +283,11 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 ### H11. Sól's hunch `[A#22][C][K3][P]`
 - **When / where / who:** that night, at the Swordsmith hot spring. You, Sól.
 - **What we see:**
-  - `spring | sol, you | - |` Steam. Sól unfolds the map on a warm rock.
-  - `spring | sol | close |` Sól draws line two: arena → District 4 tear. Sól lays a ruler on it, and the Crater Road Fray sits on the same line.
+  - `spring | sol, you | - |` Steam. Sól unfolds the map on a warm rock and hands you the ruler.
+  - **The toy (player input):** you drag Sól's ruler across the map with the bind's **draw** motion, from the arena through the District 4 tear. When the ruler crosses the Crater Road Fray, the pencil snaps the line in.
   - `spring | sol | - |` Two pencil lines leaning the same way, both running off the map's edge toward the middle.
 - **Lines:**
-  - Sól: "Arena. The new tear. The Fray on Crater Road."
   - Sól: "Three points. That's a line."
-  - Sól: "And it leans the same way as Reykjavík's."
   - Sól (writes on the map, shown as handwriting): **"Still probably nothing."**
   - Sól: "Don't tell my parent. Please."
 - **System:** Sól's map (menu page) now shows two lines `[P]`.
@@ -320,12 +304,13 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - exhale, sinking, 40 s;
   - rest.
   - Platforms sit at different heights, so a jump that's impossible on the inhale is easy on the exhale.
-  - Three sections; one arena trainer stands on each of the first two landings.
+  - **Each section has two routes**, one open on the inhale and one on the exhale, so nothing waits more than about 20 s.
+  - Three sections. The two arena trainers stand on the **waiting ledges**, so a wait becomes a battle. The 90 s clock stays intact for the clue.
   - A fall puts you back at the section's start with no damage. **No timer** besides the breath.
 - **Static.** Your static roars on the glass over the node (City 1 rule).
 - **Lines (text):**
   - Smith trainer: "Masks on, hammers up! Show me your temper!"
-  - Ranger trainer: "I've timed this mountain for three months. You get three breaths."
+  - Ranger trainer: "I've timed this mountain for months. You get three breaths."
 
 ### H13. Forge master battle and the Temper Badge `[A#23][C][P]`
 - **What we see:**
@@ -438,7 +423,7 @@ Darkness on the crater road is the KonoSuba joke: she's here for the explosions.
 
 | Character (id) | Types | Tier | How often | Levels | Weight |
 |---|---|---|---|---|---|
-| Akainu (`akainu`, villain) | Fire, Earth | Mythical | Scripted (Knot, post-game) | 60 `[P]` | - |
+| Akainu (`akainu`, villain) | Fire, Earth | Mythical | Scripted (Knot, post-game) | 72 (PG-11) | - |
 
 - **During the main story** the Kiln is fenced. If you get close (from the quarry), your device static roars, and you get the standard line: "Your Threads can't hold that much data yet." `[C][H#8]`
 - **Post-game:** Kári binds Akainu here (A#75).
@@ -453,7 +438,7 @@ Not in any table. She appears once, at the newest crater, after the 4th badge (s
 
 ### Rival: Kári (rival 2), Hidden Stone market `[A#18][C][P]`
 
-**Mirror rule (Route A, City 2).** One of your species: the non-starter species you've battled with most. Fallback: Shawn Frost, Kári's own.
+**Mirror rule (Route A, City 2).** One of your species: your **most recently bound** non-starter (Cape Town uses most-used, so the two cities show different species). Fallback: Shawn Frost, Kári's own.
 
 | Slot | Familiar | Level |
 |---|---|---|
@@ -461,9 +446,9 @@ Not in any table. She appears once, at the newest crater, after the 4th badge (s
 | 2 | **Your species** (mirror) | 14 |
 | 3 | Kári's starter (cycle: you Tanjiro → they Deku, and so on), **unevolved** | 15 |
 
-**Gimmick.** It's short: three familiars, no items. Kári's starter sits at 15, one level short of evolving. That's the set-up for H9.
-- Kári's dialogue if the mirror species is your lead: "Saw you use it. Figured it works."
-- **For City 3 `[P]`:** Kári's starter should evolve off-screen during Hrafn's private lessons in Cape Town (A#28), so the mentor gives Kári what you got here.
+**Gimmick.** It's short: three familiars, no items. Kári's starter sits at 15, one level short of evolving. That's the set-up for H9. The level isn't said aloud.
+- Kári's variant line: "Saw you catch it. Figured it works."
+- **For City 3 `[P]`:** Kári's starter evolves during Hrafn's private lessons in Cape Town (A#28) and Kári shows it off on screen there (Cape Town scene 7), so the mentor gives Kári what you got here.
 
 ### Route trainers `[P]`
 
@@ -493,14 +478,12 @@ Nezuko is Noe's partner because Swordsmith Village is where Nezuko conquers the 
 | Ally | You | your party (one active) |
 | Ally | Noe | Nezuko 16, Mineta 15 |
 | Enemy | Kestrel (Unbound lieutenant) | Rudo 16, Jinx 17 |
-| Enemy | Unbound member | Vi 15, Soma 15 |
+| Enemy | Unbound member | Soma 15, Mineta 15 |
 
 **Gimmick `[P]`.**
 1. **The mountain breathes.** Every third turn a text line says it exhales. It's cosmetic by default; an optional "heat turn" rule is open question 4.
 2. **The evolution plays after the final blow, inside the battle scene** (H9d). This needs no change to the battle engine (see §9).
 3. **Losing can't block the story.** If you lose, Noe's Nezuko lands the last hit. The scene plays the same, except the forge master's line changes to "Bent. Didn't break. Again tomorrow." The evolution still plays.
-
-**Egg `[P]`.** Vi and Jinx on the same Unbound side, as sisters, for Arcane fans.
 
 ### Arena trainers `[A#23][P]`
 
@@ -561,7 +544,7 @@ They're posted on the guild outpost board (H3) as they unlock.
 **Tie:** anime landmark (Demon Slayer).
 
 **Steps.** A masked village kid's six-armed training puppet is broken. Gears from it "fell into the Fray".
-1. Pick up 3 gears in the Ash Flats Fray. Each sits beside a wild encounter.
+1. Win back 3 gears in the Ash Flats Fray. Each gear is held by a wild stray you must beat first.
 2. Bring them back. The puppet sparks to life and immediately loses an arm again. The kid: "...It's fine. It's FINE."
 3. If Tanjiro is in your party, the masked smith from egg 9 chases you once around the village (no battle unless you talk to them).
 
@@ -573,8 +556,8 @@ They're posted on the guild outpost board (H3) as they unlock.
 **Steps.** Help the village finish its water filter: bring clay (Ash Flats) and charcoal (Swordsmith forge).
 
 **Reward:** 3 Cola, plus the sign gets repainted to "Ten billion percent sure. Tested."
-- If you show a bound Senku to the lab keeper (text): "Huh. The Ward engineer's Senku walks just like yours. Taller, though."
-- **Two readings.** First: a cute line. Second: Hrafn has been here, and their Senku has been growing. Hrafn's Senku is fully evolved by the post-game (A#78).
+- If you show a bound Senku to the lab keeper (text): "Huh. The Ward engineer's Senku walks just like yours. Same grin."
+- **Two readings.** First: a cute line. Second: Hrafn has been here, quietly, more than once. (Hrafn's Senku stays stage 1 through the main game and evolves in the post-game, A#78.)
 
 ### Q5. "The old poster" (District 4, after H10) `[P][H#5][H#10]`
 **Tie:** a clue.
@@ -589,7 +572,7 @@ They're posted on the guild outpost board (H3) as they unlock.
 
 Lani (text): "Ari won here, Kith era. Look how bright they were."
 
-**Payoff.** Players now own, at home, the one image where the seventh dot isn't scratched off. Next to it, every Ward poster they've passed has six dots.
+**Payoff.** Players now own, at home, the one image where the seventh dot isn't scratched off. Every Ward poster they've passed shows the seventh scratched off.
 
 ---
 
@@ -601,7 +584,7 @@ All humans are they/them. No ages. "Look" is one line.
 |---|---|---|---|
 | **The forge master** `[C]` | Warden 2, Swordsmith Village | Broad, soot to the elbows, hyottoko mask pushed up on the head, never looks up from the anvil first | "Steel lies until it's hit. Let's hit yours." |
 | **Noe** `[P][name]` | The forge master's apprentice; Keeper; your duo partner | Hyottoko mask worn sideways, apron over a Ward Keeper jacket, grin | "Set your heart ablaze! ...Sorry. Always wanted to say that." |
-| **Kestrel** `[P][name]` | Unbound lieutenant at Fire Mountain (not the leader) | Ash-grey scarf, flare gun on the hip, goggles, rope burns | "Every badge you win, they tighten something." |
+| **Kestrel** `[P][name]` | Unbound lieutenant at Fire Mountain (not the leader) | Ash-grey scarf, flare gun on the hip, rope burns, the Unbound patch (seven dots, the seventh hollow) | "Every badge you win, they tighten something." |
 | **Pua** `[P][name]` | Watchmaker, Hidden Stone | Magnifier eyepiece, a dozen watches up each arm | "Before that? She pleased herself. Now she keeps time." |
 | **Lani** `[P][name]` | League memorabilia collector, District 4 | Kith-era League cap, pins on every inch of a vest | "Ari won here, Kith era. Look how bright they were." |
 | **Guild clerk** `[P]` | Adventurers' Guild outpost (rest stop) | Guild uniform, quest stamp, endless cheer | "Welcome, adventurer! Heal up. The board pays in Threads." |
@@ -629,8 +612,8 @@ All humans are they/them. No ages. "Look" is one line.
 | # | What players see | First reading | What it means | Tags |
 |---|---|---|---|---|
 | 1 | The volcano breathes every 90 s; locals set watches by it; the Breath Watch | A quirky volcano | Every node pulses on the core's one beat (hook 15). It stops at the ceremony | `[C][P]` |
-| 2 | The District 4 sirens start **before** the tear (the first second of H9a); Sól says so | The Ward is fast | The Ward vents spikes where it chooses, and cleared the street first | `[C][H#7][P]` |
-| 3 | Gold threads rise from the glass and reach for Akainu; the Unbound pull it back | An arena defence | A node grabs what tears it (rule 7). Sets up the Kyoto freeze | `[H#7][P]` |
+| 2 | The District 4 sirens (and red warning lights) start **before** the tear, when the magma rises; Sól says so | The Ward is fast | The Ward vents spikes where it chooses, and cleared the street first | `[C][H#7][P]` |
+| 3 | Pale blue threads rise from the glass and reach for Akainu; the Unbound pull it back | An arena defence | A node grabs what tears it (rule 7). Sets up the Kyoto freeze | `[H#7][P]` |
 | 4 | Pale Ari in front of a bright trend-era poster of Ari | Ari's tired | The title drains whoever holds it | `[C][H#2][H#5][P]` |
 | 5 | Your static flares as Ari walks past | The Fray is acting up | The core's pressure travels with the bond-holder (rule 8) | `[H#2][P]` |
 | 6 | Hrafn picks you over Kári | The mentor rates you | Hrafn wants the strongest anchor; Kári is being made the spare | `[P][H#11]` |
@@ -639,7 +622,7 @@ All humans are they/them. No ages. "Look" is one line.
 | 9 | Static line 3 (stitch glyphs, 2-3 frames, in District 4): **NODE 2 VENTED: DISTRICT 4** | A record of the attack | The Ward chose where to vent | `[H#7][P]` |
 | 10 | Stitch letters **EE** on the arena's glass floor, readable from above at the badge | Decoration | Letters 3-4 of the seventh city's name (Greenwich lean) | `[H#10][P][name]` |
 | 11 | The surveyor: "Some sites get marked 'no node'." | A dull job | Wren's job, and Wren's city (A#38) | `[H#10][P]` |
-| 12 | The old Kith poster (Q5) has a **seventh dot filled in**; Ward posters have six | A logo update | The seventh city, scratched out (hook 13) | `[H#10][P]` |
+| 12 | The old Kith poster (Q5) has a **seventh dot filled in**; Ward posters scratch it off | A logo update | The seventh city, scratched out (hook 13) | `[H#10][P]` |
 | 13 | The Kiln: "Your Threads can't hold that much data yet." | A level cap | True but incomplete: the core skims every bond | `[C][H#8][K5]` |
 | 14 | Kári's starter is stuck at 15 while yours evolves | Bad luck | Kári is a step behind on purpose; the mentor will "fix" that (Cape Town) | `[P][H#11]` |
 
@@ -653,7 +636,6 @@ All humans are they/them. No ages. "Look" is one line.
 | E4 | Senku counts the breaths ("Count the Seconds" is his real move) | Q2 | `[P]` |
 | E5 | Ari's Goku looks up at Fire Mountain for one beat: the copy is built from everything, and Goku met Chi-Chi there | District 4 | `[P]` |
 | E6 | The Kamehameha cut: "Fire put out in one blast, years ago. Ox-King says thanks." | Fire Mountain flank | `[P]` |
-| E7 | Vi and Jinx fight on the same Unbound side | Fire Mountain duo | `[P]` |
 | E8 | A sign on the Tsuchikage stairs: "Mind your back on the stairs." | Hidden Stone Village | `[P]` |
 | E9 | Noe: "Set your heart ablaze!" (and Rengoku is the forge master's ace) | Fire Mountain, arena | `[P]` |
 | E10 | The puppet loses its arm again the second it's fixed | Q3 | `[P]` |
@@ -673,7 +655,7 @@ All humans are they/them. No ages. "Look" is one line.
 ## 9. Build notes
 
 **Solo and phased content.**
-- **H9 (the attack) is a solo place** `[SOLO]`. Teleport in at the arena gate and out to the phased world.
+- **H9 (the attack) is a client-side solo scene** `[SOLO]` in the arena-gate courtyard, others hidden. No separate place.
 - **District 4 has two phased states** per player flag: before the tear, and after it (Fray, scorched gate, poster).
 - **H10 and H11 are client-side scenes:** other players hidden, camera locked, staged in a walled square and at the hot spring.
 - Everything else uses the shared world.
@@ -682,27 +664,26 @@ All humans are they/them. No ages. "Look" is one line.
 
 | Scene | Length | Boxes |
 |---|---|---|
-| H1 | 10 s | 1 |
 | H2 | 25 s | 3 |
 | H6 | 50 s + battle | 6 |
 | H7 | 35 s + battle | 6 |
-| H8 | 40 s | 5 |
+| H8 | 25 s | 3 |
 | **H9** | about 4 min across 5 blocks + battle | 9 |
-| **H10** | 80 s | 7 |
-| H11 | 45 s | 5 |
+| **H10** | 60 s | 4 |
+| H11 | 40 s (toy) | 2 |
 | H13 | 30 s + battle | 4 |
 | H14 | 40 s + pick | 4 |
-| **Total** | **about 10 min**, two big beats | |
+| **Total** | **about 8 min**, two big beats | |
 
 **Voiced boxes** (Sól, Kári, Hrafn, Ari only; Wren is absent):
 
 | Speaker | Boxes | Lines |
 |---|---|---|
-| Sól | 15 | H1 ×1; H2 ×2; H5 ×1; H7 ×1; H8 ×1; H10 ×3; H11 ×5; H14 ×1 |
+| Sól | 9 | H2 ×2; H5 ×1; H7 ×1; H10 ×2; H11 ×2; H14 ×1 |
 | Kári | 11 | H7 ×5; H9 ×2; H14 ×3; mirror-lead variant ×1 |
-| Hrafn | 4 | "Take that one."; "It evolved. Good..."; "We knew where it could open..."; "We chose an empty street..." |
+| Hrafn | 3 | "Take that one."; "It evolved. Good..."; "We knew where it could open..." |
 | Ari | 1 | "It's handled." |
-| **Total** | **31** | |
+| **Total** | **24** | |
 
 Tallied-pick reactions are text-only, so they cost no voice.
 
@@ -712,7 +693,7 @@ Tallied-pick reactions are text-only, so they cost no voice.
 - **Breath.** A plume and a ground shake, driven by one shared 90-second clock.
 - **Platforms.** Tween on the same clock.
 - **Akainu.** A magma silhouette (no full model needed in the main story), plus a render-tear decal on the sky.
-- **Node threads.** Gold beams from the glass.
+- **Node threads.** Pale blue beams from the glass (the node ring's colour; gold is only ever your bind and, later, the key).
 - **Evolution.** Kintsugi seams open and close (reuses the bind thread).
 - **Fray.** Lava-crust crack decals with ash particles glitching into the space texture.
 - **Static.** A device overlay flare near Ari.
@@ -722,19 +703,21 @@ Tallied-pick reactions are text-only, so they cost no voice.
 - Duo battle (2v2) support in the engine.
 - The starter evolution gate (story flag plus level floor).
 - Tallied pick #2 (the save table from City 1).
-- Sól's map line 2.
+- Sól's map line 2, drawn by the player (the ruler toy reuses the bind's draw motion; the same toy draws every later map line).
+- The party-screen hint for a held starter: "Its bond is close. Something big will push it over." (T).
+- A checkpoint and a goal line every 15-20 minutes ("Next: get a watch."), and a "Story so far" card on rejoin built from the last three recap cards.
 - The crater count (save creation time).
 - Glyph decal EE.
 - The poster prop in your room.
 
 **Risks.**
-1. **Duo battles in the engine.** `src/shared/Battle/` is a port of `sim/battle.js`. If 2v2 isn't in the JS sim yet, it must go there first, then into Luau with parity (CLAUDE.md). This is the biggest build cost in the city.
+1. **Duo battles.** Both `sim/battle.js` and `Engine.luau` already run duos, so there's no engine work. The scene needs only per-slot control (`opts.decide` for you, the AI for Noe). The lose-proof override is game-side.
 2. **A mid-battle evolution would need a new engine event.** The proposal avoids it: the evolution plays after the final blow, inside the scene, so the engine is untouched.
-3. **The volcano schedule versus waiting.** A 90-second breath can feel slow in the arena. The phases are designed so that some jump is always open. Playtest it.
-4. **The siren-before-tear clue is audio.** It needs a visual twin, or it breaks the sound-off rule. Add the Ward warning lights flashing red in District 4 in the far background of 9a's first shot.
+3. **The volcano schedule versus waiting.** Each section has an inhale route and an exhale route, and the trainers stand on the waiting ledges, so no wait is longer than about 20 s. Playtest it on phones.
+4. **The siren-before-tear clue** has its visual twin built in: the District 4 warning lights flash red when the magma rises (9a).
 5. **Balance.** The Water starter suits Hawaii. Run the sim before locking the forge master's levels.
 6. **A familiar never looks scared `[C]`.** Akainu's attack is shown on the sky and the glass, never on cowering familiars. Kári's starter looks up "calm and ready".
-7. **Spoilers in assets.** Name the solo place "FireMountain_Event", not "Unbound attack".
+7. **Spoilers in assets.** Name the scene's assets "FireMountain_Event", not "Unbound attack".
 
 ---
 
@@ -744,11 +727,11 @@ One at a time, each with a lean.
 
 1. **The Knot's name and look.** "The Kiln" lava tubes behind Hidden Stone, with Punk Hazard's burnt half bleeding in? Or unnamed? *Lean: the Kiln, with Punk Hazard as a quiet look only, no sign.*
 2. **The arena as the Ox-King's castle on the crater rim.** Is it OK to put the Ward arena inside a Dragon Ball landmark? *Lean: yes, matching "Ward architecture around a local landmark" `[C]`.*
-3. **Starter evolution gate.** Gate the starters' first evolution on the Fire Mountain story flag (plus a "bond surge" level floor), so it always lands on the beat? *Lean: yes. Other familiars evolve normally.*
+3. **Starter evolution gate.** Gate the starters' first evolution on the Fire Mountain story flag (plus a "bond surge" level floor), so it always lands on the beat? *Lean: yes (the Lv-16 floor stays). Other familiars evolve normally. A held starter shows "Its bond is close. Something big will push it over." on the party screen so it doesn't read as a bug.*
 4. **The breath in battles.** Cosmetic only, or a real "heat turn" rule (for example, a Fire power boost every third turn)? *Lean: cosmetic in VS2, because a rule needs `sim/` first.*
 5. **Bird call-signs for the Unbound** (Kestrel)? *Lean: yes, as Wren's habit. It's almost a pattern, and players will argue.*
 6. **Akainu alone in the Kiln**, or add Kaido or Whitebeard for the post-game? *Lean: Akainu alone, as Route A says.*
-7. **"We chose an empty street over a full one."** This adds a Hrafn line beyond canon. It's true and makes the evacuation explicit. *Lean: keep it. It makes Hrafn's calm read as care, not cruelty, so it fits the "never lies" rule.*
+7. **"We chose an empty street over a full one."** *Answered in v2: no.* The line is cut, because with the sirens and the glyph it confirms the midpoint (the Ward picks where Frays open) at 20%. Hrafn keeps only the canon pair.
 8. **Megumin after badge 4.** Is a post-mid bind in a City 2 side quest OK if it unlocks later? *Lean: yes. It's the best search-term magnet in the city.*
 
 **Stems from plot-hole picks (if one changes, these move):**
@@ -759,3 +742,22 @@ One at a time, each with a lean.
 - **#9:** the shelter line.
 - **#10:** clues 10, 11 and 12, and the night glow.
 - **#11:** clues 6 and 14.
+
+---
+
+## Changes in v2
+
+- 2.1: H10 cut "Safe. Because they cleared it first.", "And you just... let it?" and Hrafn's "We chose an empty street over a full one."; open question 7 answered no; the canon pair, the sirens and the glyph stay.
+- 2.2: The Unbound member's team is now Soma 15, Mineta 15; the Vi/Jinx egg (E7) is deleted (Akihabara keeps the sisters on opposite sides).
+- 2.3: Akainu Lv 60 to 72 (PG-11).
+- 2.4: H1 cut; the gatehouse entry now just notes Sól comes along (City 1 R8 line).
+- 2.5: Kári's line is now "One more push and you're glowing, right?"; a held starter shows "Its bond is close. Something big will push it over." on the party screen; the Lv-16 floor stays (open question 3).
+- 2.6: H12 sections each have an inhale route and an exhale route (no wait over about 20 s); the two arena trainers stand on the waiting ledges.
+- 2.7: H9 runs client-side in the arena-gate courtyard with others hidden, not as a separate place; build notes and asset naming updated.
+- 2.8: H8 cut Pua's "three breaths" line and Sól's "Mountains don't keep time." (3 boxes); H11 is now a toy: the player drags Sól's ruler and the line snaps in; Sól says only "Three points. That's a line." and "Don't tell my parent. Please."
+- 2.9: The node's grabbing threads are pale blue (City 1's node ring colour), not gold; clue 3 and VFX updated.
+- 2.10: The sirens start when the magma silhouette rises (still before the tear), with red District 4 warning lights as the visual twin.
+- 2.11: The duo risk is rewritten: duos already run in `sim/battle.js` and `Engine.luau`; the scene needs only per-slot control (`opts.decide` for you, the AI for Noe).
+- 2.12: Kári's Hawaii mirror is your most recently bound non-starter; variant line "Saw you catch it. Figured it works."
+- 2.13: Q3's gears are each held by a wild stray you must beat.
+- Brief: Hrafn's Senku stays stage 1 (Q4 line now "Same grin."); Ward posters "scratch the seventh off" rather than "have six dots"; Kestrel wears the Unbound patch with the seventh dot hollow; the ranger has timed the mountain "for months"; the Kári hand-off now says the evolution is shown on screen in Cape Town; added checkpoint/goal-line and "Story so far" build notes (critique E); voiced boxes now 24.

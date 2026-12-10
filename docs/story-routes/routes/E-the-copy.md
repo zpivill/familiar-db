@@ -277,7 +277,7 @@ As route A v3 beats 25 to 34 (the Tracen racecourse, the first device update, Bi
 
 ## Chapter 6: City 4, Akihabara (Lightning + Tech), the false victory
 
-As route A v3 beats 35 to 43 (Kith's dark HQ `[N#10]`, free power, the servers run, the truce and Wren in person `[K4]`, the proof played as a triumph, "Bleed site 7: no node", the download cut at 60% with the last 40% arriving scrambled, Kári's first cold rift `[K1]`, Hrafn deleting the alert, Ari paler, Ari's off-mic "Three months. Feels like ten years.").
+As route A v3 beats 35 to 43 (Kith's dark HQ `[N#10]`, free power, the servers run, the truce and Wren in person `[K4]`, the proof played as a triumph, "Bleed site 7: no node", the download cut at 60% with the last 40% arriving scrambled, Kári's first cold rift `[K1]`, Hrafn deleting the alert, Ari paler, Ari's off-mic "Five months. Feels like ten years.").
 
 25. **Wren's leash** `[P][S10]`. At the truce, Wren flicks the Ward badge on your jacket. Wren doesn't look at your meter (N11).
     - Wren: "Who's holding your leash?"

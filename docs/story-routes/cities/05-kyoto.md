@@ -16,6 +16,8 @@ Draft for r. Nothing here is final. It follows Route A v3 exactly and fills in t
 - First time: the Unbound's villains tore a street. The node held them, so the Ward was right about the Unbound and wrong about everything else. You hold a key that shuts the machine off, and Sól has worked out where to turn it.
 - Replay: for four seconds one node was off, and a street fell. You've just watched the ending, at one-sixth scale and for four seconds, and then talked yourself into it.
 
+**Story time:** about +5 months after patch day (autumn; Prague follows at about +6 months). No day counts on screen.
+
 **Target playtime:** about 3 hours. Roughly 45 min route and arrival, 60 min story (the duo, Kári, the talky scenes), 30 min arena, 45 min side quests and catching. Story scenes total about 9 minutes of cutscene. Everything is skippable, with recap cards.
 
 **Mood curve (by scene number in section 3):**
@@ -26,24 +28,24 @@ Draft for r. Nothing here is final. It follows Route A v3 exactly and fills in t
 | 6-7 | Warmth, purpose | Wren's plan, and the one quiet night the three of you get together. |
 | 8-10 | Thrill, then awe | The festival and the duo, then the four seconds. |
 | 11-12 | Shock | The hand-off, and Wren taken. |
-| 13 | Anger | Kári in a Ward jacket. |
-| 14-15 | Unease | Gold in the static. Ari looking at you. |
+| 13-13b | Anger, then play | Kári with a Keeper pin; then your hands busy in the torn street. |
+| 14-15 | Unease (ambient) | A pop-up on waking; Ari looking out of the forecourt screens as you walk past. No cutscene. |
 | 16 | Devastation | Sól against Hrafn: Sól loses. |
 | 17 | False resolve | The wrong theory, said with love. The player's highest certainty in the game. |
-| 18-20 | Stillness | Lanterns, a badge, frozen villains looming in the dark. Leaving with one friend fewer. |
+| 18-19 | Stillness | A walk past people thanking the Ward; lanterns, a badge, frozen villains looming in the dark. |
 
 ---
 
 ## 2. Places, in the order you reach them
 
-Layout `[P]`: you come in from the east (the Akihabara gatehouse) and leave from the north-west (the Prague route gatehouse). The arena sits in the middle, by the river. One section, no loaders inside the city.
+Layout `[P]`: you come in from the east (the Akihabara gatehouse) and leave from the north-west (the Kyoto-Prague gatehouse). The arena sits in the middle, by the river. One section, no loaders inside the city.
 
 1. **Akihabara gatehouse (east exit)** `[P]`. The last of Akihabara's neon. A Ward kiosk sells nothing; its screen loops the "Lanterns for the Lost" ad (Ari, lanterns, "Live from Kyoto").
 2. **Spirits and Such road (route in)** `[C]`. A climbing road through a tunnel of vermilion torii (Fushimi Inari's look, real Kyoto). Paper lanterns drift loose between the gates. It crosses Kyoto's **spoke** halfway up, so it has a Fray `[K3]`.
    - **Spirits and Such** `[C]`: a two-storey office halfway up the road. Sign: "Spirit consultations. Reasonable rates. Results not guaranteed." It's run by **the consultant**. Side quest 1. No heal.
    - **The Spirits and Such road Fray** `[C][K3]`: where the road crosses the spoke. Torii lean inward, lanterns hang in mid-air, and wisps flicker into the space texture.
 3. **Kyoto Jujutsu High** `[C]`. A temple-style campus on the eastern hill, the first district you enter. It has:
-   - **Heal and shop** `[P]`: the school infirmary, run by a Ward medic. It sells the Cape Town tier of Threads; nothing new.
+   - **Heal and shop** `[P]`: the school infirmary, run by a Ward medic. It sells Silk Threads (the tier since Cape Town's update); nothing new.
    - **The empty display case** (egg), the classroom with the note on the door (egg), and the **staff room**, which Hrafn uses as a field office from scene 16.
    - Trainers: the exorcist student, plus Nanami at clock-out time (side quest 5).
 4. **The Seireitei** `[C]`. Long white walls and a maze of identical streets below the hill. It has:
@@ -61,7 +63,7 @@ Layout `[P]`: you come in from the east (the Akihabara gatehouse) and leave from
    - **The shrine shop**, run by the shrine keeper, which sells charms (gag) and is a second shop.
    - **The wellhouse and the Bone-Eater's Well** `[C]`. The Ward has sealed it with tape and a Ward plate. Wren's meeting place.
 8. **The Kyoto Knot** `[P]`: below the Well. "The Well goes down further than water." You never enter it in the main game: you only see a red glow from the bottom and feel the static climb. Sukuna and Aizen are herded up from here. It opens in the post-game.
-9. **Prague route gatehouse (north-west exit)** `[P]`. A Ward gatehouse with a bench, like the Hawaii exit's. The final shot of the chapter is here.
+9. **The Kyoto-Prague gatehouse (north-west exit)** `[P]`. A Ward gatehouse with a bench, like the Hawaii exit's. Shared with the Prague page: Sól's goodbye (Prague 6.1) happens here.
 
 ---
 
@@ -77,16 +79,16 @@ Speaker lines are voiced only for Sól, Kári, Hrafn, Ari and Wren. Everyone els
 - **Shots**
   1. `{set: road (new), who: [sol, you], cap: "Sixty percent, on paper.", say: [[sol, "Sixty percent. Signed. Dated. They can't explain this away."]]}`
   2. `{set: road, who: [you], fx: [lanterns (new)], cap: "A lantern drifts against the wind.", close: true}`
-  3. `{set: road, who: [sol], close: true, say: [[sol, "Paper. Smart. The Ward reads devices. Nobody reads lanterns."]]}`
+  3. `{set: road, who: [sol], close: true, say: [[sol, "Paper. Smart. Nobody reads lanterns."]]}`
 - **Lines**
   - Sól: "Sixty percent. Signed. Dated. They can't explain this away."
-  - Sól: "Paper. Smart. The Ward reads devices. Nobody reads lanterns."
+  - Sól: "Paper. Smart. Nobody reads lanterns."
   - Sól (when you start up the road): "Kári will come around. They have to."
-- Voiced boxes: 3. Note: the note is paper because the Ward reads devices (the same logic as K7's photo note) `[K7]`.
+- Voiced boxes: 3. Note: the note is paper so nothing on a device carries it (the same logic as K7's photo note) `[K7]`.
 
 ### Scene 2. Spirits and Such `[A#44][C][P]`
 - **When:** on the way up. **Where:** the office. **Who:** you, the consultant. Optional; it starts side quest 1.
-- **What we see:** a cramped office, a salt shaker on the desk, a framed photo of the consultant shaking hands with a very sweaty man in a cape. The device's static fizzes faintly: something loose is in the building.
+- **What we see:** a cramped office, a salt shaker on the desk, a framed photo of the consultant beside a Mr. Satan familiar, very sweaty. The device's static fizzes faintly: something loose is in the building.
 - **Lines** (text only)
   - Consultant: "Customer! Spirit trouble? Bad luck? Mild curse? First consultation's half off."
   - Consultant: "You've got a funny-looking device. Static, huh? That's a spirit. Definitely."
@@ -133,7 +135,7 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
   5. Wren: "We break their node. Live. Ari on stage, every screen watching."
   6. Sól: "With what?" (Wren nods at the Well. The red glow pulses.)
   7. Wren: "When it breaks, everyone sees what they built it on."
-  8. Wren: "I need two Keepers on the lower gallery. Hold the stairs. You in?"
+  8. Wren: "I need one more Keeper on the lower gallery. You in?"
 - **Tallied pick #4** `[C]`: "We stop them." / "I'll win." / "Trust me."
   - Reaction (text only). Resolve: *Wren nods. "Good. Stopping them is all I've wanted."* Pride: *Wren almost smiles. "Don't win. Just hold the stairs."* Bond: *Wren looks at you a long time. "I don't trust anyone. I'm trying."*
 - **Shots**
@@ -161,7 +163,7 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
 - **When:** the next evening. **Where:** the arena forecourt at Hikawa Shrine; a stage, screens, crowds, broadcast cameras. **Who:** you, Sól, Wren (in festival robes), Ari on stage, Ari's Goku, the crowd, the lantern-bearers.
 - **What we see:**
   - Ari reads the names of the cities and the crowd lifts paper lanterns. The festival's electric lanterns are wired to the arena: they pulse gently, on the region's shared beat (clue 7).
-  - Up the street comes a procession of tall paper lure-lanterns carried by robed figures (the Unbound, led by the Hawaii lieutenant `[P]`). Between them walk two enormous shapes under festival cloth. Wren's Brook walks in front, playing. The crowd cheers: they think they're floats.
+  - Up the street comes a procession of tall paper lure-lanterns carried by robed figures (the Unbound, led by Kestrel, the Hawaii lieutenant `[P]`). Between them walk two enormous shapes under festival cloth. Wren's Brook walks in front, playing. The crowd cheers: they think they're floats.
 - **Lines**
   1. Ari: "We light these for everyone patch day took."
   2. Ari: "Reykjavík. Hawaii. Cape Town. Akihabara. Kyoto. Prague."
@@ -229,45 +231,49 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 
 ### Scene 13. Kári on the Ward's side `[A#49][C]` Shared world, other players hidden for the scene
 - **When:** that night. **Where:** the Higurashi shrine, under the Goshinboku. You and Sól are making for the Well (Wren's fallback point). **Who:** you, Sól, Kári. Hrafn's car idles at the bottom of the steps, with Hrafn on the phone, not looking up `[C]` (the mentor arrives late).
-- **What we see:** Kári stands at the top of the steps in a **Ward Keeper jacket**, cut like yours but in Ward colours, with a junior Keeper pin. Kári is out of breath: they ran from the car. The torn street glows behind the city.
+- **What we see:** Kári stands at the top of the steps in the same Ward jacket as in Akihabara. The new thing is a **junior Keeper pin** on the collar. Kári is out of breath: they ran from the car.
+- **Direction note:** the jacket is the same as Akihabara's; the camera finds the pin, not the jacket. The torn street glows behind the city.
 - **Lines**
   1. Kári: "I came to stop it. We were late."
   2. Kári: "A street fell in. People's houses. Was that you?"
-  3. Kári quotes your most-used tallied pick `[C]` (three recorded variants):
-     - Resolve: "'We stop them.' Who's 'we' now?"
-     - Pride: "'I'll win.' Is this winning?"
-     - Bond: "'Trust me.' That's what you always say."
+  3. Kári: "You fought beside the people who burned Hawaii." (One recording. Kári quotes your tally in Akihabara and on Charles Bridge, not here.)
 - **Battle:** Kári, mirror rule C5, your type spread (section 5).
 - **After:**
   4. Kári: "Fine. You won. Again."
   5. Kári (walking down toward the torn street): "Someone has to bind what you let out."
 - **Shots**
-  1. `{set: shrine, who: [kari], close: true, cap: "Kári, in a Ward jacket.", say: [[kari, "A street fell in. People's houses. Was that you?"]]}`
+  1. `{set: shrine, who: [kari], close: true, cap: "Kári. A Keeper pin now.", say: [[kari, "A street fell in. People's houses. Was that you?"]]}`
   2. `{set: shrine, who: [kari, you, sol], cap: "Rival battle under the sacred tree."}`
   3. `{set: shrine, who: [kari], say: [[kari, "Someone has to bind what you let out."]]}`
-- Voiced boxes: 5 (including one variant).
-- Two readings: Kári sided with the people who opened the vents (first time). On a replay, Kári walks off to do the post-game's job, binding what's loose, a whole chapter before you hand it to them `[P]`. In side quest 2 you can find Kári in the torn street, binding strays.
+- Voiced boxes: 5 (one recording each).
+- Two readings: Kári sided with the people who opened the vents (first time). On a replay, Kári walks off to do the post-game's job, binding what's loose, a whole chapter before you hand it to them `[P]`. You follow Kári down: scene 13b.
 
-### Scene 14. Gold `[A#52][C][P][H#1][K6]` Wordless (20 s, player in control)
-- **When:** late that night. **Where:** your ryokan room. **Who:** you. Sól is asleep over the printouts.
-- **What we see:** the device auto-opens (the game shows it). The static is the same as ever, but a thin gold thread runs through it and won't settle. The Ward app's pop-up fires for the first time since the coast road `[K6]`: **"Signal: pressure spike near node. Please ignore."** Through the window, the arena's glow pulses on the shared beat.
-- No lines. The menu now has a faint gold tint on the static meter for the rest of the game.
-- Static glyph line 6 (gold glyphs) starts showing from here (clue 3).
+### Scene 13b. The torn street (play) `[A#49][P]` Shared world (phased: the torn street exists only for players past scene 10)
+- **When:** straight after scene 13, that night. **Where:** the torn street in the Seireitei. **Who:** you, Sól, Kári (binding, at a distance), Chiyo.
+- **Objective (main path, about 6 minutes):** "Bind 3 strays in the torn street." Strays from the torn-street table come at you out of the tear (section 4). Binding calms the Fray for a while: "binding calms but never closes" `[C]`.
+- **What we see:** Kári is already here, binding, and doesn't talk to you. A text counter over Kári's head ticks up as you play: *Kári's tally: 9.* Chiyo sits on a suitcase where their house used to be (side quest 2 starts here).
+- No voiced lines. After the third bind the objective changes to "Rest at the ryokan."
+- Clue 13 lives here: Kári already doing the post-game's job.
 
-### Scene 15. "Held securely." Ari looks `[A#48][A#50][C]` Shared world (other players hidden on the arena floor)
-- **When:** next morning. **Where:** the arena floor. Press cameras ring the frozen villains. **Who:** Ari, Ari's Goku, press, you and Sól in the crowd line.
-- **What we see:** Sukuna and Aizen stand frozen mid-swing in cyan, 4 metres up. Ari stands under them, paler again: the grey streak has spread `[H#2]`. Ari's device hisses on the mic stand.
+### Scene 14. Gold (merged into scene 17) `[A#52][C][P][H#1][K6]`
+- Cut as its own scene (critique: five talky beats in a row). Two parts survive:
+  1. **The pop-up, as a toast when you wake** the next morning (no cut, player in control): **"Signal: pressure spike near node. Please ignore."** It's the first Ward pop-up since the coast road `[K6]`. From now on the static meter has a faint gold tint, and static glyph line 6 (gold glyphs) can show (clue 3).
+  2. **The gold reveal** happens in scene 17, on Sól's line "Show me."
+
+### Scene 15. "Held securely." Ari looks `[A#48][A#50][C]` Ambient (forecourt screens, free roam, never blocks you)
+- **When:** next morning, live on the forecourt screens (and the ryokan TV) while you walk to Jujutsu High. Walk past and it plays; walk on and it keeps playing behind you. The same delivery as Akihabara 4.13's street screens.
+- **What we see on the screens:** press cameras ring the frozen villains on the arena floor. Sukuna and Aizen stand frozen mid-swing in cyan, 4 metres up. Ari stands under them, paler again: the grey streak has spread `[H#2]`. Ari's device hisses on the mic stand.
 - **Lines**
   1. Ari (to cameras): "The attackers' villains are held securely. Kyoto is safe."
   2. Ari: "Thank you. No questions."
-- Then the doubt `[C]`: Ari looks up at the frozen villains, a long time. Down at the node glowing under the glass. Then across the press line, straight at you. Ari says nothing. Goku turns its head to follow Ari's look. Ari leaves.
+- Then the doubt `[C]`: Ari looks up at the frozen villains, a long time. Down at the node glowing under the glass. Then **straight into the lens**: on every screen, at you. Ari says nothing. Goku turns its head to follow Ari's look. The feed cuts to the Ward logo.
 - **Shots**
-  1. `{set: arena, who: [champion, fam:goku], fx: [node, freeze], say: [[champion, "Held securely. Kyoto is safe."]]}`
-  2. `{set: arena, who: [champion], close: true, cap: "Ari looks at the villains. The node. Then you."}`
+  1. `{set: tv, who: [champion, fam:goku], fx: [node, freeze], say: [[champion, "Held securely. Kyoto is safe."]]}`
+  2. `{set: tv, who: [champion], close: true, cap: "Ari looks at the villains. The node. Then the lens."}`
 - Voiced boxes: 2. Note: Ari doesn't know about the key and never learns it `[C]`. What Ari doubts here is the node, not you: on a replay it's the first moment Ari understands what the node does, which is why Ari's note on the class photo (post-game) exists.
 
 ### Scene 16. Sól against Hrafn `[A#51][C][P]` **Solo** (classroom interior)
-- **When:** noon. **Where:** Kyoto Jujutsu High, the classroom Hrafn has taken as a field office. The door still has the note: "Back soon. Don't wait up. G." **Who:** Sól, Hrafn, you (silent), Hrafn's Senku (Older Senku, Earth/Tech).
+- **When:** noon. **Where:** Kyoto Jujutsu High, the classroom Hrafn has taken as a field office. The door still has the note: "Back soon. Don't wait up. G." **Who:** Sól, Hrafn, you (silent), Hrafn's Senku (stage 1, Earth; it evolves only in the post-game).
 - **What we see as you enter:** Hrafn is wiping a chalkboard. For about a second before it's gone you can read a ring of six dots, lines to a centre, and a seventh dot outside, crossed out (clue 5). Senku sits at a desk repairing a festival lantern whose wiring blew last night.
 - **Lines** (the dialogue is Route A's, exactly)
   1. Sól: "You opened them. You let Wren's city fall."
@@ -293,28 +299,30 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 - **When:** that night. **Where:** the ryokan room. Sól pins the paper map to the shoji screen. Lanterns drift on the river outside. **Who:** you, Sól.
 - **What we see:** four lines are on the map already (Reykjavík, Hawaii, Cape Town, Akihabara) `[P]`. Sól draws the fifth: from the Kyoto arena through the torn street, and on. Five pencil lines lean toward one point in the middle of the region. Your device lies open on the futon between you, and the gold thread lights Sól's face.
 - **Lines**
-  1. Sól: "Wren said open it. Show me." (You turn the device. Gold.)
+  1. Sól: "Wren said open it. Show me." (You turn the device. The static is the same as ever, but a thin gold thread runs through it and won't settle. Gold lights Sól's face.)
   2. Sól: "Their villains tore that street. Not the node."
   3. Sól: "The core keeps the vents open. Shut it, and they close."
   4. Sól: "Only at the top. The lines meet there." (Sól points. Their finger is on the summit.)
 - **Tallied pick #5** `[C]`, which makes the theory your choice too: "We stop them." / "I'll win." / "Trust me."
   - Reaction (text only). Resolve: *Sól: "Then we stop them. Both of us."* Pride: *Sól: "Then win. All the way up."* Bond: *Sól: "I do. I always have."*
-- **Then, wordless** `[P]`: Sól photographs every printout and posts them. "Posted." Sól lies down facing the wall.
+- **Then** `[P]`: Sól photographs every printout.
+  5. Sól: "They said post it. Fine. Let's see." (In Akihabara 4.9 Sól wouldn't post at 60%. This is the turn, on screen.)
+  - Text on Sól's screen: "Posted." Sól lies down facing the wall.
 - **Shots**
   1. `{set: ryokan, who: [sol, you], fx: [gold (new)], cap: "Gold in the static."}`
   2. `{set: ryokan, who: [sol], close: true, say: [[sol, "Their villains tore that street. Not the node."]]}`
   3. `{set: ryokan, who: [sol, you], fx: [thread], say: [[sol, "Only at the top. The lines meet there."]], cap: "Five lines. One point."}`
-- Voiced boxes: 4, plus 3 text reactions.
+- Voiced boxes: 5, plus 3 text reactions.
 - Two readings: Sól's theory is built from three true things (the villains did attack, the core is real, the lines meet). On a replay, Sól is pointing at where you'll die, and this is the wound Sól carries into the post-game ("I told you where to open it", beat 76) `[C]`.
 
-### Scene 18. They thank us `[A#51][A#53][P]` Shared world (crowd lines are client-side)
+### Scene 18. They thank us `[A#51][A#53][P]` Walk-and-read, shared world (crowd lines are client-side; no camera cut)
 - **When:** next morning, on the way to the arena. **Where:** the Seireitei and the arena forecourt. **Who:** crowd NPCs, Sól, you.
-- **What we see:** people reading Sól's post on their devices. Crowd barks (text only, picked at random, three shown):
+- **What we see, while you walk:** people reading Sól's post on their devices. Crowd barks pop as text over NPCs you pass (picked at random, three shown):
   - "Read the leak? The Ward planned the vents. On purpose."
   - "Good. At least somebody had a plan."
   - "Imagine patch day with nobody in charge."
   - "Honestly? Thank them."
-- Sól reads them, stops walking, and puts the printouts in a bin by the shrine gate. No line.
+- Sól, walking beside you, reads them, stops, and puts the printouts in a bin by the shrine gate. No line. You keep control throughout.
 - Hrafn's prediction comes true in front of Sól. It's the reason Sól goes home in Prague (beat 54) `[P]`. See open question 3.
 
 ### Scene 19. The arena: light the lanterns `[A#53][C]`
@@ -330,29 +338,25 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
   - Before: "You hear it now. The breath. Good. Then fight like it's listening."
   - After: "It let go for four seconds. I felt it. I never want to again."
   - Badge: "The Lantern badge. Keep something lit. That's all any of us do."
+- **Kyoto ends here**, on "Keep something lit." The next scene is Prague 6.1 at the Kyoto-Prague gatehouse.
 - **Badge moment camera:** a top-down shot as the floor lights. The stitch-glyph letters **IC** are inscribed on the glass over the node (seventh-city name hunt, clue 4).
 - **Shots**
   1. `{set: arena, who: [you], fx: [lanterns, freeze], cap: "Lanterns in the dark. The frozen villains loom."}`
   2. `{set: arena, who: [w5], close: true, cap: "\"It let go for four seconds.\""}`
 - Voiced boxes: 0.
 
-### Scene 20. The gatehouse bench `[A#53][P]`
-- **When:** leaving. **Where:** the Prague route gatehouse. **Who:** you, Sól.
-- **What we see:** a mirror of the Hawaii exit (beat 24): this time it's Sól who sits apart on the bench. Your device's gold flickers. Through the gatehouse window, far behind, the arena's glow pulses on the shared beat. One crow (not two) sits on the gatehouse roof.
-- **Lines**
-  1. Sól: "Five lines. One to go."
-  2. Sól (getting up, not looking at you): "I'll come as far as Prague."
-- Voiced boxes: 2. It sets up beat 54 (Sól goes home) without spending it.
+### Scene 20. Cut `[P]`
+- Cut (critique: it repeated and contradicted Prague 6.1). The one-crow egg moves to Prague 6.1, shot 1.
 
-**Scene count:** 20 (11 cutscenes, 2 wordless beats, 1 duo, 1 rival battle, 1 arena, free roam). **Voiced boxes total: about 46** (Sól 20, Wren 12, Kári 5, Hrafn 5, Ari 4). Each big beat stays at 10 boxes or fewer.
+**Scene count:** 19 numbered (14 and 20 cut or merged; 13b added): 9 cutscenes, 1 wordless beat, 2 ambient beats (15, 18), 1 duo, 1 rival battle, 1 play stretch (13b), 1 arena, free roam. **Voiced boxes total: about 45** (Sól 19, Wren 12, Kári 5, Hrafn 5, Ari 4). Each big beat stays at 10 boxes or fewer. No three talky beats in a row: 13 (battle) then 13b (play) then 15 (ambient) then 16 then 17 then 18 (walk).
 
 ---
 
 ## 4. Fray encounter tables
 
-All Light/Spirit or Neutral, plus a few duals, checked against `characters.json` (id, types per stage, rarity). No Time or Cosmic types: those live only on the summit road `[H#10]`. Wild evolvers appear in the stage for their level `[P]` (see open question 8).
+All Light/Spirit or Neutral, plus a few duals, checked against `characters.json` (id, types per stage, rarity). No Time or Cosmic types: those live only on the summit road `[H#10]`. **Wild strays appear only in their first form** (settled rule; scripted story familiars are the only exception). Types below are first-form types; evolvers grow by level once bound.
 
-**Spirits and Such road Fray** (route in, where it crosses the spoke). Levels 37-41.
+**Spirits and Such road Fray** (route in, where it crosses the spoke). Levels 41-44.
 
 | Character (id) | Types (at these levels) | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
@@ -363,9 +367,9 @@ All Light/Spirit or Neutral, plus a few duals, checked against `characters.json`
 | Darkness (`darkness`) | Light, Earth | First route | Common (filler) | 37-41 | 6 | P |
 | Kon (`kon`) | Spirit, Beast | First route | Common (filler) | 37-41 | 6 | P |
 | Onoki (`onoki`) | Earth, Light | Mid | Uncommon | 37-41 | 4 | P |
-| Mob (`mob`) | Spirit (Mob ???% from 40) | Mid | Rare find | 38-41 | 1 | P |
+| Mob (`mob`) | Spirit (first form; Mob ???% at 40, so it evolves at its next level-up once bound) | Mid | Rare find | 42-44 | 1 | P |
 
-**Rukongai lanes Fray** (the Seireitei's outer district). Levels 42-46.
+**Rukongai lanes Fray** (the Seireitei's outer district). Levels 44-47.
 
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
@@ -377,9 +381,9 @@ All Light/Spirit or Neutral, plus a few duals, checked against `characters.json`
 | Yuta (`sung-jinwoo`, shown as Yuta) | Spirit, Neutral | Post-mid | Uncommon | 42-46 | 4 | P |
 | Gyomei (`gyomei`) | Earth, Spirit | Post-mid | Uncommon | 42-46 | 3 | P |
 | Shanks (`shanks`) | Neutral, Spirit | Post-mid | Uncommon | 43-46 | 2 | P |
-| Itadori (`itadori`) | Spirit, Blood (Shrine Itadori) | Pseudo | Rare find | 44-46 | 1 | P |
+| Itadori (`itadori`) | Neutral, Spirit (Black Flash Itadori, first form) | Pseudo | Rare find | 45-47 | 1 | P |
 
-**The torn street** (opens after scene 10, on the spoke). Levels 43-47. Bleach-heavy: it's the Seireitei.
+**The torn street** (opens after scene 10, on the spoke; main path in scene 13b). Levels 45-48. Bleach-heavy: it's the Seireitei.
 
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
@@ -387,9 +391,9 @@ All Light/Spirit or Neutral, plus a few duals, checked against `characters.json`
 | Kon (`kon`) | Spirit, Beast | First route | Common | 43-47 | 10 | P |
 | Brook (`brook`) | Ice, Spirit | Pre-mid | Common | 43-47 | 8 | P |
 | Kenpachi (`kenpachi`) | Spirit, Blood | Post-mid | Uncommon | 43-47 | 4 | P |
-| Yoruichi (`yoruichi`) | Lightning, Spirit (stage 2) | Post-mid | Uncommon | 43-47 | 4 | P |
-| Rukia (`rukia`) | Ice, Spirit (Shikai) | Pseudo | Rare find | 44-47 | 1 | P |
-| Ichigo (`ichigo`) | Spirit, Dark (Hollow; Light/Spirit at 55) | Pseudo | Rare find | 44-47 | 1 | P |
+| Yoruichi (`yoruichi`) | Beast (Cat Yoruichi, first form: the Seireitei's black cat) | Post-mid | Uncommon | 45-48 | 4 | P |
+| Rukia (`rukia`) | Spirit (first form) | Pseudo | Rare find | 46-48 | 1 | P |
+| Ichigo (`ichigo`) | Spirit (Substitute Ichigo, first form; Light/Spirit at 55) | Pseudo | Rare find | 46-48 | 1 | P |
 
 Two pseudo rares in one patch is generous. It's the reward for walking into the scene of the crime, and Ichigo is the city's one Light/Spirit pseudo (final stage).
 
@@ -403,19 +407,19 @@ Two pseudo rares in one patch is generous. It's the reward for walking into the 
 
 Before the post-game, trying to bind at the Well's edge gives the canon refusal: "Your Threads can't hold that much data yet." `[C][H#8]`
 
-**Gifts and fixed encounters:** Mob, Lv 38 (side quest 1); Hanataro, Lv 44 (side quest 2); Inuyasha, Lv 45, fixed battle (side quest 3); Nanami, Lv 44, fixed battle (side quest 5).
+**Gifts and fixed encounters:** Mob, Lv 41 (side quest 1); Hanataro, Lv 46 (side quest 2); Inuyasha, Lv 47, fixed battle in first form (side quest 3); Nanami, Lv 46, fixed battle (side quest 5).
 
 ---
 
 ## 5. Trainers and battles
 
-**Level frame `[P]`.** W1's ace is 14. At +9 per city, W5's ace is about 50-51. That assumes W4's ace is about 41: check it against the Akihabara file. The player should arrive at about 40-42.
+**Level frame `[P]`.** Consistency curve: Warden aces 14 / 22-23 / 33 / 42 / 51 / 58. W5's ace is 51. The player arrives at about 42-44.
 
 ### Kári (rival 5) `[A#49][C]`
 - **Where:** the Higurashi shrine, under the Goshinboku (scene 13).
 - **Mirror rule C5: your type spread** `[C]`. Take the four most common types across your current party. For each type, Kári picks a species you've bound with that type (starters excluded), preferring the one you've used most. If you've bound nothing of that type, use the fallback below. Kári's counter-starter is always the ace.
 - **Levels:** four mirror picks at 44, 45, 45, 46; counter-starter at 48 (final stage: Tanjiro is Fire, Deku Wind/Dark, Ayanokoji Neutral).
-- **Fallback by type** (non-legendary, non-starter, each fits a city Kári has passed): Water `giyu`, Ice `emilia`, Fire `rengoku`, Earth `gyomei`, Wind `mikasa`, Beast `inuyasha`, Lightning `zenitsu`, Tech `kirito`, Light `saber`, Spirit `anya`, Dark `zoro`, Blood `kenpachi`, Neutral `nanami`.
+- **Fallback by type:** the one 15-type table from the Akihabara file (section 5 there), used unchanged in Kyoto and Prague: Fire `rengoku`, Water `giyu`, Ice `emilia`, Wind `sanemi`, Earth `onoki`, Lightning `killua`, Light `saber`, Dark `yami`, Spirit `mob`, Cosmic `kazuma`, Time `conan`, Tech `zero-two`, Beast `inosuke`, Blood `nezuko`, Neutral `zoro`.
 - **Gimmick:** the AI leads with whatever beats your lead's type. Kári's familiars have the junior Keeper pin on their dex card (cosmetic).
 - Static glyph line 4's "MATCH %" (perception plan) reads higher here than in Cape Town.
 
@@ -431,12 +435,12 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 ### Route trainers
 | Trainer | Where | One line | Team | Tag |
 |---|---|---|---|---|
-| The consultant | Spirits and Such (side quest 1) | "I'm a professional. Mostly." | Mr. Satan (`mr-satan`) 39: the other world-famous fraud | P |
-| Festival drummer | Spirits and Such road | "Keep the beat! Everything in this city keeps the beat!" | Hinata 40, Kon 40 | P |
-| Exorcist student Kenta | Jujutsu High yard | "Special grade? Nah. Our teacher's just late. Always." | Nanami 41, Yuta 42 | P |
-| Shrine maiden trainee | Higurashi steps | "Sweep, pray, battle. Sweep again." | Hanataro 40, Darkness 40, Saber 41 | P |
-| Lantern seller Haru (night only) | Seireitei, by the river | "Lanterns for the lost! Write a name, any name." | Anya 42, Onoki 42 | P |
-| Ward Keeper on patrol (after scene 12) | Torn street edge | "Stay back from the tear. We've got it." | Brook 43, Gyomei 44 | P |
+| The consultant | Spirits and Such (side quest 1) | "I'm a professional. Mostly." | Mr. Satan (`mr-satan`) 42: the other world-famous fraud | P |
+| Festival drummer | Spirits and Such road | "Keep the beat! Everything in this city keeps the beat!" | Hinata 42, Kon 42 | P |
+| Exorcist student Kenta | Jujutsu High yard | "Special grade? Nah. Our teacher's just late. Always." | Nanami 43, Yuta 44 | P |
+| Shrine maiden trainee | Higurashi steps | "Sweep, pray, battle. Sweep again." | Hanataro 42, Darkness 42, Saber 43 | P |
+| Lantern seller Haru (night only) | Seireitei, by the river | "Lanterns for the lost! Write a name, any name." | Anya 44, Onoki 44 | P |
+| Ward Keeper on patrol (after scene 12) | Torn street edge | "Stay back from the tear. We've got it." | Brook 45, Gyomei 46 | P |
 
 ### Arena trainers (between lantern stretches)
 | Trainer | Team | Line |
@@ -463,24 +467,24 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 - **Steps:**
   1. A Kon in a plush on the shelf: battle and bind (or KO it).
   2. A flickering filing cabinet with wisps (a Fray-look effect): calm it by binding any Spirit type nearby.
-  3. The consultant's battle: they insist on "assisting", with Mr. Satan (Lv 39).
-- **Payoff:** a quiet kid in a school uniform is standing at the office door. It's Mob (stray) and won't leave the consultant's side. Consultant: "He just showed up. Won't take money. Take him? He likes you." Mob joins at Lv 38 and evolves to Mob ???% at 40.
+  3. The consultant's battle: they insist on "assisting", with Mr. Satan (Lv 42).
+- **Payoff:** a quiet kid in a school uniform is standing at the office door. It's Mob (stray) and won't leave the consultant's side. Consultant: "He just showed up. Won't take money. Take him? He likes you." Mob joins at Lv 41, in first form, and evolves to Mob ???% at its next level-up.
 - **Consultant's last line:** "I can't see ghosts. I can see people. You look tired."
 - **Clue/egg:** Mob's ???% meter ticks up near the Kyoto node (egg 7).
 - **Reward:** Mob, plus 500 currency ("your consultation fee, refunded").
 
 **SQ2. The Street That Fell** `[P]` (the Seireitei; the rehearsal's aftermath)
-- **Start:** after scene 12. At the torn street's edge, Grandma Chiyo sits on a suitcase where their house used to be.
+- **Start:** in scene 13b (the main-path bind of 3 strays). At the torn street's edge, Chiyo sits on a suitcase where their house used to be.
 - **Lines:** Chiyo: "The house went. Nobody was home. Thank the lanterns." Then: "My cat's in there somewhere. A copy cat, I mean."
-- **Steps:** bind 5 strays in the torn street (it calms the Fray for a while: "binding calms but never closes" `[C]`). If scene 13 is done, **Kári** is here binding too. Kári doesn't talk to you, and has already bound more than you (text: *Kári's tally: 9.*). Hanataro, a stray medic, follows you around healing strays, then asks to come along.
-- **Payoff:** Chiyo's "cat" is a Kon in a cat plush. Hanataro joins at Lv 44 (Sewer Guide: "He knows every tunnel under the Seireitei").
+- **Steps:** bind 2 more strays after the main-path three (5 in all), then find the "cat". Hanataro, a stray medic, follows you around healing strays, then asks to come along. (Kári binding here is now on the main path, scene 13b.)
+- **Payoff:** Chiyo's "cat" is a Kon in a cat plush. Hanataro joins at Lv 46 (Sewer Guide: "He knows every tunnel under the Seireitei").
 - **Clue:** "Nobody was home" seeds rule 6, **only the deep places take people** `[N#2]`. Ordinary tears take buildings. Prague completes the rule.
-- **Reward:** Hanataro, plus 3 Threads (Cape Town tier).
+- **Reward:** Hanataro, plus 3 Silk Threads.
 
 **SQ3. The Arrow** `[P]` (Inuyasha, the Goshinboku)
 - **Start:** visible from arrival; it opens after the badge. Inuyasha (stray, Beast) is pinned to the sacred tree by a glowing arrow, asleep.
 - **Shrine keeper:** "Been like that since patch day. Copies come back how their stories start."
-- **Payoff:** after the badge, you can pull the arrow. Inuyasha wakes swinging: a fixed battle (Inuyasha Lv 45, evolved form Tessaiga Inuyasha, Beast/Wind), then bindable.
+- **Payoff:** after the badge, you can pull the arrow. Inuyasha wakes swinging: a fixed battle (Inuyasha Lv 47, first form, Beast), then bindable. Once bound it evolves to Tessaiga Inuyasha (Beast/Wind) at its next level-up.
 - **Why it matters:** "copies come back how their stories start" (Inuyasha's first episode opens on him pinned to that tree) is a tiny true statement about how copies are rebuilt `[P]`. Familiar-you, rebuilt in the post-game "from everything that exists about you", comes back how *your* story started: on the lighthouse hill. Also, sealed isn't the same as safe: compare the frozen villains.
 - **Egg:** with Inuyasha in your party, the Well's "SIT!" gag (egg 3) makes *Inuyasha* hit the floor.
 - **Reward:** Inuyasha.
@@ -493,8 +497,8 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 - **Reward:** the key item, and a Roblox badge, "For the seventh". The name doesn't spoil anything.
 
 **SQ5. Clock-Out** `[P]` (Jujutsu Kaisen, Jujutsu High)
-- From 17:00 to 18:00 server time, a Nanami stray stands in the staff room, checking a watch. Talk to him: battle (Nanami Lv 44, Overtime active from turn 3), then bindable. Outside that hour, a sticky note: *"Clocked out."*
-- **Egg:** a real-time window gives players a schedule to share ("Nanami only spawns at 5"), and it's the kind of talking point people search for.
+- From 17:00 to 18:00 on the in-game clock, a Nanami stray stands in the staff room, checking a watch. Talk to him: battle (Nanami Lv 46, Overtime active from turn 3), then bindable. Outside that hour, a sticky note: *"Clocked out."*
+- **Egg:** an in-game clock window still gives players a schedule to share ("Nanami only spawns at 5"), without making anyone wait a real day.
 
 ---
 
@@ -506,14 +510,14 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 | Wren | Unbound leader | Surveyor's jacket with the patch torn off; maps in every pocket; a stopped watch | "I tell you what I know. That's not the same as everything." | Voiced | C/P |
 | Sól | Your best friend | Printouts under one arm, pencil behind the ear; the map in a tube | "Only at the top. The lines meet there." | Voiced | C |
 | Kári | Rival, now with the Ward | Ward Keeper jacket cut like yours; junior Keeper pin | "Someone has to bind what you let out." | Voiced | C/P |
-| Hrafn | The mentor | Ward founder's coat, chalk on the sleeves; Older Senku at their side | "Someone did. I'm sorry it was me." | Voiced | C |
+| Hrafn | The mentor | Ward founder's coat, chalk on the sleeves; Senku (stage 1) at their side | "Someone did. I'm sorry it was me." | Voiced | C |
 | Ari | The Champion | Paler; the grey streak has spread; Goku always between them and the crowd | "Held securely. Kyoto is safe." | Voiced | C |
-| The consultant | Runs Spirits and Such | Cheap suit, salt shaker, framed photo with a caped man | "I can't see ghosts. I can see people." | Text | P |
-| The lieutenant | Unbound, from Hawaii | Mask, festival robe, a pole lure-lantern; escapes after the freeze | "Lanterns up. Walk them slow." | Text | P |
+| The consultant | Runs Spirits and Such | Cheap suit, salt shaker, framed photo with a Mr. Satan familiar | "I can't see ghosts. I can see people." | Text | P |
+| Kestrel | Unbound lieutenant, from Hawaii | Mask, festival robe, a pole lure-lantern; escapes after the freeze | "Lanterns up. Walk them slow." | Text | P |
 | Node captain | Ward Keeper, the gallery battle | Ward armour vest, cyan visor | "Hold the stairs! That's a node up there!" | Text | P |
-| Grandma Chiyo | Lost their house in the torn street | Sitting on a suitcase, cardigan, a cat-shaped plush | "The house went. Nobody was home. Thank the lanterns." | Text | P |
+| Chiyo | Lost their house in the torn street | Cardigan, suitcase, a cat-shaped plush | "The house went. Nobody was home. Thank the lanterns." | Text | P |
 | Fumiko | Ryokan host (heal and shop) | Indigo apron, kettle always in hand | "Rest. The river carries what you can't." | Text | P |
-| The shrine keeper | Higurashi shrine shop | Old, round glasses, armfuls of charms | "Genuine cursed-object warding charms! Mostly genuine." | Text | P |
+| The shrine keeper | Higurashi shrine shop | Round glasses, armfuls of charms | "Genuine cursed-object warding charms! Mostly genuine." | Text | P |
 | Haru | Lantern seller (night trainer) | Lantern rack on their back, ink on their fingers | "Write a name, any name." | Text | P |
 | Kenta | Jujutsu High student (trainer) | Dark uniform, a spiral button | "Our teacher's just late. Always." | Text | P |
 | Shelter clerk (Kyoto) | Ward shelter | Same uniform as Reykjavík's clerk (the same face model, on purpose) | "Every one of them is still helping." | Text | C [H#9] |
@@ -534,11 +538,11 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 | 6 | **The seventh lantern won't take the flame.** | A broken prop, or a secret. | The seventh city's vent was never capped: no node, nothing to light. | P [H#10] |
 | 7 | **The lanterns pulse on the region's shared beat.** In the four seconds, the beat skips. | Ambience. | Every node runs on the core's single beat (perception hook 15). Kyoto is the one place the beat ever skips before the ceremony. | P |
 | 8 | **Ari pauses after six names.** | Ari is tired. | Ari knows there was a seventh city and the script doesn't let them say it. | P |
-| 9 | **Wren's watch stops at 23:07** (or whichever minute r picks). | Wren is sad. | The minute the vents opened. It matches the frozen clock tower, Hrafn's alarm and the schematic's T0 (perception hook 16). | P [H#10] |
+| 9 | **Wren's watch stops at 23:07.** | Wren is sad. | The minute the vents opened. It matches the frozen clock tower, Hrafn's alarm and the schematic's T0 (perception hook 16). | P [H#10] |
 | 10 | **"Held securely."** On every screen, and from Ari. | Ward spin. | Literally true: anchored to the node. And Wren's cell lock is node-cyan: when the nodes die, both open. | C [N#6] |
 | 11 | **"It let go for four seconds."** (the priestess) | The attack nearly broke it. | A Warden telling you, plainly, what letting go does. | P |
-| 12 | **"Nobody was home."** (Grandma Chiyo) | Lucky. | Ordinary tears take buildings, not people. Only the deep places take people (Prague's rule, the ending). | P [N#2] |
-| 13 | **Kári binding the torn street.** | Kári cleaning up your mess. | Kári already doing the post-game's job: holding the world. | P |
+| 12 | **"Nobody was home."** (Chiyo) | Lucky. | Ordinary tears take buildings, not people. Only the deep places take people (Prague's rule, the ending). | P [N#2] |
+| 13 | **Kári binding the torn street** (scene 13b, main path). | Kári cleaning up your mess. | Kári already doing the post-game's job: holding the world. | P |
 
 ### Easter eggs (landmark nods)
 
@@ -547,7 +551,7 @@ From perception.md, placed here (updated to Route A v3):
 2. **Jujutsu High door note:** *"Back soon. Don't wait up. G."* **Changed for v3:** Gojo isn't Ari's ace any more (Ari's ace is Ultra Instinct Goku). Gojo forms in the summit Knot in the post-game, "sealed where the holder sat". So the note's answer comes only in the post-game: "G." is coming back, in the last place anyone wants. Hrafn's field office is behind this door, so the mentor sits in the absent teacher's seat.
 3. **The Bone-Eater's Well:** *"From the bottom, someone yells 'SIT!' A thud follows."* (After SQ3, with Inuyasha in your party, Inuyasha is the one who thuds.) After scene 12 the line changes: *"Nobody yells. The red glow breathes."*
 4. **Spirits and Such sign:** "Spirit consultations. Reasonable rates. Results not guaranteed."
-5. **Hikawa Shrine:** two crows always sit on the gate, which ties to Hrafn's raven name. **New:** at the exit gatehouse there is only one. Players will argue which one left and why.
+5. **Hikawa Shrine:** two crows always sit on the gate, which ties to Hrafn's raven name. **New:** at the Kyoto-Prague gatehouse there is only one (shown in Prague 6.1, shot 1). Players will argue which one left and why.
 
 New:
 
@@ -582,13 +586,13 @@ The midgame reading is "the Unbound are right, the Ward is evil." Kyoto is built
 
 ## 9. Build notes
 
-**Solo scenes** (one story-instance place with swappable sets, per the round 2 critique): 6 Well, 7 veranda, 8-12 festival through the cells (one continuous instance), 16 classroom, 17 ryokan room. Scenes 13 and 15 run in the shared world with other players hidden on your client.
+**Solo scenes** (one story-instance place with swappable sets, per the round 2 critique): 6 Well, 7 veranda, 8-12 festival through the cells (one continuous instance), 16 classroom, 17 ryokan room. Scene 13 runs in the shared world with other players hidden on your client. Scenes 13b, 15 and 18 are ordinary shared-world play (phased props, client-side screens and barks).
 
 **Per-player world state (phasing):** the torn street, the frozen villains, the cyan tower lock, the Well's changed line and Kári in the torn street exist only for players past scene 10. Before that flag: intact street, no villains, roped-off arena. That's two lighting/prop states for the Seireitei street and the arena floor. Friends at different points will see different Kyotos. Accept it; it's solo progression `[pace]`.
 
-**Cutscenes:** 11. Most are in-engine dialogue with 2-3 camera cuts. **One hero scene** with custom animation: scene 10, the four seconds (about 25 s), plus the freeze. Others: 1 (25 s), 3 (20 s wordless + 2 lines), 4 (30 s), 6 (60 s), 7 (35 s), 8 (40 s), 11 (20 s), 12 (30 s), 13 (2 x 25 s around the battle), 15 (35 s), 16 (75 s), 17 (50 s), 20 (15 s). About 9 minutes total.
+**Cutscenes:** 12. Most are in-engine dialogue with 2-3 camera cuts. **One hero scene** with custom animation: scene 10, the four seconds (about 25 s), plus the freeze. Others: 1 (25 s), 3 (20 s wordless + 2 lines), 4 (30 s), 6 (60 s), 7 (35 s), 8 (40 s), 11 (20 s), 12 (30 s), 13 (2 x 25 s around the battle), 16 (75 s), 17 (55 s). About 8 minutes total. Scene 15 (35 s) plays on the forecourt screens without blocking; scene 13b is about 6 minutes of play.
 
-**Voiced boxes: about 46** (Sól 20, Wren 12, Kári 5 plus 2 alternate variants recorded, Hrafn 5, Ari 4). Kyoto is the most voiced city: it's Wren's whole arc and Sól's peak.
+**Voiced boxes: about 45** (Sól 19, Wren 12, Kári 5, Hrafn 5, Ari 4). Kári's tally-quote variants are gone from Kyoto, so every box is one recording. Kyoto is the most voiced city: it's Wren's whole arc and Sól's peak.
 
 **New storyboard sets:** `road` (torii tunnel), `shrine` (Hikawa gate with the arena wings), `well` (wellhouse), `ryokan` (veranda/room), `festival` (forecourt stage, screens, lanterns), `gallery` (service floor under glass), `seireitei` (white walls, tower), `classroom`. **New FX:** `lanterns` (drifting paper lanterns), `black` (SIGNAL LOST), `freeze` (cyan lock crystals), `gold` (gold in the static).
 
@@ -596,7 +600,7 @@ The midgame reading is "the Unbound are right, the Ward is evil." Kyoto is built
 - Fray look: drifting paper lanterns and wisps into the space texture (reuse the Fray shader with lantern particles).
 - Street tear: reuse the Fray tear, run as one client-side animation with a stray spawn burst.
 - Node freeze: cyan crystal growth on the two villain rigs, then a static pose held for the rest of the game (two frozen models, no animation cost).
-- City-wide lantern blackout: one shared server flag that kills every lantern's PointLight for 4.0 s (also used for the shared beat).
+- City-wide lantern blackout: **client-side only**, run inside the festival story instance (kills every lantern's PointLight for 4.0 s on your client). Other players' Kyoto never goes dark. The shared heartbeat clock can stay server-side; the blackout can't.
 - Gold static: a tint on the existing static layer, plus the glyph sprite sheet.
 - Arena lantern lights.
 
@@ -614,15 +618,36 @@ The midgame reading is "the Unbound are right, the Ward is evil." Kyoto is built
 
 ## 10. Open questions for r
 
-1. **Beat order 48-50.** To keep Route A's order (Wren taken, Kári, Ari), Ari's look happens at the next morning's press call (scene 15), not at the arrest. OK?
+1. **Beat order 48-50.** To keep Route A's order (Wren taken, Kári, Ari), Ari's look happens at the next morning's press call (scene 15), now on the forecourt screens during free roam, with Ari looking into the lens. OK?
 2. **"Four lines now" (beat 52).** I read it as four lines before Kyoto (one each for Reykjavík, Hawaii, Cape Town and Akihabara), with Sól drawing the fifth here and Prague the sixth. Route A never shows Akihabara's line being drawn. Is that right, or should Kyoto make four? **Settled in the consistency pass:** Akihabara draws line 4, Kyoto line 5, the player draws line 6 in Prague; route A beat 52 now says "five lines now".
 3. **Sól posts the 60%, and people thank the Ward** (scenes 17-18) `[P]`. It makes "Post it. They'll thank us" come true in front of Sól, and it explains why Sól goes home in Prague. It also makes "the Ward opened the vents" public knowledge from Kyoto on. Lean: yes. Fallback: Sól never posts, and scene 18 is cut.
 4. **The festival cover** `[P]`: the attack happens during a Ward memorial broadcast hosted by Ari, with the villains walked in as "floats". It explains "live on air" and why Ari is in Kyoto. OK?
 5. **The broadcast blacks out for the four seconds** `[P]`. That means the arena's screens and lanterns run on node power (the same rule as Akihabara's free power and the cell locks). Only the player sees the street go. OK?
 6. **Sól at the gallery door** during the duo, so Sól hears the callout. Needed for scene 17.
-7. **Warden team and levels.** Anya 46, Saber 47, Gyomei 48, Frieren 51. This assumes W4's ace is about 41. Frieren also leans Reykjavík (Fern is her apprentice); fine to reuse?
-8. **Wild stages by level.** It assumes a wild evolver spawns in the stage for its level (Shrine Itadori, Hollow Ichigo, Shikai Rukia). Does the engine or encounter format support that, or should tables list stage names?
+7. **Warden team and levels.** Anya 46, Saber 47, Gyomei 48, Frieren 51 (consistency curve: W4 ace 42, W5 ace 51). Frieren also leans Reykjavík (Fern is her apprentice); fine to reuse?
+8. **Wild stages.** Settled: wild strays appear only in their first form. Tables updated (Black Flash Itadori, Substitute Ichigo, Rukia, Cat Yoruichi, Mob).
 9. **"Copies come back how their stories start"** (SQ3) is a tiny new lore line that also seeds familiar-you on the lighthouse hill. Keep it, or make the arrow a plain Ward seal?
 10. **Kyoto's Knot under the Bone-Eater's Well**, and Mahito as its post-game mythical. OK?
-11. **Wren's watch** follows whatever minute r picks for the frozen clock (perception's 23:07 is a proposal).
+11. **Wren's watch** reads 23:07 (settled in the consistency pass).
 12. **The priestess's name.** The other Wardens are titles only, so I kept a title. Name them?
+
+---
+
+## Changes in v2
+
+- 1: Scene 20 cut; Kyoto ends on the priestess's "Keep something lit."; one-crow egg moved to Prague 6.1 shot 1; the exit is "the Kyoto-Prague gatehouse" everywhere (places 1 and 9, egg 5).
+- 2: Scene 15 is now ambient on the forecourt screens (Ari looks into the lens); scene 14 merged into 17 (pop-up as a wake-up toast, gold shown on "Show me."); new scene 13b puts "Bind 3 strays in the torn street" on the main path with Kári binding there; scene 18 is a walk-and-read with no camera cut.
+- 3: Kári's caption is "Kári. A Keeper pin now."; direction note says the jacket is Akihabara's, the pin is new.
+- 4: Kári's tally-quote variants replaced by one line: "You fought beside the people who burned Hawaii."
+- 5: Sól's on-screen turn added before posting: "They said post it. Fine. Let's see." (Sól 19 boxes).
+- 6: Wren: "I need one more Keeper on the lower gallery. You in?"
+- 7: Lantern blackout is client-side, in the festival story instance only.
+- 8: Knot stays under the Well (post-game PG-16 now matches).
+- 10: Wild levels raised: road 41-44, Rukongai 44-47, torn street 45-48; route trainers and gifts raised to match; level frame uses the consistency curve (W4 42, W5 51).
+- 11: Kári's fallback is Akihabara's 15-type table, copied in.
+- 12: "Grandma Chiyo" is "Chiyo" (cardigan, suitcase, cat plush); the photo shows a Mr. Satan familiar, very sweaty; "Old" dropped from the shrine keeper.
+- Brief: wild strays first form only (Mob, Itadori, Yoruichi, Rukia, Ichigo rows; Inuyasha's fixed battle; OQ 8 closed).
+- Brief: Hrafn's Senku is stage 1 in scene 16 and in People (was Older Senku).
+- Brief: Threads are "Silk" (shop, SQ2 reward); lieutenant named Kestrel; Wren's watch fixed at 23:07 (OQ 11 closed); story time "+5 months" added.
+- Cross-part D: Nanami's window uses the in-game clock, not real time.
+- Not applied: issue 9 is a post-game fix (done in 08-postgame.md).

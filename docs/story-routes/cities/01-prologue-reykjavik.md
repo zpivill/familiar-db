@@ -185,7 +185,8 @@ This hits Route A's targets (control under 60 s, first battle by about 5 min), b
 - **Two readings:** a frightened parent / a founder who knows what 23:07 is.
 
 #### P3b. The walk home (gameplay, 45-60 s) `[P][SOLO]`
-Free walk down Main Street to the lighthouse. On the way, all optional: the pier tarp, Kári's window (the Ari poster), the square (a busker playing to empty air, and kids crowding around nothing). Viti's voiced greeting sound from the hill pulls you up: a lantern waves.
+Free walk down Main Street to the lighthouse. On the way, all optional: the pier tarp, Kári's window (the Ari poster), the square (a busker playing to empty air, and kids crowding around nothing). On the cut to P4, a one-line card: **"That evening."** Viti's voiced greeting sound from the hill pulls you up: a lantern waves.
+- Viti (T): "Supper's done. Sun sets late tonight. Come sit." 
 
 #### P4. Patch day `[C][A#4][SOLO]` (Δ5, Δ6, Δ7, Δ19)
 - **When / where / who:** 23:00-23:08, last day of school. Lighthouse hill. You, Sól, Kári, Viti.
@@ -202,7 +203,7 @@ Free walk down Main Street to the lighthouse. On the way, all optional: the pier
   - Kári (V): "Last summer before everything changes!" `[C]` (said before the split, cheerfully)
   - Kári (V): "Is that... a city falling?" `[C]`
   - Kári (V): "Got you. Don't you dare do that again." `[P]`
-  - Sól (V): "Where's Viti? Where's... the light's still on."
+  - Sól (V): "Viti's still up there. The light's still on."
 
 #### P5. The tutorial: you are Hrafn `[C][A#5][SOLO]` (Δ4)
 - **What we see**
@@ -217,11 +218,11 @@ Free walk down Main Street to the lighthouse. On the way, all optional: the pier
      - There's **no HP to lower and no wobble**. The seams close clean on the first pass. A soft chime. "Senku is bound." `[P][H#8]`
      - (Second reading, never stated: that night the core wasn't live, so nothing skimmed the bond. Every later bind wobbles.)
   6. Hrafn steps between Murata and the kids. The battle UI opens.
-- **Tutorial battle** (3 scripted turns; you can pick any move, and the script bends the damage to fit)
-  - Senku (Earth) Lv 6: Stone Tool (Earth 50), Get Excited! (lowers Guard), Clay Shot (Earth 55, lowers Speed). Signature: Revival Fluid. Ability: Kingdom of Science (on entry, +1 Power or Energy).
+- **Tutorial battle** (3 turns; you can pick any move). It runs on the normal engine from a **fixed seed with forced foe choices**, so the three turns always play the same way. The script never edits damage inside `Engine.luau` (that would break parity with `sim/battle.js`); the Fray's surge on turn 3 is a cutscene played by the battle UI that ends the battle.
+  - Senku (Earth) Lv 6: Stone Tool (Earth 50), Get Excited! (lowers Guard), Clay Shot (Earth 55, lowers Speed). Signature: Revival Fluid. Ability: Kingdom of Science (on entry, +1 Power or Energy). His hidden ability (also called Revival Fluid) is not used here: one familiar has one ability.
   - Murata (Water) Lv 3: Drop Ripple Thrust (Water 40, goes first), Tackle.
   - **On entry:** "Kingdom of Science! Senku's Power rose." (teaches abilities)
-  - **Turn 1:** prompt "Pick a move." Murata's Drop Ripple Thrust goes first: **"It's super effective!"** Senku drops below half. **Revival Fluid** (ability) heals a quarter. Then your move lands. Hint card: "Water beats Earth. Reykjavík is full of Water." (teaches type matchups in the Water city)
+  - **Turn 1:** prompt "Pick a move." Murata's Drop Ripple Thrust goes first: **"It's super effective!"** Senku drops below half but stays above a quarter (the seed is chosen so he does). Then your move lands. Hint card: "Water beats Earth. Reykjavík is full of Water." (teaches type matchups in the Water city)
   - **Turn 2:** your move. Murata drops to the red.
   - **Turn 3:** your move. Before Murata can act, the Fray's light **surges up the path and draws Murata back down into the seam**, like a tide pulling something home. "The Fray took it back." (Nothing faints; nobody is scared.)
   - Battle ends. No XP, no rewards.
@@ -253,12 +254,12 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
   2. Viti in the lighthouse at sunset, writing in the log book. The light comes on.
   3. Sól's phone buzzes: **Hrafn**. Sól answers.
   4. Weeks later: the phone buzzes again: **Hrafn**. Sól looks at it and lets it ring out.
-  5. Kári's living room. The TV runs the **Ward debut, live from the new Reykjavík arena**. Behind the TV hangs Kári's trend-era poster: **ARI**, big letters, with Kári's own "K" sticker stuck in front so it reads K·ARI. In the poster Ari wears **seven** badges `[P]` (open question 7).
+  5. Kári's living room. The TV runs the **Ward debut, live from the new Reykjavík arena**. Behind the TV hangs Kári's trend-era poster: **ARI**, big letters, with Kári's own "K" sticker stuck in front so it reads K·ARI. In the poster Ari wears **six** badges and an **empty seventh slot** `[P]` (open question 7, the lean taken). The trend-era Kith logo on the poster has seven dots, one per planned city.
   6. On screen: Ari at a podium, **paler than the poster** `[P][H#2]`. The Ward logo behind them: six dots in a ring linked to a centre dot, and a **seventh outer dot scratched off** `[P][H#10]`.
   7. A row of founders on the stage. Sól grabs the remote and **freezes the frame**. Close on Hrafn's face.
   8. Sól's face, lit by the paused TV.
 - **Lines (5 boxes)**
-  - Hrafn (V, phone, shot 3): "I'm safe. Stay together. I'll explain when I can."
+  - Hrafn (V, phone, shot 3): "I'm safe. Stay together. Don't come looking."
   - Ari (V, TV): "The League is back, and now it matters." `[C]`
   - Ward broadcast (T, lower-third banner): "We can stop the tears. We can't undo them." `[C]`
   - Ward broadcast (T, banner): "Own a familiar and help hold the world together." `[C]`
@@ -310,7 +311,7 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
 
 #### T4. The coast road (gameplay) `[C][A#8]` (Δ7)
 - The coast road Fray (Lv 2-4, table in section 4). Kári catches Shawn Frost offscreen here `[C]`.
-- **The edge** `[P][H#10]`: at the lookout bench, the dead city's white glow sits on the horizon. Up close through the coin telescope: a **clock tower, frozen at 23:07**.
+- **The edge** `[P][H#10]`: at the lookout bench, the dead city's white glow sits on the horizon. Up close through the coin telescope: a tower on the horizon, its face too far to read. (T): "A clock tower. Too far to read." (The readable 23:07 face is saved for Cape Town scene 11.)
 - **Trainer 1** `[C]`: the kid in the Mr. Satan T-shirt (it's Embla, the classmate from P2 `[P]`). Mr. Satan Lv 4.
   - Embla (T), before: "Told you he was real! Victory Pose!"
   - Embla (T), after: "He meant to lose. It's a strategy."
@@ -366,7 +367,7 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
 - Kári heads off to "train". Sól stays with you for R4.
 
 #### R4. Exploring the city `[C][A#11]` (Δ13)
-Open roam. Three small scenes trigger on arrival.
+Open roam. Three small scenes trigger on arrival. **R4c fires only after the `shelter_seen` flag** (R4b), because R4c sends Sól home; until then the arena door shows Sól's line "Shelter first. Something's off about it." (T) as a nudge.
 
 **R4a. The Krusty Krab** `[C]` (heal, shop, gag)
 - SpongeBob (T): "Welcome to the Krusty Krab! How may I take your order?" `[C]`
@@ -375,13 +376,11 @@ Open roam. Three small scenes trigger on arrival.
 - The blurry Nessie photo on the wall (T): "A blurry neck in the water. Signed: 'It was there.'"
 
 **R4b. The Ward shelter** `[C][H#9]`
-- **What we see:** A bright counter, plush chairs, a poster: **"Re-homing: give them a purpose."** A Murata goes through the inner doors with a clerk. The doors **only swing inward**. A small sign on the door: **"No exit this way."** `[P]`
-- **Lines (5 boxes)**
+- **What we see:** A bright counter, plush chairs, a poster: **"Re-homing: give them a purpose."** A Murata goes through the inner doors with a clerk. The doors **only swing inward**.
+- **Lines (3 boxes)**
   - Clerk (T): "Can't keep them all? Re-home them here. Small reward, big help."
   - Sól (V): "Where do they go?"
   - Clerk (T): "Every one of them is still helping." `[A#11]`
-  - Kári (T, if Kári has caught up: optional bark from the doorway): "Like a farm upstate?"
-  - Sól (V): "Nobody's ever seen one come out."
 - **Tutorial:** how re-homing works, reward per familiar (a few coins, or 1 Plain Thread for 3 re-homed).
 
 **R4c. The arena door** `[C]`
@@ -452,11 +451,11 @@ Open roam. Three small scenes trigger on arrival.
 - The Plateau Fray (Lv 8-11). Fern is the rare find `[C]`. The mimic chest (E4).
 - **Gatehouse scene** (the one Sól beat in City 1 after the shelter):
   - Sól is waiting on the bench; they came up the back road from home. They pin a **paper region map** on the wall.
-  - Sól draws a pencil line from the Reykjavík arena, through the coast road Fray, and on inland, off the edge of the city, toward the middle of the map `[P][K3]`.
+  - Sól hands you the pencil. **You draw the first line** with the bind's draw motion, from the Reykjavík arena, through the coast road Fray, and on inland, off the edge of the city, toward the middle of the map `[P][K3]`. (The same small toy draws every later map line.)
   - Sól (V): "The coast road Fray. The arena. Look where the line goes."
   - Sól (V): "Probably nothing." `[A#15]`
   - Sól writes beside the line: *"Probably nothing."* (It stays on the map menu page from now on.)
-  - Sól (V): "Hawaii's next. I'll keep digging. Call me."
+  - Sól (V): "Hawaii's next. I'm coming. Someone has to keep the map."
 - **Chapter card:** "City 1: Reykjavík. Complete." The gatehouse is the first loader, toward the Hawaii route.
 
 ---
@@ -505,15 +504,15 @@ In the main story you can't enter it (the fence glimpse only). In the post-game,
 
 | Character | id | Types | Tier | How often | Levels | Weight | Note |
 |---|---|---|---|---|---|---|---|
-| **Doma** | doma | Ice/Blood (villain) | legendary | Once, at the Knot's heart | 72 | - | The City 1 Knot legendary (Route A beat 75). Mythical/legendary odds are 0.05: a real fight. |
+| **Doma** | doma | Ice/Blood (villain) | legendary | Once, at the Knot's heart | 70 | - | The City 1 Knot legendary (Route A beat 75). **Story bind** (post-game PG-10). |
 | Emilia | emilia | Ice/Spirit | mid | Rare, Knot edge | 62-66 | 1 | The forest's namesake. Post-game only, so City 1's tier rule holds. |
 | Cole Palmer | cole-palmer | Ice (gag) | mid | Uncommon, Knot edge | 62-66 | 4 | Perception egg 7 moved here: he's mid tier, too high for City 1's wilds. He does a shivering "cold" celebration after a crit. |
 | Shawn Frost | shawn-frost | Ice | first-route | Common | 60-64 | 10 | Filler |
 | Murata | murata | Water | first-route | Common | 60-64 | 10 | Filler |
 
-**Other post-game City 1 binds** `[P]`: **Nessie** (Water/Beast, mythical, gag) at Loch Ness, Lv 70 `[C]` (it opens in the post-game). **Hanako-kun** (Water/Spirit, mythical) in the school's third stall, Lv 70 (egg E27; his ability is literally "Seven Mysteries #7").
+**Other post-game City 1 binds** `[P]`: **Nessie** (Water/Beast, mythical, gag) at Loch Ness, Lv 65 (PG-9) `[C]` (it opens in the post-game). **Hanako-kun** (Water/Spirit, mythical) in the school's third stall, Lv 70 (egg E27; his ability is literally "Seven Mysteries #7").
 
-**Level scale used** `[P]`: Warden aces at 14 / 23 / 32 / 41 / 50 / 59, the Circle at 62-68, Ari at 72. Post-game City 1 is about 60-72.
+**Level scale used:** Warden aces 14 / 22-23 / 33 / 42 / 51 / 58, the four 59-64, Ari 65-69, Knots 70-88 (consistency pass). Post-game City 1 is about 60-70.
 
 ---
 
@@ -529,7 +528,7 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
   - Ayanokoji Lv 7: Tackle, Protect, Exactly 50 Points (halves HP). Sig: Behind the Scenes.
   - Tanjiro Lv 7: Tackle, Drop Ripple Thrust (Water 40), Headbutt (70). Sig: Constant Flux.
   - Shawn Frost Lv 5: Tackle, Snow Dash (Ice 40, goes first), Leer. Sig: Eternal Blizzard (Ice 90, 30% Freeze). Ability: Atsuya Takes Over.
-- **Gimmick `[P]`:** Kári **leads with the same slot you led with** in your last battle. It's the copying, shown in play from fight one. Kári's AI also picks the move you used most in that last fight when it has it.
+- **Gimmick `[P]`:** Kári **leads with the same slot you led with** in your last battle. It's the copying, shown in play from fight one. This is only team order (which familiar Kári sends first), so it needs no AI change; the battle AI itself is the standard one.
 - **Rematch:** none in City 1.
 
 ### Route trainers
@@ -563,7 +562,7 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | Middle | Brook (Ice/Spirit) | 12 `[C]` | Gavotte Bond en Avant (Spirit, first), Yohohoho, Soul Solid Thrust (Ice, first), Lullaby (Sleep). Sig: Humming: Yahazu Giri (Ice 80, through Protect) | Revive Revive (survives one KO at 1) | Lullaby, then Yahazu Giri |
 | Ace | Fern (Water) | 14 `[C]` | Ordinary Offensive Magic (60, never misses), Defensive Magic (Protect), Water Magic, Magic to Make Water Flow. Sig: Zoltraak Barrage (2-5 hits) | Rapid Casting (≤60 power ×1.5) | Fast spam; the first real wall |
 
-- **Gimmick `[P]`:** the dais glass is a **field**. On the heartbeat (every 4th turn), the node's cold surges: "The lagoon creaks." Every Water familiar on the field gets +1 Guard for that turn. It's a flavour mechanic that ties the battle to the clue, and it's cheap: one scripted field event. Toggle it off if it hurts balance.
+- **Gimmick `[P]`:** cosmetic only. On the heartbeat, the text "The lagoon creaks." shows with the ring pulse VFX under the glass. **No stat change**, so no engine rule and no parity work (Hawaii and Cape Town keep theirs cosmetic too).
 - Nothing catchable before her is super effective on Water `[C]` (it needs Lightning or Blood), so levels do the tuning.
 
 **Duo battles:** none in City 1 `[C]`. The first is in Hawaii.
@@ -580,19 +579,22 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
   - Harbour-master (T): "For Viti? Tell them the light's the only thing I trust out there."
   - Viti (T), filling the lamp: "Every night at sundown. Haven't missed one."
   - Interact with the **lighthouse log** on the desk (T): a column of dates, each "Light lit" with a time. The time creeps later each spring night: 23:01, 23:04, **23:07** (patch day, underlined twice). After patch day the dates jump: Viti stopped writing the time.
-- **Reward:** Viti's old **Keeper's Lantern** (key item: brightens the dark parts of Fray routes; it's used again in Prague's maze as a small kindness) + 3 Plain Threads.
+- **Reward:** **Viti's Lantern charm** (a tiny brass lantern that hangs on your device; it glows faintly in the dark parts of Fray routes, cosmetic) + 3 Plain Threads.
 
 ### Q2. The SUPER statue (Water 7) `[P]`
 - **Tied to:** a One Piece landmark (egg E1).
 - **Start:** a shipwright (T) in the canals: "Statue lost its plaque in the tear. Can't have a nameless hero."
-- **Steps:** find three scattered plaque pieces in the canals (on a boat, under a crane, in a gull's nest).
+- **Steps:** find three scattered plaque pieces in the canals (under a crane, in a gull's nest, and the third on the apprentice's canal boat). The apprentice won't hand it over without a battle (their optional team, section 5).
+  - Apprentice (T), before: "Found it fair. Win it fair. Keel to stern."
+  - Apprentice (T), after: "Take it. A hero needs a name more than I need a plank."
 - **Script, on completion:** the plaque reads only "SUPER!". Shipwright (T): "That's all it ever said. That's all it needs."
 - **Reward:** a **Cola** (heal item, restores a familiar's Energy moves' uses) `[P]` + coins. It's a nod to the statue's fuel.
 
 ### Q3. Closed for the Season (Loch Ness) `[C][P]`
 - **Tied to:** Loch Ness, sealed until the post-game.
 - **Start:** the seal warden at the Loch Ness gate (T): "Sealed. Ward orders. Something big's in there, they say."
-- **Steps:** collect three "sightings": the Krusty Krab photo, a sketch on the harbour notice board, and a fisherman's tale (talk to the fisherman again).
+- **Steps:** collect three "sightings": the Krusty Krab photo, a sketch on the harbour notice board, and the fisherman's tale, which comes only after a **rematch** (the fisherman's Murata at Lv 10).
+  - Fisherman (T), after the rematch: "Fine. I saw a neck. Long as a mast. Don't tell anyone."
 - **Script, on return:** Seal warden (T): "Three sightings, three different necks. Come back when it opens."
 - **Reward:** a **Blurry Photo** (album item) + the seal warden's promise. In the post-game the warden recognises you, as Kári, and opens the gate: "Oh. You again. Or someone very like you." (the Viti line's twin, section 8 E8).
 
@@ -618,8 +620,8 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | Name | Role | Look (one line) | Signature line |
 |---|---|---|---|
 | **Sól** `[C]` | Your best friend, Hrafn's child; investigates; off the battle path | Rain jacket, a pencil behind the ear, the manual under one arm | "Every answer was true. That's what scares me." |
-| **Kári** `[C]` | The younger neighbour and rival; copies you | Your look by default, with one thing turned up a notch; a K sticker on everything | "I'll copy your homework." |
-| **Hrafn** `[P]` (the mentor `[C]`) | Ex-Kith engineer, Ward founder; never lies | A long dark coat, tired eyes, a phone always in hand | "It isn't finished." |
+| **Kári** `[C]` | The neighbour and rival; copies you | Your look by default, with one thing turned up a notch; a K sticker on everything | "I'll copy your homework." |
+| **Hrafn** `[P]` (the mentor `[C]`) | Ex-Kith engineer who quit Kith and co-founded the Ward; never lies | A long dark coat, tired eyes, a phone always in hand | "It isn't finished." |
 | **Viti** `[P][N8]` | Your grandparent; the lighthouse keeper; the hometown heal point | A huge knitted sweater, a lantern, ink on the fingers from the log | "Light's on. Come home when you're tired." |
 | **Ari** `[P]` (the Champion `[C]`) | On screens only in City 1 | The trend-era poster bright; the broadcast washed out | "The League is back, and now it matters." |
 | **The harbour-master** `[C]` | Warden 1 | A wool sweater, captain's cap, a voice that carries over gulls | "The lagoon has run colder since they built this place." |
@@ -650,13 +652,13 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | C2 | Hrafn's phone alarm: 23:07 (two frames) | Patch day was planned to the minute | `[P][H#10]` |
 | C3 | The bind of Senku is instant: no HP, no wobble. Your starter's bind wobbles. | The core wasn't live yet; later every bind is skimmed | `[P][H#8]` |
 | C4 | Hrafn runs straight to the seam | They knew where the vents would open | `[C]` |
-| C5 | The second, bigger glow on the horizon; the frozen 23:07 clock from the coast road | The seventh city, the uncapped vent: the ending in miniature | `[P][H#10]` |
+| C5 | The second, bigger glow on the horizon; a clock tower on it, too far to read, from the coast road | The seventh city, the uncapped vent: the ending in miniature | `[P][H#10]` |
 | C6 | The Ward logo: six dots, a centre, a scratched seventh | The machine's diagram; the sacrificed city | `[P][H#10]` |
 | C7 | Ari paler than the poster | The title drains the holder | `[P][H#2]` |
 | C8 | "The Champion holds the whole region together." | Literal | `[P][H#2]` |
 | C9 | Static at the Fray, the shelter, the arena glass (8/10) | The device reads pressure; it peaks over the node | `[C]` |
 | C10 | "Signal: launch noise. Please ignore." | The Ward's cover for the warning | `[P]` |
-| C11 | Shelter doors open only inward; "Every one of them is still helping." | Re-homed familiars power the node | `[P][H#9]` |
+| C11 | Shelter doors open only inward; Sól's "Where do they go?"; "Every one of them is still helping." | Re-homed familiars power the node | `[P][H#9]` |
 | C12 | The lagoon frozen in a ring around the node; "run colder" | The node chills the vent | `[C]` |
 | C13 | Six Warden portraits around an empty centre frame | The core's seat (yours) | `[P]` |
 | C14 | The Unbound herd, never bind; an amber prototype | The cap; off-network devices | `[P][H#7][H#8]` |
@@ -674,11 +676,11 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | E6 | Loch Ness "Closed for the season"; the blurry photo (egg 6) | Post-game Nessie | `[C][P]` |
 | E7 | Kári's default copies your look; Sól's "stop copying their hair" (hook 2) | Talking point: "Is Kári a copy?" (No; the real copy is familiar-you.) | `[C][P]` |
 | E8 | **Viti's line on first seeing Kári in the autumn hometown** (T): "Thought you were my grandchild for a second. Familiar face." In the post-game, Viti says **the exact same line** to Kári, who is now the one you play. | The title spoken by the warmest person in the game, twice. A replay chill and a clip. | `[P]` |
-| E9 | The K·ARI poster with **seven** badges (hook 3, critique egg) | "Kári contains Ari"; "why seven badges?" leads players to the seventh city | `[P]` (needs open question 7) |
+| E9 | The K·ARI poster with six badges and an **empty seventh slot**, under a seven-dot Kith logo (hook 3, critique egg) | "Kári contains Ari"; "why a seventh slot?" leads players to the seventh city | `[P]` |
 | E10 | The circled kid in the old class photo (hook 11) | Ari went to your school; in the post-game your face is circled too | `[P]` |
 | E11 | "Familiar faces" caption on the class photo (egg 31) | Name-drop; the post-game photo repeats it with familiar-you | `[P]` |
 | E12 | "GET FAMILIAR." on the booth banner | The game's name as the Ward's slogan. Second reading: it's what happens to you. | `[P]` |
-| E13 | "Familiar v0.9 (launch)" boot screen (hook 7) | v1.0 in the post-game: "finished" once it has rebuilt a Keeper | `[P]` |
+| E13 | "Familiar v0.9 (launch)" boot screen (hook 7) | v0.9.1 from the Cape Town update; v1.0 in the post-game: "finished" once it has rebuilt a Keeper | `[P]` |
 | E14 | The tarp on the pier (hook 24): "Someone's put a lot of rope on this." | The one open mystery, seen at minute 3 and opened in the post-game | `[P]` |
 | E15 | Embla's invisible "VICTORY POSE!" in the yard becomes a real Mr. Satan on the coast road | A small continuity reward: what you couldn't see was real | `[P]` |
 | E16 | Tanjiro's first words: "That's a promise." | The promise you broke, kept by a familiar | `[P]` |
@@ -700,7 +702,7 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 **Talking points this part creates** (each pairs a unique noun with the game's name)
 1. "Why does Viti call Kári a familiar face?" (E8). It's chilling once you've finished.
 2. "What happened at 23:07 in Familiar?" (C2, C5, E25).
-3. "Why does Ari's poster have seven badges?" (E9).
+3. "Why does Ari's poster have an empty seventh badge slot?" (E9).
 4. "What's under the tarp on the pier?" (E14).
 5. "Who were the people in the frozen forest, and why did one have Hrafn's device?" (C14). The wrong theory, "Hrafn is Unbound", is great reach.
 6. "Why was Hrafn's bind instant?" (C3). The careful-player answer comes in the post-game.
@@ -728,12 +730,12 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 
 | Speaker | Boxes | Where |
 |---|---|---|
-| Sól | 21 | P1, P2, P3, P4, T1, T2 (×3), T3 (×3), R3 (×3), R4b (×2), R4c (×2), R8 (×3) |
+| Sól | 20 | P1, P2, P3, P4, T1, T2 (×3), T3 (×3), R3 (×3), R4b, R4c (×2), R8 (×3) |
 | Kári | 12 | P1, P2, P4 (×3), T2, T3, R1 (×4), R3 |
 | Hrafn | 12 | P3 (×3), P5 (×3), T1, R3 (×5) |
 | Ari | 1 | T1 |
 | Wren | 0 | (Akihabara) |
-| **Total** | **46 voiced boxes** | |
+| **Total** | **45 voiced boxes** | |
 
 **Dialogue budget check:** no box goes over 15 words. First-session scenes (P1-T3) have 6 or fewer boxes each. R3 (backstage) has 9: it's the City 1 big beat, inside the 10 cap. Lines are plain `TextLabel`s for auto-translation.
 
@@ -742,8 +744,10 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 **Systems needed in Part 1**
 - Bind gesture minigame, also used for Hrafn's bind with the "no wobble" variant (one flag).
 - Tally table in the save (pick #1). **Save migration** `[C]` CLAUDE.md: bump `VERSION`, add a migration; never edit one that shipped.
-- Story flags: `prologue_done`, `starter_id`, `rival1_done`, `registered`, `badge1`, `glimpse_seen`, `map_line_1`.
-- Kári's "lead the slot you led" AI hint (small AI hook; it must be ported to `AI.luau` if it lives in `sim/ai.js`).
+- Story flags: `prologue_done`, `starter_id`, `rival1_done`, `registered`, `shelter_seen`, `badge1`, `glimpse_seen`, `map_line_1`.
+- Kári's "lead the slot you led": game-side team order only (put that familiar in slot 1 before the battle starts). No `sim/ai.js` or `AI.luau` change.
+- Tutorial battle: fixed seed + forced foe choices + a battle-UI cutscene for the Fray's surge. No scripted mode inside `Engine.luau`.
+- R4 story flag `shelter_seen` gates R4c.
 - The heartbeat clock (one server timer).
 - Funnel analytics per scene.
 
@@ -766,11 +770,31 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 3. **Order (Δ11):** bridge battle before backstage, because the bridge sits between home and the arena? Lean: yes. (The alternative is a launch-day ferry.)
 4. **How you bind a starter with no familiar (Δ10):** they've been sparring and are worn down. Lean: yes. The alternative is the fence pylons weakening them, which reads as hurting familiars.
 5. **Patch day's minute and season (Δ19):** last school day of late May, sunset 23:07, so the frozen clock reads 23:07 and "07" points at site 7. Lean: yes. (Kári's "Last summer" line fits.)
-6. **Kári's gimmick:** Kári leads with the slot you led with last battle. Too subtle, or right?
-7. **Ari's poster with seven badges (E9)** implies the trend-era Kith League had **seven** arenas, one in the city that fell. That would mean the seventh city had a Warden on patch day. Keep (strong hook), or make it six badges plus an empty seventh slot (softer)? Lean: an empty seventh slot. It's the same hook and doesn't need a seventh Warden.
-8. **The harbour-master's field gimmick** (+1 Guard to Water on the heartbeat): keep, or plain battle?
+6. **Kári's gimmick:** Kári leads with the slot you led with last battle (team order only; the move-copy idea is cut because it needs an AI change). Too subtle, or right?
+7. **Ari's poster (E9):** now six badges plus an empty seventh slot (the lean, applied in v2), so no seventh Warden is implied. OK?
+8. **The harbour-master's gimmick** is now cosmetic ("The lagoon creaks." + VFX, no stat change). If r wants a real stat effect, it needs `sim/battle.js` first, then `Engine.luau` and parity.
 9. **Optional canal trainers (Δ18):** two more trainers in City 1, or keep the decided two only?
 10. **Senku's level in the tutorial** (6, so he has Clay Shot), and starters bound at **Lv 5**: OK?
 11. **Viti's "Familiar face" line (E8)** said twice, once in the prologue era and once in the post-game. It's the title said aloud. Too on the nose?
 
 *Plot-hole dependencies in this part:* C2/C5/E22/E25 rest on pick #10 (the seventh city); C3 and C14 on pick #8 (the cap and the Unbound prototypes); C7/C8 on pick #2 (the drain); C11 on pick #9 (the shelters); the glimpse's herding on pick #7. If r changes any of these picks, these items move.
+
+---
+
+## Changes in v2
+
+- 1.1: Level scale line replaced with the consistency-pass scale (aces 14 / 22-23 / 33 / 42 / 51 / 58, the four 59-64, Ari 65-69, Knots 70-88); Doma Lv 72 to 70 as a story bind (PG-10); Nessie Lv 70 to 65 (PG-9).
+- 1.2: R4c now fires only after the `shelter_seen` flag (with a nudge line at the door); R8's "Call me" line became "Hawaii's next. I'm coming. Someone has to keep the map."
+- 1.3: Added a "That evening." card on the cut from P3b to P4, and Viti's line "Supper's done. Sun sets late tonight. Come sit."
+- 1.4: Cut the Revival Fluid ability heal (Senku keeps Kingdom of Science only; the seed holds him above a quarter HP); the tutorial runs from a fixed seed with forced foe choices and a battle-UI cutscene for the Fray's surge, with no scripted mode in `Engine.luau`.
+- 1.5: Harbour-master gimmick made cosmetic ("The lagoon creaks." + ring VFX, no stat change); open question 8 reworded.
+- 1.6: Cut Kári's move-copy AI bias; "leads with the slot you led" is kept as team order only; build note says no AI change.
+- 1.7: Shelter scene cut to 3 boxes: removed the "No exit this way" sign, Kári's "farm upstate" bark and Sól's "Nobody's ever seen one come out."; C11 updated.
+- 1.8: The coin telescope now shows a tower too far to read; the readable 23:07 face is saved for Cape Town scene 11; C5 updated.
+- 1.9: Hrafn's phone line is now "I'm safe. Stay together. Don't come looking."
+- 1.10: P4 Sól line is now "Viti's still up there. The light's still on."
+- 1.11: Ari's poster shows six badges plus an empty seventh slot under the seven-dot Kith logo (E9, talking point 3, open question 7 updated); Kári is "the neighbour and rival".
+- 1.13: Q2's third plaque piece is won in a battle with the apprentice; Q3's fisherman's tale comes after a Lv 10 rematch.
+- 1.14: Q1's reward is now Viti's Lantern charm (cosmetic device charm); the Prague-maze promise is removed.
+- Cross-city F: the player draws map line 1 at the gatehouse with the bind's draw motion.
+- Brief: Hrafn described as having quit Kith and co-founded the Ward; E13 notes v0.9.1 (Cape Town) before v1.0; voiced-box count now 45 (Sól 20).

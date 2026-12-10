@@ -202,7 +202,7 @@ Played in a **solo place** `[P][N#12]`. Target: you control something within 60 
     - Kári: "You just want them to be villains. You always say you'll win."
     - Kári's battle: Kári now matches your lead's type.
 41. **Hrafn nearly catches Sól, lets it go** `[C]`. In the Ward control room Hrafn watches Sól leave the servers on a monitor, and deletes the alert. (This is who cut the download.)
-42. **Ari's broadcast** `[C]` about stability numbers, all true. Ari's colour is washed out, a grey streak in their hair `[P]`. An off-mic line the stream catches: "Three months. Feels like ten years." 
+42. **Ari's broadcast** `[C]` about stability numbers, all true. Ari's colour is washed out, a grey streak in their hair `[P]`. An off-mic line the stream catches: "Five months. Feels like ten years." 
 43. **The streamer's arena** `[C]`: circuit puzzle, broadcast live. Badge.
 
 ## Chapter 7: City 5, Kyoto (Light + Spirit), the key

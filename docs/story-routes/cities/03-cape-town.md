@@ -38,7 +38,7 @@ The longest single cutscene is the Skypiea warning, at about 80 s.
 | Skypiea edge | Awe, then cold | The view, the bell, the dead city |
 | Upper Yard Knot | Spectacle, then failure | Enel; the Threads snap |
 | Migration | Curiosity, a click | The herd walks a ruler-straight line; line three goes on the map |
-| Arena and badge | Triumph with an aftertaste | Updrafts; the bell rings for the keeper |
+| Arena and badge | Triumph with an aftertaste | Updrafts; the bell rings for the keeper, never for you |
 
 ---
 
@@ -63,7 +63,7 @@ The longest single cutscene is the Skypiea warning, at about 80 s.
 5. **The Waterfront** `[P]`. The city hub.
    - **Ward Service Point:** the device update (A#26), with a queue and banners.
    - **Ward shelter:** re-homing. The doors open inward `[C]` like every shelter.
-   - **Busker stage:** three mic stands, and a cardboard box where a fourth player would stand (side quest 5).
+   - **Busker stage:** three mic stands and an empty fourth guitar stand (side quest 5).
    - **Noon Gun plaque** `[P]`, egg E6.
    - Ferry posts and a Ward billboard of Ari, with a newer poster pasted over an older one.
 
@@ -99,8 +99,7 @@ The longest single cutscene is the Skypiea warning, at about 80 s.
     - Enel crackles inside (A#32). The legendary is bindable only in the post-game.
 
 12. **Cape Town gatehouse, east door** `[P]`. Where you leave for the Akihabara route.
-    - Sól pins the map here and draws line three.
-    - A Ward "v0.9.2 coming soon" poster, egg E8.
+    - Sól pins the map here, with the three lines on it.
 
 **Heal points:** Tracen stables, Komatsu's kitchen, the arena lobby, and a Skypiea cloud inn.
 **Shops:**
@@ -116,16 +115,8 @@ Voiced: Sól, Kári, Hrafn, Ari (Wren is not in this city). Everyone else is tex
 
 Shots use the board format {set, who, say, cap, fx, close}. New sets are listed in Build notes.
 
-### 1. Kári didn't wait `[P][A#25]`
-- **When:** City 2 exit. **Where:** Hawaii gatehouse, south door. **Who:** You, Sól.
-- **What we see:** Kári's spot on the bench is empty. A Ward sticker is stuck to the seat, a new "Attunement Program" logo. Sól peels it off and pockets it.
-- Lines:
-  - Sól: "Kári didn't wait. Again."
-  - Sól: "Racecourse first. Then Cape Town."
-- Shots:
-  - gatehouse, who [sol, you], cap "Kári's already gone."
-  - gatehouse, who [sol], close, say [sol "Kári didn't wait. Again."]
-- Recap: "Kári went ahead to Cape Town."
+### 1. (Cut in v2)
+Hawaii H14 already ends on the empty bench. The Attunement sticker moves to scene 5.
 
 ### 2. The Tracen racecourse `[C][A#25]`
 - **Where:** Route 3, grandstand gate. **Who:** You, Sól, Gold Ship (wild, gag), the stable hand.
@@ -138,7 +129,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - Shots:
   - racecourse, fx [shake], cap "Something flies past your head.", who [fam:gold-ship]
   - racecourse, who [staff, sol, you], say [sol "Did a horse girl just drop-kick a dummy?"]
-- Gameplay: the route opens. Four trainers (section 5) and the back-straight Fray.
+- Gameplay: the route opens. Four trainers (section 5) and the back-straight Fray. These battles come before any city talk scene, so Cape Town opens on battles.
 
 ### 3. Tracen stables `[P]`
 - **Where:** stables rest stop. **Who:** Stable hand.
@@ -148,7 +139,8 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 
 ### 4. The tablecloth `[P]`
 - **When:** reaching the city. **Where:** Cape Town gatehouse, west door. **Who:** You, Sól.
-- **What we see:** a slow pan up. The city, then Table Mountain, then the tablecloth cloud pouring over the edge like a waterfall that never lands. Above it, faint, the white cloud island of Skypiea. Beast silhouettes graze under a glass dome on the slopes.
+- **Walk-through, no camera lock:** Sól's line plays as you walk through the door. The view is there to look at, not a cutscene.
+- **What we see:** looking up as you walk in. The city, then Table Mountain, then the tablecloth cloud pouring over the edge like a waterfall that never lands. Above it, faint, the white cloud island of Skypiea. Beast silhouettes graze under a glass dome on the slopes.
 - Line, Sól: "There's a whole island on that cloud."
 - Recap: "Cape Town. Skypiea floats above the mountain."
 
@@ -156,7 +148,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - **Where:** Waterfront, Ward Service Point. **Who:** You, Sól, Ward clerk.
 - **What we see:** a queue of Keepers holding devices up to a scanner arch. Your turn.
   - Your device closes, then flicks open on its own, gold thread lights running round the rim.
-  - It boots: "Familiar v0.9.1 (launch)" `[P]`.
+  - It boots: "Familiar v0.9.1" `[P]`. It stays v0.9.1 until the post-game (v1.0).
   - The patch notes card fills the screen. It is readable, and the player can scroll.
 - Patch notes `[P]` (on screen, not read aloud):
   - "Familiar v0.9.1"
@@ -168,13 +160,13 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - Lines:
   - Ward clerk (text): "Five Silk Threads, free with the update. Go catch something big."
   - Ward clerk (text): "Attunement starts at Biotope 1. Head keeper runs it."
-  - Sól: "'Bond network share.' Share of what?"
-  - Sól: "Unchanged from what? Nobody ever told us there was one."
+  - The clerk hands Sól an "Attunement Program" sticker with the new logo. Sól pockets it.
+  - Sól: "Patch notes. Nobody ever reads these."
 - Shots:
   - waterfront, who [staff, you, sol], cap "The Ward's first device update."
   - waterfront, who [you], fx [thread], close, cap "Familiar v0.9.1. Better Threads."
-  - waterfront, who [sol], close, say [sol "'Bond network share.' Share of what?"]
-- Reward: 5 Silk Threads, and the Attunement menu unlocks.
+  - waterfront, who [sol], close, say [sol "Patch notes. Nobody ever reads these."]
+- Reward: 5 Silk Threads, and the Attunement menu unlocks. (Thread tiers: Plain from the start, Silk from here.)
 - Recap: "Your device updated. You have Silk Threads."
 - Two readings:
   - "Improved anchoring efficiency": better binds. On a replay: each bind anchors more, and pays the core more reliably.
@@ -193,7 +185,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   - Head keeper (text): "Arena's shut. Herd moves soon. When it moves, I go with it."
   - Sól: "Herd? Your familiars look pretty settled."
   - Head keeper (text): "Mine stay put. Always have. It's the wild ones that walk."
-- **Tutorial (2 min, skippable):**
+- **Tutorial (optional):** a "Try it" button. The Attunement menu unlocks either way. If you try it (about 2 min):
   - Choose a familiar, then a stat. At the feeding grounds that's Vitality or Guard.
   - A short timing minigame: tap when the bowl's rim glows, like a thread pulled taut.
   - The familiar gains spread points in that stat.
@@ -205,15 +197,16 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - Clue `[P]`: the keeper's line is the binding rule said plainly. Bound copies are anchored; wild ones are pulled. First reading: trained animals behave.
 
 ### 7. The staff door `[C][A#28][K1]` SOLO
-- **When:** after Attunement, on the way to Komatsu's kitchen. **Where:** Biotope 1, staff-only training paddock. **Who:** You, Hrafn, Kári, Hrafn's Senku (stage 2, Earth/Tech) `[P]`, Kári's team.
+- **When:** after Attunement, on the way to Komatsu's kitchen. **Where:** Biotope 1, staff-only training paddock. **Who:** You, Hrafn, Kári, Hrafn's Senku (stage 1, Earth; it evolves only in the post-game), Kári's team.
 - **What we see:**
   - A staff door, ajar. From inside comes Kári's laugh; you haven't heard it since Hawaii.
   - You push in. A sunny paddock. Hrafn kneels by Kári, adjusting Kári's grip on the device: flick, draw, stitch.
   - Kári's lead familiar is **the same species as your most-used familiar** (A's mirror rule). Same stance, same idle animation.
   - Your device stutters. Your familiar's portrait shows a faint double outline for a moment (the "sees double" fx).
+  - Kári's starter stands at heel, **newly evolved** (stage 2). Kári shows it off. Camera: Hrafn's hand on Kári's shoulder, then Hrafn looks at you. The mentor gave Kári what you got in Hawaii.
 - Lines:
   - Hrafn: "Again. Wrist loose. Draw like you mean it."
-  - Kári: "Like that? That's how they do it, right?"
+  - Kári: "Look! It finally evolved. Hrafn knew how."
   - Hrafn: "You learn fast. You learned from the best." (Hrafn looks up, at you.)
   - (Kári turns, sees you, stops smiling. Not cold, caught.)
   - Kári: "Oh. Hey. It's nothing. Just practice."
@@ -221,10 +214,11 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   - Kári: "Yeah. Battle me. I've been working on something."
 - Shots:
   - paddock, who [mentor, kari], cap "A staff door, left open.", say [mentor "Again. Wrist loose. Draw like you mean it."]
+  - paddock, who [kari, fam:<kari-starter>, mentor], fx [thread], say [kari "Look! It finally evolved. Hrafn knew how."]
   - paddock, who [mentor, kari, you], say [mentor "You learn fast. You learned from the best."]
   - paddock, who [kari], close, say [kari "Oh. Hey. It's nothing. Just practice."]
   - paddock, who [kari, fam:<your-most-used>], fx [static], cap "Kári leads with your familiar."
-- **Battle: Kári (rival 3).** See section 5. Gimmick: the device sees double. Glyph line 4 can flash in the static: MATCH 71%: BACKUP. The number is real save data.
+- **Battle: Kári (rival 3).** See section 5. Gimmick: the device sees double. Glyph line 4 can flash in the static: MATCH 71%. The number is real save data. (It never says what the match is for; Prague's "They told me I'm the backup" is the beat.)
 - After the battle:
   - Kári (lost): "Closer than last time. Right? Tell me that was closer."
   - Kári (won; rare, since rival losses don't end the game): "I did it your way. It worked."
@@ -236,27 +230,25 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 
 ### 8. They never trained me `[C][A#29]`
 - **Where:** outside the staff door. **Who:** You, Sól.
-- **What we see:** Sól is outside. They heard it all. Sól pulls the Attunement sticker from scene 1 out of their pocket and flattens it against the door.
+- **What we see:** Sól is outside. They heard it all. Sól pulls the Attunement sticker from scene 5 out of their pocket and flattens it against the door. The sticker does the rest.
 - Lines:
   - Sól: "They never trained me."
-  - Sól: "Not once. Not a single lesson. I asked."
-  - Sól: "Why Kári? Why now, in the middle of nowhere?"
-  - Sól: "...Same logo as the bench. They planned this."
+  - Sól: "Not once. I asked."
 - Shots:
   - biotope, who [sol, you], close, say [sol "They never trained me."]
   - biotope, who [sol], cap "Jealous first. Then suspicious."
-- Recap: "Sól thinks the training was planned."
+- Recap: "Hrafn never trained Sól."
 
 ### 9. The Champion at night `[C][A#30][H#2]` SOLO
 - **When:** night (the city clock turns to evening after scene 8; sleeping at Komatsu's skips to it). **Where:** Biotope 1, night training grounds. **Who:** You, Ari, Ari's Goku.
 - **What we see:**
-  - Floodlights off, one lamp on. Ari sits on an upturned feed bucket, jacket a size too loose, colour washed out: tired eyes, a little grey in the cheeks. Stylised, never gaunt.
+  - Floodlights off, one lamp on. Ari sits on an upturned feed bucket: Champion's coat buttoned one hole off, colour washed out, the first grey streak at the temple. Stylised, never gaunt.
   - Goku (Ultra Instinct, silver hair) sits on the fence with his back to Ari, facing out into the dark. On guard, calm.
   - Ari's device lies face up on the grass. Its static never stops, like yours on arena glass.
   - Your device hisses louder when you get close. Ari notices. You don't.
 - Lines:
   - Ari: "Can't sleep either? I never can."
-  - Ari: "Harbour school jacket. ...Is the lighthouse still lit?" `[P]`
+  - Ari, glancing at your device's registration: "Lighthouse town? ...Is the light still on?" `[P]`
   - Ari: "I was like you once." `[C]`
   - Ari looks at your lead familiar for a long beat.
   - Ari: "Who taught you to lead with that one?" `[C]`
@@ -275,7 +267,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - Clues:
   - Ari's constant static: the core's pressure travels with the bond-holder (rule 8) `[H#2]`.
   - The lighthouse question: Ari is from your town. It sets up the class photo and the post-game note `[K7]`.
-  - The loose jacket ties into hook 9 (Ari thinner every time).
+  - The washed-out colour and the grey streak tie into hook 9 (Ari paler every time).
 
 ### 10. Up the cableway `[P]`
 - **Where:** Table Mountain cableway, then Skypiea, Angel Beach and the village. **Who:** You, Sól, the cableway operator, the Skypiea elder.
@@ -295,7 +287,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - Gameplay: Skypiea Fray, dial gardens (Attunement 3), side quest 3, inn.
 
 ### 11. The warning at the edge `[C][A#31][N#1]` SOLO
-- **Where:** Skypiea, the cloud edge past Angel Beach. **Who:** You, Sól, the Unbound scout, the scout's Tatsumaki.
+- **Where:** Skypiea, the cloud edge past Angel Beach. **Who:** You, Sól, the Unbound scout **Swift** (call-sign), Swift's Tatsumaki.
 - **What we see (about 80 s, the city's biggest scene):**
   1. A figure stands at the very edge, a glider pack on their back, looking west. Their Tatsumaki floats beside them, arms folded, green glow.
   2. The scout turns. On their shoulder is **the Ward logo, the seventh outer dot filled in and circled in red** `[P]` (hook 13). Camera holds on the patch for a beat, sound-off readable.
@@ -306,14 +298,12 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
      - Debris hangs in the air in a slow, endless fall: a bus, roof tiles, a tree, all mid-tumble, never landing.
   5. The camera holds on the falling debris for 4 seconds, longer than is comfortable `[N#1]`.
 - Lines:
-  - Scout (text): "So you're the one on their posters next."
-  - Scout (text): "They're grooming you." `[C]`
+  - Swift (text): "Poster kid. Still climbing? Look west."
+  - Swift (text): "They're grooming you." `[C]`
   - **The Golden Bell rings once**, far behind you `[P]`.
-  - **Tallied pick #3b** `[P]`, no scripted scoff. Reactions are text only. The bell rings again for statements that will come true.
-    - "We stop them." Scout: "Then start with them." *(bell rings)*
-    - "I'll win." Scout: "That's what they want." *(bell rings)*
-    - "Trust me." Scout: "I trusted them too." *(no bell: a request isn't true or false)*
-  - Scout (nodding at the horizon): "They let that city fall. Ask them why." `[C]`
+  - **Your silence (no pick):** the camera holds on you. No box. Swift answers it (not a scripted scoff, Route A beat 31):
+    - Swift (text): "Quiet. Good. Keep listening."
+  - Swift (nodding at the horizon): "They let that city fall. Ask them why." `[C]`
   - Sól: "What city? There's nothing on the map there."
   - Scout (text): "There was."
 - Shots:
@@ -322,15 +312,15 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   - cloud-edge, who [hooded, you, sol], say [hooded "They're grooming you."]
   - cloud-edge, who [], fx [tear, static], cap "The edge of the map. A clock stopped at 23:07."
   - cloud-edge, who [sol], close, say [sol "What city? There's nothing on the map there."]
-- **Battle: the Unbound scout.** See section 5. The scout tests you: "Show me what they're making." Afterwards:
-  - Scout (text): "Strong. That's the problem."
-  - Scout (text, looking up at the thunderhead): "Not that one. Not yet."
-  - The scout steps off the edge. Tatsumaki catches them, and they glide away west.
-- Recap: "An Unbound scout says the Ward let a city fall."
+- **Battle: Swift.** See section 5. Swift tests you: "Show me what they're making." Afterwards:
+  - Swift (text): "Strong. That's the problem."
+  - Swift (text, looking up at the thunderhead): "Not that one. Not yet."
+  - Swift steps off the edge. Tatsumaki catches them, and they glide away west.
+- Recap: "An Unbound scout, Swift, says the Ward let a city fall."
 - Two readings:
   - The falling debris: what the Ward did.
   - Or: what any city becomes with no node over its vent. Every piece is still falling because nothing caps it.
-  - The bell confirms "They're grooming you" is true. It cannot confirm the conclusion the player draws.
+  - The bell confirms "They're grooming you" is true. It cannot confirm the conclusion the player draws. It never rings for anything you say.
 
 ### 12. The Upper Yard (the Knot) `[P][A#32][H#8][K5]` SOLO
 - **Where:** the Upper Yard, inside the thunderhead. **Who:** You, Sól, Enel (legendary villain, a cloud-face and lightning only).
@@ -368,7 +358,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   5. Kári crosses the path ahead with their mirror familiar, waves, and goes on toward the paddock. Your device shows the double outline again.
   6. Sól kneels, unfolds the paper map, and lays the keeper's compass on it.
      - The herd's bearing runs from the arena on Table Mountain through the Forest Fray and on inland.
-     - Sól draws line three. It leans the same way as the first two.
+     - **You draw line three** with the ruler toy (the bind's draw motion, as in Hawaii H11). It leans the same way as the first two.
 - Lines:
   - Head keeper (text): "Every season, same line. Ruler-straight. Since the arena went up."
   - Head keeper (text): "Before that? They wandered. Like beasts should."
@@ -380,7 +370,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   - forest-giant, who [fam:toriko, warden], cap "The herd walks a ruler-straight line."
   - forest-giant, who [kari, fam:<your-most-used>], fx [static], cap "Kári passes. Your device sees double."
   - forest-giant, who [sol], close, fx [thread], say [sol "It's not a path. It's a line."]
-- Recap: "The migration follows a straight line. Sól drew line three."
+- Recap: "The migration follows a straight line. Line three is on the map."
 - Clue `[C][K3]`: the beasts follow the seam (the spoke from node to core). Wild copies are pulled by pressure; bound ones stay. Seen, not said.
 
 ### 14. The arena: updrafts `[C][A#34]`
@@ -405,7 +395,7 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
   - Head keeper (text, before): "Beasts know weak hands. Show me yours aren't."
   - **Battle** (section 5).
   - Head keeper (text, after): "Good hands. Your beasts trust you. That's the badge."
-  - **The Golden Bell rings once**, from the cloud above `[P]`.
+  - **The Golden Bell rings once**, from the cloud above `[P]`, for the keeper's line. (It rings only for NPC statements, never for yours.)
   - Head keeper (text): "Herd walked straighter this year. Don't like it. Can't fix it."
 - Shots:
   - arena-sky, who [warden, fam:toriko], cap "The head keeper's ace: Toriko."
@@ -417,13 +407,12 @@ Shots use the board format {set, who, say, cap, fx, close}. New sets are listed 
 - **Where:** Cape Town gatehouse, east door. **Who:** You, Sól.
 - **What we see:**
   - Sól pins the map on the gatehouse wall. Three lines, all leaning one way. Sól draws a faint pencil extension of each. They don't meet yet; the paper runs out.
-  - Beside it hangs a Ward poster: "Familiar v0.9.2: coming soon to Akihabara."
 - Lines:
   - Sól: "Three lines. One direction. That's not 'probably nothing' anymore."
   - Sól: "Akihabara. Kith's old servers are there. I'm getting in."
 - Recap: "Next: Akihabara."
 
-**Scene count:** 16 (10 cutscenes, 6 light-touch interaction scenes). **Solo scenes:** 7, 9, 11, 12.
+**Scene count:** 15 (scene 1 cut; 8 cutscenes, 7 light-touch interaction scenes). **Solo scenes:** 7, 9, 11, 12.
 
 ---
 
@@ -484,7 +473,7 @@ Rules applied:
 ### Knot: the Upper Yard
 | Character (id) | Types | Tier | How often | Levels | Weight | Tag |
 |---|---|---|---|---|---|---|
-| Enel (`enel`) | Lightning, Light | Legendary (villain) | Scripted; **post-game only** (bind fails before) | 70 | - | [C] Knot, [P] level |
+| Enel (`enel`) | Lightning, Light | Legendary (villain) | Scripted; **post-game only** (bind fails before) | 74 (PG-12) | - | [C] Knot |
 
 - Not used here and left for other cities: the Wind/Beast pseudos Naruto (`naruto`) and Gon (`gon`).
 - Kept out: Goku, which is Ari's.
@@ -503,12 +492,13 @@ Rules applied:
 | Slot | Familiar | Level | Note |
 |---|---|---|---|
 | 1 (lead) | your most-used non-starter species | 27 | Same moves it would know at 27 |
-| 2 | Kita (`kita`) | 26 | Kári's Cape Town catch, on Hrafn's advice `[P]` |
-| 3 (ace) | Kári's starter (cycle: you Tanjiro, they Deku; you Deku, they Ayanokoji; you Ayanokoji, they Tanjiro), stage 2 | 29 | Evolved at 16 |
+| 2 | Shawn Frost (`shawn-frost`) | 25 | Kári's own since the coast road; still on the team, so Akihabara's re-homing has weight |
+| 3 | Kita (`kita`) | 26 | Kári's Cape Town catch, on Hrafn's advice `[P]` |
+| 4 (ace) | Kári's starter (cycle: you Tanjiro, they Deku; you Deku, they Ayanokoji; you Ayanokoji, they Tanjiro), stage 2 | 29 | Evolved during Hrafn's lessons; shown off on screen in scene 7 |
 
 - **Gimmick (presentation only):**
   - Your device shows a double outline on your familiar's portrait while Kári's mirror is on the field.
-  - Glyph line 4 (MATCH xx%: BACKUP) can flash. The percentage is how many species in Kári's team you also own, times level closeness.
+  - Glyph line 4 (MATCH xx%) can flash. The percentage is how many species in Kári's team you also own, times level closeness. No label.
   - Hrafn watches from the fence and claps once for Kári's good turns, never for yours.
 
 ### Route 3 trainers (Lv 20-24)
@@ -522,14 +512,14 @@ Rules applied:
 
 Optional: a Biotope cook apprentice (food fight before the kitchen) with Soma (`soma`, Blood/Fire) 24 and Komatsu (`komatsu`) 24.
 
-### Story battle: the Unbound scout (Skypiea edge) `[P][A#31]`
+### Story battle: Swift, the Unbound scout (Skypiea edge) `[P][A#31]`
 | Familiar | Level |
 |---|---|
 | Nami (`nami`) | 26 |
 | Tatsumaki (`tatsumaki`, Wind/Spirit) | 28 |
 
 - Gimmick (presentation): the battle is at the cloud's edge, with the dead city in the backdrop the whole fight.
-- The scout's Tatsumaki stays floating between turns, arms folded. She is never scared, never hurried.
+- Swift's Tatsumaki stays floating between turns, arms folded. She is never scared, never hurried.
 
 ### Arena trainers (Lv 26-28)
 
@@ -571,7 +561,7 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
   - Appetizer: Sunny (Forest or Skypiea).
   - Fish: Coco (the fortune-teller tent, static encounter).
   - Meat: Toriko (Forest Fray).
-  - Dessert: Zebra (Skypiea rare).
+  - Dessert: Zebra. After scene 12, Zebra is a **fixed encounter** in the dial gardens (one per save), so the quest isn't a 1-in-63 grind.
 - **Lines:**
   - Komatsu (text): "Itadakimasu!" (said before every heal; egg E3)
   - Coco (text, before the battle): "Your future has two readings. Both are true." (A wink at the thesis.)
@@ -590,12 +580,12 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 - **Hook:** the elder lost three Tone Dials, shells that record a sound and play it back.
 - **Steps:** find three dials in the dial gardens.
   - **Dial 1:** a Skypiea folk song (flavour).
-  - **Dial 2:** a stadium crowd chanting "A-RI! A-RI!". Then a younger, brighter Ari, voiced, the only line: **"Again! Let's go again!"** It's from the trend-era League final, held in Cape Town's old Kith arena `[H#5]`.
+  - **Dial 2:** a stadium crowd chanting "A-RI! A-RI!". Then a brighter Ari, voiced, the only line: **"Again! Let's go again!"** It's from the trend-era League final, held in Cape Town's old Kith arena `[H#5]`.
   - **Dial 3:** found at the cloud edge, facing west. Wind, a city-wide siren, then silence. The shell's label, in a villager's hand: "Patch day. 23:07." `[P][H#10]`
 - **Lines:**
   - Elder (text): "Dials keep what they hear. Even what we'd rather lose."
   - Sól (after Dial 2): "That's Ari? They sound... awake."
-  - Sól (after Dial 3): "Nineteen-oh-seven. Same as that clock."
+  - Sól (after Dial 3): "Twenty-three oh-seven. Same as that clock."
 - **Reward:** a Dial charm for the device, and Energy/Will Attunement vouchers.
 - **Post-game:** as Kári, Dial 3 plays one more second: a bell, far off.
 
@@ -608,13 +598,13 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 - **Reward:** one guaranteed Eren encounter at the top tree, Lv 25 (still bound normally). Plus the Power course unlocks a second tier.
 - Mikasa and Levi copies are the swingers. A copy rebuilds from its world, and its world had walls. Unexplained in game.
 
-### SQ5. Three-quarters of a band `[P]` (Waterfront busker stage, cross-city egg)
-- **Hook:** three mic stands and one cardboard box.
-- **Steps:** bring Kita, Ryo Yamada and Nijika in your party. They play. Then the cardboard box rattles, but nothing comes out.
+### SQ5. Three-quarters of a band `[P]` (Waterfront busker stage; part 1 of the Bocchi quest, paid off in Akihabara 6.3)
+- **Hook:** three mic stands and an empty guitar stand.
+- **Steps:** bring Kita, Ryo Yamada and Nijika in your party. They play a song with a hole where the lead guitar should be.
 - **Lines:**
-  - Busker (text): "We had a guitarist. Lives in a box. Went east."
-  - Busker (text, end): "If you find a pink tracksuit in Akihabara, be gentle."
-- **Reward:** "Guitar pick" key item. It raises Bocchi's (`bocchi`) encounter rate in Akihabara.
+  - Busker (text): "Our guitarist went east to practise. Loud ones do."
+  - Busker (text, end): "Take this. Give it back to her when you find her."
+- **Reward:** "Guitar pick" key item, and nothing else here. It sets up Akihabara 6.3 (STARRY), which is the same quest's payoff.
 
 ---
 
@@ -626,14 +616,14 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 | **Hrafn** `[C]` | The mentor; Ward guest coach for the Attunement Program | Ward field jacket, sleeves rolled, kneeling in the dirt beside Kári | "You learn fast. You learned from the best." |
 | **Kári** `[C]` | Rival; warmer, secretive | New Ward training jacket over the old clothes; the mirror familiar always at heel | "It's nothing. Just practice." |
 | **Sól** `[C]` | Investigator | Map tube on their back, pencil behind the ear, the peeled Attunement sticker | "They never trained me." |
-| **Ari** `[C]` | Champion | Champion's coat a size too loose, washed-out colour, kind eyes, device face down | "Launch noise. You'll get used to it." |
-| **The Unbound scout** `[P]` | Unbound member, scouting the Knot | Glider pack, hood, Ward patch with the seventh dot circled in red | "They're grooming you." |
+| **Ari** `[C]` | Champion | Champion's coat buttoned one hole off, colour washed out, the first grey streak at the temple, kind eyes, device face down | "Launch noise. You'll get used to it." |
+| **Swift** `[P]` (call-sign) | The Unbound's Skypiea scout, scouting the Knot | Glider pack, hood, scarf and goggles, Ward patch with the seventh dot circled in red | "They're grooming you." |
 | **Stable hand** `[P]` | Tracen route trainer, quest giver | Rope over one shoulder, mud to the knees | "Every day. Nobody knows why." |
 | **Ward clerk** `[P]` | Service Point update desk | Ward blue, lanyard, relentlessly upbeat | "Go catch something big." |
 | **Cableway operator** `[P]` | Runs the car up into the cloud | Old cableway uniform, Ward cap on top of it | "Top stop is the cloud now. Hold the rail." |
 | **Skypiea elder** `[P]` | Village elder, quest giver | Cloud-white robe, dials on a belt | "Our bell rings when something true is said up here." |
 | **Junior ranger** `[P]` | SQ4 | Too-big binoculars, notebook of scar counts | "Pairs. Always pairs." |
-| **Busker** `[P]` | SQ5 | Bass slung low, three mic stands | "We had a guitarist. Lives in a box." |
+| **Busker** `[P]` | SQ5 | Bass slung low, three mic stands | "Our guitarist went east to practise." |
 | **Komatsu** `[P]` (familiar, the head keeper's) | Cook, heal point | Chef whites, kitchen knife, wide grin | "Itadakimasu!" |
 
 ---
@@ -646,10 +636,10 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 |---|---|---|---|---|
 | K1 | Patch note: "Bond network share: unchanged." | Tech jargon | The core skims every bond (rule 2), printed in a changelog | [P][H#8][K2] |
 | K2 | Head keeper: "Mine stay put. It's the wild ones that walk." | Good training | Bound copies are anchored; wild copies are pulled along seams | [P] |
-| K3 | Hrafn coaching Kári; Kári leads with your familiar; device sees double; MATCH xx%: BACKUP | Coaching a keen kid | Kári is being shaped into your spare | [C][H#11][K1] |
-| K4 | Ari's constant static; loose coat; "Launch noise" | Ari is tired | The core's pressure travels with the bond-holder | [C][H#2] |
+| K3 | Hrafn coaching Kári; Kári's starter evolved under Hrafn; Kári leads with your familiar; device sees double; MATCH xx% | Coaching a keen kid | Kári is being shaped into your spare | [C][H#11][K1] |
+| K4 | Ari's constant static; washed-out colour and a grey streak; "Launch noise" | Ari is tired | The core's pressure travels with the bond-holder | [C][H#2] |
 | K5 | Arena node pad letter **N** (stitch glyph) | Decoration | Letter 5 of the seventh city's name (Greenwich split) | [P][H#10][name] |
-| K6 | Scout's Ward patch, the seventh dot circled | Rebel graffiti | The logo's scratched dot is a real city | [P][H#10] |
+| K6 | Swift's Ward patch, the seventh dot circled in red | Rebel graffiti | The logo's scratched dot is a real city | [P][H#10] |
 | K7 | Dead city on the horizon, clock at 23:07, debris still falling | What the Ward did | What any city becomes with no node over its vent | [C][N#1][H#10] |
 | K8 | The Silk Thread snaps on Enel | Level gate | The cap is real for everyone, and it lands right after a patch note about a "share" | [C][H#8][K5] |
 | K9 | The herd walks ruler-straight through things; line three | Odd animal behaviour | Seams are spokes to the core | [C][K3] |
@@ -661,28 +651,28 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 | # | Egg | What players see | Meaning |
 |---|---|---|---|
 | E1 | Gold Ship drop-kicks a training dummy `[C]` (perception egg 11) | Scene 2; random repeats on the route | Pure gag (Umamusume) |
-| E2 | The Golden Bell `[P]` (perception egg 12) | Rings after "They're grooming you", after your pick if it's "We stop them." or "I'll win.", and after the badge | It rings for true statements. "I'll win." is true: you do. Players will compare who heard it ring |
+| E2 | The Golden Bell `[P]` (perception egg 12) | Rings after Swift's "They're grooming you" and the head keeper's "Your beasts trust you." Silent for everything you say, every pick | It rings only for true statements, and only NPCs' ever ring it. Pays off in the post-game, where it stays silent for familiar-you's certain lines (PG-12) |
 | E3 | Komatsu: "Itadakimasu" before every heal (perception egg 13) | Heal point | Toriko gag |
 | E4 | Grapple scars high on every trunk (perception egg 14) | Forest | AoT; SQ4 |
 | E5 | Race board: every race "postponed (Fray)"; Gold Ship's stall open, "Do not let out" | Stables | Gag |
 | E6 | **The Noon Gun** `[P]`: a plaque on the Waterfront reads "Fired daily at noon since 1806. Since patch day: fired at 23:07." A cannon fires at 23:07 on the in-game clock | Waterfront | The Ward's daily salute at the minute the world broke. The 23:07 thread gains a sixth place (hook 16) |
 | E7 | Ward billboard of Ari, a newer poster pasted over an older one; the corner peels, and the old Ari is visibly brighter | Waterfront | Hook 9 in one prop |
-| E8 | Device boot "Familiar v0.9.1 (launch)" and the "v0.9.2 coming soon" poster `[P]` | Update, east door | Counts toward "v1.0" in the post-game (hook 7). Talking point: "What happens at 1.0?" |
-| E9 | Three mic stands and a box (SQ5) | Waterfront | Bocchi the Rock; points to Akihabara |
+| E8 | Device boot "Familiar v0.9.1" `[P]` | Update | One step toward "v1.0" in the post-game (hook 7). Talking point: "What happens at 1.0?" |
+| E9 | Three mic stands and an empty guitar stand (SQ5) | Waterfront | Bocchi the Rock; points to Akihabara |
 | E10 | Coco: "Your future has two readings. Both are true." | SQ1 | The game's thesis said as a fortune |
 | E11 | Inazuma Eleven infield pitch: Axel Blaze practises a fire-spinning kick at the goal | Route 3 | Gag |
 | E12 | Skypiea: a cloud fox's footprints in the cloud lead to the shrine and stop at the bell | Skypiea | One Piece nod (Su), never shown |
 | E13 | Mumen Rider wild on the racecourse: always on a bicycle, always last | Route 3 | One Punch Man gag |
-| E14 | Kári's Attunement sticker: Sól keeps it. In Akihabara it's stuck on Sól's laptop | Scenes 1, 8 | Sól keeps evidence of everything |
+| E14 | The Attunement sticker: Sól keeps it. In Akihabara it's stuck on Sól's laptop | Scenes 5, 8 | Sól keeps evidence of everything |
 
 ### Talking points this city creates
 
-1. **"Did the bell ring for you?"** It rings after "We stop them." and "I'll win.", but not "Trust me." Players will compare, then realise the bell only rings for true things. On a replay, "I'll win." ringing is the cruellest sound in the game.
+1. **"The bell never rings for me."** It rings for Swift and the head keeper, never for anything you say. True on a replay, and cruel in the right way.
 2. **"What is 'bond network share'?"** The first hard, text-only evidence of the skim. Pausers will find it in week 2.
-3. **"What's MATCH 71%? Mine says 88%."** A per-save number. Screenshot comparisons.
+3. **"What's MATCH 71%? Mine says 88%."** A per-save number with no label. Screenshot comparisons.
 4. **"The city on the horizon in Familiar"**, or "Familiar 23:07". The first clear view of the dead city, plus the Noon Gun. Searchable nouns.
 5. **"Why does Ari know about the lighthouse?"** "Ari is from your hometown" theories. They are correct.
-6. **"Why does the Unbound patch have seven dots?"** It makes the logo hook (13) pay off early, and pushes players to look back at every poster.
+6. **"Why does Swift's patch have the seventh dot circled?"** It makes the logo hook (13) pay off early, and pushes players to look back at every poster.
 7. **"Can you bind Eren in Cape Town?"** A rare-find hunt plus SQ4. Theory videos "Eren titan form in Familiar".
 
 ---
@@ -699,17 +689,15 @@ Scenes 13 (migration) and 14-15 (arena) run in the shared world:
 - The herd is a client-side NPC line. Other players see their own herd or none.
 - The arena is instanced per challenger, like City 1.
 
-**Cutscenes:** 10, totalling about 7 minutes.
+**Cutscenes:** 9, totalling about 6.5 minutes (scene 1 cut, scene 4 is a walk-through line).
 
 | Scene | Length |
 |---|---|
-| 1 | 12 s |
 | 2 | 25 s |
-| 4 | 20 s |
 | 5 | 40 s |
-| 6 | 45 s, plus a 2-min skippable tutorial |
+| 6 | 45 s, plus an optional 2-min tutorial ("Try it") |
 | 7 | 60 s, plus a battle and 25 s after |
-| 8 | 25 s |
+| 8 | 15 s |
 | 9 | 75 s |
 | 11 | ~80 s, plus a battle and 15 s after |
 | 12 | 35 s |
@@ -722,12 +710,12 @@ Every scene puts the player in control within 20 s of a skip point.
 
 | Speaker | Boxes | Where |
 |---|---|---|
-| Sól | 22 | scenes 1, 2, 4, 5 (2), 6, 8 (4), 10, 11, 12 (2), 13 (3), 16 (2), SQ3 (2) |
+| Sól | 17 | scenes 2, 4, 5, 6, 8 (2), 10, 11, 12 (2), 13 (3), 16 (2), SQ3 (2) |
 | Kári | 6 | scene 7 |
 | Hrafn | 5 | scene 7 |
 | Ari | 7 | 6 in scene 9, 1 in SQ3 |
 
-That is about 40 voiced boxes in the city. Every other speaker is text with a voiced greeting: head keeper, scout, clerk, elder, Enel, stable hand.
+That is about 35 voiced boxes in the city. Every other speaker is text with a voiced greeting: head keeper, Swift, clerk, elder, Enel, stable hand.
 
 **Box counts:** every scene is 6 boxes or fewer, except scenes 7, 9 and 11, which are big beats at 10 or fewer, counting picks and reactions.
 
@@ -736,7 +724,7 @@ That is about 40 voiced boxes in the city. Every other speaker is text with a vo
 **New board figures:**
 - `warden` (head keeper, hat).
 - `elder`.
-- The scout reuses `hooded`.
+- Swift reuses `hooded`.
 
 **New fx:**
 - `wind` (streaks).
@@ -756,7 +744,10 @@ That is about 40 voiced boxes in the city. Every other speaker is text with a vo
 - The bell: a light pulse plus a sound cue, so it reads with the sound off.
 
 **Data and systems**
-- The tally gets a 3rd and a 3b pick (open question 1).
+- The tally gets pick #3 (Ari's). The scout scene has no pick (v2), so the total is 5 through Cape Town's count.
+- Sól's map line 3 drawn by the player (the ruler toy from Hawaii).
+- A checkpoint and a goal line every 15-20 minutes, and a "Story so far" card on rejoin built from the last three recap cards.
+- Zebra fixed encounter flag (SQ1).
 - Kári mirror: most-used, non-starter species. Needs a per-species battle-turn counter in the save (a migration).
 - MATCH %: computed from the mirror.
 - Silk Thread is a new item (multiplier lean x1.5).
@@ -770,8 +761,8 @@ That is about 40 voiced boxes in the city. Every other speaker is text with a vo
 
 **Risks**
 1. Four "something's off" beats in one city could read as heavy. The racecourse, Komatsu and the band keep it light. Keep scene 11 the only long one.
-2. The bell can feel like the game judging the player's pick. It only ever confirms; it never penalises. Cut the pick-ringing if playtests read it as "wrong answer".
-3. Ari's look must stay stylised: colour and fit, not body shape (perception hook 9 watch-out).
+2. The bell can't judge the player's pick: it rings only for NPC lines (Swift, the head keeper), never for picks.
+3. Ari's look must stay stylised: colour loss and a grey streak only. No loose clothes, no weight, no body shape (A v3).
 4. "Bond network share" may be found too early and spoil K2. It only says a share exists, not where it goes. Acceptable.
 5. The Eren find plus SQ4 gives a pseudo at City 3. That's a balance check for r.
 6. Enel scene: keep the face stylised and comic. "Yahahaha" keeps it from being scary.
@@ -780,13 +771,35 @@ That is about 40 voiced boxes in the city. Every other speaker is text with a vo
 
 ## 10. Open questions for r
 
-1. **Two tallied picks in Cape Town** (Ari's question and the scout's warning). Route A numbers Ari's as #3 and asks for a pick at the warning too. Lean: both count. Number them #3 and #3b, so the tally total is 6.
-2. **The bell that rings for true statements.** Lean: yes, including the pick-rings ("I'll win." rings). Alternative: it rings only for the scout's line and the badge.
+1. **One tallied pick in Cape Town** (v2): Ari's is #3. At the scout, the player's silence is shown instead (Swift: "Quiet. Good. Keep listening."). OK, given Route A asks for a pick at the warning?
+2. **The bell that rings for true statements**, NPC lines only (v2): Swift's "They're grooming you." and the head keeper's "Your beasts trust you." Never your picks. OK?
 3. **"Bond network share: unchanged"** in the patch notes `[H#8]`. Lean: keep. It's the only text clue for the skim before the post-game. Too blunt?
 4. **The Noon Gun at 23:07.** Depends on Route A's open question 5 (patch day's season and the clock's minute). Lean: keep it; it moves with whatever minute you pick.
-5. **The scout:** unnamed (lean), or a name for search ("who is the Unbound scout")? The scout's Ward patch with the seventh dot circled is the Unbound's insignia. OK?
+5. **The scout** is now **Swift** (call-sign), separate from Kestrel, the lieutenant. Swift's patch has the seventh dot circled in red; Unbound patches show it hollow. OK?
 6. **Pseudo in Cape Town:** Eren (lean, the AoT landmark). Or Naruto (Wind → Wind/Beast) or Gon (Beast) instead? One pseudo per city keeps it special.
 7. **Head keeper's team of four** (Inosuke, Sanemi, Zebra, Toriko ace 33). Toriko as ace fits Biotope 1. Or should the ace be post-mid (Zebra) for difficulty?
 8. **Ari is from your town** (the lighthouse line). It's already in Route A (`[P]`). Saying it aloud in Cape Town makes it findable. Too early?
-9. **Hrafn's Senku at stage 2 (Earth/Tech) in the paddock.** That fits Senku's evolve at 28 and leaves Senku's Rocket for the post-game. OK?
-10. **Device version numbers** v0.9.1 (Cape Town), v0.9.2 (Akihabara), and so on, ending at v1.0 in the post-game (hook 7). OK, or keep one fixed "v0.9" until the post-game for a cleaner jump?
+9. **Hrafn's Senku** stays stage 1 (Earth) in the paddock and through the main game, and evolves in the post-game (decided in v2).
+10. **Device version** (decided in v2): v0.9 (launch) in City 1, v0.9.1 from this update until the post-game, then v1.0. No other versions.
+
+---
+
+## Changes in v2
+
+- 3.1: Dial 3 line is now "Twenty-three oh-seven. Same as that clock."
+- 3.2: The Golden Bell rings only for NPC statements (Swift's "They're grooming you." and the head keeper's "Your beasts trust you."), never for picks; E2, talking point 1, risk 2 and open question 2 updated.
+- 3.3: Ari's "jacket a size too loose" / "coat a size too loose" / "thinner" replaced with "Champion's coat buttoned one hole off, colour washed out, the first grey streak at the temple"; K4 and risk 3 updated.
+- 3.4: Scene 7 shows Kári's newly evolved starter ("Look! It finally evolved. Hrafn knew how."), with Hrafn's hand on Kári's shoulder; it replaces "Like that? That's how they do it, right?".
+- 3.5: Scene 1 cut (the sticker moves to scene 5, where the clerk hands it to Sól); scene 4 is a walk-through line with no camera lock; the Attunement tutorial is optional ("Try it"); the route trainers are noted as coming before any city talk scene.
+- 3.6: Sól's two "Bond network share" lines replaced with "Patch notes. Nobody ever reads these."
+- 3.7: Tallied pick #3b removed; at the scout the camera holds on your silence and Swift answers "Quiet. Good. Keep listening."; open question 1 updated.
+- 3.8 (partly): The scout is named, but as **Swift** (the brief's call-sign), not Kestrel; Swift keeps Tatsumaki, gains the scarf and goggles, and opens with "Poster kid. Still climbing? Look west." Swift also returns in Akihabara.
+- 3.9: Scene 8 cut to two lines ("They never trained me." / "Not once. I asked.").
+- 3.10: The glyph reads "MATCH 71%" only (no BACKUP), in scene 7, section 5 and K3.
+- 3.11: Ari's line is now "Lighthouse town? ...Is the light still on?", said glancing at your device's registration.
+- 3.12: Shawn Frost Lv 25 added to Kári's Cape Town team as slot 2 (four familiars).
+- 3.13: Zebra is a fixed encounter in the dial gardens after scene 12 (SQ1).
+- 3.14: Enel Lv 70 to 74 (PG-12); "a younger, brighter Ari" to "a brighter Ari".
+- 4.4 (Cape Town half): SQ5 is part 1 of one Bocchi quest; the box is gone (an empty guitar stand), the busker says "Our guitarist went east to practise. Loud ones do.", and the reward is only the Guitar pick.
+- Brief: the boot reads "Familiar v0.9.1" and stays there until v1.0; the "v0.9.2 coming soon" poster is removed (E8, places, scene 16, open question 10); Hrafn's Senku is stage 1 (scene 7, open question 9); thread tiers named Plain and Silk.
+- Cross-city E and F: the player draws line 3 with the ruler toy in scene 13; build notes add checkpoints, goal lines and a "Story so far" card; voiced boxes now about 35.
