@@ -123,12 +123,12 @@ Shots use the board's sets (school, yard, gate, house, hill, montage, tv, booth,
 | 3:15-4:00 | Free walk home, then up the hill (the tarp and the poster are on the way) | Yes | |
 | 4:00-4:40 | Sunset, Viti, the reveal. 15 s of free camera while the characters appear. | Camera only | Joy beat |
 | 4:40-4:55 | The edge gives way; Kári pulls you back | No | |
-| 4:55-5:10 | Hrafn runs up. "You are Hrafn." | No | |
+| 4:55-5:10 | Hrafn runs up. "You are Hrafn, Sól's parent. For one minute." | No | |
 | **5:10-5:30** | **Bind Senku**: flick, draw, stitch | **Yes** | **First bind gesture at about 5 min** |
 | 5:30-6:30 | Tutorial battle, 3 turns | Yes | **First battle by about 5.5 min** |
 | 6:30-6:55 | "Inside. Now." / "Look after each other." | No | |
-| 6:55-7:15 | Night: the kitchen, the manual, the headlights | No | |
-| 7:15-7:20 | Card: **Three months later.** (It hides the teleport.) | No | Solo place ends |
+| 6:55-7:07 | Night: the kitchen, the manual, the headlights (12 s, one dolly) `[pace]` | No | |
+| 7:07-7:12 | Card: **Three months later.** (It hides the teleport; the load screen shows storyboard panels, `[pace]`.) | No | Solo place ends |
 | 7:20-7:50 | The montage (skippable) | No | |
 | 7:50-8:35 | The booth and **tallied pick #1** | Yes (pick) | |
 | 8:35-9:05 | Walk 60 m to the fence | Yes | |
@@ -146,9 +146,9 @@ This hits Route A's targets (control under 60 s, first battle by about 5 min), b
 - **When / where / who:** Last day of school, about 16:00. School steps. You, Sól, Kári, the teacher, about 12 classmates.
 - **What we see**
   1. A wide shot of the class on the steps. The teacher waves everyone in.
-  2. The creator. You stand front row centre. Sól and Kári each have a card: **Keep default** / **Edit now** / "You can change them later at home."
+  2. The creator. Its first card is a one-tap **"Use my Roblox avatar"** `[pace]` (Kári copies it as usual; the full editor also waits at Viti's mirror). You stand front row centre. Sól and Kári each have a card: **Keep default** / **Edit now** / "You can change them later at home."
   3. Kári, by default, wears your hairstyle and colours. If you change yours, Kári's default updates live to match `[C]`.
-  4. The flash freezes the photo. It's printed with a caption in the frame's corner: **"Familiar faces."** `[P]` It's saved as photo 1 in your album.
+  4. The flash freezes the photo. It's printed with a caption in the frame's corner: **"Familiar faces."** `[P]` It's saved as photo 1 in your album. Under the caption, a small doodle arrow on Kári: "copycat" `[pace]`.
 - **Lines (4 boxes)**
   - Teacher (T): "Last one before summer. Everybody squeeze in!"
   - Sól (V): "Kári, stop copying their hair." `[P]` (perception 1.1: it heads off "is this a bug?")
@@ -173,7 +173,7 @@ This hits Route A's targets (control under 60 s, first battle by about 5 min), b
 - **What we see**
   1. Embla presses their device into Sól's hands. Sól looks at the screen and smiles, for once.
   2. A car brakes hard. Hrafn is out before the engine stops and takes the device out of Sól's hands. Their hands **shake** (fx: shake).
-  3. Close on Hrafn's phone in their other hand: **an alarm set for 23:07**, two frames only `[P][H#10]`.
+  3. Close on Hrafn's phone in their other hand: **an alarm set for 23:07**, on screen 0.15 s (timed in seconds, not frames, so every frame rate draws it) `[P][H#10][pace]`.
   4. Hrafn hands the device back to Embla without looking at it. They get in the car and don't drive off at once: a long look at the three of you through the windscreen.
 - **Lines (6 boxes)**
   - Embla (T): "Go on, try it! Just look."
@@ -194,7 +194,7 @@ Free walk down Main Street to the lighthouse. On the way, all optional: the pier
   1. Low sun, gold sea. Viti climbs the lighthouse stairs with a lantern. The three of you sit on the bench.
   2. The sun touches the sea. Viti throws the switch at the exact moment the beam comes on: 23:07. (Viti lights it at sunset every night, so on this night the light comes on at the same minute the world breaks.)
   3. Fx flash + static. The square below **splits**. Frost-cracked ground, dark water welling through the seams, ice crystals glitching into a space texture (the City 1 Fray look `[C]`).
-  4. **The reveal.** In the square, a Mr. Satan in mid-pose, a Koby, a Murata, suddenly there for everyone. People drop their phones. Embla screams with joy, not fear: "HE'S REAL!" Free camera for 15 seconds.
+  4. **The reveal.** In the square, a Mr. Satan in mid-pose, a Koby, a Murata, suddenly there for everyone. People drop their phones. Embla screams with joy, not fear: "HE'S REAL!" (a big comic-style shout bubble, text, with a voiced greeting squeal; Mr. Satan holds Victory Pose for 2 s, facing camera `[pace]`). Free camera for 15 seconds, with a **photo button** `[pace]`: the photo goes to the album as a polaroid stamped with the in-game clock, **"23:07"**.
   5. Across the bay, the sky over Reykjavík **tears** like paper (fx: tear). Water 7's towers and canals slide out of the tear and into the harbour.
   6. On the far horizon, a second glow, **bigger and whiter**, rises and holds. Nobody remarks on it. (The seventh city going `[P][H#10]`.)
   7. The hill's edge cracks into the Fray's seam. The ground under you drops; Kári grabs your collar and hauls you back. You both land in the grass.
@@ -210,11 +210,11 @@ Free walk down Main Street to the lighthouse. On the way, all optional: the pier
   1. A Murata climbs the hill path from the square toward the bench, seams flickering along its outline. Determined, dripping, sword up. It isn't frightened and it isn't frightening: it's a stray doing what it's made of.
   2. Higher on the path, where the seam crosses it, a second stray stands up out of the light: **Senku**, grinning at the sky, checking a rock in his hand. Bubble: "Ten billion percent... fascinating." (T)
   3. Hrafn runs up the hill from the car, out of breath, holding an old white Kith prototype with a taped hinge and an amber screen. They don't look around; they go straight to the seam.
-  4. A card: **You are Hrafn.** Control swaps.
+  4. A card: **You are Hrafn, Sól's parent. For one minute.** `[pace]` (names the role and sets an end point). Control swaps.
   5. **The bind (player input):**
      - **Flick** (press the bind key / tap): the device snaps open like a lighter.
      - **Draw** (drag right to left, like drawing a sword): a gold thread pulls out of the device.
-     - **Stitch** (trace three seams on Senku's outline): each closes in gold, kintsugi style.
+     - **Stitch** (trace three seams on Senku's outline): each closes in gold, kintsugi style. The three seams are drawn as big screen-space guides, not on Senku's small model, with a generous snap; on a phone a near-miss counts `[pace]`.
      - There's **no HP to lower and no wobble**. The seams close clean on the first pass. A soft chime. "Senku is bound." `[P][H#8]`
      - (Second reading, never stated: that night the core wasn't live, so nothing skimmed the bond. Every later bind wobbles.)
   6. Hrafn steps between Murata and the kids. The battle UI opens.
@@ -235,11 +235,13 @@ Free walk down Main Street to the lighthouse. On the way, all optional: the pier
 
 #### P6. The night Hrafn leaves `[C][A#5][SOLO]`
 - **When / where:** After midnight. Sól's kitchen.
-- **What we see (20 s, no lines)**
+- **What we see (12 s, no lines, one dolly: manual page, the stairs, headlights)** `[pace]`
   1. Hrafn sets a thick, dog-eared booklet on the table: **"KITH FAMILIAR, PROTOTYPE 0, FIELD MANUAL."** A page falls open on a diagram, **"Stitch patterns for closing a seam"**: 26 small stitch shapes in a row (the cipher key, section 8 E21).
   2. Sól watches from the stairs in the dark. Hrafn doesn't see them.
   3. Headlights sweep the wall. The car leaves. The lighthouse beam keeps turning.
-- **Card:** "Three months later." (Fade. The teleport to the shared world happens behind the card.)
+- **Card:** "Three months later." (Fade. The teleport to the shared world happens behind the card; `TeleportService:SetTeleportGui` shows storyboard panels so the load reads as story `[pace]`.)
+- **Rejoin `[pace]`:** a player who leaves during P5-P6 restarts at the booth (T2) with the recap card "Hrafn left that night. Three months later...", not at P6.
+- **Proposal `[pace]` (open question 14):** play T1's montage inside the prologue place (the hometown and Kári's house are already there), in the same order: P6, the card, the montage. Then teleport under a new card, **"The next morning."**
 
 ---
 
@@ -252,6 +254,7 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
 - **What we see (8 shots, about 3-4 s each)**
   1. News tickers: **CODE RED**. Glimpses of other Frays: cooling lava crust, wind-flattened grass, neon static, drifting lanterns, red mist (the six Fray looks as a quiet preview).
   2. Viti in the lighthouse at sunset, writing in the log book. The light comes on.
+  2b. Patch-day night, earlier: Hrafn's car outside Sól's dark house, the door open; Hrafn came looking. Next shot: **Sól's coat on Viti's hook**. Sól was looked after. `[P]` (debunk S7; two shots, no dialogue, +2 s)
   3. Sól's phone buzzes: **Hrafn**. Sól answers.
   4. Weeks later: the phone buzzes again: **Hrafn**. Sól looks at it and lets it ring out.
   5. Kári's living room. The TV runs the **Ward debut, live from the new Reykjavík arena**. Behind the TV hangs Kári's trend-era poster: **ARI**, big letters, with Kári's own "K" sticker stuck in front so it reads K·ARI. In the poster Ari wears **six** badges and an **empty seventh slot** `[P]` (open question 7, the lean taken). The trend-era Kith logo on the poster has seven dots, one per planned city.
@@ -293,8 +296,9 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
   4. You walk up to one. Each reacts on approach: Tanjiro sniffs the air and nods; Deku scribbles in a notebook and looks up, eager; Ayanokoji glances once and keeps his hands in his pockets.
   5. **Your bind:** flick, draw, stitch. This time the seams **wobble and resist**. It takes two passes. Gold closes them. (Compare P5.) Bind is 100% (scripted) `[C]`.
   6. Kári goes straight for the next one on the cycle and binds it.
+  6b. A 2 s **starter card** `[pace]`: your starter posed on a gold seam, its first words as the caption, and a "Save to album" button.
   7. The third stops sparring, looks at the three of you, then **walks into the Fray's light** up the coast road and is gone. It isn't running; it chose to go `[C]` (it returns in Prague, beat 55).
-  8. Your device fizzles with static (2/10). The Ward app pops up: **"Signal: launch noise. Please ignore."** `[P]` Hidden for three frames in the noise: stitch glyphs for **LOOSE THREADS: 3** (cipher line 1).
+  8. Your device fizzles with static (2/10). The Ward app pops up as a **device toast with the Ward logo** (it looks like a game notification, so skippers read it) `[pace]`: **"Signal: launch noise. Please ignore."** `[P]` Hidden for 0.12 s in the noise `[pace]`: stitch glyphs for **LOOSE THREADS: 3** (cipher line 1).
 - **Lines (6 boxes + starter line)**
   - Fence guard (T): "They've been at it all morning. Nobody can get near."
   - Sól (V): "Manual says lower its HP first. They've done that for us."
@@ -307,7 +311,7 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
   - Sól (V), watching the third one go: "Where's it going?"
 - **Cycle** `[C]`: you Tanjiro → Kári Deku (Ayanokoji leaves). You Deku → Kári Ayanokoji (Tanjiro leaves). You Ayanokoji → Kári Tanjiro (Deku leaves).
 - **Starter level:** 5 `[P]`.
-- **After the scene:** Kári runs ahead up the coast road; Sól walks with you, then splits off at the harbour.
+- **After the scene:** Kári runs ahead up the coast road; Sól walks with you, then splits off at the harbour. The manual's stitch page is openable from the menu from now on (Sól has the manual) `[pace]`.
 
 #### T4. The coast road (gameplay) `[C][A#8]` (Δ7)
 - The coast road Fray (Lv 2-4, table in section 4). Kári catches Shawn Frost offscreen here `[C]`.
@@ -363,6 +367,8 @@ Season: late August. Grey, first frost on the grass. The hometown is in its "aft
   - Hrafn (V), at the portraits: "Six Wardens. Beat them, and the League will listen."
   - Kári (V), quietly: "They looked right at you the whole time."
   - Sól (V), after the door shuts: "Every answer was true. That's what scares me." `[A#9]`
+- **Presentation `[pace]`:** every line has a lower-third subtitle with the speaker's name, so clips read with the sound off. Hold on Hrafn's face for 1 s after "The Champion holds the whole region together."
+- **Recap card `[pace]`:** "Hrafn: beat six Wardens and the League will listen." Goal line after R3: **"Goal: beat the 6 Wardens. Find out who's tearing the cities."**
 - **Two readings:** Hrafn's "Champion" line is praise for Ari / a literal description of the machine.
 - Kári heads off to "train". Sól stays with you for R4.
 
@@ -372,7 +378,7 @@ Open roam. Three small scenes trigger on arrival. **R4c fires only after the `sh
 **R4a. The Krusty Krab** `[C]` (heal, shop, gag)
 - SpongeBob (T): "Welcome to the Krusty Krab! How may I take your order?" `[C]`
 - SpongeBob (T), at heal: "One Krabby Patty for your team! Order up!"
-- The safe egg (E3): interact three times → SpongeBob (T): "Nice try, Plankton."
+- The safe egg (E3): interact three times → SpongeBob (T): "Nice try, Plankton." `[pace]`: the safe shakes on the third knock, SpongeBob's voiced greeting sound gets a laugh sting, and a one-time album sticker: "Banned from the safe."
 - The blurry Nessie photo on the wall (T): "A blurry neck in the water. Signed: 'It was there.'"
 
 **R4b. The Ward shelter** `[C][H#9]`
@@ -386,7 +392,7 @@ Open roam. Three small scenes trigger on arrival. **R4c fires only after the `sh
 **R4c. The arena door** `[C]`
 - Your device crackles (static 4). Sól looks up at the glass and steel: it's huge.
 - Sól (V): "How did they build an arena in weeks?" `[C]` (never answered `[H#5]`)
-- Sól (V): "I'm going to find out. You go win." *(Sól leaves for the hometown; Sól stays off the battle path `[C]`.)*
+- Sól (V): "I'm going to find out. You go win." *(Sól leaves for the hometown; Sól stays off the battle path `[C]`.)* Sól's map menu page shows a one-line status from now on, "Sól: digging at home. Meet at the gatehouse." `[pace]`
 
 **Optional trainers in the canals** `[P]` (Δ18): see section 5.
 
@@ -420,12 +426,13 @@ Open roam. Three small scenes trigger on arrival. **R4c fires only after the `sh
   #####S#####
   ```
   **The dais:** a round glass floor over the node, where the Warden waits. Under the glass a slow ring of blue light swells on the 90-second heartbeat. Lagoon water moves below it, **visibly frozen** in a ring around the node and open everywhere else.
-- **Static:** 8/10 on the glass. For three frames: **NODE 1 HOLDING** (cipher line 2).
+- **Static:** 8/10 on the glass. For 0.12 s `[pace]`: **NODE 1 HOLDING** (cipher line 2).
 - **Letters:** a stitch-glyph inscription cut into the dais glass reads **GR** (the first letters of the seventh city's name, perception 4.3). It's readable only from the badge camera's top-down angle.
 - **A reset tile** at each hall's start (step on it to try again). There's no fail state.
+- **Shared server `[pace]`:** inside the hall volumes players are in a no-collision group, and other players fade out on your client. Bollards are the only stoppers, so a friend can't block or solve the route by standing still.
 
 #### R6. The harbour-master battle and the first badge `[C][A#13]`
-- **What we see:** The harbour-master in a heavy wool sweater and a captain's cap, warm and loud. After the win: the top-down badge camera (GR visible), confetti, the arena screens cheer, Ari's ad plays again.
+- **What we see:** The harbour-master in a heavy wool sweater and a captain's cap, warm and loud. After the win: the top-down badge camera (GR visible; held 2.5 s `[pace]`, letters unhighlighted), confetti, the arena screens cheer, Ari's ad plays again.
 - **Lines (6 boxes)**
   - Harbour-master (T): "So you're the one who slid across my ice without falling in!"
   - Harbour-master (T): "This harbour held when the city tore. Let's see if you do."
@@ -435,16 +442,17 @@ Open roam. Three small scenes trigger on arrival. **R4c fires only after the `sh
   - Harbour-master (T), looking down through the glass: "The lagoon has run colder since they built this place." `[C]`
   - Harbour-master (T): "Head north over the Plateau. And give Viti my best."
 - **Rewards `[P]`:** Mooring Badge, TM **Icy Wind** (Ice, 55, lowers Speed), 5 Plain Threads, coins. The Plateau gatehouse opens.
+- **On a loss `[pace]`:** respawn at the arena's nurse kiosk, not at Viti's. One hint card after the first loss: "Fern resists Fire and Ice. Bring something else." (Fern is Water; Water resists Fire and Ice in `sim/rules.js`. The playtest's "Fern resists Water" is not true.) Canal trainers on the path and arena rematches: open question 15.
 
 #### R7. The glimpse `[C][A#14]` (Δ14)
 - **When / where:** Leaving the city north, the path skirts Emilia's frozen forest. Static rises to 6 at the fence.
-- **What we see (25 s, camera locked, no lines)**
+- **What we see (25 s, camera free to turn, figures kept in frame `[pace]`, no lines)**
   1. Frost-blue trees. Signs: **WARD SEAL: KNOT. NO ENTRY.**
   2. Deep among the trees, figures in hooded coats move in a line. Red **flares** hiss. One swings a lure on a cord, a glittering thing that sings.
   3. Something **huge and cold** turns between the trunks. Only its outline shows, with a fan glinting and a smile with too many teeth (Doma, never named) `[P][H#7]`. The figures don't bind it. They **drive it back** into the trees `[A#14]`.
   4. One figure turns; the device on their belt glows **amber**, the same as Hrafn's prototype in P5 `[P]` (hole N5: the Unbound use old off-network prototypes).
   5. They're gone. Frost creeps over the fence where they stood.
-- **One text box after:** your device shows "Signal: launch noise. Please ignore." again, then goes quiet.
+- **One text box after:** your device shows "Signal: launch noise. Please ignore." again (Ward-logo toast), then goes quiet.
 - **City 1 ends on a question** `[C]`.
 
 #### R8. The Northern Plateau and the gatehouse `[C][A#15]` (Δ15)
@@ -649,7 +657,7 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | # | What players see | What it means (second reading) | Tag |
 |---|---|---|---|
 | C1 | Hrafn's hands shake; "It isn't finished." | The founder knows tonight is patch day | `[C]` |
-| C2 | Hrafn's phone alarm: 23:07 (two frames) | Patch day was planned to the minute | `[P][H#10]` |
+| C2 | Hrafn's phone alarm: 23:07 (0.15 s) | Patch day was planned to the minute | `[P][H#10]` |
 | C3 | The bind of Senku is instant: no HP, no wobble. Your starter's bind wobbles. | The core wasn't live yet; later every bind is skimmed | `[P][H#8]` |
 | C4 | Hrafn runs straight to the seam | They knew where the vents would open | `[C]` |
 | C5 | The second, bigger glow on the horizon; a clock tower on it, too far to read, from the coast road | The seventh city, the uncapped vent: the ending in miniature | `[P][H#10]` |
@@ -694,7 +702,7 @@ All levels and teams marked `[C]` are decided. Moves are each familiar's learnse
 | E24 | Senku's bubble "Ten billion percent... fascinating" (and his ability Ten Billion Percent) | Dr. Stone nod; Hrafn's partner is a scientist rebuilding the world | `[P]` |
 | E25 | Lighthouse log: 23:01, 23:04, **23:07**, then no more times (Q1) | Viti lit the light at the minute the world broke | `[P][H#10]` |
 | E26 | The STAFF door backstage closes inward, like the shelter's | Same architecture, same purpose; theory bait | `[P]` |
-| E27 | **Knock three times on the third stall** (school, prologue and shared) (egg 27): "Nobody answers. Yet." | Hanako-kun, post-game; his ability is "Seven Mysteries #7". Players will tie 7 to the seventh city (the link is thematic, not literal). | `[P]` |
+| E27 | **Knock three times on the third stall** (school, prologue and shared) (egg 27): "Nobody answers. Yet." One water drip after the text, nothing else (no jumpscare) `[pace]`. | Hanako-kun, post-game; his ability is "Seven Mysteries #7". Players will tie 7 to the seventh city (the link is thematic, not literal). | `[P]` |
 | E28 | One classmate in the photo wears r's avatar outfit (egg 30) | Dev nod | `[P]` |
 | E29 | The tarp's kiosk maker plate (post-game) reads 2026-10-27, familiar-db's first commit | Dev nod | `[P]` |
 | E30 | Hrafn's car in P3 has a raven air freshener | The bird names (hook 4) | `[P]` |
@@ -748,7 +756,12 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 - Kári's "lead the slot you led": game-side team order only (put that familiar in slot 1 before the battle starts). No `sim/ai.js` or `AI.luau` change.
 - Tutorial battle: fixed seed + forced foe choices + a battle-UI cutscene for the Fray's surge. No scripted mode inside `Engine.luau`.
 - R4 story flag `shelter_seen` gates R4c.
-- The heartbeat clock (one server timer).
+- The heartbeat clock, driven by `workspace:GetServerTimeNow() % 90` (not a per-server timer started at boot), so every server and every city shares the beat `[pace]`.
+- `[pace]` Rejoin: a "Story so far" card (the last three recap cards) and a "Next:" goal line, as Hawaii plans. A **Skip** button from the first frame of every cutscene.
+- `[pace]` Device **Signal log**: stores each glyph flash as raw glyphs, undecoded, so a missed flash isn't lost. Glyphs show at least 0.12 s, the 23:07 alarm 0.15 s.
+- `[pace]` Album extras: the patch-day photo button, a **Badge case** view of each won dais from above, and a **Theater** tab that replays cutscenes already seen.
+- `[pace]` Shared server: during a client-side story scene, others see a small closed-book **story bubble** over your head (no text); rival battles show "VS" with no name. Sól, Kári, Hrafn, Ari and Noe are never server NPCs, only per-client. No story titles on nameplates.
+- `[pace]` Friend-follow (open question 12): a "Your friend is in Reykjavík. Story first: about 6 min." card, and at the prologue's end `TeleportToPlaceInstance` to the friend's saved job id; the waiting friend sees "In the prologue: about 5 min left".
 - Funnel analytics per scene.
 
 **Risks**
@@ -777,6 +790,12 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 10. **Senku's level in the tutorial** (6, so he has Clay Shot), and starters bound at **Lv 5**: OK?
 11. **Viti's "Familiar face" line (E8)** said twice, once in the prologue era and once in the post-game. It's the title said aloud. Too on the nose?
 
+12. **Friend-follow into the solo prologue** `[pace]` (playtest lose #1): show the "Story first" card and teleport to the friend's server instance at the end? *Lean: yes.*
+13. **Rival 1 lose-proof?** (playtest lose #7, about 25 min, a coin-flip fight): on a loss, Kári still runs ahead with Kári (T): "Ha! One-nil. Registration's today!", no white-out, XP kept. The team and levels stay. *Lean: yes; not applied, since it changes a decided battle's outcome.*
+14. **Montage in the prologue place** (playtest lose #5): play T1 before the teleport and cover the load with "The next morning."? *Lean: yes; it moves the biggest drop (6:30-8:00) off the 6.6-min session median. Not applied.*
+15. **The harbour-master wall** (playtest lose #8): put both canal trainers (Lv 8-9) on the critical path and let the two arena trainers rematch after a loss? No level changes. *Lean: run the sim first (a Lv 10-11 starter plus two Lv 6-8 catches against the Warden, all three starters, `docs/BALANCE.md`), then bring numbers.*
+16. **Retake the class photo with friends** at the school in the shared world (playtest share #3)? *Lean: yes, cheap and social.*
+
 *Plot-hole dependencies in this part:* C2/C5/E22/E25 rest on pick #10 (the seventh city); C3 and C14 on pick #8 (the cap and the Unbound prototypes); C7/C8 on pick #2 (the drain); C11 on pick #9 (the shelters); the glimpse's herding on pick #7. If r changes any of these picks, these items move.
 
 ---
@@ -798,3 +817,20 @@ Total: **10 cutscenes**, about **5 minutes** of locked camera in a 60-minute par
 - 1.14: Q1's reward is now Viti's Lantern charm (cosmetic device charm); the Prague-maze promise is removed.
 - Cross-city F: the player draws map line 1 at the gatehouse with the bind's draw motion.
 - Brief: Hrafn described as having quit Kith and co-founded the Ward; E13 notes v0.9.1 (Cape Town) before v1.0; voiced-box count now 45 (Sól 20).
+
+## Changes in v3
+
+All from `critique/playtest-opening.md`, `[pace]` only; no decided beat, level or team changed.
+- P1: "Use my Roblox avatar" first card; "copycat" doodle under the album photo.
+- P3, T3, R5: the alarm and glyph flashes timed in seconds (0.15 s, 0.12 s), not frames.
+- P4: Embla's shout bubble, Mr. Satan's 2 s pose, a photo button with a 23:07 polaroid.
+- P5: card "You are Hrafn, Sól's parent. For one minute."; big screen-space stitch guides with phone snap.
+- P6: cut to 12 s in one dolly; storyboard load screen; rejoin restarts at the booth; montage move kept as a proposal.
+- T3: 2 s starter card; launch-noise pop-up as a Ward-logo toast; manual page in the menu.
+- R3: speaker-name subtitles, 1 s hold on Hrafn, recap card and the "beat the 6 Wardens" goal line.
+- R4a, E27, R4c: safe shake and sticker; one water drip; Sól's status line on the map page.
+- R5, R6, R7: no-collision ice halls; badge camera 2.5 s; respawn at the arena kiosk and a true hint card (the playtest's "Fern resists Water" is wrong); free camera in the glimpse.
+- Build notes: shared heartbeat clock, Skip button, "Story so far" card, Signal log, album extras, story bubble, per-client cast, friend-follow.
+- Open questions 12-16 added: friend-follow, rival 1 lose-proof, montage place, the harbour-master wall (sim first), photo retake.
+
+- v3: montage shot 2b added (Hrafn came looking; Sól's coat on Viti's hook), debunk S7.

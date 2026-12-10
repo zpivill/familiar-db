@@ -120,6 +120,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - Explosion fan (text, voiced greeting): "Nine out of ten! Great crack, nice smoke."
   - Sól: "Kári's already there. Of course."
 - **Note:** this scene is the hook for side quest Q1 ("Once a day").
+- **Scorecard `[pace]`:** the fan's scorecard pops up on screen with today's score and the crater count ("Crater #12"). It changes daily, so players post "today's explosion".
 
 ### H3. The guild outpost `[P]`
 - **Where / who:** the halfway crater. The guild clerk, you.
@@ -128,6 +129,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - Guild clerk: "Welcome, adventurer! Heal up. The board pays in Threads."
   - Guild clerk (on the craters): "She only does it once a day. Then she naps."
 - **System:** heal, shop and the quest board (Q1-Q5 post here as they unlock).
+- **Device ping `[pace]`** (Crater Road is 30-40 min with no story beat, so the halfway tent gets a hook): Kári (T): "Day ahead. Badge. Obviously."
 
 ### H4. The Ward surveyor `[P][H#10]`
 - **Where / who:** a crater near the route Fray. The Ward site surveyor (trainer).
@@ -190,10 +192,11 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - Pua (text): "Ninety seconds, in and out. Every breath, since the arena."
   - Pua (text): "Before that? She pleased herself. Now she keeps time."
   - Pua (text): "Sell a lot of watches."
-- **System `[P]`:** the breath is one shared server clock (perception hook 15). The arena's platforms run on it. The same beat drives Reykjavík's lagoon creak, which players won't notice yet.
+- **Wait for morning `[pace]`:** after the watch, Pua's shop has a bench prompt, **"Wait for morning."** A card, **"The next morning,"** then H9 triggers at the arena gate. Goal line: "Next: the arena opens on the third breath."
+- **System `[P]`:** the breath is one shared clock across every server (perception hook 15), driven by `workspace:GetServerTimeNow() % 90`, not a timer started at server boot `[pace]`. The arena's platforms run on it. The same beat drives Reykjavík's lagoon creak, which players won't notice yet.
 
 ### H9. The Unbound strike Fire Mountain `[A#20][C][H#7][SOLO]`
-**The big beat, run client-side** in the arena-gate courtyard with other players hidden (the way Cape Town stages scenes 7, 9, 11 and 12). No separate place, so no load screens. If a story place is built later, it shares City 1's one "story instance" place. Running time is about 4 minutes of scene around one battle, with 10 boxes or fewer in each block.
+**The big beat, run client-side** in the arena-gate courtyard with other players hidden (the way Cape Town stages scenes 7, 9, 11 and 12). No separate place, so no load screens. If a story place is built later, it shares City 1's one "story instance" place. Running time is about 4 minutes of scene around one battle, with 10 boxes or fewer in each block. **Pacing `[pace]`:** each block ends on player control (9a free camera, 9c the battle, 9d the evolution pose, then a short walk down to District 4 before H10), and no passive stretch runs over about 45 s.
 
 **When / where / who.** The next morning, at the arena gate on the crater rim. Present:
 - you, Sól, Kári;
@@ -226,7 +229,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
   - Hinokami Tanjiro (Water/Fire),
   - Full Cowl Deku (Wind/Time), or
   - Unmasked Ayanokoji (Neutral).
-- `volcano | you, fam:tanjiro | thread, flash |` The evolution.
+- `volcano | you, fam:tanjiro | thread, flash |` The evolution. Then a 3 s pose `[pace]`: your starter and you framed, Kári's lit face in the back third of the frame by default. The name card ("Hinokami Tanjiro!") comes after the pose, not over it.
 - **Wordless beat `[P]`** (20 s, research rec. 11), shown in Kári's eyes:
   - `volcano | kari | close |` The evolution's light on Kári's face.
   - Kári looks down at their own starter. It looks up at Kári, calm and ready.
@@ -245,6 +248,7 @@ The lines follow the budget: 15 words or fewer a box, 10 boxes or fewer per big 
 - Hrafn, passing you (one line): "It evolved. Good. Stronger bonds hold better."
 - Kári, to their own starter, quiet: "Not yet, huh."
 - **Recap card:** "The Unbound herded a villain into the arena. Your starter evolved."
+- **Then `[pace]`:** control returns; you walk down the slope to District 4, where H10 triggers.
 - **Solo note:** the attack never happens in the shared world. Players who haven't reached it see Fire Mountain breathing normally. Players past it see the scorched gate (phased prop).
 
 **Edge case `[P]`.** If your starter is below level 16 when 9c starts, a "bond surge" at the end of turn 2 gives it just enough EXP to reach 16. If it's already 16 or higher, its evolution is held until this battle (starters' first evolution is gated on a story flag). Either way the evolution lands on this beat. Open question 3.
@@ -656,7 +660,9 @@ All humans are they/them. No ages. "Look" is one line.
 
 **Solo and phased content.**
 - **H9 (the attack) is a client-side solo scene** `[SOLO]` in the arena-gate courtyard, others hidden. No separate place.
-- **District 4 has two phased states** per player flag: before the tear, and after it (Fray, scorched gate, poster).
+- **District 4 has two phased states** per player flag: before the tear, and after it (Fray, scorched gate, poster). `[pace]` A Ward barrier rings District 4 in both states ("Ward inspection" before, "Fray: Keepers only" after), and players in the other phase fade out inside the volume, so a friend who is ahead isn't seen fighting wilds in your market.
+- `[pace]` Sól, Kári, Hrafn, Ari and Noe are per-client only, here too (Hidden Stone included): every player's Kári copies their own look.
+- `[pace]` Spoilers: others see an evolved starter as the model only, with no "Hinokami" name; no story titles on nameplates; no Hawaii-only items tradeable to City 1 players.
 - **H10 and H11 are client-side scenes:** other players hidden, camera locked, staged in a walled square and at the hot spring.
 - Everything else uses the shared world.
 
@@ -734,6 +740,8 @@ One at a time, each with a lean.
 7. **"We chose an empty street over a full one."** *Answered in v2: no.* The line is cut, because with the sirens and the glyph it confirms the midpoint (the Ward picks where Frays open) at 20%. Hrafn keeps only the canon pair.
 8. **Megumin after badge 4.** Is a post-mid bind in a City 2 side quest OK if it unlocks later? *Lean: yes. It's the best search-term magnet in the city.*
 
+9. **A friend as the football duo partner** `[pace]` (playtest shared #8): let a friend take the partner slot in the optional Hidden Stone 2v2. It's the first "play together" moment. *Lean: yes, as a proposal; it is a new system.*
+
 **Stems from plot-hole picks (if one changes, these move):**
 - **#2:** clues 4 and 5, and Ari's shaking hand.
 - **#5:** the Kith-era poster and the trend-era veteran.
@@ -761,3 +769,13 @@ One at a time, each with a lean.
 - 2.12: Kári's Hawaii mirror is your most recently bound non-starter; variant line "Saw you catch it. Figured it works."
 - 2.13: Q3's gears are each held by a wild stray you must beat.
 - Brief: Hrafn's Senku stays stage 1 (Q4 line now "Same grin."); Ward posters "scratch the seventh off" rather than "have six dots"; Kestrel wears the Unbound patch with the seventh dot hollow; the ranger has timed the mountain "for months"; the Kári hand-off now says the evolution is shown on screen in Cape Town; added checkpoint/goal-line and "Story so far" build notes (critique E); voiced boxes now 24.
+
+## Changes in v3
+
+All from `critique/playtest-opening.md`, `[pace]` only; no decided beat, level or team changed.
+- H2: the explosion fan's daily scorecard with the crater count.
+- H3: a Kári device ping at the guild tent, "Day ahead. Badge. Obviously." (T), as a mid-route hook.
+- H8: "Wait for morning." bench prompt, "The next morning" card and the goal line; the breath clock is shared across servers.
+- H9: every block ends on player control, passive stretches under about 45 s, a walk to District 4 after 9f; 9d gets a 3 s pose with Kári in frame, name card after.
+- Build notes: District 4 barrier in both phases with other-phase fade; per-client main cast; spoiler rules for names and trades.
+- Open question 9 added: a friend as the football duo partner.

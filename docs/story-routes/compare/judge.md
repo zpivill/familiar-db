@@ -1,5 +1,33 @@
 # Familiar: the five story routes, judged (2026-12-10)
 
+## Update after v2 plans (2026-12-10)
+
+Rescored from `compare/coherence.md` after the B-E v2 production plans. The text below this section is the original judgement; where it disagrees with this section, this section wins.
+
+**Stale items in the text below:**
+- **23:51 is now 23:07** (settled in the consistency pass). Read every "23:51" below as "23:07 (settled)". Decision item 6 loses its clock question.
+- **M14 (Saitama in the patch-day Fray) is dropped.** Legendaries are post-game only, even for one frame. Saitama is bound only in the post-game square (D OP-20b).
+- **D's CLOSE is now HOLD** (D v2). Read "CLOSE" below as "HOLD".
+- **New lean option: E-lite + Act 3.** E-lite's main game, then the post-game confirmation (self-bind, Sól's clip, Act 3 on the hill, Viti's mirror, entry 000). It is now E's lean.
+- Closed in v2: 3a #1-#13 and #15, A holes 1-2, B hole 1, D holes 1-2, Half-open hole 3, C hole 1.
+
+**Rescored totals** (unweighted; only moved rows have a reason):
+
+| Route | Old | New | Why |
+|---|---|---|---|
+| A | 40 | 40 | No change. |
+| E-lite + Act 3 (new) | — | 40 | Fairness 4, payoff 5 ("What was left.", "Twice now."), pillars 4, agency 2, young fit 3, shared-server 4, cost 4 (about +18 voiced), VS1 3, replay 5, talking points 5. |
+| E-lite | 39 | 39 | No change; gains two seeds, fairness stays 4. |
+| C | 35 | 38 | The back-cover footer fixes the retcon trap; Ásdís they/them, A's post-game untouched; every City 1 seed optional or VS1-safe. |
+| Full E | 37 | 38 | VS1 2 to 3: City 1 ships as E-lite; the floor bar is an optional later layer. |
+| Half-open | 37 | 38 | Agency 1 to 2: the railroad is now A's, and the swallowed call is seeded twice. |
+| D main | 36 | 37 | Payoff 4 to 5: Hrafn tells unasked, and both choices cost someone you love. |
+| B-lite | 31 | 33 | Cost 2 to 3 (voice cut, no Ugla); shared-server 3 to 4 (two scripted retriever fights). |
+| B | 28 | 29 | Cost 1 to 2: about +30 net voiced boxes, not +90. |
+
+**Recommendation:** unchanged in core: A v3 plus M3-M8 and M10, with M1 only if r accepts the private truth. Three changes: offer **E-lite + Act 3** as M1's natural extension (no extra VS1 cost; the Act 3 call can wait until the post-game is built); drop M14; move C's epilogue (M15) from "park" to "write now".
+
+
 Judge's read of `/tmp/story/canon.md`, `/tmp/story/holes.md`, the five v3 routes in `/tmp/story/routes/` (with their variants B-lite, Half-open and E-lite), the round-2 critiques in `/tmp/story/critique/*-round2.md` and the research in `/tmp/story/research/`.
 
 Some notes on reading this:
@@ -303,3 +331,6 @@ D = main D (Half-open noted where it differs). E = full E (E-lite noted).
 | Post-game | As Kári: Ari's note, bind yourself, Knots, Sól, Hrafn refused, Gojo, lighthouse. | As "the Unraveller": bind familiar-Ari, Knots, beat throned Kári, stitch the key, hold the core. | = A, then an epilogue: Lóa's loom, seventh city lands, RETURN, Frays hemmed. | OPEN: = A plus Plan B. CLOSE: Kári binds six legends, beats you, holds the title. | = A plus "Got you."; Hrafn: "What was left."; Viti's cups; entry 000. |
 
 Not checked: I didn't audit each route's full voice-box counts or roster types line by line. I spot-checked roster entries for Saitama, Poseidon, Pucci, Yhwach, Gojo, Patrick and the other names the routes add, and all exist with the stated types.
+
+## Changes in v3
+- Added "Update after v2 plans (2026-12-10)" at the top: rescored totals, 23:07, M14 dropped, CLOSE to HOLD, E-lite + Act 3, and the closed holes. The rest is unchanged.

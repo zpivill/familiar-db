@@ -113,7 +113,7 @@ Draft for r. Nothing here is final. It expands route A beats 61-68 only; it stop
 
 ## 3. Event script
 
-Every scene: number, when, where, who, solo or shared, what we see (shots), and every line. Voice only Sól, Kári, Hrafn, Ari, Wren; everyone else is text with a one-word voiced greeting. Lines are 15 words or fewer. Big beats are 10 boxes or fewer.
+Every scene: number, when, where, who, solo or shared, what we see (shots), and every line. Voice only Sól, Kári, Hrafn, Ari, Wren; everyone else is text with a wordless voiced greeting (a laugh, a whistle, a grunt; never a word). Lines are 15 words or fewer. Big beats are 10 boxes or fewer.
 
 ### Scene 1. The last gate `[P][A#61]`
 
@@ -122,7 +122,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   1. `set: summit / who: [you] / cap: "The League summit. The centre of everything." / fx: []` The road rising into cloud; the Ward arch.
   2. `set: summit / who: [you] / close / fx: [node] / cap: "The empty slot in the badge case glows, once."` The badge case open on the scanner.
 - **Lines**
-  - Gate clerk (greeting "Hey."): "Six badges. The road's yours."
+  - Gate clerk (greeting: a short whistle): "Six badges. The road's yours."
   - Gate clerk: "Coronation's at 23:07. They never move it."
 - **Boxes:** 2.
 
@@ -151,7 +151,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
 
 - **When:** any time on the upper road. **Where:** old observatory. **Who:** you, the observatory keeper. **Shared.**
 - **Lines**
-  - Observatory keeper (greeting "Oh."): "Kith built this to watch stars. The Ward points it there."
+  - Observatory keeper (greeting: a surprised hum): "Kith built this to watch stars. The Ward points it there."
   - Observatory keeper: "Some nights the clock nearly moves. Never does."
   - Observatory keeper: "If you know its name, write it in. Nobody else does."
 - Then the telescope input (section 2.4). Correct name: Sól's handwriting appears on your map (no line). Wrong: "No record."
@@ -165,8 +165,8 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   2. `set: lodge / who: [] / close / cap: "Five chairs. One jacket, no number."` Through the lounge door: the table, the fifth chair, the jacket.
   3. `set: lodge / who: [] / close / cap: "Five class photos. Five circles."` The cork board.
 - **Lines**
-  - Lodge nurse (greeting "Welcome."): "Last stop before the four. Rest here."
-  - Broadcast producer (greeting "Busy."): "Every arena's screening tonight. Try to win on camera."
+  - Lodge nurse (greeting: a warm hum): "Last stop before the four. Rest here."
+  - Broadcast producer (greeting: a harried sigh): "Every arena's screening tonight. Try to win on camera."
   - Stage manager, into a headset, not to you: "Fanfare's on the clock. Nobody touch it."
 - **Boxes:** 3.
 - **Note.** The stage manager's line is the second-reading explanation for the wrong fanfare: the music is scheduled, so nobody stops it.
@@ -184,9 +184,9 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   1. `set: circle / who: [you] / fx: [thread] / cap: "Rain that never lands."` The bead curtain.
   2. `set: circle / who: [asdis, fam:jotaro] / cap: "Ásdís. First of the four."` The core small in the window behind them.
   3. `set: circle / who: [asdis] / close / say: [[asdis, "Whoever wins up here holds the whole region together."], [asdis, "Show me you can carry that."]]`
-- **Lines** (text, voiced greeting "Hm.")
+- **Lines** (text, wordless voiced greeting: "Hm.")
   - Ásdís: "Most people stop at this door. You didn't."
-  - Ásdís: "I've held this room since the trend era. Let's see what you carry."
+  - Ásdís: "I've held this hill since the trend era. Let's see what you carry."
   - *Battle.*
   - Ásdís: "Good. Steady hands."
   - **Send-off** `[C]`: "Whoever wins up here holds the whole region together. Show me you can carry that."
@@ -208,7 +208,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   1. `set: circle / who: [you] / fx: [flash] / cap: "Every mark a doorway."`
   2. `set: circle / who: [lio, fam:minato] / cap: "Lio. Fastest of their season."` The camera rail beside them.
   3. `set: circle / who: [lio] / close / say: [[lio, "Champions don't step down. Make sure you're ready to stay."]]`
-- **Lines** (text, voiced greeting "There they are!")
+- **Lines** (text, wordless voiced greeting: a bright laugh)
   - Lio: "Every arena's watching. Smile, it's the only rule up here."
   - Lio: "I was the fastest. Still here, though. Funny."
   - *Battle.*
@@ -230,7 +230,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   1. `set: circle / who: [you] / fx: [node] / cap: "The candles breathe together."`
   2. `set: circle / who: [mara, fam:shinra] / cap: "Mara. Third of the four."`
   3. `set: circle / who: [mara] / close / say: [[mara, "We were kept close in case the top ever fell."], [mara, "Prove they won't need us."]]`
-- **Lines** (text, voiced greeting "Sit a second.")
+- **Lines** (text, wordless voiced greeting: a tired chuckle)
   - Mara: "You look tired. Good. Means you're trying."
   - Mara: "Your friend came up yesterday. They had your whole team."
   - *Battle.*
@@ -254,7 +254,7 @@ Every scene: number, when, where, who, solo or shared, what we see (shots), and 
   2. `set: circle / who: [teo, fam:lelouch] / fx: [core] / cap: "Teo. Last of the four."` The core fills the window.
   3. `set: circle / who: [] / close / cap: "A pawn, crowned, on the last square."`
   4. `set: circle / who: [teo] / close / say: [[teo, "It all makes sense at the ceremony. Go earn it."]]`
-- **Lines** (text, voiced greeting "Sit.")
+- **Lines** (text, wordless voiced greeting: a quiet click of the tongue)
   - Teo: "Right on time. You've played every move I expected."
   - Teo: "I've watched how this game ends. Many times."
   - *Battle.*
@@ -531,10 +531,10 @@ Times are from the end of the interval (scene 12). **The OPEN wait (shot 14) is 
 | Wait | What happens |
 |---|---|
 | 0-30 s | Nothing new. Fanfare loops; Hrafn holds the emblem out; the crowd shifts. |
-| 30 s | Your starter steps closer and looks up at you. Not scared: steady, the way it looked up on the coast road the day you bound it. |
+| 30 s | Your starter steps closer and looks up at you. Not scared: steady, the way it looked up on the coast road the day you bound it. Hrafn, gently, voiced: **"Take your time. It's a lot to hold."** `[P]` (true; Hrafn reads your stillness as a new holder's nerves, which is why Hrafn never moves) |
 | 60 s | Ari, from the step, quietly, voiced: **"...after the ceremony."** Hrafn doesn't hear it. The player might. |
 | 90 s | The static starts to hurt the music: the fanfare distorts on the beat, a few notes drop out. The device is screaming. |
-| 120 s+ | Holds there forever. Nothing else changes. The prompt never times out and nothing presses it for you. |
+| 120 s+ | Holds there forever. Nothing else changes. The prompt never times out and nothing presses it for you. Pressing OPEN after 120 s or more of waiting awards the Roblox badge **"You knew."** `[P]` (the solver's way to say "I saw it coming") |
 
 ### Part B. OPEN, the dissolve, the silence (about 0:40 after the press)
 
@@ -644,7 +644,7 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 ### 8.3 Spoiler hygiene for this part
 
-- Badge names: "You said its name" (fine). No badge for the ending. If a completion badge is wanted: **"Loose threads: 0"** is for the post-game; for the main ending use **"23:07"** (means nothing until you know).
+- Badge names: "You said its name" (fine). One badge touches the ending: **"You knew."** for waiting 120 s or more at OPEN before pressing (it names nothing, so it spoils nothing). No other badge for the ending. If a completion badge is wanted: **"Loose threads: 0"** is for the post-game; for the main ending use **"23:07"** (means nothing until you know).
 - Music asset names: "League Theme (Full)", "Summit Road", "Hall". Never "Ending", "Shutdown", "Goodbye".
 - The ceremony place, its scripts and the dissolve VFX live server-side and are sent only to the client that triggers them.
 
@@ -671,16 +671,16 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 | 1 | Gate scan | 8 s | yes | 0 |
 | 2 | Map tick (first crossing) | 2 s | yes | 0 |
 | 3 | The rim | 12 s | yes | 0 |
-| 4-7 | Each of the four: intro + send-off | 20-30 s each | yes | 0 (text, voiced greeting) |
+| 4-7 | Each of the four: intro + send-off | 20-30 s each | yes | 0 (text, wordless voiced greeting) |
 | 8 | Antechamber (in-engine, no cut) | 3 s | n/a | 0 |
 | 9 | Champion before | 35 s | yes (pick isn't) | 4 (Ari) |
 | 10 | Goku enters | 5 s | yes | 1 (Ari) |
 | 11 | Champion after | 20 s | yes | 1 (Ari) |
 | 12 | Interval | 15 s | yes | 0 |
-| 13 | Ceremony A-C (with two inputs and the wait) | ~2:45 + wait | not on first watch | 3 (Hrafn) + 1 optional (Ari whisper) |
+| 13 | Ceremony A-C (with two inputs and the wait) | ~2:45 + wait | not on first watch | 3 (Hrafn) + 2 optional (Hrafn at 30 s, Ari whisper) |
 | 14 | Credits | ~2:40 | after first watch | 0 |
 
-**Voiced boxes in this part:** Ari 6 (+1 optional whisper), Hrafn 3. Sól 0, Kári 0, Wren 0. Total 9-10, the smallest voice bill of any late city, on purpose.
+**Voiced boxes in this part:** Ari 6 (+1 optional whisper), Hrafn 3 (+1 optional at the OPEN wait). Sól 0, Kári 0, Wren 0. Total 9-11, the smallest voice bill of any late city, on purpose.
 
 **VFX list**
 
@@ -716,7 +716,7 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 
 ## 10. Open questions for r
 
-1. **Voice the four's send-offs?** Answered no (voiced cast is only Sól, Kári, Hrafn, Ari, Wren). Text with a voiced greeting, plus a full-screen caption card for each send-off.
+1. **Voice the four's send-offs?** Answered no (voiced cast is only Sól, Kári, Hrafn, Ari, Wren). Text with a wordless voiced greeting, plus a full-screen caption card for each send-off.
 2. **The four copy Ari by Kári's rules** (most-used, lead type, type spread, party and moves). Lean: yes; it makes the Circle Kári's future without a word.
 3. **Pinned forms.** None needed. Ásdís's Goku at Lv 54 (Super Saiyan) is its normal form for the level. The observatory keeper uses Armored Baymax instead of an Older Senku. Wild strays are first form only (settled).
 4. **Unassigned Cosmic/Time legendary villains** (Madara, Pain, Boros, Frieza, Vergil, Dio, Pucci, Yhwach, Ainz, Shigaraki, Obito): should any join the dead city's rim in the post-game? Lean: not in this part; decide with the post-game page.
@@ -753,3 +753,11 @@ Format: what players see / what it means / tags. "First read" is what a first-ti
 - Brief: wild strays first form only (form rule, Vegeta and Zoro rows); observatory keeper's Older Senku swapped for Armored Baymax (no pinned forms; OQ 3 closed).
 - Brief: Hrafn's ceremony line is "Half a year ago, the world tore. Tonight it holds." (Prague is +6 months); Ari "holding the core's bond since the arenas went live" and Teo "watched Ari for months" (no "three months").
 - Brief: Thread tiers named Plain and Silk (gatehouse machine, lodge shop); OQ 12 (23:07) closed.
+
+## Changes in v3
+
+- S4: OPEN wait at 30 s, Hrafn (V, optional): "Take your time. It's a lot to hold." Hrafn reads your stillness as nerves, which is why Hrafn stays still.
+- Fairness: pressing OPEN after waiting 120 s or more awards the Roblox badge "You knew."; spoiler-hygiene note updated.
+- Rule fix: every non-five greeting is wordless (gate clerk whistle, observatory keeper hum, lodge nurse hum, producer sigh, Lio laugh, Mara chuckle, Teo tongue click; Ásdís keeps "Hm."). Format note, scene table and OQ 1 updated.
+- Nitpick 11: Ásdís has "held this hill since the trend era" (was "room").
+- Voiced box count: Hrafn 3 (+1 optional), total 9-11.

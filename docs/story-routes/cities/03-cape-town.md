@@ -111,7 +111,7 @@ The longest single cutscene is the Skypiea warning, at about 80 s.
 
 ## 3. Event script
 
-Voiced: Sól, Kári, Hrafn, Ari (Wren is not in this city). Everyone else is text with a voiced greeting. Every scene is skippable and ends on a one-line recap card. Lines are at most 15 words.
+Voiced: Sól, Kári, Hrafn, Ari (Wren is not in this city). Everyone else is text, with at most a wordless voiced greeting (a laugh, a whistle, a grunt). Every scene is skippable and ends on a one-line recap card. Lines are at most 15 words.
 
 Shots use the board format {set, who, say, cap, fx, close}. New sets are listed in Build notes.
 
@@ -257,11 +257,13 @@ Hawaii H14 already ends on the empty bench. The Attunement sticker moves to scen
     - "I'll win." Ari: "I said that too. Every night."
     - "Trust me." Ari: "I did, once. Someone."
   - You glance at Ari's screen. Ari turns it over, too late.
+  - Wordless `[P]`: Ari taps the hissing device, touches an ear, and shakes their head once. The Ward is listening. (Plants Akihabara: Ari wants to warn you and can't, here.)
   - Ari: "Launch noise. You'll get used to it." `[C]`
   - Ari: "Get some sleep. That's an order from the Champion." (A tired smile.)
 - Shots:
   - night-grounds, who [champion, fam:goku], cap "The Champion, up close. Kind. Tired."
   - night-grounds, who [champion], close, say [champion "I was like you once."]
+  - night-grounds, who [champion], fx [static], close, cap "Ari taps the device. Touches an ear. Shakes their head."
   - night-grounds, who [champion, you], fx [static], close, say [champion "Launch noise. You'll get used to it."]
 - Recap: "You met Ari. Their device never stops hissing."
 - Clues:
@@ -278,12 +280,12 @@ Hawaii H14 already ends on the empty bench. The Attunement sticker moves to scen
 - Lines:
   - Cableway operator (text): "Top stop is the cloud now. Hold the rail."
   - Elder (text): "Welcome to Skypiea. Mind the edge. The cloud's softer there."
-  - Elder (text): "Our bell rings when something true is said up here." `[P]`
+  - Elder (text): "Our bell rings when something true is said about what's already happened." `[P]` (so it can't test a theory or a prediction: why Sól never brings the core theory up here)
   - Sól: "So it rings all day?"
   - Elder (text): "Hardly ever, dear."
 - Shots:
   - cableway, who [you, sol], cap "Up through the tablecloth."
-  - skypiea, who [elder, sol], say [elder "Our bell rings when something true is said up here."]
+  - skypiea, who [elder, sol], say [elder "Our bell rings when something true is said about what's already happened."]
 - Gameplay: Skypiea Fray, dial gardens (Attunement 3), side quest 3, inn.
 
 ### 11. The warning at the edge `[C][A#31][N#1]` SOLO
@@ -621,7 +623,7 @@ None in Cape Town. Hawaii taught duos and Akihabara has the next one. Lean: keep
 | **Stable hand** `[P]` | Tracen route trainer, quest giver | Rope over one shoulder, mud to the knees | "Every day. Nobody knows why." |
 | **Ward clerk** `[P]` | Service Point update desk | Ward blue, lanyard, relentlessly upbeat | "Go catch something big." |
 | **Cableway operator** `[P]` | Runs the car up into the cloud | Old cableway uniform, Ward cap on top of it | "Top stop is the cloud now. Hold the rail." |
-| **Skypiea elder** `[P]` | Village elder, quest giver | Cloud-white robe, dials on a belt | "Our bell rings when something true is said up here." |
+| **Skypiea elder** `[P]` | Village elder, quest giver | Cloud-white robe, dials on a belt | "Our bell rings when something true is said about what's already happened." |
 | **Junior ranger** `[P]` | SQ4 | Too-big binoculars, notebook of scar counts | "Pairs. Always pairs." |
 | **Busker** `[P]` | SQ5 | Bass slung low, three mic stands | "Our guitarist went east to practise." |
 | **Komatsu** `[P]` (familiar, the head keeper's) | Cook, heal point | Chef whites, kitchen knife, wide grin | "Itadakimasu!" |
@@ -715,7 +717,7 @@ Every scene puts the player in control within 20 s of a skip point.
 | Hrafn | 5 | scene 7 |
 | Ari | 7 | 6 in scene 9, 1 in SQ3 |
 
-That is about 35 voiced boxes in the city. Every other speaker is text with a voiced greeting: head keeper, Swift, clerk, elder, Enel, stable hand.
+That is about 35 voiced boxes in the city. Every other speaker is text, with at most a wordless voiced greeting: head keeper, Swift, clerk, elder, Enel, stable hand.
 
 **Box counts:** every scene is 6 boxes or fewer, except scenes 7, 9 and 11, which are big beats at 10 or fewer, counting picks and reactions.
 
@@ -803,3 +805,9 @@ That is about 35 voiced boxes in the city. Every other speaker is text with a vo
 - 4.4 (Cape Town half): SQ5 is part 1 of one Bocchi quest; the box is gone (an empty guitar stand), the busker says "Our guitarist went east to practise. Loud ones do.", and the reward is only the Guitar pick.
 - Brief: the boot reads "Familiar v0.9.1" and stays there until v1.0; the "v0.9.2 coming soon" poster is removed (E8, places, scene 16, open question 10); Hrafn's Senku is stage 1 (scene 7, open question 9); thread tiers named Plain and Silk.
 - Cross-city E and F: the player draws line 3 with the ruler toy in scene 13; build notes add checkpoints, goal lines and a "Story so far" card; voiced boxes now about 35.
+
+## Changes in v3
+
+- S1: the elder's bell line is now "Our bell rings when something true is said about what's already happened." (scene 10, shot, People). It can't test theories or predictions, so the bell can't settle Sól's core theory.
+- S5: scene 9, a wordless beat and shot: Ari taps the hissing device, touches an ear, shakes their head (the Ward is listening).
+- Rule fix: non-five speakers are text with at most a wordless voiced greeting (format note, voice table note).

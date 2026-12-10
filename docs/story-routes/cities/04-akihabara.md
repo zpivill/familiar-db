@@ -78,7 +78,7 @@ The midpoint is built so the win is real (`[C]` every fact found is true) and th
 
 ## 3. Event script
 
-The format matches the City 1 page. Shots use `{set, who, say, cap, fx, close}`. Sets that already exist in board.js: `arena`, `backstage`, `tv`, `montage`, `booth`. **New sets needed** (build note): `neon`, `hq`, `vault`, `rooftop`, `control`, `ridge`. New figure needed: `w4` (Ping), plus `wren` (or reuse `unbound`). Voiced speakers: Sól, Kári, Hrafn, Ari and Wren only. Everyone else is text with a voiced greeting.
+The format matches the City 1 page. Shots use `{set, who, say, cap, fx, close}`. Sets that already exist in board.js: `arena`, `backstage`, `tv`, `montage`, `booth`. **New sets needed** (build note): `neon`, `hq`, `vault`, `rooftop`, `control`, `ridge`. New figure needed: `w4` (Ping), plus `wren` (or reuse `unbound`). Voiced speakers: Sól, Kári, Hrafn, Ari and Wren only. Everyone else is text, with at most a wordless voiced greeting (a laugh, a whistle, a grunt).
 
 Word counts: every voiced box is 15 words or fewer.
 
@@ -191,7 +191,7 @@ Word counts: every voiced box is 15 words or fewer.
      - **SITE LIST.** Six names, then one label, never explained: **"Bleed site 7: no node."** `[C][H#10]`
   4. **The triumph `[P]`.** The music swells into the full theme. Sól laughs for the first time in the game `[C]`. An on-screen prompt **"High-five"** appears (any button). Sól's hand meets yours. Your starter and Wren's Takemichi celebrate. Familiars are never shown scared, and here they're delighted.
   5. **Wren, apart.** In the middle of the cheer, Wren touches the screen at "Bleed site 7". The camera holds on Wren's watch: 23:07. Wren says nothing. This is a replay shot.
-  6. **The alarm.** At **60%** the bar stops. Red hexagon warnings fill the screen (an Eva nod `[egg]`). The screen dies. The rest arrives as noise: three file names in **stitch glyphs** (see 4.8b).
+  6. **The alarm.** At **60%** the bar stops. Red hexagon warnings fill the screen (an Eva nod `[egg]`). The screen dies. The rest arrives as noise **in your device's static, not on the big screen**: three file names in **stitch glyphs** (see 4.8b), flashing past while Sól stares at the dead command screen. Sól never sees them.
 - **Lines** (7 voiced boxes; the budget for a big beat is 10):
   - Sól: "Kith built everything here. If it's anywhere, it's here."
   - Sól: "Vents. Six of them. Drawn before patch day."
@@ -207,7 +207,7 @@ Word counts: every voiced box is 15 words or fewer.
 #### 4.8b What's in the 60%, and what isn't `[P][H#3][H#10]`
 - **The 60% (kept, true):** the six vent sites, the founders' signatures, T0, the site list with "Bleed site 7: no node."
 - **The missing centre:** the schematic's middle is a block of scrambled tiles. That is where the core is drawn. Players will screenshot it and ask "what's in the middle?" The Ward logo already answers it (hook 13: six dots around a centre dot), and Prague's six map lines answer it again.
-- **The scrambled 40%:** three file names in stitch glyphs, decodable with the manual's key (perception §4.1). They decode to **CORE**, **FAILSAFE** and **HOLDER**.
+- **The scrambled 40%:** three file names in stitch glyphs, only in your device's static (Sól, who has the cipher, is looking at the dead command screen and never sees them), decodable with the manual's key (perception §4.1). They decode to **CORE**, **FAILSAFE** and **HOLDER**.
   - These words come back in cipher lines 7 and 8 ("HOLDER LOAD 94%", "HOLDER: CHANGED").
   - They open in the post-game when the nodes die `[A#76]`: the core spec, the key's cost page, and the founders' note.
   - (Open question 6.)
@@ -254,12 +254,12 @@ Word counts: every voiced box is 15 words or fewer.
 
 ### 4.11 Hrafn deletes the alert `[A#41][C]` (cutaway, `[solo]`)
 - **When:** straight after Kári leaves. **Where:** the Ward control room under the arena. **Who:** Hrafn, a Ward technician, Hrafn's Senku.
-- **What we see.** A wall of monitors. One shows the GeoFront vault, empty now. One shows the rooftop, live: Sól alone, laughing at the map (the moment before Kári came). A log line, readable: **"TRANSFER TERMINATED AT 60%. AUTH: H."** A pop-up: **"Intrusion, GeoFront vault. Dispatch security? [Dispatch] [Delete]"**
+- **What we see.** A wall of monitors. One shows the GeoFront vault, empty now. One shows the rooftop, live: Sól alone, laughing at the map (the moment before Kári came). A log line, readable: **"TRANSFER TERMINATED AT 60%. AUTH: H."** A pop-up: **"Intrusion, GeoFront vault. Dispatch security? [Dispatch] [Delete]"** The vault feed replays you and Sól at the terminal; Wren is never in frame (Wren knows where the cameras are). The alert can only catch the two of you.
 - **Lines:**
   - Tech (text): "Intrusion in the vault. Dispatch security?"
   - Hrafn: "No. I've seen it. Leave it with me." (true)
   - (The tech leaves. Hrafn deletes the alert. Hrafn's Senku (still stage 1; it evolves only in the post-game) looks up at Hrafn. Hrafn touches the rooftop monitor, where Sól is.)
-- **Shots:** `{set: control, who: [mentor, fam:senku], cap: "TRANSFER TERMINATED AT 60%. AUTH: H."}` · `{set: control, who: [mentor], close: true, cap: "Delete."}`
+- **Shots:** `{set: control, who: [mentor, fam:senku], cap: "TRANSFER TERMINATED AT 60%. AUTH: H."}` · `{set: control, who: [mentor], close: true, cap: "Delete."}` · `{set: control, who: [], cap: "Wren knows where the cameras are."}`
 - **First reading:** the villain covers their tracks. **Second reading:** the parent protects their child, keeps the cost pages hidden, and needs you climbing more than the secret `[C][A#51]`.
 
 ### 4.12 The shelter window `[P][H#9][H#11]` (optional, 20 seconds)
@@ -302,7 +302,7 @@ Word counts: every voiced box is 15 words or fewer.
 - **Sound-off clue `[P]`:** the cables you laid are the same cables that run out to the streets (4.3). From above, the finished circuit traces form a stitch glyph: the letter **W** of the seventh city's name (perception §4.3, Greenwich split).
 - **Static line `[P]`:** cipher line 5 repeats here on the glass.
 - **Lines (all text):**
-  - Ping (greeting voiced): "New challenger! Chat, say hi."
+  - Ping (wordless voiced greeting: a delighted squeal): "New challenger! Chat, say hi."
   - Ping: "Route the power, light my stage. Then we play."
   - (each rig) Ping: "Ooh, 720p. Chat, they're cooking."
   - Ping (at BROADCAST): "Flip it. Let the whole city see."
@@ -562,7 +562,7 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
   - 4.13 broadcast: about 40 s
   - The other scenes play in-world with text boxes.
 - **Dialogue budget:** big beats are 4.8 (8 boxes) and 4.10 (7 boxes). Every other scene has 6 boxes or fewer, except 4.6 (8, Wren's introduction; trim the "Call me Wren" box if needed). 4.9 is down to 5 boxes plus the pick. Every voiced box is 15 words or fewer.
-- **Voiced boxes:** about 49 (Sól 27, Wren 11, Kári 6+2, Ari 4, Hrafn 1). Ping, Nori and the locals are text with a voiced greeting.
+- **Voiced boxes:** about 49 (Sól 27, Wren 11, Kári 6+2, Ari 4, Hrafn 1). Ping, Nori and the locals are text, with at most a wordless voiced greeting.
 - **VFX:**
   - device overload and reboot screen
   - city-wide neon dip on the shared beat timer
@@ -637,3 +637,9 @@ Rules followed: lean Lightning, Tech and Neutral `[C]`. Tiers climb: this city's
 - 4.14: The ridge top is always night (6.1); the wild-form note is spawn-side, not engine work. The east/north-west exit mismatch is an open question and a hand-off to Kyoto.
 - Brief: wild strays are first form only (the "wild form rule" replaced; Baymax, Zenitsu and Kirito wild entries set to first form); the post-game terminal runs on the streamer's generator (no bike); Hrafn's Senku is stage 1 in the cutaway; Ari's "Three months" became "Five months" to fit the timeline (open question 13); open questions 4, 9 and 11 updated as settled.
 - Cross-city E and F: the player draws line 4 with the ruler toy; build notes add checkpoints, goal lines and a "Story so far" card; voiced boxes now 49.
+
+## Changes in v3
+
+- S11: 4.11, the vault feed shows only you and Sól; Wren is never in frame (new shot cap "Wren knows where the cameras are."). Hrafn's delete protects the two of you; it never lets Wren walk.
+- S12: 4.8 step 6 and 4.8b, the CORE / FAILSAFE / HOLDER file names flash only in your device's static while Sól stares at the dead command screen, so Sól (who has the cipher) never sees them.
+- Rule fix: Ping's line is text; Ping's voiced greeting is a wordless squeal. Non-five speakers get only wordless voiced greetings (format note, build notes).

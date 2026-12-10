@@ -158,7 +158,7 @@ The escaped third starter from the coast road `[C]` returns as a Revenant `[P]`.
   3. The aristocrat on the stairs: long dark coat, white gloves, round red-tinted glasses, a trend-era Warden pin worn smooth. A magpie-head cane.
   4. Close: the aristocrat opens a pocket watch. Its hands are stopped at **23:07** `[P]` (perception hook 16; a sixth place for the number).
   5. The aristocrat walks to a door behind the stairs that leads down into the Infinity Castle.
-- **Lines** (text, voiced greeting only):
+- **Lines** (text; voiced greeting is wordless only: a dry chuckle):
   - Aristocrat: "You came alone. Good. Pairs argue in my maze."
   - Aristocrat: "I've held this seat since Kith's League. Before the Ward. Before the noise."
   - (at the board) Aristocrat: "Number two. Always number two. Never seemed to mind."
@@ -204,7 +204,7 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
   - Keeper: "We watch him. We don't bind him. Nobody can."
   - Keeper: "Patch day, a trainer went in after him. Wouldn't let go."
   - Keeper: "He likes being looked at. Don't give him too much."
-- **Why it's watched** `[P][H#7]`: the Ward watches for the Unbound, who herd villains out of Knots. Johan is the only Knot villain nobody has ever herded. The keeper's logbook has one line per day: "No change." On a replay, players will notice the last days' lines say "No change. Unbound not seen since Kyoto." (Wren's people are scattered.)
+- **Why it's watched** `[P][H#7]`: the Ward watches for the Unbound, who herd villains out of Knots. Johan is the only Knot villain who herds back. The keeper's logbook has one line per day: "No change." On a replay, players will notice the last days' lines say "No change. Unbound not seen since Kyoto." (Wren's people are scattered.)
 - **Never bound** `[C]`: Johan is post-game only (section 4). Trying THREAD at the window: "Your Threads can't hold that much data yet." (same text as Enel in Cape Town `[C][H#8]`).
 
 ### 6.9 Anteiku `[P]`
@@ -268,7 +268,7 @@ The seed for the ending: a person becomes a copy, and nobody can hold it.
   1. The door opens. Hrafn, travel coat, Senku (stage 1) at their side. Cap: none.
   2. Hrafn looks at the badge case. A small, real smile.
   3. Hrafn's eyes pass over the map on the table. No reaction at all. (Hrafn never lies and never tells.)
-  4. Hrafn glances at your device, at the gold-flecked static.
+  4. Hrafn glances at your static (grey to anyone else; the gold is on your screen only, rule 8).
   5. The hug. Over Hrafn's shoulder, the map: six lines meeting at the summit. **No flare; the static only hisses** `[C][H#1]` (route A v3; perception hook 6 still says "flares", which is stale).
   6. Hrafn leaves. The far door of the gatehouse opens onto the summit road.
 - **Lines** (voiced, Hrafn):
@@ -518,7 +518,7 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 - Sól: 5 (6.1). Pick reactions text-only.
 - Kári: 5 per playthrough (2 before, 1 pick variant, 2 after); 7 recordings (3 variants).
 - Hrafn: 4.
-- Total: 14 boxes heard, 16 recordings. All 15 words or fewer. The aristocrat and everyone else: text with a voiced greeting.
+- Total: 14 boxes heard, 16 recordings. All 15 words or fewer. The aristocrat and everyone else: text, with at most a wordless voiced greeting (a laugh, a whistle, a grunt).
 
 **Box budget:** biggest scene is 6.7 with 9 text boxes (big-beat cap 10). 6.11 has 5 voiced boxes plus 1 bark.
 
@@ -586,3 +586,9 @@ Battle gimmick: none in the rules; the maze is the challenge. Levels should be c
 - 9: "Old" dropped from the Anteiku owner.
 - Kyoto 11: Kári's fallback is Akihabara's 15-type table (example now uses Zoro).
 - Brief: Threads are "Silk" (shop, SQ2 reward); "Watch log, day 104" is now "Watch log. November." (clue 12); story time "+6 months, late November, cold" added to the summary and 6.4; Hrafn's Senku noted as stage 1; "Strong reading. Good." marked settled (OQ 8).
+
+## Changes in v3
+
+- F3: 6.9 shot 4, Hrafn glances at your static, grey to anyone else (the gold is on your screen only).
+- Nitpick 9: Johan is "the only Knot villain who herds back" (was "nobody has ever herded").
+- Rule fix: the aristocrat and other non-five speakers get only a wordless voiced greeting (a dry chuckle for the aristocrat).

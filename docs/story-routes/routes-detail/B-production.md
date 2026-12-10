@@ -23,7 +23,7 @@ From the judge (`compare/judge.md` 3a and 3b), the consistency pass, and new one
 | 7 | Judge 3b B-3 | Why the public blame holds when Wren confesses live. | Shown: the Ward's broadcast shows your device's log as proof; Wren has no proof (Wren's device was seized in Kyoto) and is the Unbound leader the region blames for Hawaii. Crowd barks say so (scene 79). |
 | 8 | Route vs voice rule | Route v3 voices Ugla, the lieutenant ("Yours. Hold tighter."), the shelter clerk ("Only if you let go."), the four, the Wardens, the streamer, retrievers. | All text only. Voice estimate redone in section 7. |
 | 9 | Route vs `[A:Ci5]`, `[A:PG-2]` | Route B says the hallway circle is "the school's tradition, the same teacher" and Ari's hallway hook ends empty. A's lodge cork board shows five circled class photos in five schools (Hrafn's recruiting mark), and Ari's note is on the **cork-board copy**, not the hallway original. | Keep A's meaning of the circle and A's photo source. B keeps only the **brass plates** (the school's tradition: "OUR CHAMPION" under Ari; a blank plate under yours). The hallway keeps Ari's photo. |
-| 10 | Route vs `[A:Pr6.7]` | A's aristocrat says "Their old Kith device couldn't hold it", and A proposes a rule-6 extension (a person's copy needs an un-skimmed thread). B cut "kits can't hold big data" (critique P1), and in B Kári binds familiar-Unraveller after the core is relit. | B's lines: "The Knot surged mid-stitch. Their thread snapped." / "They didn't let go. Neither did I." (T; v2 takes the softer confession, critique 26). B **does not take** A's rule-6 extension; the aristocrat's nightly tries fail on rule 8 alone ("They never let anyone close."). The Revenant is never bound in B. |
+| 10 | Route vs `[A:Pr6.7]` | A's aristocrat says "Their old Kith device couldn't hold it", and A proposes a rule-6 extension (a person's copy needs an un-skimmed thread). B cut "kits can't hold big data" (critique P1), and in B Kári binds familiar-Unraveller after the core is relit. | B's lines: "The Knot surged mid-stitch. Their thread snapped." / "They didn't let go. Neither did I." (T; v2 takes the softer confession, critique 26). B **does not take** A's rule-6 extension; the aristocrat's nightly tries fail on A rule 6 alone ("They never let anyone close."). The Revenant is never bound in B. |
 | 11 | Route internal | Kith tower "fully lit" at beat 80 (before the core relights at 89), but the world-state table ties "fully lit" to relit. | World swaps key off the **quest step**, which the save already has. The tower lights at 80 and stays lit. No new world flag. |
 | 12 | Route vs `[A:Ky15]`, `[A:Ci11]` notes | A's notes say Ari never learns about the key. | Labelled `[D#3]`: B's Ari learns a copy is loose (Kyoto) and that you carry it (Champion battle). |
 | 13 | Consistency pass | B beat 60 lacks Hrafn's "Strong reading. Good."; B 74 lacks Sól's "pooled" line. | Hrafn's line kept (= A). Sól's line is **B's own** in v2: "The Knots pooled the pressure. Tie them, and the holder can carry it." A's "Tie them, it settles" would make B's rebuilt core pointless (critique 1). Deliberate split from A's settled line: needs a "Left for r" row in the consistency file. |
@@ -34,6 +34,7 @@ From the judge (`compare/judge.md` 3a and 3b), the consistency pass, and new one
 | 18 | Round-3 critique 4, rule B2 | Ward devices go black with the core, yet yours reboots at B30 and binds uncapped for two hours. | Rule: a blacked-out Ward device reboots into **LOCAL MODE** (no network, no skim). Shown at B30. Main B: Kith's tower is the *account* network, the core the *anchor* network. |
 | 19 | Round-3 critique 9 | Goku "fades" at B26 but is in Ari's prototype at 69. | Goku goes back into the prototype with the standard recall flash. No familiar is ever shown dissolving. |
 | 20 | Cross-route settled fact | v1 called the summit Knot "under the summit" and Act III "Kári's throne". | The Champion's chair is **the seat** everywhere: "under the seat", "Kári takes the seat". |
+| 22 | Coherence check 1b, `[A:PG-21]`, A beat 79 | A: Gojo forms in the Knot under the seat. B puts Yhwach there with no label. | Labelled **`[D#15]`: the seat Knot's legendary is Yhwach; Gojo becomes a summit-road bind after the finale.** Scene 91, the after-finale binds and the 4.2 Yhwach row carry the tag. The D# table in `routes/B-villains-name.md` needs the same row. |
 | 21 | City 1 clue C12 (`[A:R6]`), `[A:PG-10]` | v1 froze the lagoon post-game, reversing City 1's taught cause ("run colder since they built this place"). | A's warm lagoon and A's harbour-master line (critique 7). |
 
 ---
@@ -101,7 +102,7 @@ Voiced boxes added: **0**.
 | A scene | B adds or changes | Exact lines | Shots | Tags | Lite |
 |---|---|---|---|---|---|
 | 5 The update | Patch notes' last line, small print: "build KTH-3.0". | (T) "build KTH-3.0" | (A's card) | `[D#1]` | same (read as "lazy rebrand") |
-| 9 The Champion at night | Ari's device on the grass is a League prototype: scuffed, older, no sticker. In its corner, a thin steady **white line**. Its static still hisses (A, rule 8); the white line is the label. Optional prompt "Old device?" after A's tallied pick #3. | Ari (V): **"League prototype. First one they made. I never let them swap it."** (12) · Ari (V), before you can ask about the line: **"Don't worry about that one."** (5) · Ari (V), sitting down heavily: **"Somebody hit a Knot in Hawaii. I felt it."** (9) | `{set: yard, who: [champion], close: true, fx: [static], cap: "A white line in the corner."}` · `{set: yard, who: [champion], close: true, cap: "A sealed slot. The same glyph, dark."}` (as Ari pockets it) | `[D#11][D#13][H#2]` | same |
+| 9 The Champion at night | Ari's device on the grass is a League prototype: scuffed, older, no sticker. In its corner, a thin steady **white line**. Its static still hisses (A, rule 8); the white line is the label. Optional prompt "Old device?" after A's tallied pick #3. | Ari (V): **"League prototype. First one they made. I never let them swap it."** (12) · Ari (V), before you can ask about the line: **"Don't worry about that one."** (5) · Ari (V), sitting down heavily: **"Somebody hit the node in Hawaii. I felt it."** (8) | `{set: yard, who: [champion], close: true, fx: [static], cap: "A white line in the corner."}` · `{set: yard, who: [champion], close: true, cap: "A sealed slot. The same glyph, dark."}` (as Ari pockets it) | `[D#11][D#13][H#2]` | same |
 | 9 | A's line "Launch noise. You'll get used to it." is kept, after the white-line line. | | | | |
 | 14 Arena | A villain-wall poster at the cableway base. | none | none | `[D#10]` | swap face |
 
@@ -153,7 +154,7 @@ Voiced boxes added in Akihabara: **2** `[lite: 1]`.
 | **12b Ari's page** (new, 15 s, solo) | While the guard waves you out, across the floor Ari walks down from the dais, looks at the frozen villains, at the node, at you. Then bends, picks up Wren's page, unfolds it. Insert, Ari's view: the gold glyph from Ari's own slot, a serial, a stamp **"COPY TAKEN"**. Ari folds it and pockets it. | none | `{set: festival, who: [champion], cap: "Ari picks up Wren's page."}` · `{set: festival, who: [], close: true, fx: [thread], cap: "COPY TAKEN."}` | `[D#3][H#1][H#3]` seed 5 | same |
 | **12c Ari on the steps** (new, 20 s, solo, no line) | As the guard walks you out, Ari passes you on the forecourt steps going the other way. Ari stops, bends, and hands back your badge case, which fell in the freeze. One look, held a beat too long. Ari walks on. Ari's only face-to-face beat between Cape Town and the Champion: it makes the catch grief, not surprise (critique 21). | none | `{set: festival, who: [champion, you], close: true, cap: "Ari hands back your badge case."}` | `[D#3][P]` | same |
 | 15 "Held securely." | Ari's look into the lens = A. Added: Ari's free hand rests on the coat pocket where the page is. | none | (A's) | `[D#3]` | same |
-| 14 Gold (the toast) | For one frame when the gold first shows in your static, the flecks gather into the glyph (Hrafn's prototype, Ari's slot, Wren's page). | none | `{set: ryokan, who: [], close: true, fx: [static, thread], cap: "(one frame) the glyph"}` | `[H#1]` | same |
+| 17 The wrong theory (the gold toast, ex-14) | For one frame when the gold first shows in your static, the flecks gather into the glyph (Hrafn's prototype, Ari's slot, Wren's page). | none | `{set: ryokan, who: [], close: true, fx: [static, thread], cap: "(one frame) the glyph"}` | `[H#1]` | same |
 | 17 The wrong theory | After Sól's A lines, your starter, beside you on the futon, says your top tallied pick back in a speech bubble (T): "We stop them." / "I'll win." / "Trust me." | starter bubble (T) | `{set: ryokan, who: [fam:starter], close: true, cap: "It says your words back."}` | `[P]` copy-rule seed | same |
 
 Voiced boxes added: **0**.
@@ -358,7 +359,7 @@ Built on the Circle file's section 6 shot list. **Part A** keeps A's timings, wi
 - **Lines**
   - Familiar-Ari (bubble, T; reuses broadcast audio): "The League is back, and now it matters."
   - Familiar-Ari (bubble, T): "Own a familiar. Help hold the world."
-  - Sól (V): **"Ari held your thread. That counts."** (6) Rule 8: a person's copy answers someone they bonded with; Ari's prototype held your bond for a second in the dark.
+  - Sól (V): **"Ari held your thread. That counts."** (6) A rule 6: a person's copy answers someone they bonded with; Ari's prototype held your bond for a second in the dark.
 - It never mentions the ceremony. It follows you from now on, owner-only. Warm idles: it waves at Viti, it sits with your starter.
 - **Boxes:** 1 voiced.
 
@@ -508,12 +509,12 @@ Built on the Circle file's section 6 shot list. **Part A** keeps A's timings, wi
 
 The summit road is quiet; the four stand at their old posts. Walk past (their lines show as text), or challenge one for a rematch (section 4). All text:
 
-- Ásdís: "You carried it for one minute. Ari carried it since patch day."
+- Ásdís: "You carried it for one minute. Ari carried it since the arenas opened."
 - Lio: "Champions don't step down. Now you know why."
 - Mara: "We were kept in case the top fell. It fell on Ari."
 - Teo: "It all makes sense at the ceremony. I'm sorry it did."
 
-##### Scene 91. The last Knot, under the seat (Yhwach) `[P][H#8]`
+##### Scene 91. The last Knot, under the seat (Yhwach) `[P][H#8][D#15]`
 
 - Beneath the seat and the new core, the dead core's pooled pressure has formed **Yhwach** (Soul King Yhwach, Dark/Time, legendary, villain). THREAD slides off: "Your Threads can't hold that much data yet." (T). Then one more device line: "Not yet." (T). Yhwach is the stitch's first reward, not a reason to climb.
 - `{set: (new) seat-knot, who: [fam:yhwach], fx: [tear], cap: "Not yet."}`
@@ -615,7 +616,7 @@ Over the ring of arena lights, steady. Wordless. Credits pan across the class ph
 
 - You keep playing as you. The hiss and the white line stay.
 - **The holder's load, shown** `[judge B-1][H#2]`. From scene 94, frame-steppers see A's static glyph line **HOLDER LOAD**, now on your own device every 20 s: it reads **94%** (Ari's number in the Prague maze) the moment you stitch. v2 (critique 35, solo-progression rule): **Knots only, no server counter.** Three Knots are left after the finale (the two city Knots you skipped, and the Knot under the seat), out of the seven on the map. Each one you anchor drops it 8 points: 94, 86, 78, **70** with all seven held, where it stays. A text toast the first time it drops below 80% (T): "Holder load falling." The static line shows the count too: "KNOTS HELD 4/7" up to "7/7". Ari's load stayed high because nobody could anchor a Knot while the core skimmed; yours falls because you can.
-- **Clean binds** `[D#14]`: first reward **Yhwach** (Lv 88, the Knot under the seat). Then any Knot you skipped, then Gojo, Homura, Sailor Moon and Kurumi on the summit road and rim (= A).
+- **Clean binds** `[D#14][D#15]`: first reward **Yhwach** (Lv 88, the Knot under the seat). Then any Knot you skipped, then Gojo, Homura, Sailor Moon and Kurumi on the summit road and rim (= A).
 - **Exhibition rematches** ("not for the title"): the six Wardens and the four, section 4.
 - Retrievers gone. Hostile barks cool to whispers. Posters stay up forever.
 - From the lighthouse hill you can see two lights: Viti's and the core.
@@ -645,7 +646,7 @@ No new battles in cities 1-6. `[lite]` adds one bindable wild Baymax in Akihabar
 | Sukuna + Aizen (duo with Wren) | Kyoto Knot | `sukuna` 78, `aizen` 78. Wren: `takemichi` 76, `jotaro` 75 | Below half HP each tears the room's edges (VFX). | `[C][H#7]` |
 | Johan + the Revenant (duo with Kári) | Prague Knot | `johan` 80; Revenant 78 (League-jacket skin on `guts`, Berserker Armour). Kári: `goku` (Ultra Instinct) 80, `all-might` 78, plus mirrors of your two most-used familiars at 78 | The Revenant reforms once at 0 HP; Threads slide off ("Nothing answers."). Kári weakens Johan, you bind. | `[P][D#7][N#2]` |
 | Kári (final) | Summit stage, 93 | Your five most-used familiars, mirrored, each at max(your level + 1, 82); `goku` (Ultra Instinct) 86 as ace | No forfeit (A's rule). Kári fights to win (best AI setting). Kári's mirror rule, last time: it **is** your team plus Ari's ace. | `[P][D#9]` |
-| Yhwach | Under the seat (after 94) | `yhwach` 88 | Story bind, clean only after the stitch. AI opens with a stat-lowering move each turn for three turns (existing moves; "absorbs everything"). | `[P][D#14]` |
+| Yhwach | Under the seat (after 94) | `yhwach` 88 | Story bind, clean only after the stitch. AI opens with a stat-lowering move each turn for three turns (existing moves; "absorbs everything"). | `[P][D#14][D#15]` |
 | Gojo, Homura, Sailor Moon, Kurumi | Summit road, rim | = A: 88, 80, 82, 80 | Clean binds | `[C]` |
 
 **Knot level order.** A's levels are fixed per Knot, and B lets the player choose the second and third. If Kyoto (78) comes straight after Reykjavík (70), the step is 8 levels; the Kyoto Knot's strays (70-74) bridge it. Open question 4 offers slot-scaling instead.
@@ -970,3 +971,11 @@ How route B reads to a 9-15 player on Roblox, what it seeds, and what can go wro
 - Build notes: voice table redone (still about 47), reused-audio list added, 3-line document cap, new VFX and props, world-state table (warm lagoon, header swap, no circle, boot line), save field uses, risks updated, VS1 word settled as "prototype".
 - Open questions: 5, 7, 9 settled; 2 adds the spelling; 10 reworded; 15 and 16 added.
 - New section 9, Player perception.
+
+## Changes in v3
+- Scene 90, Ásdís: "since patch day" became "since the arenas opened" (A rule 2: nothing skimmed on patch-day night).
+- New `[D#15]`: Yhwach is the seat Knot's legendary; Gojo moves to the summit road. Added as fix row 22; scene 91, the after-finale binds and the Yhwach battle row are tagged.
+- Kyoto scene 9, Ari: "hit a Knot in Hawaii" became "hit the node in Hawaii" (8 words; Hawaii H9: Akainu struck the node).
+- Person-copy references cite "A rule 6" (fix row 10, scene 75), not B's "rule 8".
+- Kyoto anchor "14 Gold (the toast)" became "17 The wrong theory (the gold toast, ex-14)" (05-kyoto merged 14 into 17).
+- Sól's "holder can carry it" split from A is now a "Left for r" row in compare/consistency.md.

@@ -69,7 +69,7 @@ Layout `[P]`: you come in from the east (the Akihabara gatehouse) and leave from
 
 ## 3. Event script
 
-Speaker lines are voiced only for Sól, Kári, Hrafn, Ari and Wren. Everyone else is text with a voiced greeting. Every box is 15 words or fewer, and every scene is skippable, followed by a recap card. Shots use the storyboard format `{set, who, say, cap, fx, close}`. Sets and effects that board.js doesn't have yet are marked **new** (listed in section 9).
+Speaker lines are voiced only for Sól, Kári, Hrafn, Ari and Wren. Everyone else is text, with at most a wordless voiced greeting (a laugh, a whistle, a grunt). Every box is 15 words or fewer, and every scene is skippable, followed by a recap card. Shots use the storyboard format `{set, who, say, cap, fx, close}`. Sets and effects that board.js doesn't have yet are marked **new** (listed in section 9).
 
 ---
 
@@ -110,7 +110,7 @@ Speaker lines are voiced only for Sól, Kári, Hrafn, Ari and Wren. Everyone els
 ### Scene 4. The shrine priestess `[A#45][C]`
 - **When:** right after. **Where:** Hikawa Shrine's gate, in front of the arena doors. **Who:** you, Sól, the priestess.
 - **What we see:** the priestess sweeps the steps with a lantern pole. They stop when you reach the glass floor's edge, as if they hear the static too. The arena doors are roped off for festival setup. Two crows on the gate turn to watch you.
-- **Lines** (priestess: text with a voiced greeting)
+- **Lines** (priestess: text with a wordless voiced greeting, a soft hum)
   - Priestess: "Welcome. Walk softly. Something under us is holding its breath."
   - Priestess: "The arena helps it hold. That's why I said yes to them."
   - Priestess: "The festival comes first. Challenge me after. Come back when you can hear it."
@@ -129,11 +129,12 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
 - **What we see:** Wren sits on the floor with their back to the well, maps in every pocket, a Ward surveyor's jacket with the patch torn off. Wren's wristwatch is stopped `[P]` (the time is readable in close-up: see clue 9). From the bottom of the well comes a low red glow, and the static climbs: the Knot. Something huge breathes down there.
 - **Lines**
   1. Wren: "You came. Good. Sit. Not on the Well."
-  2. Wren: "Tomorrow the Ward lights lanterns for everyone patch day took."
+  2. Wren: "Tomorrow the Ward lights lanterns for every home patch day took."
   3. Wren: "Six cities get lanterns. Mine gets a scratched-out dot."
   4. Sól: "What's the plan?"
   5. Wren: "We break their node. Live. Ari on stage, every screen watching."
   6. Sól: "With what?" (Wren nods at the Well. The red glow pulses.)
+  6b. Wren: "Hawaii, we pulled back too soon. Two at once, it can't grab both." `[P]` (Wren is wrong: in scene 10 the node grabs both.)
   7. Wren: "When it breaks, everyone sees what they built it on."
   8. Wren: "I need one more Keeper on the lower gallery. You in?"
 - **Tallied pick #4** `[C]`: "We stop them." / "I'll win." / "Trust me."
@@ -142,7 +143,7 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
   1. `{set: well (new), who: [unbound, sol, you], fx: [static], cap: "The Well, after dark."}`
   2. `{set: well, who: [unbound], close: true, say: [[unbound, "Six cities get lanterns. Mine gets a scratched-out dot."]]}`
   3. `{set: well, who: [sol, unbound], fx: [static], cap: "Something breathes at the bottom.", say: [[sol, "With what?"]]}`
-- Voiced boxes: 8, plus 3 short text reactions. Note: Wren doesn't say how the villains are herded; the glow answers. Hawaii (beat 20) already taught the method `[H#7]`.
+- Voiced boxes: 9, plus 3 short text reactions. Note: Wren doesn't say how the villains are herded; the glow answers. Hawaii (beat 20) already taught the method `[H#7]`.
 
 ### Scene 7. The one quiet night `[A#46][P]` **Solo** (the ryokan veranda)
 - **When:** later that night. **Where:** the ryokan veranda over the river. **Who:** you, Sól, Wren.
@@ -153,11 +154,12 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
   2. Wren: "I tell you what I know. That's not the same as everything."
   3. Sól: "Why keep the watch?"
   4. Wren: "It's on their time. If I could go back one minute, I would."
+  5. Wren: "I warned them. Nobody leaves a city for a surveyor's hunch." `[P]` (why Wren's year of warning saved no one)
 - Wren's ace is Takemichi, a time-leaper who keeps going back to save everyone; the line lands for anime fans without explanation `[C]`.
 - **Shots**
   1. `{set: ryokan (new), who: [sol, unbound, you], fx: [lanterns], cap: "One quiet night."}`
   2. `{set: ryokan, who: [unbound], close: true, say: [[unbound, "If I could go back one minute, I would."]]}`
-- Voiced boxes: 4. Line 2 is Wren's honest half (true, and the whole tragedy) `[H#3]`.
+- Voiced boxes: 5. Line 2 is Wren's honest half (true, and the whole tragedy) `[H#3]`.
 
 ### Scene 8. Lanterns for the Lost `[A#47][P]` **Solo** (story instance: the festival is a one-time event)
 - **When:** the next evening. **Where:** the arena forecourt at Hikawa Shrine; a stage, screens, crowds, broadcast cameras. **Who:** you, Sól, Wren (in festival robes), Ari on stage, Ari's Goku, the crowd, the lantern-bearers.
@@ -165,19 +167,19 @@ Open exploring until dark: Jujutsu High (display case, the note), the Seireitei 
   - Ari reads the names of the cities and the crowd lifts paper lanterns. The festival's electric lanterns are wired to the arena: they pulse gently, on the region's shared beat (clue 7).
   - Up the street comes a procession of tall paper lure-lanterns carried by robed figures (the Unbound, led by Kestrel, the Hawaii lieutenant `[P]`). Between them walk two enormous shapes under festival cloth. Wren's Brook walks in front, playing. The crowd cheers: they think they're floats.
 - **Lines**
-  1. Ari: "We light these for everyone patch day took."
+  1. Ari: "We light these for every home patch day took."
   2. Ari: "Reykjavík. Hawaii. Cape Town. Akihabara. Kyoto. Prague."
   - Ari pauses after "Prague" as if a seventh name were next. The mic hisses. Ari lowers the card. `[P]` (clue 8)
   3. Wren (low, beside you): "Six. Always six. Downstairs. Now."
 - **Shots**
-  1. `{set: festival (new), who: [champion, fam:goku], fx: [lanterns], cap: "Ari reads the names.", say: [[champion, "We light these for everyone patch day took."]]}`
+  1. `{set: festival (new), who: [champion, fam:goku], fx: [lanterns], cap: "Ari reads the names.", say: [[champion, "We light these for every home patch day took."]]}`
   2. `{set: festival, who: [hooded, hooded2], fx: [lanterns], cap: "A procession. The crowd thinks they're floats."}`
   3. `{set: festival, who: [unbound, you, sol], close: true, say: [[unbound, "Six. Always six. Downstairs. Now."]]}`
 - Voiced boxes: 3.
 
 ### Scene 9. The node attack: duo beside Wren `[A#47][C]` **Solo**
 - **When:** right after. **Where:** the lower gallery under the glass floor. Above you, through the glass, are the villains' silhouettes. **Who:** you and Wren against two Ward node guards. Sól stays at the gallery door, off the battle path, watching `[P]` (Sól has to hear the callout).
-- **What we see before the battle:** the cloth falls on the forecourt. Sukuna and Aizen, unbound, herded by the lures, walk onto the arena floor and start tearing at the glass over the node. Ari's Goku steps between the villains and the crowd, facing out `[P]`. Ward node guards pour down the gallery stairs.
+- **What we see before the battle:** the cloth falls on the forecourt. Sukuna and Aizen, unbound, herded by the lures, walk onto the arena floor and start tearing at the glass over the node. Ari's Goku steps between the villains and the crowd, facing out `[P]`. Ward node guards pour down the gallery stairs, ear defenders on (it's a vent-pressure room).
 - **Battle:** see section 5 (the duo, the NODE bar, five turns).
 - **Lines** (in battle, short)
   - Wren (turn 1): "Hold the stairs. Don't let them reach the seals."
@@ -211,11 +213,11 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 - **Line (the callout)** `[C]`, shouted over the noise as Wren is dragged back:
   - Wren: **"It shuts the core. Only at the top. Open it!"**
 - **Shots**
-  1. `{set: gallery (new), who: [unbound, staff], fx: [freeze, shake], cap: "The guards reach Wren."}`
+  1. `{set: gallery (new), who: [unbound, staff], fx: [freeze, shake], cap: "The guards reach Wren. Node guards wear ear defenders on the gallery."}`
   2. `{set: gallery, who: [fam:takemichi, you], fx: [thread], close: true, cap: "Takemichi used Handshake Leap!"}`
   3. `{set: gallery, who: [unbound], close: true, say: [[unbound, "It shuts the core. Only at the top. Open it!"]]}`
 - Voiced boxes: 1.
-- **Why nobody notices** `[H#1][K6]`: the Ward thinks its only key is in the vault (Wren took a copy). The roar covers the shout. And the network reads the key as a pressure spike next to a node, the most ordinary reading in Kyoto tonight.
+- **Why nobody notices** `[H#1][K6]`: the Ward thinks its only key is in the vault (Wren took a copy). The roar covers the shout, and the guards holding Wren wear ear defenders. And the network reads the key as a pressure spike on a strong Keeper, an ordinary reading in Kyoto tonight.
 - Anime fans' read: in Tokyo Revengers, Takemichi's time-leaps are triggered by a handshake. The key passes the way a leap does (egg 6).
 
 ### Scene 12. Wren taken `[A#48][C][N#6]` **Solo**
@@ -257,7 +259,7 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 
 ### Scene 14. Gold (merged into scene 17) `[A#52][C][P][H#1][K6]`
 - Cut as its own scene (critique: five talky beats in a row). Two parts survive:
-  1. **The pop-up, as a toast when you wake** the next morning (no cut, player in control): **"Signal: pressure spike near node. Please ignore."** It's the first Ward pop-up since the coast road `[K6]`. From now on the static meter has a faint gold tint, and static glyph line 6 (gold glyphs) can show (clue 3).
+  1. **The pop-up, as a toast when you wake** the next morning (no cut, player in control): **"Signal: pressure spike on a strong Keeper. Please ignore."** It's the first Ward pop-up since the coast road `[K6]`. It goes to every device in Kyoto, not just yours: a broadcast, not a target lock (Sól confirms in scene 17). From now on the static meter has a faint gold tint, and static glyph line 6 (gold glyphs) can show (clue 3).
   2. **The gold reveal** happens in scene 17, on Sól's line "Show me."
 
 ### Scene 15. "Held securely." Ari looks `[A#48][A#50][C]` Ambient (forecourt screens, free roam, never blocks you)
@@ -270,7 +272,7 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 - **Shots**
   1. `{set: tv, who: [champion, fam:goku], fx: [node, freeze], say: [[champion, "Held securely. Kyoto is safe."]]}`
   2. `{set: tv, who: [champion], close: true, cap: "Ari looks at the villains. The node. Then the lens."}`
-- Voiced boxes: 2. Note: Ari doesn't know about the key and never learns it `[C]`. What Ari doubts here is the node, not you: on a replay it's the first moment Ari understands what the node does, which is why Ari's note on the class photo (post-game) exists.
+- Voiced boxes: 2. Note: Ari doesn't know about the key, and learns it only after the ceremony `[C]` (post-game PG-8). What Ari doubts here is the node, not you: on a replay it's the first moment Ari understands what the node does, which is why Ari's note on the class photo (post-game) exists.
 
 ### Scene 16. Sól against Hrafn `[A#51][C][P]` **Solo** (classroom interior)
 - **When:** noon. **Where:** Kyoto Jujutsu High, the classroom Hrafn has taken as a field office. The door still has the note: "Back soon. Don't wait up. G." **Who:** Sól, Hrafn, you (silent), Hrafn's Senku (stage 1, Earth; it evolves only in the post-game).
@@ -300,6 +302,8 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 - **What we see:** four lines are on the map already (Reykjavík, Hawaii, Cape Town, Akihabara) `[P]`. Sól draws the fifth: from the Kyoto arena through the torn street, and on. Five pencil lines lean toward one point in the middle of the region. Your device lies open on the futon between you, and the gold thread lights Sól's face.
 - **Lines**
   1. Sól: "Wren said open it. Show me." (You turn the device. The static is the same as ever, but a thin gold thread runs through it and won't settle. Sól squints at it and sees only grey static: the gold is on your screen alone, rule 8.)
+  1b. (You show Sól the morning pop-up.) Sól: "Mine got it too. Whole city did." `[P]` (debunk F3: a broadcast)
+  1c. Sól: "Four seconds off, and it caught two villains. It's a cage, not a lid." `[P]` (Sól reads the four seconds wrong, on purpose)
   2. Sól: "Their villains tore that street. Not the node."
   3. Sól: "The core keeps the vents open. Shut it, and they close."
   4. Sól: "Only at the top. The lines meet there." (Sól points. Their finger is on the summit.)
@@ -312,7 +316,7 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
   1. `{set: ryokan, who: [sol, you], fx: [gold (new)], cap: "Gold in the static."}`
   2. `{set: ryokan, who: [sol], close: true, say: [[sol, "Their villains tore that street. Not the node."]]}`
   3. `{set: ryokan, who: [sol, you], fx: [thread], say: [[sol, "Only at the top. The lines meet there."]], cap: "Five lines. One point."}`
-- Voiced boxes: 5, plus 3 text reactions.
+- Voiced boxes: 7, plus 3 text reactions.
 - Two readings: Sól's theory is built from three true things (the villains did attack, the core is real, the lines meet). On a replay, Sól is pointing at where you'll die, and this is the wound Sól carries into the post-game ("I told you where to open it", beat 76) `[C]`.
 
 ### Scene 18. They thank us `[A#51][A#53][P]` Walk-and-read, shared world (crowd lines are client-side; no camera cut)
@@ -348,7 +352,7 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 ### Scene 20. Cut `[P]`
 - Cut (critique: it repeated and contradicted Prague 6.1). The one-crow egg moves to Prague 6.1, shot 1.
 
-**Scene count:** 19 numbered (14 and 20 cut or merged; 13b added): 9 cutscenes, 1 wordless beat, 2 ambient beats (15, 18), 1 duo, 1 rival battle, 1 play stretch (13b), 1 arena, free roam. **Voiced boxes total: about 45** (Sól 19, Wren 12, Kári 5, Hrafn 5, Ari 4). Each big beat stays at 10 boxes or fewer. No three talky beats in a row: 13 (battle) then 13b (play) then 15 (ambient) then 16 then 17 then 18 (walk).
+**Scene count:** 19 numbered (14 and 20 cut or merged; 13b added): 9 cutscenes, 1 wordless beat, 2 ambient beats (15, 18), 1 duo, 1 rival battle, 1 play stretch (13b), 1 arena, free roam. **Voiced boxes total: about 49** (Sól 21, Wren 14, Kári 5, Hrafn 5, Ari 4). Each big beat stays at 10 boxes or fewer. No three talky beats in a row: 13 (battle) then 13b (play) then 15 (ambient) then 16 then 17 then 18 (walk).
 
 ---
 
@@ -506,7 +510,7 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 
 | Name | Role | Look | Signature line | Voice | Tag |
 |---|---|---|---|---|---|
-| The shrine priestess | Warden 5; keeper of Hikawa Shrine | White haori, red hakama, a lantern pole they also sweep with | "Something under us is holding its breath." | Text + greeting | C/P |
+| The shrine priestess | Warden 5; keeper of Hikawa Shrine | White haori, red hakama, a lantern pole they also sweep with | "Something under us is holding its breath." | Text + hum | C/P |
 | Wren | Unbound leader | Surveyor's jacket with the patch torn off; maps in every pocket; a stopped watch | "I tell you what I know. That's not the same as everything." | Voiced | C/P |
 | Sól | Your best friend | Printouts under one arm, pencil behind the ear; the map in a tube | "Only at the top. The lines meet there." | Voiced | C |
 | Kári | Rival, now with the Ward | Ward Keeper jacket cut like yours; junior Keeper pin | "Someone has to bind what you let out." | Voiced | C/P |
@@ -532,7 +536,7 @@ Before the post-game, trying to bind at the Well's edge gives the canon refusal:
 |---|---|---|---|---|
 | 1 | **Quiet at the shrines, a wall at the node.** The static fades in a ring a street wide around the arena, then roars at the gate. It collapses during the four seconds. | Holy ground calms the device. | A node pulls the pressure around it into itself. Kyoto is calm *because of* the node. The dead city has no quiet ring. After the ceremony, no city has one. | C (c5/clue) + P |
 | 2 | **The four seconds.** Every lantern dark, SIGNAL LOST, a street tears, the node snaps back and freezes the villains. | Villains tear the render (Hawaii taught it). | One node off for four seconds tore one street. Six off for good is the ending. | P [N#1][H#7] |
-| 3 | **Gold in the static**, plus the pop-up "Signal: pressure spike near node." Static glyph line 6 in gold: KEY PRESENT. NETWORK: NOISE. | The device is getting worse; or Wren hacked you. | The key hides in the static, read as an ordinary spike. | P [H#1][K6] |
+| 3 | **Gold in the static**, plus the pop-up "Signal: pressure spike on a strong Keeper." (sent to every device). Static glyph line 6 in gold, on your screen only: SPIKE: KEEPER. NETWORK: NOISE. | The device is getting worse; or Wren hacked you. | The key hides in the static, read as an ordinary spike. | P [H#1][K6] |
 | 4 | **IC** in stitch glyphs on the arena glass, seen top-down at the badge. | Decoration. | Two letters of the seventh city's name (lean: Greenwich). | P [H#10] |
 | 5 | **The arena floor is the Ward logo.** Six lanterns in a ring, paths to a centre, a seventh outside. Hrafn's chalkboard shows the same shape for a second. | A pretty puzzle. | It's the machine. You walk it to the centre, the way you'll walk to the core. | P |
 | 6 | **The seventh lantern won't take the flame.** | A broken prop, or a secret. | The seventh city's vent was never capped: no node, nothing to light. | P [H#10] |
@@ -592,7 +596,7 @@ The midgame reading is "the Unbound are right, the Ward is evil." Kyoto is built
 
 **Cutscenes:** 12. Most are in-engine dialogue with 2-3 camera cuts. **One hero scene** with custom animation: scene 10, the four seconds (about 25 s), plus the freeze. Others: 1 (25 s), 3 (20 s wordless + 2 lines), 4 (30 s), 6 (60 s), 7 (35 s), 8 (40 s), 11 (20 s), 12 (30 s), 13 (2 x 25 s around the battle), 16 (75 s), 17 (55 s). About 8 minutes total. Scene 15 (35 s) plays on the forecourt screens without blocking; scene 13b is about 6 minutes of play.
 
-**Voiced boxes: about 45** (Sól 19, Wren 12, Kári 5, Hrafn 5, Ari 4). Kári's tally-quote variants are gone from Kyoto, so every box is one recording. Kyoto is the most voiced city: it's Wren's whole arc and Sól's peak.
+**Voiced boxes: about 49** (Sól 21, Wren 14, Kári 5, Hrafn 5, Ari 4). Kári's tally-quote variants are gone from Kyoto, so every box is one recording. Kyoto is the most voiced city: it's Wren's whole arc and Sól's peak.
 
 **New storyboard sets:** `road` (torii tunnel), `shrine` (Hikawa gate with the arena wings), `well` (wellhouse), `ryokan` (veranda/room), `festival` (forecourt stage, screens, lanterns), `gallery` (service floor under glass), `seireitei` (white walls, tower), `classroom`. **New FX:** `lanterns` (drifting paper lanterns), `black` (SIGNAL LOST), `freeze` (cyan lock crystals), `gold` (gold in the static).
 
@@ -651,3 +655,16 @@ The midgame reading is "the Unbound are right, the Ward is evil." Kyoto is built
 - Brief: Threads are "Silk" (shop, SQ2 reward); lieutenant named Kestrel; Wren's watch fixed at 23:07 (OQ 11 closed); story time "+5 months" added.
 - Cross-part D: Nanami's window uses the in-game clock, not real time.
 - Not applied: issue 9 is a post-game fix (done in 08-postgame.md).
+
+## Changes in v3
+
+- F3: pop-up now "Signal: pressure spike on a strong Keeper. Please ignore.", sent to every device (scene 14 part 1, clue 3); "Why nobody notices" reads the key as a spike on a strong Keeper.
+- F3: gold glyph line 6 reads "SPIKE: KEEPER. NETWORK: NOISE." (was "KEY PRESENT"), on your screen only.
+- F3: scene 17 line 1b, Sól: "Mine got it too. Whole city did."
+- S2: scene 17 line 1c, Sól: "Four seconds off, and it caught two villains. It's a cage, not a lid."
+- S3: node guards wear ear defenders on the gallery (scene 9, scene 11 shot 1 and "Why nobody notices").
+- S6: scene 6 line 6b, Wren: "Hawaii, we pulled back too soon. Two at once, it can't grab both." Scene 7 line 5, Wren: "I warned them. Nobody leaves a city for a surveyor's hunch." (Wren's drive-copy line is in post-game PG-15, not the cell: the cell beat stays wordless.)
+- S10: lanterns are "for every home patch day took" (Wren scene 6, Ari scene 8 and shot).
+- Rule fix: non-five speakers get only a wordless voiced greeting; the priestess's is a soft hum.
+- Nitpick 4: Ari learns about the key only after the ceremony (scene 15 note).
+- Voiced box totals: about 49 (Sól 21, Wren 14).

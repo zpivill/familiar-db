@@ -74,7 +74,7 @@ Dates before Day 0 are all `[P*]` unless tagged. They are spaced to fit the cano
 | C1 Reykjavík | Bridge rival battle. Hrafn registers you: "The Champion holds the whole region together." Badge. Figures herd Doma back into the frozen forest. Map line 1. | Sól: "Every answer was true." |
 | C2 Hawaii | Kestrel herds Akainu at the node; District 4 tears (cleared first). Hrafn picks you for the duo; your starter evolves. Line 2. | Sól: the Ward knew where it *could* open. |
 | C3 Cape Town | Update v0.9.1, "Bond network share: unchanged." Hrafn trains Kári in private. Ari at night. Skypiea scout: "They're grooming you." The dead city seen clearly. Enel snaps your Thread. Line 3. | You are warned and don't know it. |
-| C4 Akihabara | Kith HQ; truce with Wren; the proof (60%): vents signed, T0 = 23:07, "Bleed site 7: no node." Kári refuses it. Hrafn deletes the alert. Ari: "Three months. Feels like ten years." Line 4 (Sól). | You and Sól: "They opened them." True. |
+| C4 Akihabara | Kith HQ; truce with Wren; the proof (60%): vents signed, T0 = 23:07, "Bleed site 7: no node." Kári refuses it. Hrafn deletes the alert. Ari: "Five months. Feels like ten years." Line 4 (Sól). | You and Sól: "They opened them." True. |
 | C5 Kyoto | Lanterns for the Lost. Node attack; four seconds with no node; a street tears; Sukuna and Aizen frozen. Wren passes the key and is jailed. Hrafn: "Yes." Sól's wrong theory. Line 5 (Sól). | You hold the key. Nobody else knows. |
 | C6 Prague | Sól goes home. The third starter returns as a Revenant. Dalibor's copy. Kári: "I'm the backup." Watch log: Day 104 `[P]`. You draw line 6. Hrafn's hug. | Every seed of the ending is planted. |
 | Circle | The four send you up. Ari fights for real and loses; the bond moves to you. Ari leaves the note in your bag. | Ari knows the drain, not the key. |
@@ -137,13 +137,13 @@ Kári picks up your device (v1.0) → Ari's note (layer 1) → shelters open out
 - **Look:** long dark coat, tired eyes, a phone always in hand `[P]`.
 - **Wants:** to hold the world together at any price. **Hides:** the core, the drain, the spares. Never lies; never tells.
 - **Knows:** everything from T-5 y, except that a key copy is loose.
-- **Partner:** Senku (Earth) → Older Senku (Earth/Tech, from C3) → Senku's Rocket (Cosmic/Tech, post) `[P]`.
+- **Partner:** Senku (Earth; stays stage 1 for the whole main game) → Older Senku (Earth/Tech) → Senku's Rocket (Cosmic/Tech); both evolutions happen in the post-game `[P]`.
 - **Line:** "It isn't finished." / "Someone did. I'm sorry it was me."
 - **Voice:** short, true sentences; answers the question asked, never the one meant. Kind, tired, never cold.
 - **First/last:** the school gate / the ceremony hall, offering Kári the seat.
 
 **Ari** `[P]` (the Champion `[C]`; "eagle"; inside Kári's name)
-- **Role:** trend-era star from your hometown school; the core's holder for three months.
+- **Role:** trend-era star from your hometown school; the core's holder for about five months.
 - **Look:** white Champion coat over jersey "01"; colour washed out, a grey streak that spreads; never gaunt `[P]`.
 - **Wants:** to warn the next one; to win the title back once rested. **Hides:** the drain, behind jokes ("Launch noise").
 - **Knows:** the drain from the inside; doubts the node in C5; never knows the key.
@@ -227,7 +227,7 @@ All earlier Hrafn recruits, each circled in a class photo, each lost a trend-era
 | Clock-keeper, puppeteer `[P]` | Prague | Orloj; marionette theatre | Oil can; string gloves | "Take the word out, and the guardian sleeps." |
 | Observatory keeper `[P]` | Summit road | Ex-Kith stargazer | Fingerless gloves, star charts | "Some nights the clock nearly moves. Never does." |
 | Gate clerk, stage manager `[P]` | Summit | Ceremony staff | Ward whites; headset | "Fanfare's on the clock. Nobody touch it." |
-| Former Kith engineer `[P]` | Akihabara, post | Lore trainer | Kith lanyard, "v0.9" mug | "We all signed the plans. Hrafn just stayed." |
+| Former Kith engineer `[P]` | Akihabara, post | Lore trainer | Kith lanyard, "v0.9" mug | "We all built to the plans. Hrafn quit first, and built the Ward." |
 | **Lóa** `[P*]` (background only) | Akihabara | A name on Kith HQ's dead lobby dedication plaque. No role in route A. Route C's Lóa (inventor, overruled) is **not** carried over. | none | none |
 
 ---
@@ -261,13 +261,13 @@ All earlier Hrafn recruits, each circled in a class photo, each lost a trend-era
 
 ### 4.3 The League
 - **Trend era `[C][H#5]`:** Kith's tournament circuit. City arenas, Wardens, the four, a Champion (Ari). Seven city patches on Ari's jacket `[P]`. Strakoš has held the Prague seat since then `[C]`.
-- **Now `[C]`:** the Ward's relaunch, "back, and now it matters". The same arenas rebuilt over the vents in weeks. Badges are ring segments that form the Ward logo in the case, with an empty centre `[P]`. League finals can't be forfeited `[P]`, because only a real defeat moves the bond `[P][H#2]`. The coronation is always at 23:07 `[P]`.
+- **Now `[C]`:** the Ward's relaunch, "back, and now it matters". The same arenas rebuilt over the vents in weeks. Badges are ring segments that form the Ward logo in the case, with an empty centre `[P]`. League finals can't be forfeited `[P]`, because only a real defeat moves the bond `[P][H#2]`; the one exception is the first holder (Ari), seated when the core was lit. The coronation is always at 23:07 `[P]`.
 
 ### 4.4 The Unbound
 - **Who:** Wren (leader), Kestrel (lieutenant), the Skypiea scout, hooded members `[C][P]`. They use bird call-signs after Wren `[P]`.
 - **Belief:** the Frays were opened on purpose (right); breaking the nodes frees the world (wrong) `[C]`.
 - **Method:** they herd villain legendaries out of Knots with flares and lures, never bind them, and drive them at a node `[P][H#7]`.
-- **Gear:** old Kith prototypes (amber screens), which are off the Ward network, so the Ward can't track them `[P]`. The skim still applies, so prototypes can't bind legendaries either `[P](K2)`.
+- **Gear:** old Kith prototypes (amber screens), which are off the Ward network, so the Ward can't track them `[P]`. Off-network prototypes do not skim, and still fail on legendaries: a trend-era toy can't hold that much data (Dalibor's didn't) `[P](K2)`.
 - **Marks:** a Ward patch with the seventh dot circled in red `[P]`. Their slogan, in stitch glyphs: THEY LET IT FALL `[P]`.
 - **Fate:** the herders scatter after Kyoto. The frozen villains and Wren's cell come loose when the nodes die `[C][N#6]`.
 
@@ -287,19 +287,19 @@ All earlier Hrafn recruits, each circled in a class photo, each lost a trend-era
 | **Threads** | Catch items: Plain, Silk (C3), Strong, Revenant (C6) | The gold thread that anchors a copy. Weaker than it should be because of the skim. | `[C][P]` |
 | **Bind** | Catch | Lower HP, open the glitch seams, stitch them shut in gold (kintsugi). The motion: flick open, draw like a sword, stitch. | `[C][P]` |
 | **Seams (on a stray)** | Glitch cracks to stitch | Where a copy's data is loose. | `[C]` |
-| **Seams (on the map)** | Sól's lines | Straight spokes from each node to the core. Frays sit where routes cross them. | `[P](K3)` |
+| **Seams (on the map)** | Sól's lines | Straight spokes to the summit. The founders drew each vent's seam to the summit before patch day; nodes went on them after. Frays sit where routes cross them. | `[P](K3)` |
 | **Frays** | Chaos zones the Ward contained; can't be closed | Vents opened on purpose. Binding calms one for a while, never closes it. | `[C]` |
 | **Strays** | Wild familiars | Unanchored copies pushing toward the merge. | `[C]` |
 | **Knots** | Forbidden zones | Each city's hidden high-concentration Fray, where pressure pools on its own and legendaries form. | `[C]` |
 | **Nodes** | The hum under arena glass | Caps on the main vents. A node grabs and freezes only what tears it. | `[C][H#7]` |
 | **Node lock** | "Held securely" | Frozen villains are anchored to the node, not jailed. | `[C]` |
 | **The core** | The summit's light | A ring of white-gold light over the Champion's hall. It keeps all six nodes in tune and holds best on the strongest bond. | `[C][P][N#11]` |
-| **The holder** | The Champion | Whoever holds the core's bond. The bond drains them, moves only by a real defeat, and goes with them if it snaps. | `[C][P][H#2]` |
+| **The holder** | The Champion | Whoever holds the core's bond. The bond drains them, moves only by a real defeat (except the first holder, seated when the core was lit), and goes with them if it snaps. | `[C][P][H#2]` |
 | **Cap / skim** | "Your Threads can't hold that much data yet." / "Bond network share: unchanged." | The core takes a share of every bond, for everyone, the Ward included. True but incomplete. | `[P][H#8](K2, K5)` |
-| **The key** | (Wren) "It shuts the core. Only at the top. Open it!" | The founders' emergency off switch, built for a dying holder. It works only at the core and consumes whoever holds the bond. | `[C][P][H#3]` |
+| **The key** | (Wren) "It shuts the core. Only at the top. Open it!" | The founders' emergency off switch, built for a dying holder: a holder who dies in the seat breaks the core inward and tears everything bound to it, so the key lets it go gently instead. It works only at the core and consumes whoever holds the bond. Wren's is a copy of a founder's drive. | `[C][P][H#3]` |
 | **Static** | "Signal: launch noise. Please ignore." | The device reads loose-thread pressure. It roars on arena glass and follows the holder. | `[C][P]` |
 | **Stitch glyphs** | Decoration in the static | A 26-letter cipher (key in the manual). Static lines 1-11 run from LOOSE THREADS: 3 to LOOSE THREADS: 0. | `[P]` |
-| **Gold flecks** | A glitch (from Kyoto on) | The key, hidden in your static. The network reads it as a pressure spike near a node. | `[P][H#1](K6)` |
+| **Gold flecks** | A glitch (from Kyoto on) | The key, hidden in your static. The network reads it only as a pressure spike on a strong Keeper, and broadcasts that to every device. Nobody but you sees the gold. | `[P][H#1](K6)` |
 | **Anchoring** | Helping hold the world | The only thing that holds copies down. It still works after the core dies. | `[C]` |
 | **Evolution** | The bond deepens; the copy grows into a later-arc form | A more complete copy is a stronger anchor. Strays without a bond never grow. | `[C][P]` |
 | **Re-homing** | Give a familiar to a shelter for a reward | It stays bound, pooled by a node as a battery. | `[C][H#9]` |
@@ -346,7 +346,7 @@ All earlier Hrafn recruits, each circled in a class photo, each lost a trend-era
 | | Biotope 1 | Attunement; Komatsu's kitchen; the staff door | landmark |
 | | Forest of Giant Trees | Grapple scars; the newest Fray | Fray on the spoke |
 | | Table Mountain arena | Updraft platforms; letter **N** | **Node 3** |
-| | Skypiea | Golden Bell rings for true things; the cloud edge view | landmark, Fray |
+| | Skypiea | Golden Bell rings for true things said about what's already happened; the cloud edge view | landmark, Fray |
 | | Upper Yard | Enel in the thunderhead | **Knot 3** |
 | Akihabara `[C]` | Shimokita strip | STARRY; cables hum on the beat | route Fray |
 | | San Fransokyo, Academy City, Electric Town | Lucky Cat Café; kick machine; "FREE POWER" | landmarks |
@@ -377,7 +377,7 @@ All earlier Hrafn recruits, each circled in a class photo, each lost a trend-era
 
 ## 7. The seventh city (Greenwich lean `[P][H#10]`)
 
-- **What it was `[P]`:** the region's Cosmic + Time city: a clock tower and an old royal observatory where the world's time was measured. It was a trend-era League city: Ari's jacket has seven patches; the old poster has seven dots filled `[P]`.
+- **What it was `[P]`:** the region's Cosmic + Time city: a clock tower and an old royal observatory where the world's time was measured. It was a trend-era League city: Ari's jacket has seven patch slots, the seventh now empty; the old poster has seven dots filled `[P]`.
 - **Why it was chosen `[H#10][P]`:** the founders needed one open vent to bleed the overflow on Day 0. Its node site was marked "no node" in advance: **"Bleed site 7: no node."**
 - **At 23:07:** its vent opened uncapped. The city was swallowed. Its people were taken, because an uncapped vent is a deep place, and rebuilt as copies of everyone at once `[P][N#2]`. Every other city only tore.
 - **Now:** a giant dead Fray at the map's west edge. Never entered `[C]`.
@@ -436,7 +436,7 @@ Ten small pieces. None changes a beat, adds a branch, or shows a legendary befor
 
 | # | Piece | Where it's found | Text | Hook it feeds |
 |---|---|---|---|---|
-| D1 | **Ward pamphlet "Your Familiar and You"** | Hometown booth, +3 months (take one) | "Q: Can I release my familiar? A: No familiar is ever released. Re-homed familiars keep helping. Q: What is the static? A: Launch noise. It's normal. Q: Why can't I bind the big ones? A: Your Threads can't hold that much data yet." | Shelters (hook 18), skim, static (hook 5). Every answer is true. |
+| D1 | **Ward pamphlet "Your Familiar and You"** | Hometown booth, +3 months (take one) | "Q: Can I release my familiar? A: No familiar is ever released. Re-homed familiars keep helping. Q: What is the static? A: Launch noise. It's normal. Q: Why can't I bind the big ones? A: Your Threads can't hold that much data yet." | Shelters (hook 18), skim, static (hook 5). Every answer is true (the "launch" was patch day, and the noise is real). |
 | D2 | **Prototype 0 sticker** | Tutorial close-up on Hrafn's device; the manual's back page | Sticker: "PROTOTYPE 0. DO NOT NETWORK." Manual's back page: "A bound familiar is never lost. A loose one is never gone." | The instant bind (hook 8); amber Unbound prototypes; data can't be deleted. |
 | D3 | **Re-homing receipt** | Key item from any shelter re-home | "Thank you, Keeper. Placement: N1-B3." The code matches the city's node number (N1 Reykjavík ... N6 Prague). The bay number counts up with each re-home. | Shelter theory; the post-game ledger lines up. |
 | D4 | **Old survey stake** | Crater Road, half-buried by the surveyor's crater | A Ward tag: "SITE 2. NODE: YES. Surveyor: W." | Bird names (hook 4); Wren's job, before you know Wren; "no node" (hook 17). |
@@ -505,7 +505,7 @@ Ten small pieces. None changes a beat, adds a branch, or shows a legendary befor
    - That leaves about 12 days for six cities (with Kári "a day ahead"). Is that intended?
    - The hometown is also in its "autumn state" at +3 months from late May. That is late August.
 2. **The trend-era seventh city.**
-   - Ari's jacket has seven patches, and the poster has seven dots filled.
+   - Ari's jacket has seven patch slots (the seventh empty), and the poster has seven dots filled.
    - Did site 7 have a trend-era arena and Warden? If so, who held it, and did they fall with the city?
    - Lean: leave the Warden unnamed and never shown.
 3. **Who are the Ward's founders?** The route A text says Hrafn and "other Kith engineers"; N10 says "Kith's founders". Kith HQ has the founders' desks. Lean: Kith's own founding board.
@@ -539,3 +539,16 @@ Ten small pieces. None changes a beat, adds a branch, or shows a legendary befor
 9. Post-game script ends at PG-22.
 10. Story time: +3 months at City 1 (late August), Akihabara about +5 months (Ari: "Five months. Feels like ten years."), Prague about +6 months (November); Hrafn at the ceremony: "Half a year ago, the world tore."
 Still open for r: Sól's own familiar, the seventh city's trend-era arena, the Ward founders' exact makeup, the tallied-pick total, Kith's logo design, credits placement.
+
+## Changes in v3
+
+- F1: the key's row says why it exists (a holder dying in the seat breaks the core inward; the key lets it go gently) and that Wren's is a copy of a founder's drive; rule 4's first-holder exception added to "The holder" row and the Ward/League entry.
+- F2: off-network prototypes do not skim, and still fail on legendaries (was "the skim still applies").
+- F3: gold flecks read only as "a pressure spike on a strong Keeper", broadcast to every device; nobody but you sees the gold.
+- S1: Skypiea's bell rings for true things said about what's already happened.
+- S8: seams were drawn to the summit before patch day; nodes went on them after.
+- S13: pamphlet note, the "launch" was patch day and the noise is real.
+- Nitpick 1: Ari's line is "Five months. Feels like ten years."; Ari held the seat about five months.
+- Nitpick 2: Hrafn's Senku stays stage 1 for the whole main game; both evolutions are post-game.
+- Nitpick 5: Ari's jacket has seven patch slots with the seventh empty (seventh city entry, echo list).
+- Nitpick 10/13: engineer line is "We all built to the plans. Hrafn quit first, and built the Ward." ("Hrafn just stayed" deleted).

@@ -369,6 +369,10 @@
         [
          "mentor",
          "Get behind me!"
+        ],
+        [
+         "mentor",
+         "Look after each other."
         ]
        ],
        "fx": [
@@ -381,12 +385,6 @@
         "mentor"
        ],
        "cap": "Hrafn leaves that night. The manual stays.",
-       "say": [
-        [
-         "mentor",
-         "Look after each other."
-        ]
-       ],
        "close": true
       }
      ]

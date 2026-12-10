@@ -29,7 +29,7 @@ Draft for r. Built on Route A v3. Nothing here is final. Tags: `[C]` canon (r de
 
 ### Post-game systems (read these first)
 
-1. **How the player keeps their box** `[C][A#69]`. Every familiar you bound is bound to your device, not your body. Kári picks the device up, so your box comes with them, whole: party, box, levels, Fidelity, held items. Kári's own mirror team (Prague party, about Lv 58-60) sits in Kári's save slot `[C]` (saves already have "a slot per playable character"). In the UI the box gets two tabs: **"Yours"** and **"Kári's"**. Party is built from both. Your bag (Threads, items, badges, Sól's map, the class photo) comes with the device `[P]`. The badge case keeps your six badges; Kári earned none of their own.
+1. **How the player keeps their box** `[C][A#69]`. Every familiar you bound is bound to you; the device carries the threads, and they answer Kári because you bonded (rule 6). Kári picks the device up, so your box comes with them, whole: party, box, levels, Fidelity, held items. Kári's own mirror team (Prague party, about Lv 58-60) sits in Kári's save slot `[C]` (saves already have "a slot per playable character"). In the UI the box gets two tabs: **"Yours"** and **"Kári's"**. Party is built from both. Your bag (Threads, items, badges, Sól's map, the class photo) comes with the device `[P]`. The badge case keeps your six badges; Kári's own badge case stays in Kári's slot.
 2. **The static never stops** `[C][A#69]`. Rule 8: the static is pressure near you, and with every vent uncontrolled, pressure is everywhere. It is the loudest it has ever been in the hall and settles to a constant hiss elsewhere. **It is grey now: the gold is gone** (the key was used up). It now works as a **compass** `[P]` (critique K10): in each Knot it swells toward the heart, like the Prague maze. The Ward app popup "Signal: launch noise. Please ignore." is gone. In its place: **"Network unavailable."** The boot screen says **"Familiar v1.0"** (hook 7) `[P]`.
 3. **Story binds** `[P][H#8]`. The skim is gone, so Threads can hold legendaries. Every named legendary and mythical in this chapter is a **story bind**: it never faints. At 0 HP it **unravels**, and you perform the stitch, the same motion as the patch-day bind and OPEN (flick open, draw the thread like a sword, stitch). No dice roll, no Thread spent. If you lose, it reforms at the Knot heart and you retry from the heart's door with no penalty. Research: the meaning is in the binding, not the grind. Normal strays still use the bind odds; open question 5 asks whether all Threads get a post-game boost. **Build:** a battle-end hook (at 0 HP: end the battle, run the stitch cutscene, add to the box), not an engine rule.
 4. **The map is the quest log** `[P]`. Sól's map gets the **gold anchor view** (PG-5): your bonds as gold threads, the six Knots as red tangles, the dead city as a dark smear, and a tear running out from the summit. Binding a Knot's legendary turns its tangle gold. Sól circles the next Knot in red pen after PG-7. There is no other quest list.
@@ -91,7 +91,7 @@ Every "after" look is a **client-side overlay** on the existing maps `[P]` (crit
 | 12 | **Cape Town, Skypiea (Knot 3)** | Skypiea's cloud island sits lower over Table Mountain. The beasts' straight migration line is broken: herds mill in circles on the plains. The golden bell (egg 12). | Head keeper | Biotope 1 heal (Komatsu still says "Itadakimasu") |
 | 13 | **Hometown lighthouse** (return) | Sól's table covered in printouts. | Sól | Viti |
 | 14 | **Akihabara, Night City megabuilding (Knot 4)** | **Akihabara is dark** `[C]`: no free power. Neon off, trains stopped, megabuildings black. Only the streamer's generator lights one storefront. The Academy City vending machine is dead (kick it: "Even that's off."). Kith's old HQ on emergency lights. | Streamer, former Kith engineer | Streamer's storefront (generator heal) |
-| 15 | **Kyoto: arena cells, Seireitei, Knot 5 (under the Bone-Eater's Well)** | Every lantern out. The arena half-collapsed where Sukuna and Aizen broke free; two empty frost-marked pedestals. Cells under the arena standing open `[N#6]`. The rehearsal street's tear has spread a block. | Wren, shrine priestess | Hikawa Shrine heal |
+| 15 | **Kyoto: arena cells, Seireitei, Knot 5 (under the Bone-Eater's Well)** | Every lantern out. The arena half-collapsed where Sukuna and Aizen broke free; two empty frost-marked pedestals. The white tower's cell doors standing open `[N#6]`. The rehearsal street's tear has spread a block. | Wren, shrine priestess | Hikawa Shrine heal |
 | 16 | **Prague: Kinderheim 511, the unnumbered door (Knot 6)** | Thicker red mist (styled as mist and thread, never realistic blood). Revenants more common. The maze's static guide is useless: static everywhere. | Aristocrat | Anteiku café |
 | 17 | **Summit road** | The observatory telescope (cipher). Metro Man (egg 29). Sailor Moon at the lookout. | none | Summit gatehouse heal (a Ward medic who stayed) |
 | 18 | **The dead city's rim** | Seen, never entered `[C][H#10]`. The frozen clock at 23:07. Human-looking strays drift closer than before; Threads slide off ("Nothing answers.") `[N#2]`. | Wren | none |
@@ -222,7 +222,7 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
 - **Lines**
   - Ari (V): "I didn't know about any key. I'm sorry." `[P][N#2]` (Route A beat 74)
   - Ari (T): "I was going to take it back once I'd rested."
-  - Ari (T): "Half a year nearly took me. I thought you'd have longer." `[P][H#2]` (true; fits Hrafn's "You'd have lasted years"; no new rule)
+  - Ari (T): "Five months nearly took me. I thought you'd have longer." `[P][H#2]` (true; fits Hrafn's "You'd have lasted years"; no new rule)
   - Familiar-you (T): Resolve "We stopped them. You're free now." / Pride "I beat you. Fair and square." / Bond "You can rest now. Trust me."
   - Ari doesn't correct it. Ari's Goku steps up beside familiar-you and stands guard with it, facing out.
   - Ari (T): "Find me in the yard when you want a match. No title."
@@ -279,9 +279,9 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
   4. **Pressure pockets:** two.
   5. **The heart.** The ruined shrine by the giant golden bell (egg 12). Enel lounges on a drum.
 - **Heart scene**
-  - Scan: **"ENEL. Hears everything up here."** **The bell rings once** (it "rings when something true is said up here").
+  - Scan: **"ENEL. Heard everything up here."** **The bell rings once** (it "rings when something true is said about what's already happened").
   - Familiar-you steps in front of Kári and faces out. No text. **The bell stays silent** `[P]`.
-  - Scan: **"ENEL. Hears what you won't say."** The bell rings again.
+  - Scan: **"ENEL. Heard what you wouldn't say."** The bell rings again.
 - **Battle:** Enel Lv 74, story bind. In the stitch, the device shows, for a frame, the old Cape Town message crossed out: ~~"Your Threads can't hold that much data yet."~~ `[P][H#8][K5]`
 - **After:** "KNOT 3 ANCHORED". Head keeper (T): "The herds stopped walking the line. They don't know where to go." Rematch unlocks. Device message from Sól (T): "Come home. It opened."
 
@@ -325,9 +325,9 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
 - **Optional, Kith HQ:** a former Kith engineer on the emergency-lit floor (route trainer, section 5). The "BALANCE (do not touch)" binder is still on the desk (egg 30).
 
 ### PG-15. Wren is free `[C][N#6][A#77]`
-- **When:** arrival in Kyoto. **Where:** the arena's cells, then the torn Seireitei street. **Who:** Wren, Wren's Takemichi, Kári, familiar-you.
+- **When:** arrival in Kyoto. **Where:** the white tower's cells, then the torn Seireitei street. **Who:** Wren, Wren's Takemichi, Kári, familiar-you.
 - **Shots**
-  1. The cells under the half-collapsed arena, every door standing open. Wren's cell empty, a tally of days scratched on the wall. Beside the cells, the Ward's evidence case stands open: it ran on node power too. (That's how Wren has Takemichi back.)
+  1. The white tower's cells beside the half-collapsed arena, every door standing open, the cyan locks dark. Wren's cell empty, a tally of days scratched on the wall. Beside the cells, the Ward's evidence case stands open: it ran on node power too. (That's how Wren has Takemichi back.)
   2. The two frost-marked pedestals where Sukuna and Aizen were frozen, empty.
   3. Out on the rehearsal street, the tear has spread a block. Wren on a rooftop, firing flares, Takemichi beside them, herding two huge shapes away from the houses and down into the Knot.
   4. Wren drops down. Sees Kári. Then sees familiar-you. Stops.
@@ -337,6 +337,7 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
   - Wren looks at it for a long time. Wren doesn't correct it.
   - Wren (V): "I was right about them. I was wrong about this." `[C]`
   - Wren (V): "I never read what the key cost. I should have." `[H#3]`
+  - Wren (V): "I copied a founder's drive the night I ran. They never checked." `[P]` (how a surveyor had the key; debunk S6)
   - Wren (V): "They're under the Well. Help me hold them."
 - **Wren joins as a guest ally** for Knot 5 and the rim.
 
@@ -426,8 +427,12 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
   9. Kári (V): "No. And I'm taking the plans."
   10. Hrafn (V): "They're on me. Data can't be deleted, Kári. Only held." `[P][H#6]`
 - **Battle:** Kári vs Hrafn (section 5). Kári is angry, not forgiving `[C]`.
-- **After the battle** (2 boxes)
+- **After the battle** (6 boxes)
   - Hrafn hands over the folder. Hrafn (V): "Hold them, then. Someone has to."
+  - Kári (V), the folder in hand: "Why build it at all?"
+  - Hrafn (V): "The Knots were still forming. Nothing to tie yet. The core bought time." `[P]` (true: on patch day nothing had pooled into Knots yet; the core was the stopgap, the post-game is the cure; debunk F2)
+  - Hrafn (V): "Familiars hold nodes. Only a person can hold the core." `[P]` (debunk F2)
+  - Hrafn (V): "A dying holder breaks it inward. The key lets it go gently." `[P]` (rule 5; debunk F1)
   - Hrafn (V): "The last Knot is under the seat. Bind it."
 - **Shot:** Hrafn looks at the empty seat and does not sit in it. Cut.
 - Kári now carries **the founders' plans** (key item). Description: "The core, and how to build it again. Can't be deleted. Only held." Kári holds the plans the way a bind holds a thread: the post-game's theme in one item.
@@ -453,7 +458,7 @@ Format: **when / where / who**, then **shots** (what we see; sets and effects na
 ### PG-22. The light `[C][P][A#79]` (solo)
 - **When:** 23:07. **Where:** lighthouse hill. **Who:** Kári, Sól, Viti, familiar-you, your starter, Kári's starter (and the third starter, if you bound it in Prague).
 - **Shots**
-  1. The hill at dusk. Sól sits on the grass. The starters sit together.
+  1. The hill after dark (late November: the sun went down hours ago; Viti lights the lamp at 23:07 out of habit, not at sunset). Sól sits on the grass. The starters sit together.
   2. In the lighthouse, Viti strikes the lamp at 23:07. The light comes on and sweeps the bay, over the torn sky, over Reykjavík. It stays on.
   3. Familiar-you stands at Kári's side, looking at the light, certain to the end. Its last line (T):
      - Resolve: **"We stopped them."**
@@ -649,7 +654,7 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 | Kid in the Mr. Satan T-shirt | Coast road | Unshakeable fan | `mr-satan` 60 | "He's been training. He says." |
 | The fisherman | Coast road | Patient, dry | `murata` 61, `giyu` 63 | "Murata made a friend." |
 | A Ward Keeper with no Ward | Northern Plateau gatehouse | Still in uniform out of habit | `todoroki` 64, `rem` 64, `emilia` 65 | "Gate's open. Nobody to guard it from." |
-| Former Kith engineer | Kith HQ, Akihabara | Tired, honest | `misaka` 69, `kirito` 69, `zero-two` 70, `lucy` 71 | "We all signed the plans. Hrafn quit first, and built the Ward." `[N#10]` |
+| Former Kith engineer | Kith HQ, Akihabara | Tired, honest | `misaka` 69, `kirito` 69, `zero-two` 70, `lucy` 71 | "We all built to the plans. Hrafn quit first, and built the Ward." `[N#10]` |
 | Revenant hunter | Prague, Charles Bridge | Grim joker | `yor` 72, `kaneki` 73, `guts` 74 | "The bridge where you two fought? I hear things." |
 | A Ward medic who stayed | Summit gatehouse | Stayed to heal anyone | (no battle; heals) | "Somebody has to keep the kettle on up here." |
 
@@ -670,7 +675,7 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 - Mara (T): "We were kept in case the top fell. It fell anyway."
 - Teo (T): "It all made sense at the ceremony. I hated that it did."
 
-**Ari** `[P]` (the school yard, where the trend-era battles happened in empty air): Ari's trend-era team plus Ultra Instinct Goku 88. No title on the line. After (T): "Good. That's how it should have felt." Reward: Ari's trend-era League jacket (cosmetic) with **seven** badge patches; the seventh is picked off, and only its stitch holes remain. The holes are stitch-alphabet glyphs: a second way to read the seventh city's name `[P][H#10][name]`.
+**Ari** `[P]` (the school yard, where the trend-era battles happened in empty air): Ari's trend-era team plus Ultra Instinct Goku 88. No title on the line. After (T): "Good. That's how it should have felt." Reward: Ari's trend-era League jacket (cosmetic) with **six** badge patches and an empty seventh slot, where only stitch holes remain (matches the prologue poster). The holes are stitch-alphabet glyphs: a second way to read the seventh city's name `[P][H#10][name]`.
 
 **Wren** `[P]` (the rim, any time after PG-19): Takemichi-led team, Lv 80-82. After (T): "Still here. Still watching."
 
@@ -718,7 +723,7 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 | **The streamer** | Akihabara guide; chat as a hint system. | Headset, hoodie, a generator humming behind. | "Chat's usually wrong." |
 | **The aristocrat** | Binds their old rival's copy. | Old-money coat, the trend-era ranking board in their pocket. | "Turns out I was close enough." |
 | **The four** | Silent in PG-3; rematches after. | As in the Circle file. | Teo: "It all made sense at the ceremony. I hated that it did." |
-| **Former Kith engineer** | Lore trainer at Kith HQ. | Kith lanyard, a mug that says "v0.9". | "We all signed the plans. Hrafn quit first, and built the Ward." |
+| **Former Kith engineer** | Lore trainer at Kith HQ. | Kith lanyard, a mug that says "v0.9". | "We all built to the plans. Hrafn quit first, and built the Ward." |
 
 ---
 
@@ -730,13 +735,13 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 |---|---|---|
 | The device roars in the hall and hisses forever after, grey, with "The gold is gone." | The static was always pressure; with no nodes, pressure is everywhere. The hero's silence was never safety. | `[C]` critique P1 |
 | "Familiar v1.0" on first boot | "It isn't finished." It's finished now: the system has rebuilt its first Keeper. Never said aloud. | hook 7 |
-| "Network unavailable." replaces "launch noise" | There never was any noise. | `[P]` |
+| "Network unavailable." replaces "launch noise" | The "launch" was patch day. The noise was true. The Ward chose its words; it never lied. | `[P]` |
 | Shelter doors swing outward; the ledger | Re-homed familiars were batteries next to the nodes. | hook 18 `[H#9]` |
 | Anchor view: "ANCHORS: [n]" | Your play still holds the world. Compare counts. | `[P]` |
 | "LOOSE THREADS: 1" then "0" on the hill | You were the last loose thread (bookends line 1 on the coast road). | static lines 10, 11 |
 | Lagoon warm, volcano unscheduled, herds milling, Akihabara dark, lanterns out | Every city's clue was the node, and the nodes are dead. | city clues `[C]` |
 | Magma surges warned by the static | The post-game teaches you to trust the warning you were told to ignore. | `[P]` |
-| Skypiea's bell rings for Enel's scan lines, and stays silent when familiar-you steps forward | The bell "rings when something true is said". | egg 12 `[P]` |
+| Skypiea's bell rings for Enel's scan lines, and stays silent when familiar-you steps forward | The bell "rings when something true is said about what's already happened". | egg 12 `[P]` |
 | Device view shows the true path through Aizen's illusion | The device was the one honest thing in the game. | `[P]` |
 | The aristocrat binds their rival ("Nothing takes a cut now. It held.") | Rule 6: a copy answers someone it bonded with, once the thread is un-skimmed. Rivals bond. | `[N#2]` `[P]` |
 | Rim strays: "Looks: familiar." | The dead city's people, rebuilt as everyone at once. The game's title on a dex page. | hook 19 `[N#2]` |
@@ -746,7 +751,7 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 | "sorry." at the summit on Sól's map | Sól owns it, in one word. | egg 32 |
 | The K sticker moved from Ari's poster to your class photo | Kári's hero changed. No one says so. | hook 3 `[P]` |
 | Your class photo, circled, beside Ari's | You were the next recruit. Who circles them is never said. | hook 11 |
-| Ari's jacket: seven patches, one picked off | The trend-era League had seven cities. | critique egg `[P][H#10]` |
+| Ari's jacket: six patches and an empty seventh slot (stitch holes) | The trend-era League had seven cities. | critique egg `[P][H#10]` |
 | Kyoto Jujutsu High door note: "Back soon. Don't wait up. G." | Gojo comes back, under the seat. After PG-21, the note reads "Back. G." `[P]` (Route A v3 moved Gojo off Ari's team, so this replaces perception hook 20's reading) | egg 20 |
 | The founders' plans "can't be deleted, only held" | Rule 1 again: data can be anchored, never deleted. Kári holds the plans the way a bind holds a thread. | `[H#6]` `[P]` |
 
@@ -768,7 +773,7 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 
 **Solo scenes (story-instance place, swappable sets, per research and critique round 2):** PG-1 hall, PG-2 antechamber, PG-3 walk-out, PG-7 the hill, PG-13 Sól's table, PG-20 Hrafn, PG-21 the seat, PG-22 the light. **Every Knot interior is a per-player instance** `[P]` so each player has their own legendary and nobody walks through anyone's heart scene. Knot entrances (seam gates) sit in the shared world.
 
-**Cutscenes:** 22 scenes. Wordless: PG-1 (about 30 s, first input within 5 s), PG-3 (about 45 s, player-walked), PG-5 (20 s, player-panned). Longest talky beat: PG-20 (10 boxes before the battle, 2 after). Average scene: 4 to 6 boxes. No three talky beats in a row: PG-4 (battles) sits between PG-2 and PG-5; PG-13 sits between two Knots; PG-20 leads straight into a battle.
+**Cutscenes:** 22 scenes. Wordless: PG-1 (about 30 s, first input within 5 s), PG-3 (about 45 s, player-walked), PG-5 (20 s, player-panned). Longest talky beat: PG-20 (10 boxes before the battle, 6 after). Average scene: 4 to 6 boxes. No three talky beats in a row: PG-4 (battles) sits between PG-2 and PG-5; PG-13 sits between two Knots; PG-20 leads straight into a battle.
 
 **Voiced boxes (voice only Sól, Kári, Hrafn, Ari, Wren)**
 
@@ -776,10 +781,10 @@ Why Hrafn's team `[P]`: every member is a caretaker who uses a machine or a chil
 |---|---|---|
 | Ari | 4 | note x3 (PG-2), "I didn't know about any key." (PG-8) |
 | Sól | 9 | PG-7 x4, PG-13 x5 |
-| Kári | 2 | PG-13 x1, PG-20 x1 (the pick is text) |
-| Hrafn | 9 | PG-20 |
-| Wren | 9 | PG-15 x4, PG-16 x1, PG-19 x3 (+1 if the name flag) |
-| **Total** | **33-34** | every line 15 words or fewer |
+| Kári | 3 | PG-13 x1, PG-20 x2 (the pick is text) |
+| Hrafn | 12 | PG-20 |
+| Wren | 10 | PG-15 x5, PG-16 x1, PG-19 x3 (+1 if the name flag) |
+| **Total** | **38-39** | every line 15 words or fewer |
 
 Everything else is text: familiar-you (6 scenes x 3 variants = 18 lines), legendaries as device scan text (one or two each), one spoken line each for the four gag mythicals, townsfolk, Wardens.
 
@@ -814,7 +819,7 @@ Everything else is text: familiar-you (6 scenes x 3 variants = 18 lines), legend
 
 ## 10. Open questions for r
 
-1. **Does Kári talk?** Lean: three lines in the whole post-game (PG-13, the pick, PG-20), silent otherwise, so the player can still feel like the protagonist.
+1. **Does Kári talk?** Lean: four voiced lines in the whole post-game (PG-13, PG-20 x2; the pick is text), silent otherwise, so the player can still feel like the protagonist.
 2. **Truth layer timing.** Route A spreads the layers (start, after Knot 3, before the last Knot): about minutes 3, 110 and 210. Research says land them all in the first hour. Lean: keep Route A's spread, with Knots short enough that layer 2 lands by about hour 2.
 3. **Familiar-you's types and kit** (Resolve Light, Pride Fire, Bond Spirit, all with Neutral)? New character, so it's yours to set.
 4. **Story binds** (no dice for named legendaries): OK, or keep normal odds with a Silk Thread?
@@ -829,7 +834,7 @@ Everything else is text: familiar-you (6 scenes x 3 variants = 18 lines), legend
 13. **The Skypiea bell.** Familiar-you no longer speaks at Knot hearts, so the bell's "silent for familiar-you" beat now happens when it steps forward wordlessly. Keep that, or allow familiar-you one line at Skypiea as a seventh speaking scene?
 14. **Credits.** Kept where route A puts them (after the ending, straight into PG-1). The critique asked to move the full credits to after PG-22; see the Circle file's OQ 14.
 
-*Everything tagged `[H#n]` moves if r changes that pick: #1 (Hrafn knew the key existed but never knew a copy was loose: PG-20 line 1), #2 (the drain: the note, Ari's "Half a year nearly took me"), #3 (the key's cost page: PG-13, Wren's "never read what it cost"), #6 (data held, not deleted: the plans), #7 (villains tear: the Akainu and Kyoto gimmicks), #8 (the skim and the cap: every legendary bind in this file), #9 (shelters as batteries: PG-4, the ledger, the Akihabara power puzzle), #10 (the seventh city: the rim, the name quest, Ari's jacket), #11 (Kári as backup: Kári's PG-13 line, Hrafn's "You trained for this").*
+*Everything tagged `[H#n]` moves if r changes that pick: #1 (Hrafn knew the key existed but never knew a copy was loose: PG-20 line 1), #2 (the drain: the note, Ari's "Five months nearly took me"), #3 (the key's cost page: PG-13, Wren's "never read what it cost"), #6 (data held, not deleted: the plans), #7 (villains tear: the Akainu and Kyoto gimmicks), #8 (the skim and the cap: every legendary bind in this file), #9 (shelters as batteries: PG-4, the ledger, the Akihabara power puzzle), #10 (the seventh city: the rim, the name quest, Ari's jacket), #11 (Kári as backup: Kári's PG-13 line, Hrafn's "You trained for this").*
 
 ---
 
@@ -856,3 +861,18 @@ Everything else is text: familiar-you (6 scenes x 3 variants = 18 lines), legend
 - Circle 5: PG-2 finds your bag on the antechamber bench and the cork-board copy, one corner torn; "Circle lockers" removed everywhere.
 - Brief: PG numbering fixed: the mood table now matches the script (PG-1 to PG-22; no PG-23) and "After PG-22 everything is open".
 - Brief: wild strays first form only in every Knot and summit table (scripted legendaries keep their story forms); "Hrafn just stayed" is now "Hrafn quit first, and built the Ward."; credits kept where route A puts them (OQ 14).
+
+## Changes in v3
+
+- F1/F2: PG-20 after the battle, Kári (V) "Why build it at all?", then Hrafn (V) "The Knots were still forming. Nothing to tie yet. The core bought time." / "Familiars hold nodes. Only a person can hold the core." / "A dying holder breaks it inward. The key lets it go gently." (beat 78). Kept after the battle so the pre-battle beat stays at 10 boxes.
+- S1: Enel scans are past tense ("Heard everything up here." / "Heard what you wouldn't say."); the bell's rule quoted as "about what's already happened" (PG-12, clue table).
+- S6: PG-15, Wren (V) "I copied a founder's drive the night I ran. They never checked."
+- S9: system 1, bonds are to you; the device carries the threads, and they answer Kári because you bonded.
+- S13: clue table, "launch noise" means "The 'launch' was patch day. The noise was true."
+- Nitpick 1: Ari's PG-8 line is "Five months nearly took me." (was "Half a year").
+- Nitpick 5: Ari's jacket has six patches and an empty seventh slot with stitch holes (reward, clue table).
+- Nitpick 6: Kári's own badge case stays in Kári's slot (was "Kári earned none of their own").
+- Nitpick 7: Wren's cell is the white tower (places 15, PG-15), matching Kyoto.
+- Nitpick 8: PG-22 is "after dark"; Viti lights the lamp at 23:07 out of habit, not at dusk. The 23:07 log stays (hook 16).
+- Nitpick 10: the engineer says "We all built to the plans." (two places).
+- Voice table: Kári 3, Hrafn 12, Wren 10, total 38-39; OQ 1 updated.

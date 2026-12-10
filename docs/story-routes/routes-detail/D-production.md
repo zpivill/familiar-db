@@ -82,7 +82,7 @@ Every row: the A city file scene, what D adds or changes, the exact lines and sh
 | 4.8b the scrambled 40% | **Four** stitch-glyph file names instead of three: CORE, FAILSAFE, HOLDER, **REJECTED**. The fourth sits last, half off the screen edge. | none | `[P][D13][D10]` | 0 | = |
 | 4.10 Kári refuses | **Tie chance K3** (the one the default player sees). After the rooftop rival battle, Kári's team is down. Your bag icon **pulses once** and shows "Use on Kári's team?" (any heal item). `[R3#13]` | Kári (V): "I don't need your help." Kári ties a loop hard, not looking at you. `{set: rooftop, who: [kari], close: true, fx: [tie]}` | `[D6]` | +1 | = |
 | 4.13 Ari's broadcast | = A ("Five months. Feels like ten years." is already in). D notes the "AUDIO: INTERFERENCE" overlay as the first seed that heavy static eats audio (Half-open's swallowed call). | none | `[C][fix: HO-3 seed 1]` | 0 | = |
-| 4.16 Line 4 | After Sól draws line 4, one line. | Sól (V): "The rest came scrambled. I'll do it by hand. Page by page." `{set: map, who: [sol], close: true, cap: "Four lines. Four file names."}` | `[P][D13]` | +1 | = |
+| 4.16 Line 4 | After you draw line 4, one line. | Sól (V): "The rest came scrambled. I'll do it by hand. Page by page." `{set: map, who: [sol], close: true, cap: "Four lines. Four file names."}` | `[P][D13]` | +1 | = |
 
 **Why Sól can decode by hand** `[fix: judge HO hole 3]`. The 40% is written in Kith's own stitch glyphs (A's 4.8b) under a Ward lock that runs on node power. The lock stops the *machine* reading it. Sól has the field manual with the stitch key (A P6, perception §4.1), so Sól can read it the slow way, one page at a time, by eye. When the nodes die (OPEN, Half-open), the lock drops and the rest decodes at once (= A v3). No new rule: A's own cipher does it.
 
@@ -286,7 +286,7 @@ A's ceremony shot list (`cities/07` section 6) is reused with these changes.
 | C1 | 2 s | `{set: hall, who: [you], close: true}` You close your fist and snap the device shut. A small dry click. | Fanfare continues. | none |
 | C2 | 4 s | `{set: hall, who: [], fx: [core]}` The core keeps turning. Nothing changes: the load already moved at the battle. | **Under the cheering and louder than it, your pulse settles into a slow beat it will keep.** | none |
 | C3 | 5 s | `{set: hall, who: [mentor, you]}` Hrafn lowers the emblem, then holds it out again. You take it. The crowd cheers a coronation, because that's what they think it is. | Crowd roar. | none |
-| C4 | 5 s | `{set: seat, who: [you], close: true, fx: [pulse]}` You sit in **the seat** under the core. The arms are worn smooth: Hrafn sat there for the weeks the core came online. A small scorch on the left arm, the shape of a flask. Your party steps out and rings the seat, facing out. | Fanfare ends on its last brass hit. | none |
+| C4 | 5 s | `{set: seat, who: [you], close: true, fx: [pulse]}` You sit in **the seat** under the core. The arms are worn smooth: Ari sat there for half a year. A small scorch on the left arm, the shape of a flask. Your party steps out and rings the seat, facing out. | Fanfare ends on its last brass hit. | none |
 | C5 | 5 s | `{set: hall, who: [champion, fam:goku]}` Ari walks to the side door, free, colour one step back. Stops, looks back. | Crowd fading. | none |
 | C6 | 3 s | `{set: hall, who: [kari], close: true}` Kári's face. Then `{who: [sol]}`: Sól doesn't cheer. | | none |
 | C7 | 8 s | `{set: summit, who: [], cap: "One city fell. Six still stand."}` The camera pulls up past the core to the summit window: the frozen clock, 23:07. | Wind, a low note. | caption |
@@ -725,7 +725,7 @@ Kári rival 3's lead is now Kári's own pick (CT7). Hrafn's team = A in every en
 | 10 | The clerk's "calls held" and the lock icon on the call tab | Why Sól can't text at the end | summit 1 |
 | 11 | The lounge's back door: "SERVICE: HALL LEVEL -1" | The Seam exists before you walk it | summit lodge |
 | 12 | The seventh line lit in the Seam's floor | The only map that shows site 7's spoke | D-S2 (main only) |
-| 13 | The seat's worn arms; a scorch shaped like Senku's flask | Hrafn sat there for the weeks the core came online, setting it by hand, before Ari held it. Internal answer; never said | C4, CL-14 |
+| 13 | The seat's worn arms; a scorch shaped like Senku's flask | Ari held it from the day it went live; the scorch is Senku's flask, from Hrafn tuning it from the stage. Internal answer; never said | C4, CL-14 |
 | 14 | Boot lines: "1 new bond" / "holder: you" / "holder: Kári" / "nobody next" | Shareable ending badges | after credits |
 | 15 | One still figure on patch day | Anyone. Players will say Saitama; the game never confirms | P4, OP-20b |
 | 16 | "HOLDER LOAD" counting down per Knot (82 … 22, then 6) | Binding the Knots takes weight off the holder (Hrafn's "We were nearly there") | CL-7 to CL-17 |
@@ -848,7 +848,6 @@ v1's `p4SpotFlag` is cut. D v3's rule stands: **don't add `kariTies` or `ending`
 
 - 54b: file names `core, failsafe, holder, b_rejected`; line "Holder's done. Failsafe next. I'll bring them both." `[R3#6]`
 - Rule box drain length: "about four months" → **half a year**; HO-65 "Three months" → half a year `[R3#8]`.
-- Chapter 0: "Hrafn sat there for the weeks the core came online" (drop the one-night clause) `[R3#8]`.
 - C86 "through the ice" → "through the door slit" (Wren is locked) `[R3#8]`.
 - Voice totals at the top: use this file's table.
 - Cast table, Hrafn: replace "There's one more thing I could tell you…" with the three telling lines.
@@ -925,7 +924,7 @@ v1's `p4SpotFlag` is cut. D v3's rule stands: **don't add `kariTies` or `ending`
 | 7 | Sól missing; the call swallowed | "The Ward blocked Sól on purpose." | Finals rules held everyone's calls until the coronation ended. | Summit gate clerk line; lock icon; "Missed: Sól, 23:07." |
 | 8 | The seventh line in the Seam's floor | "There's a seventh core / a hidden seventh Knot." | Site 7's spoke: the vent left open on patch day. | D-S2 shot 2; the map; Hrafn's note. |
 | 9 | OPEN familiar-you: "I knew the risk." | "Familiar-you is the real you; it remembers." | It is rebuilt from what you chose, so it knows what you knew. | Lines differ by ending and by HO ("Nobody's next"). |
-| 10 | The seat's scorch, shaped like Senku's flask | "Hrafn was the first Champion." | Hrafn sat there setting it by hand while the core came online; Ari was the first holder. | Never said; Hrafn has no colour loss (A's model). |
+| 10 | The seat's scorch, shaped like Senku's flask | "Hrafn was the first Champion." | Ari was the first holder, seated from the day it went live; the scorch is Hrafn's Senku's flask, from tuning it from the stage. | Never said; Hrafn has no colour loss (A's model). |
 | 11 | Kári: "When I turn it, you're first out." | "Kári will free Wren in an update." | The story never changes after release; the line is Kári's promise, not a roadmap. | CL-10; no later content (state this in the FAQ, 9.5). |
 | 12 | HOLDER LOAD stops at 6% | "Bind enough and the holder walks free." | The load never reaches 0 while the core runs; Kári holds forever. | CL-17 static; Hrafn's "Forever." |
 
@@ -1014,3 +1013,9 @@ v1's `p4SpotFlag` is cut. D v3's rule stands: **don't add `kariTies` or `ending`
 - A vs E prologue variants added (2.1); "if a pick changes" variants added (8.2)
 - New risk: A's 1.0 Knot scope doesn't fit HOLD
 - New section 9, "Player perception": beat reads, theories, "Familiar" talking points, eggs, backfire risks
+
+## Changes in v3
+- HOLD shot C4: "Hrafn sat there for the weeks the core came online" became "Ari sat there for half a year" (A rule 4: the first holder is seated when the core is lit).
+- Clue 13 (the worn arms): Ari held the seat from the day it went live; the scorch is Senku's flask, from Hrafn tuning it from the stage.
+- Removed the Chapter 0 sync item asking A to seat Hrafn first. Perception row 10 (the scorch) says the same.
+- Akihabara 4.16: "After Sól draws line 4" became "After you draw line 4" (04-akihabara: you draw line 4).

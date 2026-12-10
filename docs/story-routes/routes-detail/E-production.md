@@ -19,7 +19,7 @@ Written 2026-12-10 for r; v2 the same day, after the round-3 critique. Nothing h
 
 **Settled for this plan:** patch day is 23:07 on the last school day of late May; Hrafn's line is "Not tonight. Go home. Stay together."; Ari's drain is colour loss only ("paler", a grey streak); beat numbers follow A v3 (69 device, 70 note, 71 shelters, 72 anchor view, 73 bind yourself, 74 Ari in person, 75 hold the world, 76 Sól, 77 Wren, 78 Hrafn, 79 ending). Cross-route (v2): the Champion's chair is "the seat" everywhere; the post-game has six city Knots (Sukuna and Aizen share the Kyoto Knot) plus the summit Knot under the seat; every Hrafn line is true; familiar-you is never told it was wrong in front of it; Viti is text only; Saitama never appears before the post-game, not even a frame.
 
-**The touch rule (v2, one rule for every HUD beat).** A device reads what touches it (rule 9). The floor bar goes dark only while Hrafn, who carries the prototype, is **touching you**. Distance never dips it, so "near" is never measured.
+**The touch rule (v2, one rule for every HUD beat).** A device reads what touches it (the touch rule, E only) `[D#3]`. The floor bar goes dark only while Hrafn, who carries the prototype, is **touching you**. Distance never dips it, so "near" is never measured.
 
 ---
 
@@ -36,7 +36,7 @@ Written 2026-12-10 for r; v2 the same day, after the round-3 critique. Nothing h
 | 7 | Tutorial | Order ambiguous in A (judge #8) | E's order (bind Senku, then battle the stray with Senku) replaces A's Murata tutorial in City 1's P5. |
 | 8 | Prologue | First-bind time unmeasured (judge #14) | Minute-by-minute plan in 3.1. Own first bind at about 10:45 (A: 10:00), with trims to get back to about 10:15. |
 | 9 | Cast | Viti had about 7 **voiced** lines. Breaks the voiced-cast rule. | Viti is text only, typed slowly, with a voiced greeting sound. |
-| 10 | Prague, rim | E used "Nothing answers." for the Prague Revenant; Prague 6.7 uses "No bond found." | Keep each city file's text: Prague "No bond found.", the rim "Nothing answers." Both fit rule 8. |
+| 10 | Prague, rim | E used "Nothing answers." for the Prague Revenant; Prague 6.7 uses "No bond found." | Keep each city file's text: Prague "No bond found.", the rim "Nothing answers." Both fit A rule 6. |
 | 11 | PG-20 line 1 | A's "I never knew a copy was loose." lands minutes before "What was left." and reads as a lie in full E | Full E: "I never knew Wren had a key. I'd have stopped you." E-lite keeps A's line (a free double meaning). |
 | 12 | Coast road | The Kon kid as a third coast-road trainer changes decided trainers | The Kon kid is a text NPC, no battle. |
 | 13 | Viti's logbook | "Light on." vs the post-game file's "Light lit 23:07" | "Light lit 23:07." everywhere. |
@@ -179,7 +179,7 @@ Each row: the scene in A's city file → what E adds or changes, with exact line
 | 4.8 the proof, step 3: the surge minute | Directly under **PATCH DAY TIMELINE: T0 = 23:07**, one more line, not read aloud: **"T0 to T0+60s: all vents at Knot depth. Advise: indoors."** It makes P3's "Go home. Stay together." a real warning (Hrafn knew the minute, never the place) and seeds why the hill could take a person. | none | (part of A's timeline shot) | `[LITE][S14][D8][H#6]` |
 | 4.8 the proof, step 3: BOUND 2 | Then one more scan loads from the founders' files, not read aloud: **Hrafn's handwritten field report**, paper scanned in (the prototype was never networked). "FIELD REPORT, PROTOTYPE 0. Patch day. Bound: 2. Lighthouse hill. 23:08, 23:08." The "2" is hand-drawn, the same handmade texture as the bracelets. Sól leans in. Then the high-five and the alarm play as A. At the alarm Sól closes the file. | Sól (V): "Two. Where's the second one? Nobody's ever seen it." / Sól (V, at the alarm): "Later. The vents first." | `{set: vault, who: [], cap: "FIELD REPORT. BOUND: 2."}` · `{set: vault, who: [sol], close: true, say: [[sol, "Two. Where's the second one?"]]}` | `[LITE][S9]` |
 | 4.8, if pick #6 stays / changes | **Stays** (patch day is one event that made projections solid): both lines as above. **Changes** (patch day isn't one event): cut the "T0 to T0+60s" line; the field report stays; the private truth needs a new reason the hill took a person (open question 12). | | | `[H#6]` |
-| 4.8 box count | A's 7 + 2 = 9 (cap 10). The two scans are props, not boxes. | | | |
+| 4.8 box count | A's 8 + 2 = 10 (at the cap; trim Sól's "Later. The vents first." to text if any box is added). The two scans are props, not boxes. | | | |
 | 4.13 Ari's broadcast | "Ari's colour washed out, a grey streak" (A's). No change. | | | |
 
 ### 2.6 City 5, Kyoto (Kyoto file)
@@ -194,7 +194,7 @@ Each row: the scene in A's city file → what E adds or changes, with exact line
 
 | A scene | E change | Lines | Shots | Tag |
 |---|---|---|---|---|
-| 6.7 the Revenant | none. A's "They never let anyone close. Nobody can hold them now." and the device's "No bond found." already carry rule 8. | | | `[2R]` |
+| 6.7 the Revenant | none. A's "They never let anyone close. Nobody can hold them now." and the device's "No bond found." already carry A rule 6. | | | `[2R]` |
 | 6.11 Charles Bridge, after "They told me I'm the backup. In case you don't make it." | Kári stops at the lamp, half turned back. Two more lines. Then Kári walks off before you can answer, as A. | Kári (V): "I keep dreaming I missed your hand. On the hill." / Kári (V): "Stupid. I had you." | `{set: bridge, who: [kari], close: true, say: [[kari, "I keep dreaming I missed your hand."]]}` | `[LITE][S12]` |
 | 6.11, if pick #11 stays / changes | **Stays** (Kári is the backup): as above, the backup line leads in. **Changes**: A cuts the backup line, so Kári stops at the lamp unprompted, after A's previous line; the two dream lines are unchanged. | | | `[H#11]` |
 | 6.12 the hug, shot 5 | **Zero** (the strongest touch). For the three seconds of the hug your floor bar drops to nothing; the meter shows only the gold flecks of the key. Hrafn's "Strong reading. Good." plays as A (Hrafn reads the static spike, not the floor). **Pocket gesture three**: after the hug, Hrafn's hand rests on the pocket as they say "Sól will be at the ceremony. So will I." | none new | `{set: gate (gatehouse), who: [mentor, you], cap: "The hug.", fx: [static]}` (HUD shows gold only) | `[FULL][S4][S6]` |
@@ -208,7 +208,7 @@ Each row: the scene in A's city file → what E adds or changes, with exact line
 | Shot 15, the press | Close on your wrist as you draw: the cotton bracelet. | none | `[LITE]` (the bracelet is on screen all game in both) |
 | Shot 19 | The static's sound is gone (A). Full E: the floor bar goes dark too, for the first time since the coast road. | none | `[FULL]` |
 | Shot 20, the dissolve | A's gold-thread lift, then the patch-day effect: a full white frame and **one shutter click**, the only sound inside the silence; six frames of gold thread unspooling. Your bracelet goes with you; nothing lands on the glass but the device. | none | `[FULL][S1][D5]` |
-| Shot 26, Hrafn on the dais | Hrafn lowers the dead emblem (A), then takes the prototype out of their coat. The only lit screen in the hall, seen through Kári's eyes: `BOUND · 2` / `1 · SENKU · 100%` / `2 · — · 0%`. The count doesn't drop: the thread didn't break, there's nothing left on it `[H#4]`. Hrafn looks at it, not at the core. The only time Hrafn's face breaks. Shot grows from 3 s to 6 s. Same layout as the tutorial's held frame (P6). | none | `[FULL][D5]` (r may promote it to `[LITE]`: BOUND 2 already shows the count) |
+| Shot 26, Hrafn on the dais | Hrafn lowers the dead emblem (A), then takes the prototype out of their coat. The only lit screen in the hall, seen through Kári's eyes: `BOUND · 2` / `1 · SENKU · 100%` / `2 · — · 0%`. The count doesn't drop: the thread didn't break, there's nothing left on it `[H#4]`. Hrafn looks at it, not at the core. Hrafn's face breaks. Shot grows from 3 s to 6 s. Same layout as the tutorial's held frame (P6). | none | `[FULL][D5]` (r may promote it to `[LITE]`: BOUND 2 already shows the count) |
 | Shot 32, credits photo | none in either. (E-lite option for r: on the **post-game** title screen only, the class photo gains a faint fourth outline. Not a confirmation.) | | optional `[LITE]` |
 
 ### 2.9 Post-game (post-game file) at a glance
@@ -350,7 +350,7 @@ The scene everything depends on. **6 seconds, nothing graphic, built so a first-
   - Hrafn (V): "Get behind me!" `[C]` (to Sól and Kári; Sól doesn't turn)
   - Senku (bubble, T): "Get excited. This is the dawn of something."
 - **The battle** (full spec in section 4): Senku Lv 6 against **"Stray"**, Lv 1, type "—".
-  - **Turn 1.** Prompt: "Pick a move." Your hit lands. The stray: **Reach** ("The stray reaches toward the light."). Nothing happens. (Points at Viti's lamp and rule 8; reads as a moth.) At 66% a seam opens on its outline: stitch prompt (trace one seam). It closes gold and flashes one image for half a second: **the lamp**.
+  - **Turn 1.** Prompt: "Pick a move." Your hit lands. The stray: **Reach** ("The stray reaches toward the light."). Nothing happens. (Points at Viti's lamp and A rule 6; reads as a moth.) At 66% a seam opens on its outline: stitch prompt (trace one seam). It closes gold and flashes one image for half a second: **the lamp**.
   - **Turn 2.** Your hit. The stray: **Hold On** ("It holds on."). At 33%, a seam: stitch. Image: **the school hallway**.
   - **Turn 3.** Your hit. 0%. The last seam: stitch. Image: **a camera flash**, with the shutter click. Chime. A gold flash blinds the hill.
   - Battle text after (T): "It's bound."
@@ -407,7 +407,7 @@ As A: the manual on Sól's kitchen table ("KITH FAMILIAR, PROTOTYPE 0, FIELD MAN
 - **Shots (added):** `{set: booth, who: [sol], close: true, cap: "File damaged."}`
 - **If VS1 ships without an Archive screen:** the line moves to the device's About page: "Units scanned: 1". (The save already has a dex: see section 7.)
 - **The 000 row and completion (v2):** 000 sits above #001, outside the numbered list. The Seen counter counts it; the completion total ("n / 175") and completion % never do, so completionists can still reach 100%.
-- **First reading:** a launch bug (MissingNo); Sól's phone broke on patch day. **Second:** at first boot the device scanned the hand holding it (rule 9). Entry 000 stays grey in E-lite forever; with Act 3 it fills in the last scene.
+- **First reading:** a launch bug (MissingNo); Sól's phone broke on patch day. **Second:** at first boot the device scanned the hand holding it (the touch rule `[D#3]`). Entry 000 stays grey in E-lite forever; with Act 3 it fills in the last scene.
 
 ---
 
@@ -445,7 +445,7 @@ v1's 40 s device swap at the Krusty Krab is cut. It proved the bar follows *your
   - Viti (T): "Light's on. It stays on now." (A)
   - Viti (T): "Go up the hill. Where else would they come back?" `[FULL][D7]` (replaces "Sól's up the hill. Go on. I'll have tea.")
   - Prop: the hall mirror, still under its dish towel. Examine (T): "A towel over the mirror. It's been there a while."
-- `[2R]` Rule 8: Viti has been up there every night with the lamp, and that is why the second copy is still in one piece.
+- `[2R]` A rule 6: Viti has been up there every night with the lamp, and that is why the second copy is still in one piece.
 
 #### PG-7. Bind yourself `[C][A#73][SOLO]` (Act 3 version first `[FULL][ACT3]`, then E-lite)
 - **When / where / who:** sunset (A). The lighthouse hill, the same spot. Kári, Sól, familiar-you, your starter.
@@ -630,10 +630,10 @@ E-lite adds none. E-lite + Act 3 adds SQ-E2 and SQ-E3. Full E adds SQ-E1 too.
   3. "Showed them where the cups are."
   4. "They laughed at the old joke. Same laugh."
   5. "Took the towel off. Put it back."
-  5b. "Lit a second light. One for each." (v2: the original you gets mourned. From reading this page on, the lighthouse throws **two beams** for the rest of the post-game: one per-player light, no line, inside rule 8's lamp logic.)
+  5b. "Lit a second light. One for each." (v2: the original you gets mourned. From reading this page on, the lighthouse throws **two beams** for the rest of the post-game: one per-player light, no line, inside A rule 6's lamp logic.)
   6. "Light lit 23:07. Light lit 23:07. Light lit 23:07." (one line per night since the ceremony)
 - **Reward:** the logbook (key item). Roblox badge: "Light's for us."
-- **Ties to:** Viti's secret, the cups, the mirror, rule 8, and the one beat that is for the person who fell.
+- **Ties to:** Viti's secret, the cups, the mirror, A rule 6, and the one beat that is for the person who fell.
 
 ---
 
@@ -848,7 +848,7 @@ E-lite stops after PG-7: the rewatch is driven by the community, never confirmed
 | # | Where | What | Nod to |
 |---|---|---|---|
 | X1 | P6 stitches | The three seam images (lamp, school hallway, camera flash) are Viti, the school and Sól: the three who knew you best | the "Known well by" list |
-| X2 | P6 | Reach: "The stray reaches toward the light." | moths; Viti's lamp; rule 8 |
+| X2 | P6 | Reach: "The stray reaches toward the light." | moths; Viti's lamp; A rule 6 |
 | X3 | P6 and Circle shot 26 | The same amber "BOUND · 2" layout, 25 hours apart | the game quoting itself |
 | X4 | 4.8 scan metadata | Hidden capture times 23:08:14 and 23:08:51 | dataminers timing the tutorial |
 | X5 | The seventh city's tower | 23:07 on a Shepherd Gate Clock design (GMT all year, like Iceland) | the Royal Observatory gate clock |
@@ -921,3 +921,9 @@ E-lite stops after PG-7: the rewatch is driven by the community, never confirmed
 - Open questions: Q2 split into the mid-game layer and Act 3; added Q12-Q14.
 - Added section 9, Player perception.
 - Route file `/tmp/story/routes/E-the-copy.md` synced (Viti text only, Ari at the school hallway, "Light lit 23:07.", 23:08 times, v2 cuts and line changes).
+
+## Changes in v3
+- The touch rule is labelled E-only and tagged `[D#3]`; no longer cited as "rule 9" (A has 8 rules).
+- Person-copy references (fix 10, 6.7, P6 Reach, Viti's lamp, the two beams, X2) cite "A rule 6", not "rule 8".
+- Shot 26: "The only time Hrafn's face breaks" became "Hrafn's face breaks" (the prologue is the only time Hrafn looks afraid).
+- Akihabara 4.8 box count: A's 8 + 2 = 10, at the cap; trim Sól's "Later. The vents first." to text if a box is added.

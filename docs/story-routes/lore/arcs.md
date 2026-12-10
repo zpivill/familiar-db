@@ -21,7 +21,7 @@ Written 2026-12-10. Built from route A v3, the lore bible, consistency.md, pacin
 |---|---|---|---|---|---|---|
 | **Sól** | Needs Hrafn to be the villain | Admits the half they got wrong; keeps the map honest | C4: laughs at the proof | C5: the crowd thanks the Ward; printouts in the bin | Hawaii and Prague have no Sól scene about Sól | S1 the margin note, S2 the letter, S3 the eraser |
 | **Kári** | Copies you out of love | Refuses the throne; keeps the one thing they chose | C4: on the big screens, nobody watched | C6: "They told me I'm the backup." | Kári's wants are all about you or Ari until C4 | Part 2: one own beat per city, built on Shawn Frost and a sign-off |
-| **Hrafn** | Certain the price is worth it | Still certain, with nobody left to recruit; doesn't sit in the seat | C4: deletes the alert to protect Sól | Post-game: the fourth recruit says no | Never shown alone; no cost on screen | H1 the boring parts, H2 the seventh lantern, H3 the edge |
+| **Hrafn** | Certain the price is worth it | Still certain, with nobody left to recruit; doesn't sit in the seat | C4: deletes the alert to protect Sól | Post-game: the last recruit says no | Never shown alone; no cost on screen | H1 the boring parts, H2 the seventh lantern, H3 the edge |
 | **Ari** | The poster kid who wanted the top | Free, untitled, still apologising | C4: "Five months. Feels like ten years." | The Circle: losing frees Ari and dooms you | No Ari in Prague; no homecoming | A1 the old seat, A2 "I'm home", A3 the signed card (with Kári) |
 | **Wren** | Acts on half the facts | Admits the missing half; keeps watch | C5: the quiet night | C5: taken under the frozen villains | Nothing of Wren before C4 or in Prague | W1 the field book, W2 the tower slit, W3 the watch |
 
@@ -113,7 +113,7 @@ Written 2026-12-10. Built from route A v3, the lore bible, consistency.md, pacin
 
 ### 1.3 Hrafn
 
-**Arc in one line:** decides for everyone and never lies → recruits three children (Ari, you, Kári) → ends holding the plans, looking at the empty seat, not sitting in it.
+**Arc in one line:** decides for everyone and never lies → recruits children, each circled in a class photo (five before you: Ari and the four; then you, with Kári as backup) → ends holding the plans, looking at the empty seat, not sitting in it.
 
 | City | What Hrafn wants here | What Hrafn does | What the player learns | The line that defines Hrafn here | Seed it plants |
 |---|---|---|---|---|---|
@@ -155,7 +155,7 @@ Written 2026-12-10. Built from route A v3, the lore bible, consistency.md, pacin
 - **Seed:** the bible's echo "the seventh lantern in Kyoto won't light" gets a person behind it. It mirrors Wren's run-ink lantern (Kyoto SQ4): two lanterns for the same city, one from the one who ran and one from the one who chose.
 
 #### H3. Looking at the edge `[P+]` (post-game, coast road lookout bench, after PG-22)
-- **Fills:** what Hrafn does after losing. Hrafn ends "trying to recruit a fourth"; this shows them *not* trying, once.
+- **Fills:** what Hrafn does after losing. Hrafn ends "trying to recruit another"; this shows them *not* trying, once.
 - **Shots**
   1. `{set: coast, who: [mentor, fam:senku], cap: "The lookout bench. The dead city on the horizon."}`
   2. `{set: coast, who: [mentor, kari], cap: "Hrafn doesn't turn round."}`
@@ -427,7 +427,7 @@ Before the post-game the player has now seen Kári want four things that aren't 
 | **The consultant** | Can't see ghosts, can see people; tells you you look tired | `[P]` |
 | **Haru** | Sells lanterns, "Write a name, any name"; watches two people every night who never write one | `[P][P+]` |
 | **Shelter clerks** | One face, one line, "Every one of them is still helping"; in the post-game they hand over the ledger | `[C][P]` |
-| **Former Kith engineer** | Signed the plans; "Hrafn quit first, and built the Ward" | `[P]` |
+| **Former Kith engineer** | Built to the plans; "Hrafn quit first, and built the Ward" | `[P]` |
 | **The Knot keeper** | Watches Johan, writes "No change", never binds | `[P]` |
 
 ### 3.2 Six new side stories `[P+]`
@@ -482,7 +482,7 @@ All six are optional, text-only for non-voiced cast, and use existing systems (t
 - **Feeds:** the 23:07 hunt (hook 16) gets one in-game ledger. If Wren has done W3 first, Pua adds: "One watch started again. Whose?"
 
 #### SS4. Swift: "The bell"
-- **Hook:** post-game, after Knot 3. Swift sits at the Golden Bell in Skypiea. Swift (T): "Bell rings for true things. Want to test it?"
+- **Hook:** post-game, after Knot 3. Swift sits at the Golden Bell in Skypiea. Swift (T): "Bell rings for true things that already happened. Want to test it?"
 - **Steps**
   1. Swift says three things. The bell answers.
   2. Kári answers a text pick.
@@ -492,8 +492,8 @@ All six are optional, text-only for non-voiced cast, and use existing systems (t
   - Swift: "The Ward opened the vents." (The bell rings.)
   - Swift: "We herded villains at their nodes." (The bell rings.)
   - Swift: "We saved anyone." (Silence.)
-  - **Kári's pick:** "Hrafn never lied." (The bell rings.) / "I'm the backup." (The bell rings.) / "…" (nothing)
-  - Familiar-you: its top-pick line ("We stopped them." / "I won." / "It worked. Trust me."). Silence.
+  - **Kári's pick:** "Hrafn never lied." (The bell rings.) / "I was the backup." (The bell rings.) / "…" (nothing)
+  - Familiar-you: its top-pick line, as it says it here: "We stopped them. It's over." / "I won. It's over." / "It worked. Everyone's safe." Silence. (The bell judges the whole line: the second half isn't true, and isn't about what already happened. Nobody says which half.)
   - Swift looks at it for a long time. Swift (T): "Old bell. Don't listen to it." (Kind, to familiar-you. Not a correction.)
 - **Reward:** Swift's glider-pack cosmetic (no traversal), 3 Revenant Threads.
 - **Feeds:** the Cape Town talking point "The bell never rings for me" pays off. Hard rule respected: nobody corrects familiar-you; the bell has never rung for anything the hero said (see open question 4).
@@ -577,7 +577,7 @@ Read across: what each person knows at that point. "→ you" means about the her
 
 1. **Kári's wants:** approve the four (a name, one thing chosen alone, someone who shows up first, to be watched) and Shawn Frost as Kári's thread? Lean: yes; it uses an existing catch and an existing post-game payoff.
 2. **Kári's sign-off "Remember the name."** OK, or something else? Lean: keep; it reads well against the blank number patch.
-3. **Ari's hot-mic line** says "Five months" in route A and the Akihabara file, "Three months" in the bible timeline. Which? Lean: "Five months" (Akihabara already explains the change).
+3. **Ari's hot-mic line**: settled in v3, "Five months" everywhere (bible fixed).
 4. **SS4, the bell and familiar-you.** The bell staying silent isn't a person correcting it, and the bell has never rung for anything the hero said. Does it still break "nobody corrects it"? Lean: allowed, because Swift then kindly dismisses the bell.
 5. **W3, Wren's watch starts.** "Nothing is fixed" in the ending. A watch starting is personal, not the world. OK? Lean: yes; the tower clock stays frozen in the same shot.
 6. **A1, Ari visited Dalibor.** It implies Ari knew person-copies existed. The bible says Ari knows the drain, not the key. Fine to add? Lean: yes; it's fear, not knowledge.
@@ -592,3 +592,10 @@ Read across: what each person knows at that point. "→ you" means about the her
 - Every voiced line in this file was counted: all are 15 words or fewer (see the check run in the hand-off).
 - No familiar is shown scared or uneasy: Shawn Frost cools rocks and grins; Goku sits facing the sea; Senku counts.
 - No legendary appears outside the post-game. No decided beat is moved; every new scene is optional and tagged `[P+]`.
+
+## Changes in v3
+
+- S1: SS4, Swift's hook is "Bell rings for true things that already happened."; Kári's pick is "I was the backup."; familiar-you's SS4 lines add a false second half ("It's over." / "Everyone's safe."), so the silence is honest without anyone correcting it.
+- Nitpick 3: Hrafn recruits children circled in class photos, five before you (Ari and the four), then you, with Kári as backup (was "three children"); "fourth recruit" now "last recruit", "a fourth" now "another".
+- Nitpick 10: the engineer "built to the plans".
+- Nitpick 1: OQ 3 settled, "Five months" everywhere.

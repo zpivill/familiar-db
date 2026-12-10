@@ -121,7 +121,7 @@ City 1 event-page changes if r accepts the VS1-safe set only: event 6 (tutorial 
 
 | A scene | What changes | Exact lines | Shots | Ship |
 |---|---|---|---|---|
-| 6.7 "They didn't let go." | None. It carries rule 5 (a person's copy answers someone they bonded with), which the epilogue needs. | | | canon |
+| 6.7 "They didn't let go." | None. It carries A rule 6 (a person's copy answers someone they bonded with), which the epilogue needs. | | | canon |
 | 6.10 The arena, after the badge | A brass plaque at the maze exit. Examine it with the aristocrat still in the node room. | Plaque (T): "Keepers hold the knots, so every guest gets home." · Aristocrat (T): "Kith's first rule. The new owners kept the building, not the rules." | `{set: maze, who: [you], close: true, cap: "Keepers hold the knots, so every guest gets home."}` | `[C-only]` |
 
 ### 2.7 The summit road, the Circle and the ceremony (file 07, chapters 9-10)
@@ -131,7 +131,6 @@ City 1 event-page changes if r accepts the VS1-safe set only: event 6 (tutorial 
 | Scene 3. The rim, shot 1 | The figure in the clock face is clearer: a person in a Kith jacket, arms out. Not mentioned. | none | `{set: summit, who: [you], fx: [tear], cap: "The seventh city. Close enough to see faces."}` (figure in the clock art) | `[C-only]` |
 | Scenes 13-16, shot list Part A-B | **None.** OPEN is the tutorial motion (A). | | | canon |
 | Part C, shot 28 (the six arena lights) | The frozen clock tower sits at the far right of the window. As the first light (the one pointing at the dead city) goes out, **its hands twitch once**. If A has no photo mode, the Kith-jacket figure shows in the clock face for those 6 frames (it moves here from Cape Town). Only visible on a rewatch or a paused video. | none | same shot; one 6-frame clock animation | `[C-only]` |
-| Ásdís's greeting (07, "voiced greeting 'Hm.'") | Ásdís is not in the voiced cast. The greeting becomes text **"…"**, no audio. **Change A's 07 file too.** | Ásdís (T): "…" | none | `[VS1-safe]` |
 | Part D | **None.** Full credits, the card "Kári's story is yours now...", straight into PG-1. | | | canon |
 
 ### 2.8 A's post-game (file 08, chapter 11)
@@ -146,7 +145,7 @@ Route C adds only wordless hooks and short lines here. **No Pattern page, no Kit
 | PG-9 Loch Ness | Nessie's dex entry and bind screen read **"Source: local."** | Device (T): "Source: local." | bind screen | post-game; harmless in A |
 | PG-13 Truth layer 2, after Kári's line, before shot 4 | Sól pulls the old manual out of their bag, turns it over, taps the inside back cover, hands it to Kári. It stays in Kári's bag. No "Kith's door is open". No answer. Box count 7 → 9 (the big-beat cap is 10). | Sól (V): "Everything unlocked when the nodes died. One folder didn't." · Sól (V): "Every stitch can be unpicked. Who writes that in a manual?" | `{set: lighthouse, who: [sol], close: true, say: [[sol, "Every stitch can be unpicked. Who writes that in a manual?"]]}` · `{set: lighthouse, who: [sol, kari], cap: "Sól hands Kári the manual."}` | `[C-only]` |
 | PG-14 Akihabara, Kith HQ (optional floor) | The plover door at the back of the founders' floor: its dark Ward panel hangs off by one cable. The door shows one line. The former Kith engineer's line is unchanged. | Door (T): "Locked: every knot." | `{set: hq, who: [kari, fam:you], cap: "Locked: every knot."}` | `[C-only]` |
-| PG-20 Hrafn's offer | **As A, battle included.** One line reworded **in both routes**, because A's version is false in C (Hrafn knows of an eighth place) and is no loss in A. Then, as Kári turns to go, Hrafn sees the manual in Kári's bag: the first time Lóa's name is said aloud. | After the battle: Hrafn (V): "Hold them, then. Someone has to." · Hrafn (V): **"There's a Knot under the seat. Bind it."** (was "The last Knot is under the seat. Bind it.") · C only: Hrafn (V): "That's Lóa's. Whatever's in it, don't." | `{set: hall, who: [mentor, kari], close: true, say: [[mentor, "That's Lóa's. Whatever's in it, don't."]]}` | reworded line `[VS1-safe]` (ship in A); Lóa line `[C-only]` |
+| PG-20 Hrafn's offer | **As A, battle included.** One line reworded **in both routes** (proposed for A: 08-postgame.md:431 still has the old line; logged in compare/consistency.md for r), because A's version is false in C (Hrafn knows of an eighth place) and is no loss in A. Then, as Kári turns to go, Hrafn sees the manual in Kári's bag: the first time Lóa's name is said aloud. | After the battle: Hrafn (V): "Hold them, then. Someone has to." · Hrafn (V): **"There's a Knot under the seat. Bind it."** (was "The last Knot is under the seat. Bind it.") · C only: Hrafn (V): "That's Lóa's. Whatever's in it, don't." | `{set: hall, who: [mentor, kari], close: true, say: [[mentor, "That's Lóa's. Whatever's in it, don't."]]}` | reworded line `[VS1-safe]` (ship in A); Lóa line `[C-only]` |
 | PG-21 Under the seat | Gojo lights the seat slot on the Pattern. **New seed (A-compatible):** in the six-thread walk, Sól's map art shows a **seventh pencil line** running to the dead city's smear. It never turns gold. After Gojo is bound, the static compass flickers once toward the rim, then settles. | none | map art; one compass animation | `[VS1-safe]` (flavour in A) |
 | PG-22 The light | **None in the scene.** Full credits, no card. In free roam after the credits, one device text, once. | Sól (T): "That seventh line on my map. Probably nothing." (the Reykjavík echo) | none | `[VS1-safe]` (flavour in A) |
 | Circle rematches | **A's timing and A's lines.** After EP-14 only, Ásdís's rematch line swaps (4.1). | After EP-14, Ásdís (T): "The coat's still on the chain. Leave it there." | none | `[C-only]` |
@@ -188,7 +187,7 @@ Numbering: **EP-1 to EP-17** (C v3 beats 79-95; renumbered so they don't collide
      - **Pressure pockets** (forced, one at each panel): Lightning and Tech strays drawn to the live panels, Lv 78-80, rolled from Akihabara's Knot 4 table (section 4). Win, then power the panel.
      - Framed on the wall, optional inspect (T): *"familiar (adj.) of the household. (n.) one who belongs to the household."* Next to it, the original League charter, optional inspect (T): "Keepers hold the knots, so every guest gets home."
      - **Terminal 1, optional** (for theorists), Lóa's log (T): "Switching off is a pull with every knot loose." (rule 6)
-     - **Terminal 2, forced read** (the next door needs it lit), Lóa's log, patch day (T, four lines, scrolled): "15:10. They picked 7. Didn't tell me. Going." / "15:14. Called Wren. Get your family out." / "22:51. Getting the rest out of 7. Back by 23:00." / (no further entry)
+     - **Terminal 2, forced read** (the next door needs it lit), Lóa's log, patch day (T, four lines, scrolled): "15:10. It's tonight. They're bleeding it into 7. Going." / "15:14. Called Wren. Get your family out." / "22:51. Getting the rest out of 7. Back by 23:00." / (no further entry)
      - A sticky note on the monitor (T, optional): "A brake is just a slower way to stay."
   2. **The loom room.** A steel frame the size of a car, half built: **seven gold threads** strung taut (one of them two strands twisted together), one empty peg, and one more thread off to the side in a different colour that never pulls. A brass plate on the frame, **forced read** on approach (T): *"Nothing's deleted. It goes back where it was spun."* (rule 1; it answers Hrafn's "Only held." from PG-20)
 - **Recap card:** "Lóa's office. A loom, and a log."
@@ -301,7 +300,7 @@ The id is kept so cross-references hold. Sól's "Wren knows that city. Go and ge
   2. `{set: greenwich, who: [extra-gold], cap: "They stand where they stopped."}` **Wide shot only.** The townsfolk copies: **gold silhouettes with no faces**, standing mid-step, small in the frame and never centre-frame. Calm, never frightening. No jumps, no turns toward the camera, no close-ups anywhere in the epilogue.
   3. `{set: greenwich, who: [kari], close: true, fx: [thread], cap: "Nothing answers."}` Kári raises the device at one. The thread slides off.
   4. `{set: greenwich, who: [unbound], cap: "A blue door."}` Wren walks to a house with a blue door (their family's) and sits on its step. **Wordless beat, 12 s.** The camera holds.
-- **Lines:** Device (T): "Nothing answers." (rule 5, as A's rim)
+- **Lines:** Device (T): "Nothing answers." (A rule 6, as A's rim)
 - **Gameplay** (about 15 minutes of walk-and-look):
   - **One optional pressure pocket at the tram stop** (v2): strays that drifted in from the ridge, ridge table, Lv 80-82. The main square stays still, with no battles.
   - The ball in the air is one stud lower each time the player enters the town (save counter). Players will notice on their third visit.
@@ -346,7 +345,7 @@ The id is kept so cross-references hold. Sól's "Wren knows that city. Go and ge
 
 #### EP-12. Lóa stays `[D1][H#3]` (solo)
 - **Where:** the tower balcony over the landed town. **Who:** Lóa, Wren, Kári, familiar-you.
-- **Gameplay:** a pick prompt appears on Kári's screen, marked as **Wren's** ("Wren: bind Lóa?"), because the copy answers Wren (rule 5). One option: "Offer." Lóa declines.
+- **Gameplay:** a pick prompt appears on Kári's screen, marked as **Wren's** ("Wren: bind Lóa?"), because the copy answers Wren (A rule 6). One option: "Offer." Lóa declines.
 - **Lines** (5 boxes)
   - Wren (V): "I could bind you. You'd answer me."
   - Lóa (T): "Thank you. No. Someone should keep the town company."
@@ -648,7 +647,7 @@ Moved to section 9 (Player perception), with the theories, the "Familiar" talkin
 | Ari | 4 | **+1** (+1 in SQ-C5) | EP-13 |
 | **Total** | 33-34 | **about 41** (v1: 49): 3 in A's post-game, 38 in the epilogue, +1 optional | every line 15 words or fewer |
 
-Main game: **0** voiced boxes added. Text only: Lóa (12 boxes), familiar-you (tally sets in EP-4, EP-10, EP-15, EP-16 plus 3 fixed lines), Ásdís (including the "…" greeting), Lio, the aristocrat, the harbour-master, Swift, the vendor, the family, Keepers, the surveyor, the streamer, SpongeBob, Viti, scan text.
+Main game: **0** voiced boxes added. Text only: Lóa (12 boxes), familiar-you (tally sets in EP-4, EP-10, EP-15, EP-16 plus 3 fixed lines), Ásdís (with A's voiced greeting "Hm."), Lio, the aristocrat, the harbour-master, Swift, the vendor, the family, Keepers, the surveyor, the streamer, SpongeBob, Viti, scan text.
 
 **Talk and battle rhythm (v2):** EP-1 (text) → EP-2 (2 pockets) → EP-3 (wordless) → EP-4 (talk) → EP-6 (talk) → Keeper 1 (battle) → EP-7 (talk) → EP-8 (2 pockets + surveyor) → EP-9 (walk, optional pocket) → EP-10 (talk) → EP-11 (Pucci) → EP-12 (talk) → EP-13 (Keeper 2) → EP-14 (battle, then talk). Biggest beats: EP-7 (10 boxes), EP-4 (9 boxes), EP-14 after-battle (8 boxes).
 
@@ -875,3 +874,9 @@ Per the game's CLAUDE.md: bump `VERSION` in `src/shared/Save.luau` and add a mig
 - Lóa's after-epilogue line now "Kith tip! Guests go home. Familiars stay."
 - Section 6.3 moved into the new section 9, Player perception: first read vs rewatch, 12 theories, 9 "Familiar" talking points, 12 easter eggs, 12 backfire risks with fixes.
 - Open questions renumbered: v1's 10 and 11 closed (PG-20 battle and Circle timing kept as A); new 10 (Wren's family), 11 (the drained canal), 14 (photo mode), 15 (edits to A's files).
+
+## Changes in v3
+- Lóa's log, 15:10: "They picked 7. Didn't tell me." became "It's tonight. They're bleeding it into 7." (site 7 was picked long before; Wren saw "no node" at T-1 y).
+- Cut the row that turned Ásdís's greeting into silent text: A's "voiced greeting 'Hm.'" is allowed. The voice count now names it.
+- PG-20 reworded line is marked as proposed for A (08-postgame.md:431 still has the old line); logged in compare/consistency.md.
+- Person-copy references in 2.6, EP-11 and EP-12 cite "A rule 6", not "rule 5".
