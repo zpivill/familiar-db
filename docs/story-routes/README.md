@@ -10,6 +10,8 @@ Visual board (comparison, detail behind clicks): https://claude.ai/artifact/WytZ
 - `lore/bible.md`: lore bible (timeline, cast, factions, glossary, places, seventh city).
 - `holes.md`: re-check of the 11 plot-hole picks plus new holes N1-N13.
 - `critique/`: two devil's-advocate rounds per route.
+- `panels/panels.json`: storyboard panel data for key scenes of every route (board.js shot format plus new sets, fx and cast).
+- `lore/arcs.md`: companion arcs and NPC side stories.
 - `research/`: cited craft research. `community/perception.md`: theory hooks, easter eggs, cipher plan.
 
 Tags: `[C]` canon, `[P]` proposal, `[H#n]` stems from plot-hole pick n (r has not re-read these), `[N#n]` new hole fix, `[K#n]` small change to a decided item, `[D#n]` a route's deviation, `[pace]` pacing only.

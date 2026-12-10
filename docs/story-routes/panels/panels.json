@@ -1,0 +1,3278 @@
+{
+ "sets": {
+  "volcano": "<rect width=\"320\" height=\"200\" fill=\"#f3b37a\"/><path d=\"M50 150L145 40H185L280 150Z\" fill=\"#5a3a2a\"/><path d=\"M145 40Q165 18 185 40Z\" fill=\"#e8613c\"/><path d=\"M165 42L158 90L170 125\" stroke=\"#e8613c\" stroke-width=\"5\" fill=\"none\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#3a2a22\"/><circle cx=\"270\" cy=\"40\" r=\"16\" fill=\"#fff\" opacity=\".35\"/>",
+  "skypiea": "<rect width=\"320\" height=\"200\" fill=\"#9fd0f0\"/><path d=\"M230.0 128Q262 96.0 294.0 128Z\" fill=\"#9b7be0\" opacity=\".5\"/><rect x=\"256\" y=\"88.0\" width=\"12\" height=\"40.0\" fill=\"#b9b2d6\"/><circle cx=\"262\" cy=\"88.0\" r=\"8\" fill=\"#e8e4f5\" stroke=\"#6a5aa8\" stroke-width=\"2\"/><g fill=\"#fff\"><ellipse cx=\"80\" cy=\"165\" rx=\"120\" ry=\"40\"/><ellipse cx=\"250\" cy=\"178\" rx=\"110\" ry=\"34\"/><ellipse cx=\"60\" cy=\"40\" rx=\"40\" ry=\"12\"/></g>",
+  "nightgrounds": "<rect width=\"320\" height=\"200\" fill=\"#1d2440\"/><path d=\"M0 125L60 75H240L300 112L320 125V200H0Z\" fill=\"#2e3a4a\"/><rect y=\"152\" width=\"320\" height=\"48\" fill=\"#3d5a3a\"/><rect x=\"250\" y=\"92\" width=\"4\" height=\"60\" fill=\"#222\"/><circle cx=\"252\" cy=\"90\" r=\"7\" fill=\"#f5d77a\"/><g fill=\"#fff\"><circle cx=\"40\" cy=\"30\" r=\"1.5\"/><circle cx=\"120\" cy=\"20\" r=\"1.5\"/><circle cx=\"200\" cy=\"36\" r=\"1.5\"/><circle cx=\"290\" cy=\"24\" r=\"1.5\"/></g>",
+  "server": "<rect width=\"320\" height=\"200\" fill=\"#14202c\"/><g fill=\"#22384c\"><rect x=\"15\" y=\"30\" width=\"45\" height=\"140\"/><rect x=\"65\" y=\"30\" width=\"35\" height=\"140\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"140\"/><rect x=\"265\" y=\"30\" width=\"45\" height=\"140\"/></g><g fill=\"#3be0a0\"><rect x=\"25\" y=\"45\" width=\"6\" height=\"3\"/><rect x=\"25\" y=\"75\" width=\"6\" height=\"3\"/><rect x=\"25\" y=\"105\" width=\"6\" height=\"3\"/><rect x=\"25\" y=\"135\" width=\"6\" height=\"3\"/><rect x=\"75\" y=\"45\" width=\"6\" height=\"3\"/><rect x=\"75\" y=\"75\" width=\"6\" height=\"3\"/><rect x=\"75\" y=\"105\" width=\"6\" height=\"3\"/><rect x=\"75\" y=\"135\" width=\"6\" height=\"3\"/><rect x=\"235\" y=\"45\" width=\"6\" height=\"3\"/><rect x=\"235\" y=\"75\" width=\"6\" height=\"3\"/><rect x=\"235\" y=\"105\" width=\"6\" height=\"3\"/><rect x=\"235\" y=\"135\" width=\"6\" height=\"3\"/><rect x=\"280\" y=\"45\" width=\"6\" height=\"3\"/><rect x=\"280\" y=\"75\" width=\"6\" height=\"3\"/><rect x=\"280\" y=\"105\" width=\"6\" height=\"3\"/><rect x=\"280\" y=\"135\" width=\"6\" height=\"3\"/></g><rect x=\"115\" y=\"35\" width=\"90\" height=\"62\" fill=\"#0f6b5a\"/><path d=\"M125 85L160 50L195 85M160 50V90\" stroke=\"#9ff5d8\" stroke-width=\"2\" fill=\"none\"/><rect y=\"170\" width=\"320\" height=\"30\" fill=\"#0d151d\"/>",
+  "skyline": "<rect width=\"320\" height=\"200\" fill=\"#151a3a\"/><g fill=\"#262c5a\"><rect x=\"10\" y=\"80\" width=\"50\" height=\"120\"/><rect x=\"70\" y=\"50\" width=\"40\" height=\"150\"/><rect x=\"200\" y=\"60\" width=\"50\" height=\"140\"/><rect x=\"260\" y=\"90\" width=\"50\" height=\"110\"/></g><rect x=\"130\" y=\"18\" width=\"50\" height=\"182\" fill=\"#1d2244\"/><rect x=\"150\" y=\"32\" width=\"10\" height=\"8\" fill=\"#f5d77a\"/><g fill=\"#e85ad1\"><rect x=\"74\" y=\"70\" width=\"30\" height=\"4\"/><rect x=\"206\" y=\"80\" width=\"38\" height=\"4\"/></g><rect x=\"16\" y=\"100\" width=\"36\" height=\"4\" fill=\"#5ad1e6\"/><rect y=\"170\" width=\"320\" height=\"30\" fill=\"#2a2a33\"/>",
+  "kithoffice": "<rect width=\"320\" height=\"200\" fill=\"#2a2a33\"/><circle cx=\"110\" cy=\"20\" r=\"60\" fill=\"#f5d77a\" opacity=\".12\"/><rect x=\"230\" y=\"30\" width=\"60\" height=\"140\" fill=\"#22384c\"/><g fill=\"#3be0a0\"><rect x=\"240\" y=\"42\" width=\"6\" height=\"3\"/><rect x=\"240\" y=\"64\" width=\"6\" height=\"3\"/><rect x=\"240\" y=\"86\" width=\"6\" height=\"3\"/></g><rect x=\"30\" y=\"120\" width=\"150\" height=\"10\" fill=\"#6b4f33\"/><rect x=\"60\" y=\"88\" width=\"50\" height=\"32\" fill=\"#111\"/><rect x=\"64\" y=\"92\" width=\"42\" height=\"24\" fill=\"#3b8de0\"/><rect x=\"140\" y=\"108\" width=\"12\" height=\"12\" fill=\"#f2f2f5\"/><rect y=\"170\" width=\"320\" height=\"30\" fill=\"#1d1d22\"/>",
+  "shrine": "<rect width=\"320\" height=\"200\" fill=\"#4a3060\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#8a7f8e\"/><g fill=\"#c43a3a\"><rect x=\"110\" y=\"40\" width=\"100\" height=\"10\"/><rect x=\"100\" y=\"30\" width=\"120\" height=\"8\"/><rect x=\"122\" y=\"50\" width=\"9\" height=\"100\"/><rect x=\"189\" y=\"50\" width=\"9\" height=\"100\"/></g><g fill=\"#f5a84a\"><circle cx=\"20\" cy=\"70\" r=\"8\"/><circle cx=\"50\" cy=\"84\" r=\"8\"/><circle cx=\"80\" cy=\"70\" r=\"8\"/><circle cx=\"240\" cy=\"84\" r=\"8\"/><circle cx=\"270\" cy=\"70\" r=\"8\"/><circle cx=\"300\" cy=\"84\" r=\"8\"/></g>",
+  "charles": "<rect width=\"320\" height=\"200\" fill=\"#2a2a44\"/><circle cx=\"262\" cy=\"40\" r=\"16\" fill=\"#f2efd8\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#1d3550\"/><rect y=\"118\" width=\"320\" height=\"14\" fill=\"#6b6370\"/><path d=\"M0 150Q40 124 80 150Q120 124 160 150Q200 124 240 150Q280 124 320 150V132H0Z\" fill=\"#6b6370\"/><g fill=\"#3a3340\"><rect x=\"40\" y=\"84\" width=\"10\" height=\"34\"/><rect x=\"270\" y=\"84\" width=\"10\" height=\"34\"/></g><rect x=\"150\" y=\"70\" width=\"4\" height=\"48\" fill=\"#222\"/><circle cx=\"152\" cy=\"68\" r=\"6\" fill=\"#f5d77a\"/>",
+  "maze": "<rect width=\"320\" height=\"200\" fill=\"#1f141a\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#2e1e26\"/><g fill=\"#5a2230\"><rect x=\"0\" y=\"40\" width=\"90\" height=\"110\"/><rect x=\"230\" y=\"40\" width=\"90\" height=\"110\"/><rect x=\"120\" y=\"60\" width=\"80\" height=\"20\"/><rect x=\"120\" y=\"100\" width=\"20\" height=\"50\"/><rect x=\"180\" y=\"100\" width=\"20\" height=\"50\"/></g><circle cx=\"160\" cy=\"132\" r=\"6\" fill=\"#6fcfe0\" opacity=\".8\"/>",
+  "summit": "<rect width=\"320\" height=\"200\" fill=\"#4a3f6e\"/><path d=\"M30 120Q70 80 110 120Z\" fill=\"#9b7be0\" opacity=\".5\"/><rect x=\"64\" y=\"70\" width=\"12\" height=\"50\" fill=\"#b9b2d6\"/><circle cx=\"70\" cy=\"70\" r=\"8\" fill=\"#e8e4f5\" stroke=\"#6a5aa8\" stroke-width=\"2\"/><path d=\"M0 200L0 170Q160 120 320 150V200Z\" fill=\"#2e2a40\"/><path d=\"M60 200Q180 160 250 110\" stroke=\"#8a8296\" stroke-width=\"10\" fill=\"none\"/><rect x=\"236\" y=\"70\" width=\"60\" height=\"40\" fill=\"#26294a\"/><circle cx=\"266\" cy=\"64\" r=\"12\" fill=\"none\" stroke=\"#6fcfe0\" stroke-width=\"4\"/>",
+  "hall": "<rect width=\"320\" height=\"200\" fill=\"#16182a\"/><g fill=\"#26294a\"><circle cx=\"10\" cy=\"110\" r=\"9\"/><circle cx=\"30\" cy=\"116\" r=\"9\"/><circle cx=\"50\" cy=\"110\" r=\"9\"/><circle cx=\"70\" cy=\"116\" r=\"9\"/><circle cx=\"90\" cy=\"110\" r=\"9\"/><circle cx=\"110\" cy=\"116\" r=\"9\"/><circle cx=\"130\" cy=\"110\" r=\"9\"/><circle cx=\"150\" cy=\"116\" r=\"9\"/><circle cx=\"170\" cy=\"110\" r=\"9\"/><circle cx=\"190\" cy=\"116\" r=\"9\"/><circle cx=\"210\" cy=\"110\" r=\"9\"/><circle cx=\"230\" cy=\"116\" r=\"9\"/><circle cx=\"250\" cy=\"110\" r=\"9\"/><circle cx=\"270\" cy=\"116\" r=\"9\"/><circle cx=\"290\" cy=\"110\" r=\"9\"/><circle cx=\"310\" cy=\"116\" r=\"9\"/></g><path d=\"M130 0V22M190 0V22\" stroke=\"#6b6b76\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"44\" r=\"26\" fill=\"none\" stroke=\"#3a6a80\" stroke-width=\"6\"/><rect x=\"100\" y=\"140\" width=\"120\" height=\"14\" fill=\"#c9c9cf\"/><rect y=\"154\" width=\"320\" height=\"46\" fill=\"#9ad3e6\" opacity=\".35\"/>",
+  "seat": "<rect width=\"320\" height=\"200\" fill=\"#16182a\"/><circle cx=\"160\" cy=\"36\" r=\"24\" fill=\"none\" stroke=\"#6fcfe0\" stroke-width=\"6\"/><path d=\"M120 160V90Q160 70 200 90V160Z\" fill=\"#3a3a48\"/><rect x=\"110\" y=\"120\" width=\"100\" height=\"14\" fill=\"#55556a\"/><rect y=\"160\" width=\"320\" height=\"40\" fill=\"#9ad3e6\" opacity=\".35\"/>",
+  "seam": "<rect width=\"320\" height=\"200\" fill=\"#5a5d66\"/><rect y=\"20\" width=\"320\" height=\"8\" fill=\"#33353c\"/><rect x=\"50\" y=\"40\" width=\"120\" height=\"40\" fill=\"#2a2244\"/><rect x=\"104\" y=\"50\" width=\"6\" height=\"22\" fill=\"#b9b2d6\"/><circle cx=\"107\" cy=\"50\" r=\"5\" fill=\"#e8e4f5\"/><rect y=\"140\" width=\"320\" height=\"60\" fill=\"#44464e\"/><g stroke=\"#d6a72c\" stroke-width=\"2\"><path d=\"M0 200L290 146\"/><path d=\"M50 200L290 146\"/><path d=\"M100 200L290 146\"/><path d=\"M150 200L290 146\"/><path d=\"M200 200L290 146\"/><path d=\"M250 200L290 146\"/></g><rect x=\"270\" y=\"50\" width=\"44\" height=\"96\" fill=\"#9ad3e6\" opacity=\".55\"/>",
+  "map": "<rect width=\"320\" height=\"200\" fill=\"#efe4c8\"/><path d=\"M10 10H310V190H10Z\" fill=\"none\" stroke=\"#c9b48e\" stroke-width=\"3\"/><g stroke=\"#3a3a48\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><path d=\"M90 60L160 100\"/><path d=\"M160 30L160 100\"/><path d=\"M230 60L160 100\"/><path d=\"M230 140L160 100\"/><path d=\"M160 170L160 100\"/><path d=\"M90 140L160 100\"/></g><g fill=\"#c43a3a\"><circle cx=\"90\" cy=\"60\" r=\"7\"/><circle cx=\"160\" cy=\"30\" r=\"7\"/><circle cx=\"230\" cy=\"60\" r=\"7\"/><circle cx=\"230\" cy=\"140\" r=\"7\"/><circle cx=\"160\" cy=\"170\" r=\"7\"/><circle cx=\"90\" cy=\"140\" r=\"7\"/></g><path d=\"M150 106L160 88L170 106Z\" fill=\"#3a3a48\"/><circle cx=\"285\" cy=\"30\" r=\"8\" fill=\"#9b7be0\"/><path d=\"M277 22L293 38M293 22L277 38\" stroke=\"#3a3a48\" stroke-width=\"2\"/>",
+  "lighthouse": "<rect width=\"320\" height=\"200\" fill=\"#e8d2a8\"/><rect x=\"210\" y=\"30\" width=\"70\" height=\"60\" fill=\"#1d2440\"/><path d=\"M245 60L280 42V78Z\" fill=\"#f5f0c8\" opacity=\".6\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#8a6a44\"/><rect x=\"40\" y=\"120\" width=\"140\" height=\"10\" fill=\"#5a4030\"/><rect x=\"60\" y=\"106\" width=\"40\" height=\"14\" fill=\"#f2efd8\"/><circle cx=\"150\" cy=\"112\" r=\"8\" fill=\"#6b6b76\"/>",
+  "loom": "<rect width=\"320\" height=\"200\" fill=\"#2b2430\"/><rect x=\"70\" y=\"30\" width=\"180\" height=\"130\" fill=\"none\" stroke=\"#8a6a44\" stroke-width=\"8\"/><g stroke=\"#d6a72c\" stroke-width=\"2\"><path d=\"M90 34V156\"/><path d=\"M110 34V156\"/><path d=\"M130 34V156\"/><path d=\"M150 34V156\"/><path d=\"M170 34V156\"/><path d=\"M190 34V156\"/><path d=\"M210 34V156\"/><path d=\"M230 34V156\"/></g><path d=\"M74 95H246\" stroke=\"#9b7be0\" stroke-width=\"3\"/><rect y=\"170\" width=\"320\" height=\"30\" fill=\"#1d1820\"/>",
+  "ridge": "<rect width=\"320\" height=\"200\" fill=\"#6a5a8a\"/><path d=\"M0 150L120 100L200 120L320 90V200H0Z\" fill=\"#4a4060\"/><path d=\"M0 170Q160 140 320 160\" stroke=\"#8a8296\" stroke-width=\"10\" fill=\"none\"/><g stroke=\"#2e2a40\" stroke-width=\"2\"><path d=\"M20 150V172M60 145V168M100 140V164M10 158H110\"/></g><g fill=\"#c9c9cf\"><rect x=\"180\" y=\"40\" width=\"40\" height=\"16\"/><rect x=\"250\" y=\"64\" width=\"20\" height=\"10\" transform=\"rotate(20 260 69)\"/></g><circle cx=\"140\" cy=\"60\" r=\"10\" fill=\"#3d5a3a\"/>",
+  "seventh": "<rect width=\"320\" height=\"200\" fill=\"#3b2f86\"/><g fill=\"#9b7be0\" opacity=\".7\"><rect x=\"30\" y=\"20\" width=\"5\" height=\"5\"/><rect x=\"80\" y=\"40\" width=\"5\" height=\"5\"/><rect x=\"230\" y=\"25\" width=\"5\" height=\"5\"/><rect x=\"280\" y=\"50\" width=\"5\" height=\"5\"/><rect x=\"110\" y=\"15\" width=\"5\" height=\"5\"/></g><g fill=\"#8a7f8e\"><rect x=\"15\" y=\"95\" width=\"70\" height=\"65\"/><rect x=\"230\" y=\"88\" width=\"75\" height=\"72\"/></g><rect x=\"140\" y=\"28\" width=\"40\" height=\"132\" fill=\"#6b6370\"/><circle cx=\"160\" cy=\"60\" r=\"15\" fill=\"#f2efd8\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160 60V48M160 60L167 63\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"40\" y=\"128\" width=\"14\" height=\"32\" fill=\"#3a6fd8\"/><rect y=\"160\" width=\"320\" height=\"40\" fill=\"#5a5470\"/>",
+  "clocktower": "<rect width=\"320\" height=\"200\" fill=\"#3a2e22\"/><g fill=\"none\" stroke=\"#c9a040\" stroke-width=\"8\"><circle cx=\"100\" cy=\"80\" r=\"40\"/><circle cx=\"205\" cy=\"122\" r=\"30\"/><circle cx=\"255\" cy=\"48\" r=\"22\"/></g><g fill=\"#c9a040\"><circle cx=\"100\" cy=\"80\" r=\"8\"/><circle cx=\"205\" cy=\"122\" r=\"6\"/></g><rect y=\"170\" width=\"320\" height=\"30\" fill=\"#241c14\"/>",
+  "pier": "<rect width=\"320\" height=\"200\" fill=\"#bfe3f5\"/><rect y=\"110\" width=\"320\" height=\"90\" fill=\"#3b8de0\"/><rect x=\"0\" y=\"130\" width=\"200\" height=\"12\" fill=\"#8a6a44\"/><g fill=\"#6b4f33\"><rect x=\"30\" y=\"142\" width=\"6\" height=\"40\"/><rect x=\"100\" y=\"142\" width=\"6\" height=\"40\"/><rect x=\"170\" y=\"142\" width=\"6\" height=\"40\"/></g><path d=\"M220 110Q270 70 320 110Z\" fill=\"#5d7f4e\"/><rect x=\"276\" y=\"50\" width=\"12\" height=\"44\" fill=\"#f2f2f5\"/><path d=\"M276 50h12l-3-8h-6z\" fill=\"#c43a3a\"/>"
+ },
+ "fx": {
+  "gold": "<g fill=\"#e8c24a\"><rect x=\"40\" y=\"30\" width=\"4\" height=\"4\"/><rect x=\"90\" y=\"70\" width=\"4\" height=\"4\"/><rect x=\"150\" y=\"20\" width=\"4\" height=\"4\"/><rect x=\"210\" y=\"60\" width=\"4\" height=\"4\"/><rect x=\"260\" y=\"35\" width=\"4\" height=\"4\"/><rect x=\"290\" y=\"90\" width=\"4\" height=\"4\"/><rect x=\"60\" y=\"110\" width=\"4\" height=\"4\"/><rect x=\"240\" y=\"120\" width=\"4\" height=\"4\"/><rect x=\"130\" y=\"90\" width=\"4\" height=\"4\"/></g>",
+  "dissolve": "<g stroke=\"#e8c24a\" stroke-width=\"2\" fill=\"none\" opacity=\".85\"><path d=\"M140 170Q125 120 150 90T138 20\"/><path d=\"M175 170Q195 120 168 85T182 15\"/><path d=\"M158 160Q150 110 162 60\"/></g><g fill=\"#f5e6a0\"><rect x=\"130\" y=\"60\" width=\"5\" height=\"5\"/><rect x=\"190\" y=\"40\" width=\"5\" height=\"5\"/><rect x=\"150\" y=\"30\" width=\"5\" height=\"5\"/><rect x=\"176\" y=\"100\" width=\"5\" height=\"5\"/><rect x=\"120\" y=\"110\" width=\"5\" height=\"5\"/></g>",
+  "dark": "<rect width=\"320\" height=\"200\" fill=\"#000\" opacity=\".72\"/>",
+  "white": "<rect width=\"320\" height=\"200\" fill=\"#fff\" opacity=\".92\"/>",
+  "core": "<circle cx=\"160\" cy=\"44\" r=\"30\" fill=\"none\" stroke=\"#6fcfe0\" stroke-width=\"6\" opacity=\".9\"/><circle cx=\"160\" cy=\"44\" r=\"12\" fill=\"#e6fbff\"/>",
+  "pulse": "<g fill=\"none\" stroke=\"#e8c24a\" opacity=\".6\"><circle cx=\"160\" cy=\"120\" r=\"40\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"120\" r=\"70\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"120\" r=\"100\" stroke-width=\"1\"/></g>",
+  "hem": "<path d=\"M120 10l20 25-12 10 26 18-8 20 30-6 4 22 24-30-14-14 20-20-30 6z\" fill=\"#3b2f86\" opacity=\".45\" stroke=\"#e8c24a\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/>",
+  "tie": "<g fill=\"none\" stroke=\"#e8c24a\" stroke-width=\"3\"><circle cx=\"150\" cy=\"170\" r=\"6\"/><circle cx=\"164\" cy=\"172\" r=\"6\"/><circle cx=\"178\" cy=\"170\" r=\"6\"/></g>"
+ },
+ "cast": [
+  {
+   "id": "viti",
+   "name": "Viti",
+   "face": {
+    "skin": "#ecc8a8",
+    "hair": "#e8e8ee",
+    "style": "bun",
+    "eyes": "calm"
+   },
+   "shirt": "#c9a040"
+  },
+  {
+   "id": "wren",
+   "name": "Wren",
+   "face": {
+    "skin": "#b9825c",
+    "hair": "#5a2230",
+    "style": "short",
+    "eyes": "sharp",
+    "extra": "scar"
+   },
+   "shirt": "#5a2230"
+  },
+  {
+   "id": "asdis",
+   "name": "Ásdís",
+   "face": {
+    "skin": "#f3d3b8",
+    "hair": "#d8d0b0",
+    "style": "long",
+    "eyes": "sharp"
+   },
+   "shirt": "#2f4b7c"
+  },
+  {
+   "id": "lio",
+   "name": "Lio",
+   "face": {
+    "skin": "#e6b893",
+    "hair": "#e8c24a",
+    "style": "spiky",
+    "eyes": "round"
+   },
+   "shirt": "#d9d2c3"
+  },
+  {
+   "id": "mara",
+   "name": "Mara",
+   "face": {
+    "skin": "#a8714c",
+    "hair": "#c43a3a",
+    "style": "tied",
+    "eyes": "sharp"
+   },
+   "shirt": "#e8613c"
+  },
+  {
+   "id": "teo",
+   "name": "Teo",
+   "face": {
+    "skin": "#f0c4a0",
+    "hair": "#1a1a1f",
+    "style": "slick",
+    "eyes": "calm",
+    "extra": "monocle"
+   },
+   "shirt": "#3a2a5a"
+  },
+  {
+   "id": "ugla",
+   "name": "Ugla",
+   "face": {
+    "skin": "#e6b893",
+    "hair": "#7a4a2a",
+    "style": "short",
+    "eyes": "tired",
+    "extra": "glasses"
+   },
+   "shirt": "#3a3a40"
+  },
+  {
+   "id": "loa",
+   "name": "Lóa",
+   "face": {
+    "skin": "#d9a47c",
+    "hair": "#7a4a2a",
+    "style": "tied",
+    "eyes": "round",
+    "extra": "headset"
+   },
+   "shirt": "#2a8a7a"
+  },
+  {
+   "id": "revenant",
+   "name": "The Revenant",
+   "face": {
+    "skin": "#cfd6e0",
+    "hair": "#6b6b76",
+    "style": "short",
+    "eyes": "tired"
+   },
+   "shirt": "#3a6fd8"
+  },
+  {
+   "id": "famyou",
+   "name": "Familiar-you",
+   "face": {
+    "skin": "#f1c9a5",
+    "hair": "#3a3a48",
+    "style": "short",
+    "eyes": "round"
+   },
+   "shirt": "#e8c24a"
+  },
+  {
+   "id": "stray",
+   "name": "Stray",
+   "face": {
+    "skin": "#55556a",
+    "hair": "#3a3a48",
+    "style": "hood",
+    "eyes": "round"
+   },
+   "shirt": "#3a3a48"
+  },
+  {
+   "id": "famari",
+   "name": "Familiar-Ari",
+   "face": {
+    "skin": "#f3d3b8",
+    "hair": "#f2f2f5",
+    "style": "long",
+    "eyes": "round",
+    "extra": "circlet"
+   },
+   "shirt": "#e8c24a"
+  },
+  {
+   "id": "famunr",
+   "name": "Familiar-Unraveller",
+   "face": {
+    "skin": "#f1c9a5",
+    "hair": "#3a3a48",
+    "style": "short",
+    "eyes": "sharp",
+    "extra": "mark"
+   },
+   "shirt": "#c43a3a"
+  }
+ ],
+ "routes": [
+  {
+   "id": "A",
+   "title": "Canon, sharpened",
+   "scenes": [
+    {
+     "id": "A-01",
+     "chapter": "Prologue",
+     "title": "The class photo and the promise",
+     "note": "Seeds Ari (the circled kid) and Hrafn's fear of the devices.",
+     "shots": [
+      {
+       "set": "school",
+       "who": [
+        "classmate",
+        "you",
+        "sol",
+        "kari",
+        "classmate2"
+       ],
+       "cap": "Last day of school. Kári copies your hair.",
+       "say": [
+        [
+         "sol",
+         "Kári, stop copying their hair."
+        ]
+       ],
+       "fx": [
+        "flash"
+       ]
+      },
+      {
+       "set": "school",
+       "who": [],
+       "cap": "An older photo in the hallway. One kid circled.",
+       "close": true
+      },
+      {
+       "set": "gate",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Give me that. Now."
+        ],
+        [
+         "mentor",
+         "It isn't finished."
+        ]
+       ],
+       "fx": [
+        "shake"
+       ]
+      },
+      {
+       "set": "gate",
+       "who": [
+        "sol",
+        "mentor",
+        "kari"
+       ],
+       "say": [
+        [
+         "sol",
+         "Then why does everyone have one?"
+        ],
+        [
+         "mentor",
+         "Not tonight. Go home. Stay together."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-02",
+     "chapter": "Prologue",
+     "title": "Patch day",
+     "note": "The world breaks at 23:07. Kári saves you. A bigger glow marks the seventh city.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "you",
+        "sol",
+        "kari"
+       ],
+       "cap": "Sunset, 23:07. Viti lights the lighthouse.",
+       "say": [
+        [
+         "kari",
+         "Last summer before everything changes!"
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "fam:mr-satan",
+        "fam:koby",
+        "fam:murata"
+       ],
+       "cap": "The square splits. Everyone can see them.",
+       "fx": [
+        "flash",
+        "static"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "you",
+        "sol"
+       ],
+       "cap": "Reykjavík tears. A bigger glow on the horizon.",
+       "say": [
+        [
+         "kari",
+         "Is that... a city falling?"
+        ]
+       ],
+       "fx": [
+        "tear"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "you"
+       ],
+       "cap": "The edge gives way. Kári grabs your collar.",
+       "say": [
+        [
+         "kari",
+         "Got you. Don't you dare do that again."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-03",
+     "chapter": "Prologue",
+     "title": "You are Hrafn",
+     "note": "The first bind is instant and clean: nothing was skimming yet.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "fam:senku"
+       ],
+       "cap": "Hrafn runs straight to the seam. You are Hrafn.",
+       "fx": [
+        "static"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "fam:senku"
+       ],
+       "cap": "Flick. Draw. Stitch. No struggle at all.",
+       "fx": [
+        "thread"
+       ],
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "fam:senku",
+        "fam:murata"
+       ],
+       "cap": "Then a stray climbs the hill.",
+       "say": [
+        [
+         "mentor",
+         "Get behind me!"
+        ]
+       ],
+       "fx": [
+        "flash"
+       ]
+      },
+      {
+       "set": "house",
+       "who": [
+        "mentor"
+       ],
+       "cap": "Hrafn leaves that night. The manual stays.",
+       "say": [
+        [
+         "mentor",
+         "Look after each other."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-04",
+     "chapter": "+3 months",
+     "title": "The broadcast and your starter",
+     "note": "The Ward goes public, Ari looks paler, and the static gets called launch noise.",
+     "shots": [
+      {
+       "set": "tv",
+       "who": [
+        "champion"
+       ],
+       "cap": "Ari, paler than the poster on Kári's wall.",
+       "say": [
+        [
+         "champion",
+         "The League is back, and now it matters."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "tv",
+       "who": [
+        "champion",
+        "mentor",
+        "sol"
+       ],
+       "cap": "Ward logo: six dots. A seventh scratched off.",
+       "say": [
+        [
+         "sol",
+         "That's... my parent?"
+        ]
+       ]
+      },
+      {
+       "set": "coast",
+       "who": [
+        "you",
+        "fam:tanjiro"
+       ],
+       "cap": "Ward app: \"Signal: launch noise. Please ignore.\"",
+       "fx": [
+        "thread",
+        "static"
+       ],
+       "close": true
+      },
+      {
+       "set": "coast",
+       "who": [
+        "sol",
+        "you",
+        "kari"
+       ],
+       "cap": "On the horizon, a dead city still glows."
+      }
+     ]
+    },
+    {
+     "id": "A-05",
+     "chapter": "C1 Reykjavík",
+     "title": "Cornering Hrafn",
+     "note": "One big truth said plainly: the Champion holds the region together.",
+     "shots": [
+      {
+       "set": "backstage",
+       "who": [
+        "sol",
+        "mentor",
+        "you",
+        "kari"
+       ],
+       "cap": "Backstage after the launch.",
+       "say": [
+        [
+         "sol",
+         "You made us promise."
+        ],
+        [
+         "mentor",
+         "I asked you to wait until it was safe."
+        ]
+       ]
+      },
+      {
+       "set": "backstage",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "Is it safe now?"
+        ],
+        [
+         "mentor",
+         "It's as safe as it will ever be."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "backstage",
+       "who": [
+        "mentor",
+        "you"
+       ],
+       "cap": "Hrafn registers your device.",
+       "say": [
+        [
+         "mentor",
+         "The Champion holds the whole region together. Remember that."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "backstage",
+       "who": [
+        "sol",
+        "kari"
+       ],
+       "say": [
+        [
+         "sol",
+         "Every answer was true. That's what scares me."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-06",
+     "chapter": "C2 Hawaii",
+     "title": "Fire Mountain",
+     "note": "The Ward's blame is true: the Unbound do tear cities. Hrafn picks you over Kári.",
+     "shots": [
+      {
+       "set": "volcano",
+       "who": [
+        "hooded",
+        "hooded2"
+       ],
+       "cap": "The Unbound herd a villain into the node.",
+       "fx": [
+        "scorch",
+        "tear"
+       ]
+      },
+      {
+       "set": "volcano",
+       "who": [
+        "mentor",
+        "you",
+        "kari"
+       ],
+       "cap": "Kári asked first. Kári sees who chose.",
+       "say": [
+        [
+         "mentor",
+         "Take that one."
+        ]
+       ]
+      },
+      {
+       "set": "volcano",
+       "who": [
+        "champion",
+        "fam:goku"
+       ],
+       "cap": "Ari's hand shakes on the mic.",
+       "say": [
+        [
+         "champion",
+         "It's handled."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "volcano",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "You knew where it would open."
+        ],
+        [
+         "mentor",
+         "We knew where it could open. That's our job."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-07",
+     "chapter": "C3 Cape Town",
+     "title": "Private lessons, and Ari at night",
+     "note": "Kári is being shaped by Hrafn. Ari's device never stops hissing.",
+     "shots": [
+      {
+       "set": "yard",
+       "who": [
+        "mentor",
+        "kari",
+        "you"
+       ],
+       "cap": "You walk in on a private lesson.",
+       "say": [
+        [
+         "mentor",
+         "You learn fast. You learned from the best."
+        ]
+       ]
+      },
+      {
+       "set": "yard",
+       "who": [
+        "kari"
+       ],
+       "cap": "Kári is happy. They stop talking when you enter.",
+       "close": true
+      },
+      {
+       "set": "nightgrounds",
+       "who": [
+        "champion",
+        "you"
+       ],
+       "cap": "The Champion, kind and tired.",
+       "say": [
+        [
+         "champion",
+         "I was like you once."
+        ]
+       ]
+      },
+      {
+       "set": "nightgrounds",
+       "who": [
+        "champion"
+       ],
+       "cap": "Ari's device hisses without stopping.",
+       "say": [
+        [
+         "champion",
+         "Launch noise. You'll get used to it."
+        ]
+       ],
+       "fx": [
+        "static"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-08",
+     "chapter": "C3 Cape Town",
+     "title": "The warning on Skypiea",
+     "note": "The first warning, and the dead city seen clearly: a city with no node.",
+     "shots": [
+      {
+       "set": "skypiea",
+       "who": [
+        "hooded",
+        "you"
+       ],
+       "cap": "An Unbound member at the cloud's edge.",
+       "say": [
+        [
+         "hooded",
+         "They're grooming you."
+        ]
+       ]
+      },
+      {
+       "set": "skypiea",
+       "who": [
+        "hooded"
+       ],
+       "say": [
+        [
+         "hooded",
+         "They let that city fall. Ask them why."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "skypiea",
+       "who": [],
+       "cap": "A clock stopped at 23:07. Everything still falling.",
+       "fx": [
+        "tear",
+        "static"
+       ]
+      },
+      {
+       "set": "skypiea",
+       "who": [
+        "you"
+       ],
+       "cap": "\"Your Threads can't hold that much data yet.\"",
+       "fx": [
+        "static",
+        "flash"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-09",
+     "chapter": "C4 Akihabara",
+     "title": "The proof",
+     "note": "The false victory: the Frays were opened on purpose. Kári refuses to believe it.",
+     "shots": [
+      {
+       "set": "server",
+       "who": [
+        "wren",
+        "sol",
+        "you"
+       ],
+       "cap": "Wren, in person, for the first time.",
+       "say": [
+        [
+         "wren",
+         "I surveyed sites for them. I saw my city marked 'no node'."
+        ]
+       ]
+      },
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "Vent schematics. Hrafn's signature. \"Bleed site 7: no node.\"",
+       "say": [
+        [
+         "sol",
+         "We were right. They opened them."
+        ]
+       ],
+       "fx": [
+        "flash"
+       ]
+      },
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "wren",
+        "you"
+       ],
+       "cap": "60%. The screen dies.",
+       "fx": [
+        "static",
+        "shake"
+       ]
+      },
+      {
+       "set": "skyline",
+       "who": [
+        "kari"
+       ],
+       "cap": "The first cold Kári.",
+       "say": [
+        [
+         "kari",
+         "You just want them to be villains. You always say you'll win."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-10",
+     "chapter": "C5 Kyoto",
+     "title": "The rehearsal and the key",
+     "note": "Four seconds without a node, shown on screen. Then the key passes to you.",
+     "shots": [
+      {
+       "set": "shrine",
+       "who": [
+        "wren",
+        "you",
+        "fam:takemichi"
+       ],
+       "cap": "Festival night. The Unbound strike the Kyoto node."
+      },
+      {
+       "set": "shrine",
+       "who": [],
+       "cap": "A street tears behind the villains. The node flickers off.",
+       "fx": [
+        "tear",
+        "static"
+       ]
+      },
+      {
+       "set": "shrine",
+       "who": [],
+       "cap": "Four seconds later the node snaps on and freezes them.",
+       "fx": [
+        "node",
+        "flash"
+       ]
+      },
+      {
+       "set": "shrine",
+       "who": [
+        "wren",
+        "fam:takemichi",
+        "you"
+       ],
+       "cap": "Wren is taken. The key is yours.",
+       "say": [
+        [
+         "wren",
+         "It shuts the core. Only at the top. Open it!"
+        ]
+       ],
+       "fx": [
+        "thread",
+        "gold"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-11",
+     "chapter": "C5 Kyoto",
+     "title": "\"Yes.\"",
+     "note": "Sól loses the argument that matters, then names where to open the key.",
+     "shots": [
+      {
+       "set": "shrine",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "You opened them. You let Wren's city fall."
+        ],
+        [
+         "mentor",
+         "Yes."
+        ]
+       ]
+      },
+      {
+       "set": "shrine",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "You don't get to decide that."
+        ],
+        [
+         "mentor",
+         "Someone did. I'm sorry it was me."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "shrine",
+       "who": [
+        "mentor"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Post it. They'll thank us."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "map",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "Five lines on the map. Gold in your static.",
+       "say": [
+        [
+         "sol",
+         "The core keeps the vents open. Shut it, and they close."
+        ],
+        [
+         "sol",
+         "Only at the top. The lines meet there."
+        ]
+       ],
+       "fx": [
+        "gold"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-12",
+     "chapter": "C6 Prague",
+     "title": "The aristocrat's Revenant",
+     "note": "Seeds the ending: people can become copies, and whoever holds on goes with it.",
+     "shots": [
+      {
+       "set": "maze",
+       "who": [
+        "w6",
+        "revenant"
+       ],
+       "cap": "A Revenant in a trend-era League jacket.",
+       "say": [
+        [
+         "w6",
+         "They were a person. Then a story about one."
+        ]
+       ]
+      },
+      {
+       "set": "maze",
+       "who": [
+        "w6"
+       ],
+       "say": [
+        [
+         "w6",
+         "They didn't let go."
+        ],
+        [
+         "w6",
+         "Only the deep places take people."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "maze",
+       "who": [
+        "you",
+        "revenant"
+       ],
+       "cap": "Your Thread slides off. Nobody can hold them now.",
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-13",
+     "chapter": "C6 Prague",
+     "title": "The bridge and the hug",
+     "note": "Kári tells you the truth and you don't hear it. Hrafn's hug chills on replay.",
+     "shots": [
+      {
+       "set": "charles",
+       "who": [
+        "kari",
+        "you"
+       ],
+       "cap": "Charles Bridge. The last rival battle.",
+       "say": [
+        [
+         "kari",
+         "I copied everything. I still can't be you."
+        ]
+       ]
+      },
+      {
+       "set": "charles",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "They told me I'm the backup. In case you don't make it."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "gate",
+       "who": [
+        "mentor",
+        "you"
+       ],
+       "cap": "Six lines on the map, meeting at the summit.",
+       "say": [
+        [
+         "mentor",
+         "You'll be the strongest Keeper in the region."
+        ]
+       ]
+      },
+      {
+       "set": "gate",
+       "who": [
+        "mentor",
+        "you"
+       ],
+       "cap": "The hug. No flare. The static only hisses.",
+       "say": [
+        [
+         "mentor",
+         "Strong reading. Good."
+        ]
+       ],
+       "fx": [
+        "static",
+        "gold"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-14",
+     "chapter": "Circle",
+     "title": "The four and the Champion",
+     "note": "Every send-off is true and sounds like a pep talk. Then the bond moves to you.",
+     "shots": [
+      {
+       "set": "summit",
+       "who": [
+        "you"
+       ],
+       "cap": "Human-looking strays at the dead city's rim. Nothing answers.",
+       "fx": [
+        "tear"
+       ]
+      },
+      {
+       "set": "summit",
+       "who": [
+        "asdis",
+        "lio",
+        "mara",
+        "teo"
+       ],
+       "cap": "The four: spares kept near the core.",
+       "say": [
+        [
+         "asdis",
+         "Whoever wins up here holds the whole region together."
+        ],
+        [
+         "teo",
+         "It all makes sense at the ceremony. Go earn it."
+        ]
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "champion",
+        "fam:goku",
+        "you"
+       ],
+       "cap": "Live on every arena screen.",
+       "say": [
+        [
+         "champion",
+         "Don't hold back. I can't either."
+        ]
+       ],
+       "fx": [
+        "flash"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "champion",
+        "you"
+       ],
+       "cap": "Ari's static stops. Yours jumps.",
+       "say": [
+        [
+         "champion",
+         "Not here."
+        ]
+       ],
+       "fx": [
+        "static",
+        "gold"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-15",
+     "chapter": "Ending",
+     "title": "OPEN",
+     "note": "The real twist: the core was the brake, and the holder goes with it.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "mentor",
+        "kari",
+        "sol"
+       ],
+       "cap": "The ceremony. Kári stands with the four.",
+       "fx": [
+        "core"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "One prompt, the only one: OPEN.",
+       "fx": [
+        "core",
+        "gold"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Flick. Draw. The victory theme plays on.",
+       "fx": [
+        "thread",
+        "core"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Silence. Gold thread and light. They believe they won.",
+       "fx": [
+        "dissolve",
+        "dark"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-16",
+     "chapter": "Post-game",
+     "title": "Kári picks up your device",
+     "note": "The second reading starts: the tearing, Ari's note, then you bind yourself.",
+     "shots": [
+      {
+       "set": "map",
+       "who": [],
+       "cap": "Through Kári's eyes: six arena lights go out.",
+       "fx": [
+        "dark"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "Your device on the floor. The gold is gone.",
+       "fx": [
+        "static"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "On the old photo: \"The title is the core.\"",
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "famyou",
+        "sol"
+       ],
+       "cap": "Quest one: bind yourself. It answers Kári.",
+       "say": [
+        [
+         "sol",
+         "It went home."
+        ]
+       ],
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "A-17",
+     "chapter": "Post-game",
+     "title": "The truth, in layers",
+     "note": "Ari, Sól and Hrafn give the second reading. Kári refuses the throne.",
+     "shots": [
+      {
+       "set": "lighthouse",
+       "who": [
+        "sol",
+        "kari"
+       ],
+       "cap": "The key's cost page: \"the bond-holder goes with it.\"",
+       "say": [
+        [
+         "sol",
+         "Every bind paid the core a share. That's why Threads were weak."
+        ],
+        [
+         "sol",
+         "I told you where to open it."
+        ]
+       ]
+      },
+      {
+       "set": "school",
+       "who": [
+        "champion",
+        "kari",
+        "famyou"
+       ],
+       "cap": "Ari, colour coming back.",
+       "say": [
+        [
+         "champion",
+         "I didn't know about any key. I'm sorry."
+        ]
+       ]
+      },
+      {
+       "set": "summit",
+       "who": [
+        "mentor",
+        "fam:senku",
+        "kari"
+       ],
+       "say": [
+        [
+         "mentor",
+         "The world needs someone strong at the top. You trained for this."
+        ]
+       ]
+      },
+      {
+       "set": "summit",
+       "who": [
+        "kari"
+       ],
+       "cap": "Kári refuses. Angry, not forgiving.",
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "A-18",
+     "chapter": "Post-game",
+     "title": "Hold the world",
+     "note": "Kári binds the Knots and Gojo. Nothing is fixed; nothing else falls.",
+     "shots": [
+      {
+       "set": "forest",
+       "who": [
+        "kari",
+        "fam:doma",
+        "fam:akainu",
+        "fam:enel"
+       ],
+       "cap": "The skim is gone. Threads can hold legendaries now.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "fam:gojo"
+       ],
+       "cap": "Where the core was: Gojo, the strongest.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "cap": "The lighthouse comes on. Viti kept it lit.",
+       "say": [
+        [
+         "famyou",
+         "We stopped them."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "cap": "Kári doesn't correct it.",
+       "close": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "The Villain's Name",
+   "scenes": [
+    {
+     "id": "B-01",
+     "chapter": "+3 months",
+     "title": "Same device, same company",
+     "note": "Step 1 of r's chain: Kith takes the blame for the tears.",
+     "shots": [
+      {
+       "set": "montage",
+       "who": [],
+       "cap": "KITH SHUT DOWN BY EMERGENCY ORDER.",
+       "fx": [
+        "tear"
+       ]
+      },
+      {
+       "set": "booth",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "A Kith logo under the Ward sticker.",
+       "say": [
+        [
+         "sol",
+         "Same device. Same company. New logo."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "krusty",
+       "who": [
+        "fam:spongebob"
+       ],
+       "cap": "KITH DID THIS.",
+       "say": [
+        [
+         "fam:spongebob",
+         "Nobody's buying Kith Krabby Patties anymore."
+        ]
+       ]
+      },
+      {
+       "set": "booth",
+       "who": [
+        "staff",
+        "you"
+       ],
+       "cap": "RELEASE. The needle catches it.",
+       "say": [
+        [
+         "staff",
+         "Only if you let go."
+        ]
+       ],
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B-02",
+     "chapter": "C3 Cape Town",
+     "title": "Ari's old device",
+     "note": "Ari's League prototype carries a white line: the holder's mark.",
+     "shots": [
+      {
+       "set": "nightgrounds",
+       "who": [
+        "champion"
+       ],
+       "cap": "A white line in the corner.",
+       "say": [
+        [
+         "champion",
+         "League prototype. First one they made. I never let them swap it."
+        ]
+       ],
+       "fx": [
+        "static"
+       ],
+       "close": true
+      },
+      {
+       "set": "nightgrounds",
+       "who": [
+        "champion",
+        "you"
+       ],
+       "say": [
+        [
+         "champion",
+         "Don't worry about that one."
+        ]
+       ]
+      },
+      {
+       "set": "nightgrounds",
+       "who": [
+        "champion"
+       ],
+       "say": [
+        [
+         "champion",
+         "Somebody hit a Knot in Hawaii. I felt it."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "B-03",
+     "chapter": "C4 Akihabara",
+     "title": "Ugla",
+     "note": "Step 2: Kith was framed. The Ward opened the vents and played the hero.",
+     "shots": [
+      {
+       "set": "kithoffice",
+       "who": [
+        "ugla",
+        "fam:baymax"
+       ],
+       "cap": "One lit room in a dark tower.",
+       "say": [
+        [
+         "ugla",
+         "Kith's closed. I'm the light someone forgot to switch off."
+        ]
+       ]
+      },
+      {
+       "set": "kithoffice",
+       "who": [
+        "ugla"
+       ],
+       "say": [
+        [
+         "ugla",
+         "We built toys. They opened the doors. Then they blamed us."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "server",
+       "who": [
+        "sol"
+       ],
+       "cap": "Vent schematics, Hrafn's signature.",
+       "say": [
+        [
+         "sol",
+         "Kith didn't do it. The Ward did, and played the hero."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "B-04",
+     "chapter": "C5 Kyoto",
+     "title": "Ari's page",
+     "note": "Ari learns a copy of the key is loose, and decides alone.",
+     "shots": [
+      {
+       "set": "shrine",
+       "who": [],
+       "cap": "Every Ward screen goes black for four seconds.",
+       "fx": [
+        "dark",
+        "tear"
+       ]
+      },
+      {
+       "set": "shrine",
+       "who": [
+        "champion"
+       ],
+       "cap": "Ari picks up Wren's page."
+      },
+      {
+       "set": "shrine",
+       "who": [],
+       "cap": "COPY TAKEN.",
+       "fx": [
+        "thread"
+       ],
+       "close": true
+      },
+      {
+       "set": "shrine",
+       "who": [
+        "champion",
+        "you"
+       ],
+       "cap": "Ari hands back your badge case.",
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "B-05",
+     "chapter": "Ending",
+     "title": "The catch",
+     "note": "Ari catches your snapping bond in the dark and dies in your place.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "mentor",
+        "champion"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Ari, you're done. Go and rest."
+        ],
+        [
+         "champion",
+         "I'll stay for this one."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "The core goes dark. The hall goes black.",
+       "fx": [
+        "thread",
+        "dark"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Your hand opens.",
+       "fx": [
+        "thread",
+        "dissolve"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "champion",
+        "you"
+       ],
+       "cap": "Ari catches the loose end. Flick, draw, stitch.",
+       "say": [
+        [
+         "champion",
+         "Not this time."
+        ]
+       ],
+       "fx": [
+        "thread"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "B-06",
+     "chapter": "Post-game",
+     "title": "THE UNRAVELLER",
+     "note": "Every word on air is true, and your name becomes the villain's.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "Ari's unsent message: \"I had the lock. Never the key.\"",
+       "fx": [
+        "thread"
+       ],
+       "close": true
+      },
+      {
+       "set": "tv",
+       "who": [
+        "mentor"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Our new Champion shut it down."
+        ],
+        [
+         "mentor",
+         "Ari is gone."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "tv",
+       "who": [
+        "you"
+       ],
+       "cap": "THE UNRAVELLER"
+      },
+      {
+       "set": "hill",
+       "who": [
+        "you",
+        "famari",
+        "sol"
+       ],
+       "cap": "Familiar-Ari. It has the poster's smile.",
+       "say": [
+        [
+         "sol",
+         "Ari held your thread. That counts."
+        ]
+       ],
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B-07",
+     "chapter": "Post-game",
+     "title": "Kári accepts",
+     "note": "Kári takes the seat, knowing the cost.",
+     "shots": [
+      {
+       "set": "tv",
+       "who": [
+        "mentor",
+        "kari"
+       ],
+       "cap": "The Ward offers Kári the title."
+      },
+      {
+       "set": "tv",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "I know. I read it."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "tv",
+       "who": [
+        "kari"
+       ],
+       "cap": "Ari's jacket. A size too big.",
+       "say": [
+        [
+         "kari",
+         "Ari carried it alone. Someone has to fix what you did."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "B-08",
+     "chapter": "Post-game",
+     "title": "The blank",
+     "note": "Step 3: Kith and the Ward were partners, and the blame clause has your name.",
+     "shots": [
+      {
+       "set": "skyline",
+       "who": [
+        "mentor",
+        "ugla"
+       ],
+       "cap": "KITH RETURNS TO HELP THE WARD REBUILD."
+      },
+      {
+       "set": "kithoffice",
+       "who": [],
+       "cap": "Your name. Filed the night of the ceremony.",
+       "close": true
+      },
+      {
+       "set": "kithoffice",
+       "who": [
+        "ugla"
+       ],
+       "say": [
+        [
+         "ugla",
+         "We held the name. It's yours now."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "kithoffice",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "Two names on the page. One on the posters.",
+       "say": [
+        [
+         "sol",
+         "No. It's ours."
+        ]
+       ],
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B-09",
+     "chapter": "Post-game",
+     "title": "The Villain's Name",
+     "note": "You beat Kári and tie the key shut inside your own bond.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "fam:goku"
+       ],
+       "cap": "Your party. Plus Ari's Goku.",
+       "say": [
+        [
+         "kari",
+         "If you win, you carry it. If I win, I do."
+        ]
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "STITCH.",
+       "fx": [
+        "thread",
+        "core"
+       ]
+      },
+      {
+       "set": "tv",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "The core is held. Nobody needs to climb anymore."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "mentor",
+        "you"
+       ],
+       "cap": "Hrafn passes you. Says nothing."
+      }
+     ]
+    },
+    {
+     "id": "B-10",
+     "chapter": "Post-game",
+     "title": "FAMILIAR",
+     "note": "The world's story about you becomes a familiar only Kári can bind.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "famunr"
+       ],
+       "cap": "You, as the poster.",
+       "say": [
+        [
+         "famunr",
+         "Our new Champion shut it down."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "famunr"
+       ],
+       "cap": "It answers Kári. RELEASE. Your device catches it.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "famari",
+        "famunr"
+       ],
+       "say": [
+        [
+         "famari",
+         "I was like you once."
+        ]
+       ]
+      },
+      {
+       "set": "lighthouse",
+       "who": [],
+       "cap": "FAMILIAR",
+       "close": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Release",
+   "scenes": [
+    {
+     "id": "C-01",
+     "chapter": "+3 months",
+     "title": "The manual and the reverse draw",
+     "note": "Seeds the way home: a backwards draw that does nothing yet.",
+     "shots": [
+      {
+       "set": "coast",
+       "who": [
+        "sol"
+       ],
+       "cap": "Lower its HP. Open the seams. Stitch them in gold.",
+       "close": true
+      },
+      {
+       "set": "coast",
+       "who": [
+        "you",
+        "fam:tanjiro"
+       ],
+       "cap": "Draw backwards: \"RETURN: not available.\"",
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C-02",
+     "chapter": "C3 Cape Town",
+     "title": "Someone holding the clock",
+     "note": "Seeds Lóa, the founder who went back into the seventh city.",
+     "shots": [
+      {
+       "set": "skypiea",
+       "who": [
+        "hooded"
+       ],
+       "say": [
+        [
+         "hooded",
+         "Someone went back in for the rest."
+        ],
+        [
+         "hooded",
+         "They never came out."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "skypiea",
+       "who": [],
+       "cap": "A tiny figure inside the clock, holding the hands.",
+       "fx": [
+        "tear",
+        "static"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C-03",
+     "chapter": "C4 Akihabara",
+     "title": "HOMESPUN",
+     "note": "One folder the Ward never locked: Lóa's.",
+     "shots": [
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "wren",
+        "you"
+       ],
+       "cap": "CORE. FAILSAFE. HOLDER. And one plain folder.",
+       "fx": [
+        "static"
+       ]
+      },
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "wren",
+        "you"
+       ],
+       "cap": "\"HOMESPUN. Locked: L.\" Then the screen dies.",
+       "fx": [
+        "static",
+        "shake"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "C-04",
+     "chapter": "Post-game",
+     "title": "Lóa's manual",
+     "note": "Sól finds the footer; Hrafn says Lóa's name for the first time.",
+     "shots": [
+      {
+       "set": "lighthouse",
+       "who": [
+        "sol"
+       ],
+       "say": [
+        [
+         "sol",
+         "Every stitch can be unpicked. Who writes that in a manual?"
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "lighthouse",
+       "who": [
+        "sol",
+        "kari"
+       ],
+       "cap": "Sól hands Kári the manual."
+      },
+      {
+       "set": "hall",
+       "who": [
+        "mentor",
+        "kari"
+       ],
+       "say": [
+        [
+         "mentor",
+         "That's Lóa's. Whatever's in it, don't."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "C-05",
+     "chapter": "Epilogue",
+     "title": "The Pattern page",
+     "note": "Third reading: your death was step one, Kári's Knots step two.",
+     "shots": [
+      {
+       "set": "house",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "cap": "Kári's room. Sól: Kith's inner door is open."
+      },
+      {
+       "set": "loom",
+       "who": [],
+       "cap": "Seven places lit. One slot: \"Stays\". Your name.",
+       "fx": [
+        "thread",
+        "gold"
+       ],
+       "close": true
+      },
+      {
+       "set": "loom",
+       "who": [
+        "sol"
+       ],
+       "cap": "Lóa's page, dated 12 JAN.",
+       "say": [
+        [
+         "sol",
+         "Stop the core. Tie every knot. Unpick."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "loom",
+       "who": [
+        "sol",
+        "kari"
+       ],
+       "say": [
+        [
+         "sol",
+         "Wrong about the machine. Right to stop it. Now we finish."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "C-06",
+     "chapter": "Epilogue",
+     "title": "Wren's notebook, Hrafn's answer",
+     "note": "The Ward's answer is a new core. Every Hrafn line is true.",
+     "shots": [
+      {
+       "set": "skyline",
+       "who": [
+        "wren",
+        "fam:takemichi",
+        "kari"
+       ],
+       "cap": "Wren, on the kerb, with a notebook.",
+       "say": [
+        [
+         "wren",
+         "Lóa said never cut. I cut anyway."
+        ]
+       ]
+      },
+      {
+       "set": "skyline",
+       "who": [
+        "mentor",
+        "asdis",
+        "fam:senku"
+       ],
+       "cap": "Hrafn waits. Ásdís carries the coat."
+      },
+      {
+       "set": "skyline",
+       "who": [
+        "mentor",
+        "kari",
+        "wren"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Lóa's plan took your friend too. Once."
+        ],
+        [
+         "wren",
+         "Once."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "skyline",
+       "who": [
+        "sol",
+        "wren"
+       ],
+       "say": [
+        [
+         "sol",
+         "Every word was true. Again."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C-07",
+     "chapter": "Epilogue",
+     "title": "The seventh city",
+     "note": "Kári walks into the frozen town and meets Lóa's copy holding the clock.",
+     "shots": [
+      {
+       "set": "ridge",
+       "who": [
+        "wren",
+        "kari"
+       ],
+       "cap": "Everything that fell in is still falling.",
+       "fx": [
+        "tear"
+       ]
+      },
+      {
+       "set": "seventh",
+       "who": [
+        "kari",
+        "wren",
+        "famyou"
+       ],
+       "cap": "23:07. Gold silhouettes stand where they stopped.",
+       "fx": [
+        "tear"
+       ]
+      },
+      {
+       "set": "clocktower",
+       "who": [
+        "loa",
+        "wren"
+       ],
+       "say": [
+        [
+         "loa",
+         "Wren! You're late for the demo."
+        ],
+        [
+         "wren",
+         "You're the one who's late."
+        ]
+       ]
+      },
+      {
+       "set": "clocktower",
+       "who": [
+        "loa",
+        "famyou"
+       ],
+       "say": [
+        [
+         "loa",
+         "Oh. You're spun here too."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "C-08",
+     "chapter": "Epilogue",
+     "title": "The town lands",
+     "note": "Pucci is bound and the seventh city lands at 23:08.",
+     "shots": [
+      {
+       "set": "clocktower",
+       "who": [
+        "kari",
+        "fam:pucci"
+       ],
+       "cap": "The last Knot, under the clock: Pucci.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "seventh",
+       "who": [],
+       "cap": "23:08. The tram finishes its turn."
+      },
+      {
+       "set": "seventh",
+       "who": [],
+       "cap": "The town settles an inch, and lands.",
+       "fx": [
+        "shake"
+       ]
+      },
+      {
+       "set": "clocktower",
+       "who": [
+        "loa"
+       ],
+       "say": [
+        [
+         "loa",
+         "Ow."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "C-09",
+     "chapter": "Epilogue",
+     "title": "The same hall",
+     "note": "Kári proves no knot is loose. Sól wins with a true line.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "wren",
+        "mentor",
+        "asdis"
+       ],
+       "cap": "A new core, on chains.",
+       "say": [
+        [
+         "mentor",
+         "Again, then. Show me it holds."
+        ]
+       ],
+       "fx": [
+        "flash"
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "mentor",
+        "kari"
+       ],
+       "say": [
+        [
+         "mentor",
+         "If one knot is loose, this hall goes first."
+        ],
+        [
+         "kari",
+         "None are."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "asdis"
+       ],
+       "cap": "Ásdís hangs the coat on the chain, unworn."
+      },
+      {
+       "set": "hall",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "Go home, Hrafn. Stay together."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "C-10",
+     "chapter": "Epilogue",
+     "title": "RETURN",
+     "note": "The tutorial motion drawn backwards: Frays hem in gold, familiar-you stays.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "cap": "RETURN. \"Your team stays with you.\"",
+       "fx": [
+        "thread"
+       ],
+       "close": true
+      },
+      {
+       "set": "arena",
+       "who": [],
+       "cap": "Frays hem in gold. Some strays walk home.",
+       "fx": [
+        "hem"
+       ]
+      },
+      {
+       "set": "pier",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "cap": "Afternoon.",
+       "say": [
+        [
+         "kari",
+         "Your turn to copy me."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "viti",
+        "famyou"
+       ],
+       "cap": "Later.",
+       "say": [
+        [
+         "viti",
+         "You look just like them."
+        ],
+        [
+         "famyou",
+         "I know."
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Eyes Open",
+   "scenes": [
+    {
+     "id": "D-01",
+     "chapter": "C1 Reykjavík",
+     "title": "The right question",
+     "note": "Seeds the Seam: Hrafn never refuses a question asked exactly.",
+     "shots": [
+      {
+       "set": "backstage",
+       "who": [
+        "sol",
+        "mentor"
+       ],
+       "say": [
+        [
+         "sol",
+         "Why did you quit Kith?"
+        ],
+        [
+         "mentor",
+         "Ask me the right question and I'll answer it."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "backstage",
+       "who": [
+        "mentor"
+       ],
+       "cap": "The STAFF door closes.",
+       "say": [
+        [
+         "mentor",
+         "No. It's a promise."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "D-02",
+     "chapter": "Circle",
+     "title": "Teo cracks",
+     "note": "The first person to break the polite silence.",
+     "shots": [
+      {
+       "set": "summit",
+       "who": [
+        "teo",
+        "you"
+       ],
+       "cap": "A hand on your sleeve.",
+       "say": [
+        [
+         "teo",
+         "Ask Ari what the title costs."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "summit",
+       "who": [
+        "teo"
+       ],
+       "say": [
+        [
+         "teo",
+         "Before the ceremony."
+        ]
+       ],
+       "fx": [
+        "core"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "D-03",
+     "chapter": "Circle",
+     "title": "The Seam: Ari",
+     "note": "Stop 1: the title drains whoever holds it, and now it's you.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Not a hiss. A pulse.",
+       "fx": [
+        "static",
+        "pulse",
+        "gold"
+       ],
+       "close": true
+      },
+      {
+       "set": "seam",
+       "who": [
+        "champion",
+        "fam:goku",
+        "you"
+       ],
+       "cap": "No cameras down here.",
+       "say": [
+        [
+         "champion",
+         "Now it's you. They never let us take turns."
+        ]
+       ]
+      },
+      {
+       "set": "seam",
+       "who": [
+        "champion"
+       ],
+       "cap": "Ari touches your device. Pulls back.",
+       "say": [
+        [
+         "champion",
+         "Something on your side caught it. Like a hook."
+        ]
+       ],
+       "fx": [
+        "pulse"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "D-04",
+     "chapter": "Circle",
+     "title": "The Seam: Sól",
+     "note": "Stop 2: the key kills its holder, and Hrafn's note fears every city falls.",
+     "shots": [
+      {
+       "set": "map",
+       "who": [],
+       "cap": "Six lines. And a seventh.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "seam",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "say": [
+        [
+         "sol",
+         "The key shuts the core. Whoever holds the bond goes with it."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "seam",
+       "who": [
+        "sol"
+       ],
+       "cap": "Hrafn's note fears all six become site 7.",
+       "say": [
+        [
+         "sol",
+         "They were right about the core. I hate that they were right."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "D-05",
+     "chapter": "Circle",
+     "title": "The Seam: Hrafn",
+     "note": "Stop 3: asked, Hrafn answers, then tells the way you live and what it costs Kári.",
+     "shots": [
+      {
+       "set": "seam",
+       "who": [
+        "mentor",
+        "fam:senku"
+       ],
+       "cap": "Hrafn heard every word."
+      },
+      {
+       "set": "seam",
+       "who": [
+        "mentor"
+       ],
+       "say": [
+        [
+         "mentor",
+         "There's a way you live. I crossed it out years ago."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "seam",
+       "who": [
+        "mentor"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Kári beats you, holding six legends. Then Kári holds it. Forever."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "seam",
+       "who": [
+        "mentor",
+        "you"
+       ],
+       "say": [
+        [
+         "mentor",
+         "I've chosen for everyone for years. You choose this one."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D-06",
+     "chapter": "Ending",
+     "title": "OPEN or HOLD",
+     "note": "Two prompts, no timer. Both sides are paid by someone you love.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "sol"
+       ],
+       "cap": "No pointing this time.",
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "The strap.",
+       "say": [
+        [
+         "kari",
+         "I'm the backup. If you go dark, it's me next."
+        ]
+       ],
+       "fx": [
+        "tie"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Two prompts: OPEN and HOLD.",
+       "fx": [
+        "core",
+        "pulse",
+        "gold"
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "D-07",
+     "chapter": "Ending",
+     "title": "HOLD",
+     "note": "You keep the title and live, burning, in the seat.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "You snap the device shut. A small dry click.",
+       "close": true
+      },
+      {
+       "set": "seat",
+       "who": [
+        "you"
+       ],
+       "cap": "The seat. Your party rings it, facing out.",
+       "fx": [
+        "pulse"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "Kári's face.",
+       "close": true
+      },
+      {
+       "set": "summit",
+       "who": [],
+       "cap": "One city fell. Six still stand."
+      }
+     ]
+    },
+    {
+     "id": "D-08",
+     "chapter": "Post-game",
+     "title": "The other way",
+     "note": "Kári finds Hrafn's crossed-out plan and takes it, not from Hrafn.",
+     "shots": [
+      {
+       "set": "lighthouse",
+       "who": [],
+       "cap": "b_rejected. Dated before Ari.",
+       "close": true
+      },
+      {
+       "set": "lighthouse",
+       "who": [
+        "sol",
+        "kari"
+       ],
+       "say": [
+        [
+         "sol",
+         "They crossed it out. We don't have to."
+        ],
+        [
+         "kari",
+         "Then beats the holder."
+        ]
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "mentor"
+       ],
+       "cap": "The prologue's grab, reversed.",
+       "say": [
+        [
+         "kari",
+         "It's finished."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "mentor"
+       ],
+       "say": [
+        [
+         "kari",
+         "I'll take it. You don't get to give it to me."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D-09",
+     "chapter": "Post-game",
+     "title": "The Loom final",
+     "note": "Kári beats your hero with six legends and holds the title for good.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "kari",
+        "fam:saitama",
+        "fam:sailor-moon",
+        "fam:homura",
+        "fam:poseidon"
+       ],
+       "cap": "Six legends. A loom.",
+       "say": [
+        [
+         "kari",
+         "Don't hold back. It won't move if you do."
+        ]
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "Your hero sits down on the glass.",
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "kari"
+       ],
+       "cap": "HOLDER: KÁRI.",
+       "say": [
+        [
+         "kari",
+         "I picked this one. Nobody gave it to me."
+        ]
+       ],
+       "fx": [
+        "pulse",
+        "gold"
+       ],
+       "close": true
+      },
+      {
+       "set": "tv",
+       "who": [
+        "kari"
+       ],
+       "cap": "KÁRI. A FAMILIAR FACE."
+      }
+     ]
+    },
+    {
+     "id": "D-10",
+     "chapter": "Ending",
+     "title": "Half-open: one door late",
+     "note": "You turn the key to spare Kári. Sól's call arrives too late.",
+     "shots": [
+      {
+       "set": "summit",
+       "who": [
+        "sol"
+       ],
+       "cap": "97%.",
+       "say": [
+        [
+         "sol",
+         "Come on. Come on."
+        ]
+       ]
+      },
+      {
+       "set": "hall",
+       "who": [],
+       "cap": "Reserved: SÓL.",
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "A call from Sól. The static eats it.",
+       "fx": [
+        "thread",
+        "static"
+       ],
+       "close": true
+      },
+      {
+       "set": "seam",
+       "who": [
+        "sol"
+       ],
+       "cap": "One door late.",
+       "close": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "The Copy",
+   "scenes": [
+    {
+     "id": "E-01",
+     "chapter": "Prologue",
+     "title": "Sól films the bay",
+     "note": "Sól turns away, so nobody sees what happens next.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "you",
+        "sol",
+        "kari"
+       ],
+       "cap": "23:07. Light lit."
+      },
+      {
+       "set": "hill",
+       "who": [
+        "sol"
+       ],
+       "cap": "Sól films the bay.",
+       "say": [
+        [
+         "sol",
+         "I'm getting this. Nobody will believe it."
+        ]
+       ],
+       "fx": [
+        "tear"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E-02",
+     "chapter": "Prologue",
+     "title": "The grab",
+     "note": "Built to read as a rescue. It isn't one.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "you",
+        "kari"
+       ],
+       "cap": "A hand. Another hand.",
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [],
+       "cap": "Click.",
+       "fx": [
+        "flash",
+        "white"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "sol"
+       ],
+       "cap": "Kári is down. Sól is turning.",
+       "fx": [
+        "thread"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E-03",
+     "chapter": "Prologue",
+     "title": "The tutorial stray",
+     "note": "First reading: a gentle dummy. Second: it is you.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "fam:senku"
+       ],
+       "cap": "You are Hrafn."
+      },
+      {
+       "set": "hill",
+       "who": [
+        "stray"
+       ],
+       "cap": "A hand. A bracelet.",
+       "fx": [
+        "static"
+       ],
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "fam:senku",
+        "stray"
+       ],
+       "cap": "It reaches. It holds on. Stitch.",
+       "fx": [
+        "thread"
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [],
+       "cap": "PROTOTYPE 0. BOUND · 2.",
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "E-04",
+     "chapter": "Prologue",
+     "title": "You wake on the grass",
+     "note": "\"Somewhere safe.\" is true. Hrafn pockets your snapped bracelet.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "I had you. I had you."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "sol"
+       ],
+       "say": [
+        [
+         "sol",
+         "What were you fighting?"
+        ],
+        [
+         "mentor",
+         "Somewhere safe."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor",
+        "you",
+        "sol"
+       ],
+       "say": [
+        [
+         "mentor",
+         "Look after each other."
+        ],
+        [
+         "mentor",
+         "Inside. Now."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "mentor"
+       ],
+       "cap": "Something small, off the grass."
+      }
+     ]
+    },
+    {
+     "id": "E-05",
+     "chapter": "+3 months",
+     "title": "Seen: 1",
+     "note": "At first boot the device scanned the hand holding it.",
+     "shots": [
+      {
+       "set": "booth",
+       "who": [
+        "staff",
+        "you",
+        "sol",
+        "kari"
+       ],
+       "cap": "Your Archive: Seen: 1. Entry 000.",
+       "say": [
+        [
+         "sol",
+         "Launch bug. Mine says zero."
+        ],
+        [
+         "kari",
+         "Mine too. Yours is special."
+        ]
+       ]
+      },
+      {
+       "set": "booth",
+       "who": [
+        "sol"
+       ],
+       "cap": "File damaged.",
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "E-06",
+     "chapter": "C4 Akihabara",
+     "title": "BOUND 2",
+     "note": "Hrafn's field report counts two binds on the hill.",
+     "shots": [
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "One more scan: Hrafn's handwritten field report.",
+       "fx": [
+        "static"
+       ]
+      },
+      {
+       "set": "server",
+       "who": [
+        "sol",
+        "you"
+       ],
+       "cap": "\"Patch day. Bound: 2. Lighthouse hill.\"",
+       "say": [
+        [
+         "sol",
+         "Two. Where's the second one? Nobody's ever seen it."
+        ]
+       ],
+       "fx": [
+        "static"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E-07",
+     "chapter": "C6 Prague",
+     "title": "The dream",
+     "note": "Kári remembers missing, and talks themself out of it.",
+     "shots": [
+      {
+       "set": "charles",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "I keep dreaming I missed your hand."
+        ]
+       ],
+       "close": true
+      },
+      {
+       "set": "charles",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "Stupid. I had you."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E-08",
+     "chapter": "Ending",
+     "title": "0%",
+     "note": "The only time Hrafn's face breaks.",
+     "shots": [
+      {
+       "set": "hall",
+       "who": [
+        "you"
+       ],
+       "cap": "The floor bar goes dark.",
+       "fx": [
+        "dissolve",
+        "white"
+       ],
+       "close": true
+      },
+      {
+       "set": "hall",
+       "who": [
+        "mentor"
+       ],
+       "cap": "BOUND · 2. SENKU 100%. Second slot 0%.",
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "E-09",
+     "chapter": "Post-game",
+     "title": "\"What was left.\"",
+     "note": "Kári catches you this time, then asks Hrafn exactly.",
+     "shots": [
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "stray"
+       ],
+       "cap": "This time the camera stays.",
+       "fx": [
+        "flash",
+        "thread"
+       ],
+       "close": true
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "famyou"
+       ],
+       "say": [
+        [
+         "kari",
+         "Got you."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari",
+        "mentor"
+       ],
+       "say": [
+        [
+         "kari",
+         "What did you bind on the hill?"
+        ],
+        [
+         "mentor",
+         "What was left."
+        ]
+       ]
+      },
+      {
+       "set": "hill",
+       "who": [
+        "kari"
+       ],
+       "say": [
+        [
+         "kari",
+         "Not what was left. Everything we knew of them."
+        ]
+       ],
+       "close": true
+      }
+     ]
+    },
+    {
+     "id": "E-10",
+     "chapter": "Post-game",
+     "title": "Twice now",
+     "note": "Viti knew from the first night, and loved what came home.",
+     "shots": [
+      {
+       "set": "house",
+       "who": [
+        "viti"
+       ],
+       "cap": "The towel is still up.",
+       "say": [
+        [
+         "viti",
+         "The first night, they didn't know where the cups were."
+        ]
+       ]
+      },
+      {
+       "set": "house",
+       "who": [
+        "viti",
+        "kari",
+        "famyou"
+       ],
+       "say": [
+        [
+         "viti",
+         "I didn't care what they were. They came home."
+        ],
+        [
+         "viti",
+         "Twice now."
+        ]
+       ]
+      },
+      {
+       "set": "house",
+       "who": [
+        "famyou"
+       ],
+       "cap": "The mirror. Nothing wrong with it.",
+       "close": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

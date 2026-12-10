@@ -4,11 +4,13 @@
 
 ## The offer: A + E-lite, with full E as an upgrade
 
+> **Synced with production v2 (2026-12-10, `/tmp/story/routes-detail/E-production.md`).** Where this file and production disagree, production wins. v2: a third version, **E-lite + Act 3** (E-lite's main game plus the post-game confirmation), is the lean, and the lite/full fork moves to post-game production. The palm-plate registration, the device swap and Senku's examine text are cut. The floor bar dips only when Hrafn touches you. Viti is text only.
+
 - **Ship route A, with E-lite's six small seeds on top.** E-lite never confirms anything. Its ending is route A's ending, word for word. r writes down the private truth (below) so nothing released later ever contradicts it, and the community argues about it for as long as the game lives.
-- **Full E is an upgrade, not a different route.** It keeps E-lite's prologue exactly, adds City 1's slack-thread lesson and the swap, a few mid-game tells, and a post-game Act 3 that confirms it: "What did you bind on the hill?" / "What was left."
+- **Full E is an upgrade, not a different route.** It keeps E-lite's prologue exactly, adds an optional mid-game layer (the floor bar, Patrick's slack-thread lesson, a few tells), and a post-game Act 3 that confirms it. Act 3 alone also ships on top of E-lite (production v2): "What did you bind on the hill?" / "What was left."
 - **Both share one private truth.** Lite vs full is a question of how much is shown, never of what is true. (One HUD presentation detail differs; see the private truth.)
 
-> **Warning: decide before the tutorial is built.** Everything route E needs that can't be added later lives in the VS1 prologue: the white cut on Kári's grab, the nameless tutorial stray with "Reach" and "Hold On", Hrafn's "Somewhere safe.", and the Archive's "Seen: 1". If VS1's prologue ships with route A's clear rescue (Kári yanks you back, the tutorial stray is a named character), E-lite and full E are closed for good, because the story never changes after release. The **E-family prologue** (E-lite section, beats P1 to P8) costs about the same as A's, reads as a rescue to anyone who never suspects, and keeps both open. Lite vs full can wait until City 1's swap scene is built.
+> **Warning: decide before the tutorial is built.** Everything route E needs that can't be added later lives in the VS1 prologue: the white cut on Kári's grab, the nameless tutorial stray with "Reach" and "Hold On", Hrafn's "Somewhere safe.", and the Archive's "Seen: 1". If VS1's prologue ships with route A's clear rescue (Kári yanks you back, the tutorial stray is a named character), E-lite and full E are closed for good, because the story never changes after release. The **E-family prologue** (E-lite section, beats P1 to P8) costs about the same as A's, reads as a rescue to anyone who never suspects, and keeps both open. Lite vs Act 3 vs full can wait until the post-game is built (production v2).
 
 ### Rules this ending needs
 
@@ -50,7 +52,7 @@ Solo place `[N#12]`, target ≤5 minutes to the tutorial `[pace]`.
 - **P2. The trend you can't see** `[C]`. As route A beat 2. Classmates battle empty air in the schoolyard every day; you dodge scorch marks. Sól: "We promised." Kári: "Ari's on the screens tonight. I just want to see them fight." (This schoolyard is the fair clue for where patch day's vents opened `[H#6]`.)
 - **P3. The promise** `[C]`. As route A beat 3, ending on Hrafn: "Not tonight. Go home. Stay together." Hrafn doesn't know where the vents will open; Hrafn knows the night is dangerous.
   - Home is Viti's cottage at the foot of the lighthouse hill. The kids climb anyway. Kári: "We always watch sunset from the hill." The kids' choice, so Hrafn's run up the hill is desperate, not planned.
-- **P4. Patch day** `[C]` (route A beat 4). Viti lights the lamp; the logbook on screen, text only: "Last day of school. They're up the hill with their friends. Light on." The first page of the logbook reads "Light's for us, not the boats." (answers the midnight-sun question, N9).
+- **P4. Patch day** `[C]` (route A beat 4). Viti lights the lamp; the logbook on screen, text only: "Last day of school. They're up the hill with their friends. Light lit 23:07." The first page of the logbook reads "Light's for us, not the boats." (answers the midnight-sun question, N9).
   - The square below splits into the first Fray, and the split runs up the hillside like frost. Across the bay Reykjavík tears and Water 7 falls in. On the far horizon, the seventh city's glow `[H#10]`.
   - Sól turns to the bay and films Reykjavík tearing. Sól faces away for everything that follows.
 - **P5. The grab** `[P]`. The scene everything depends on. 6 seconds, nothing graphic, built so a first-time player reads **a rescue**.
@@ -84,7 +86,7 @@ Solo place `[N#12]`, target ≤5 minutes to the tutorial `[pace]`.
 | L2 | The nameless stray: "Stray", type "—", Reach / Hold On, never attacks, a hand with a bracelet | P6 (route A beat 5) | Senku is bound first (A v3's performed bind, no battle); the stray is the tutorial battle you play with Senku (N12) | a tutorial dummy | you |
 | L3 | "Somewhere safe." and Hrafn pocketing something off the grass | P7 | 1 Hrafn line, 1 Sól line, one stoop animation | evasive parent; a prototype part | true; your bracelet |
 | L4 | Seen: 1 / entry 000. Entry 000 **never fills** in E-lite. | P8 (route A beat 7) | A UI state, 2 lines | a launch bug (MissingNo) | the hand holding it |
-| L5 | BOUND 2: in Akihabara's servers run, the prototype log `1 · SENKU · patch day 23:06` / `2 · — · patch day 23:07`. Sól: "Two. Where's the second one? Nobody's ever seen it." Never answered. | Akihabara (route A beat 39) | A prop screen, 1 line | Hrafn hides a familiar | you |
+| L5 | BOUND 2: in Akihabara's servers run, Hrafn's handwritten field report, scanned: "Bound: 2. Lighthouse hill. 23:08, 23:08.", under the timeline line "T0 to T0+60s: all vents at Knot depth. Advise: indoors." Sól: "Two. Where's the second one? Nobody's ever seen it." Never answered. | Akihabara (route A beat 39) | A prop screen, 1 line | Hrafn hides a familiar | you |
 | L6 | Kári on the Charles Bridge, after "They told me I'm the backup.": "I keep dreaming I missed your hand." | Prague (route A beat 59) | 1 line | anxiety | memory |
 
 **Plus one shared payoff (no seed number, works under both readings):** in the post-game self-bind, the last stitch is a handclasp the camera doesn't cut away from. Kári: "Got you." Under A it's full circle (Kári caught you twice). Under E it's the hand Kári missed. This is the strongest single image in either version; E-lite keeps it.
@@ -93,7 +95,7 @@ Solo place `[N#12]`, target ≤5 minutes to the tutorial `[pace]`.
 
 ### What E-lite must NOT plant
 
-The floor bar, the slack-thread lesson, the swap, strays sitting by you, the covered mirror, the news ticker, the ceremony prop screen, Hrafn's bracelet on the fence post, and any line from anyone asking what Hrafn bound. Each needs full E's Act 3 to stay fair.
+The floor bar, the slack-thread lesson, strays sitting by you, the covered mirror, the news ticker, the ceremony prop screen, Hrafn's bracelet on the fence post, and any line from anyone asking what Hrafn bound. Each needs full E's Act 3 to stay fair.
 
 ### What E-lite must hold to
 
@@ -118,7 +120,7 @@ The floor bar, the slack-thread lesson, the swap, strays sitting by you, the cov
 
 # Part 2: Full E (the upgrade)
 
-Full E is E-lite plus: City 1's slack-thread lesson and the swap, a handful of mid-game tells, and a post-game Act 3 that confirms the truth at the post-game's midpoint. The main story still carries canon's one central twist (the core was the brake; shutting it consumes you). E's answer is the same premise (characters are copies rebuilt from what exists about them) applied to the one character it was never applied to. It adds no second lie, only a second reading of the same one.
+Full E is E-lite plus: an optional mid-game layer (the floor bar, City 1's slack-thread lesson), a handful of mid-game tells, and a post-game Act 3 that confirms the truth at the post-game's midpoint. The main story still carries canon's one central twist (the core was the brake; shutting it consumes you). E's answer is the same premise (characters are copies rebuilt from what exists about them) applied to the one character it was never applied to. It adds no second lie, only a second reading of the same one.
 
 ### Deviation table
 
@@ -126,11 +128,11 @@ Full E is E-lite plus: City 1's slack-thread lesson and the swap, a handful of m
 |---|---|---|---|---|
 | D1 | Patch day: the hill's lip gives way; Kári's grab closes on the bracelet; white cut. Truth: Kári missed. | No fall. A: Kári clearly pulls you back. | Puts a person going into a vent on screen at minute 4 (the fairest seed), read as a rescue. | Medium. Must read as a rescue (shot list P5). |
 | D2 | The second thing Hrafn binds on patch day, after Senku, is the copy of you. | "Binds a familiar on the spot." | Canon's wording already fits. E only says which one. | Low. The stray must not look like a person at minute 4. |
-| D3 | Your hero is a familiar from patch day on, bound to Hrafn's prototype. Full E shows the stretched thread as a faint floor bar. | Hero is human until the ending. | Turns the silent hero, "never scared" and "familiar-you still certain" into lore. | Medium. Needs rule 9, taught by Patrick before the swap. |
+| D3 | Your hero is a familiar from patch day on, bound to Hrafn's prototype. Full E shows the stretched thread as a faint floor bar. | Hero is human until the ending. | Turns the silent hero, "never scared" and "familiar-you still certain" into lore. | Medium. Needs rule 9; Patrick shows what a faint bar is. |
 | D4 | **Cut from the screen.** (v2's "eternal battery" plan.) Hrafn's motive is canon's. | – | Critic N4: darker than canon, and a lecture. | Saves ~6 voiced lines and 2 rules. |
 | D5 | Ending: you are consumed and rebuilt **again**. The post-game "bind yourself" is your second binding, to Kári, with a handclasp. | Consumed and rebuilt once. | Full circle; Kári's arc gets a physical payoff. | Small. One non-cut handclasp shot. |
 | D6 | Truth layer 3 moves from the summit to the lighthouse hill, right after Sól's layer 2 (third Knot). Hrafn's offer is A's word for word; Kári adds the exact question. | A: summit, before the last Knot. | Puts E's confirmation at the post-game's midpoint, not behind every Knot (F-3). | Small. Same scene count as A. |
-| D7 | Viti knew from the first night and loved the copy anyway. | Viti, no secret. | The warm counterweight that keeps E about love, not horror. | ~7 voiced lines. |
+| D7 | Viti knew from the first night and loved the copy anyway. | Viti, no secret. | The warm counterweight that keeps E about love, not horror. | ~6 text lines (Viti is text only). |
 | D8 | **The surge minute**, folded into rule 6: in patch day's first minute every vent was deep. | A rule 6, no exception. | Why the hill took you while three months of havoc took nobody. | One montage prop (the news ticker). |
 
 **Pillars kept:** catch, battle, climb. Every clue is true and the conclusion is wrong. Anime made real. Depth to discover. The mentor knows everything and never lies. The Champion is the mentor's earlier recruit. Kári copies, Sól investigates. Your character never learns the truth (twice over). The post-game is played as Kári and starts with binding yourself. Hold the world, don't fix it. Silent hero, no pay to win, legendaries only in the post-game. Familiars never shown scared (it now covers the hero, and that becomes lore). Route A's K1 to K4.
@@ -155,7 +157,7 @@ Full E is E-lite plus: City 1's slack-thread lesson and the swap, a handful of m
 | Your grandparent `[P][N#8]` | **Viti** (Icelandic "lighthouse"; the town's name for them) | to keep the light on, and to keep you | says nothing | Knew from the first night. Chose to love what came home, twice. | Covers the hall mirror; keeps the lamp lit every night after the ceremony, which holds the second copy together `[D7]` |
 
 **Familiars that carry meaning** `[P]` (checked against `characters.json`, 175 characters)
-- **Senku** (Dr. Stone, pre-mid; Senku Earth, Older Senku Earth/Tech, Senku's Rocket Cosmic/Tech). As route A: Hrafn's patch-day partner, the bind you perform at minute 4. Post-game examine text: "Once asked Hrafn for a device. Hrafn said no."
+- **Senku** (Dr. Stone, pre-mid; Senku Earth, Older Senku Earth/Tech, Senku's Rocket Cosmic/Tech). As route A: Hrafn's patch-day partner, the bind you perform at minute 4. (v2: the post-game examine text is cut.)
 - **Patrick** (SpongeBob, pre-mid gag, Water/Earth). The lost familiar on the Reykjavík dock whose Keeper took the ferry to Hawaii. He teaches rule 9 `[S6]`.
 - **Shawn Frost** (Inazuma Eleven, first-route gag, Ice). Kári's first catch `[C]`. In his anime he carries his twin, lost in an avalanche, inside him. Egg only.
 - **Kon** (Bleach, first-route, Spirit/Beast). A coast-road kid's familiar: a substitute soul in someone else's body. Egg only: "His name's Kon. He's a lion. Sort of."
@@ -182,9 +184,8 @@ Route A v3's eight rules hold, with A v3's amendments: the core skims every bond
 - **Rule 9. A device reads what touches it** `[P][S5][S6]` (optional for the finale).
   - At first boot a device scans the hand holding it ("Seen: 1"). Sól's and Kári's hands are human: zero.
   - A familiar touching a device, or touching the hand that holds it, shows its own thread. A bond stretched far (the familiar far from the device that holds it) reads as **one faint bar**. That's still "pressure near you" (A rule 8): the stretched thread leaks a little where it touches.
-  - Your thread runs to Hrafn's pocket, so the device in your hand always shows one faint bar: the **floor bar**. Near Hrafn the thread is short and the bar goes dark.
+  - Your thread runs to Hrafn's pocket, so the device in your hand always shows one faint bar: the **floor bar**. While Hrafn touches you the thread is slack and the bar goes dark (the touch rule; distance never dips it).
   - Party and boxed familiars are held as data inside their device, so they never stretch (N10).
-  - The Ward's registration tablet reads the palm on it. That's why Hrafn registers you with the prototype instead (beat 12).
 
 **What full E does not add:** no camera blur, no gate scanner, no heal sparkle, no "recall" (the word never appears in the game), no eternal-battery plan on screen, no "a copy never drains" rule, no heights seed.
 
@@ -200,7 +201,7 @@ Route A's five systems; each gains a second job only where noted.
    - First reading: your device is noisy, or you're already being drained like Ari. `[2R]`: your thread, running to Hrafn's pocket. It also hides the key: your device was always noisy `[H#1]`.
 2. **Tallied picks** `[P]`. As route A: "We stop them." / "I'll win." / "Trust me." Nothing branches. Familiar-you's last line follows the top pick (A v3): "We stopped them." / "I won." / "We did it together."
 3. **Kári's mirror team** `[P]`. As route A. `[2R]`: Kári copies a copy.
-4. **Sól's map** `[P][K3]`. As route A. Full E adds Sól's margin notes, readable in the menu. One, from City 1: "dud? swapped. it's YOU, lol". Never mentioned again.
+4. **Sól's map** `[P][K3]`. As route A. Full E adds Sól's margin notes, readable in the menu. One, from City 1: "your device: static floor? ask H." Never followed up.
 5. **Gold anchor view** (post-game) `[P]`. As route A.
 6. **The Archive's entry 000** `[P][S5]`. Shared with E-lite (P8). In full E it fills in the last scene.
 
@@ -234,25 +235,18 @@ Beats **P1 to P8** exactly as in Part 1 (the E-family prologue). Full E adds not
 **What it does:** as route A, teaches the loop, makes the Ward look helpful, ends on a question. Full E teaches rule 9 by touch, then plants its one bold clue inside a joke.
 
 12. **Cornering Hrafn backstage** `[C]`. Canon lines unchanged, plus route A's "The Champion holds the whole region together. Remember that."
-    - **The registration** `[P][S5]`. The Ward tablet registers Keepers by palm. Sól puts their hand on it: chime. Kári: chime. Your turn: Hrafn takes the tablet first. Hrafn: "Let me. I know the old system." Hrafn taps the prototype to the tablet instead of your palm. Chime. No error ever shows.
-      - First reading: Hrafn pulling strings for their kid's friend. `[2R]`: a palm scan would have read a familiar.
-    - **Floor-bar dip one** `[S6]`, scripted: while Hrafn stands next to you, the bar goes dark; it comes back when they step away. HUD only, never named.
+    - The registration plays as route A (the palm plate is cut in production v2).
+    - **Floor-bar dip one** `[S6]`, scripted: Hrafn's hand rests on your shoulder during the registration line; the bar is dark while the hand stays. HUD only, never named.
     - Sól, after: "Every answer was true. That's what scares me." (route A)
 13. **First rival battle, the Great Naruto Bridge** `[C]`. Kári: counter-starter (Lv 7) + Shawn Frost (Lv 5). Kári after losing: "Same again next city. I'll copy your homework." (route A)
 14. **The Krusty Krab** `[C]`: heal, Plain Threads, the SpongeBob gag as route A. (v2's "Table for two?" and "rebuilt every time" are cut: one bold clue per city, N6; the second was only there for the cut D4.)
 15. **The lost familiar on the dock** `[P][S6]`, a 2-minute side quest that teaches rule 9.
     - **Patrick** sits on the dock end, staring at the ferry route. A note on his collar: "If found: my Keeper's in Hawaii. Sorry. He wandered."
-    - The quest: walk him to the ferry. **Patrick takes your hand.** Your meter shows a faint extra bar. Let go: gone. Sól takes his other hand: Sól's meter shows the same bar.
+    - The quest: walk him to the ferry. **Patrick takes your hand.** Your meter shows a faint extra bar. Let go: gone.
     - Sól: "Slack thread. His Keeper's too far away."
     - Reward: a ferry token for Patrick. In Hawaii his Keeper thanks you (text only), and Patrick's bar is gone.
-    - First reading: a cute errand that explains a HUD quirk. `[2R]`: now you know what a faint bar means, and how a device sees it (by touch).
-16. **The device swap** `[P][D3][S6]`, 40 seconds on the Krusty Krab bench. The route's boldest clue, played for a laugh.
-    - Side by side. Sól's device, in Sól's hand: flat. Yours, in your hand: the floor bar. Sól: "Yours is a dud. Swap?"
-    - You swap. Sól's device, now in **your** hand, shows the bar. Your device, in Sól's hand, goes flat.
-    - Sól: "It follows you. You're cursed." Kári: "Told you. Special." SpongeBob laughs (his laugh is the line).
-    - Sól writes in the map margin: "dud? swapped. it's YOU, lol".
-    - **Why Sól drops it:** the very next line is Sól at the window, looking at the arena: "How did they build an arena in weeks?" `[C]` Sól chooses the thread they want; that's Sól's flaw, on screen.
-    - Fairness (N1 fixed): Patrick taught one scene ago that a device reads what touches it. Both devices behave exactly as taught: each reads the hand holding it. A player who joins "the bar follows my hand" to "a faint bar is a familiar's stretched thread" has solved full E in City 1. **Some will** (see the guessability check); that's priced in.
+    - First reading: a cute errand that explains a HUD quirk. `[2R]`: now you know what a faint bar means. That a device reads it by touch stays implicit.
+16. **(Cut in production v2: the device swap.** It solved full E in City 1. Sól's arena lines play where route A has them. Sól's map margin at the gatehouse gets a softer note instead: "your device: static floor? ask H.")
 17. **Shelter** `[P][H#9]`. Clerk: "Every one of them is still helping." The doors only open inward (route A).
 18. **Strays sit by you** `[P][S7]`. Stand still for 10 seconds near ambient strays and they drift over and sit facing the way you face. Calm, idle, never scared. Sól, first time only: "They like you. You're a natural." `[2R]`: they see one of their own.
     - Only **client-side ambient strays** (decor spawned per player) do this, never server-replicated wild strays, so other players never see a desync.
@@ -284,9 +278,8 @@ As route A v3 beats 35 to 43 (Kith's dark HQ `[N#10]`, free power, the servers r
     - First reading: a political jab at the Ward's poster Keeper. `[2R]`: literally true. Wren doesn't know it, which is why Wren hands you the key one city later.
     - You answer with a tallied pick.
 26. **BOUND 2** `[P][S9]` (= E-lite L5), inside the servers run, in the 60% that downloads.
-    - Among the vent schematics, Sól pulls the founders' device registry. Hrafn's prototype log, two lines on screen, not read aloud:
-      - `1 · SENKU · patch day 23:06 · lighthouse hill`
-      - `2 · — · patch day 23:07 · lighthouse hill`
+    - Under "PATCH DAY TIMELINE: T0 = 23:07", one more line: "T0 to T0+60s: all vents at Knot depth. Advise: indoors."
+    - Among the vent schematics, a scan of Hrafn's handwritten field report (the prototype was never networked), not read aloud: "FIELD REPORT, PROTOTYPE 0. Patch day. Bound: 2. Lighthouse hill. 23:08, 23:08."
     - Sól: "Two. Where's the second one? Nobody's ever seen it."
     - The alarm starts. Sól: "Later. The vents first." The escape and the triumph music take over.
     - Fandom question: **"Where is Hrafn's second familiar?"** The answer has been holding the controller.
@@ -355,7 +348,7 @@ As route A v3 beats 54 to 60: Sól gives you the map and goes home to the lighth
 43. **Truth layer 1: Ari's note** `[C]`, route A v3: on the back of the old class photo, in your bag, written in future tense before the battle ("When you beat me, it moves to you. I'll tell you everything after the ceremony."). Nothing added in E.
 44. **The gold anchor view** `[P]`, route A beat 72.
 45. **Quest one: bind yourself** `[C][D5][D7]`.
-    - The logbook on the cottage table, text only: one line per night since the ceremony, every one "Light on."
+    - The logbook on the cottage table, text only: one line per night since the ceremony, every one "Light lit 23:07."
     - Viti, at the cottage door as Kári passes: "Go up the hill. Where else would they come back?"
     - First reading: the place it began. `[2R]`: rule 8. Viti has been up there every night with the lamp, and that is why it's still in one piece.
     - On the hill, by the lighthouse door, with the tutorial's camera, music and stitch `[C]`: the same crouched static, the same reaching hand. Its bracelet is **gold thread only**: the cotton one was consumed with the first copy.
@@ -364,14 +357,14 @@ As route A v3 beats 54 to 60: Sól gives you the map and goes home to the lighth
     - **The last stitch is a handclasp.** Kári's hand reaches; your hand reaches; this time the camera doesn't cut. They close. Gold. Shutter click.
     - Kári: "Got you."
 46. **Familiar-you joins** `[C]`, certain, speaking only your top pick, text only. It answers Kári (A v3). The Archive logs it as a normal new entry, **#176** (after the 175 roster characters). Entry 000 stays grey.
-47. **The shelters open outward** `[P][H#9]`, route A beat 71. Ari, alive, at a shelter door (A v3): "I didn't know about any key. I'm sorry."
+47. **The shelters open outward** `[P][H#9]`, route A beat 71. Ari, alive. Ari's apology plays at the school hallway photo, as route A (PG-8): "I didn't know about any key. I'm sorry."
 
 ### Act 2: holding the world
 
 48. **Hold the world** `[C][H#8]`, route A beat 75: the first three Knots (Doma, Akainu, Enel). Familiar-you's lines stay certain and hurt.
 49. **Truth layer 2: Sól** `[C]`, after the third Knot, at the lighthouse. The scrambled 40% unlocked when the dead nodes killed the Ward's locks (A v3).
     - A v3's lines: "Every bind paid the core a share. That's why Threads were weak." / "I was right about the vents. I never asked what they held back." / "I told you where to open it."
-    - Full E adds one line `[H#6]` (N7): Sól, at the founders' patch-day map: "It opened where we played. Every kid with a device."
+    - Full E adds one line `[H#6]` (N7): Sól, at the founders' patch-day map: "It opened where we played." Sól's patch-day clip said "File damaged." at the booth; since the nodes died it plays clean.
     - Then Sól takes out their phone and plays the clip they filmed on patch day. They were facing the bay, so it's all sky and sound: Reykjavík tearing, Kári's voice, "I had you. I had you.", and between them Hrafn's prototype chiming. **Twice.**
     - Sól turns the phone off. Nothing said. Sól looks at familiar-you, then at Kári. Kári goes up the hill.
 
@@ -382,17 +375,17 @@ As route A v3 beats 54 to 60: Sól gives you the map and goes home to the lighth
     - Hrafn (A v3): "Every bond took weight off the top. We were nearly there."
     - Kári, the exact question (the mentor answers truly when asked exactly): "What did you bind on the hill?"
     - Hrafn: "What was left."
-    - Hrafn: "I couldn't catch them. I could keep what came out."
+    - Hrafn: "I was too late to catch them. I kept what came out."
     - Kári looks at the cotton in Hrafn's hand, at their own wrist, at the gold thread on familiar-you's.
     - Kári: "Did you make them climb?"
     - Hrafn: "I never once made them do anything." (True on screen, N3: every Hrafn line in the game could be ignored, and the kids ignored "Go home" on the first night.)
-    - Kári: "They weren't what was left. They were us."
+    - Kári: "Not what was left. Everything we knew of them."
     - Kári refuses `[C]`, angry, not forgiving. Battle: Kári against Hrafn and Senku.
     - After: Hrafn hangs the bracelet on the fence post and walks down the hill **with Senku** (nobody abandons a bound familiar). The bracelet stays there, examinable, for the rest of the game: "Cotton. Snapped. Three were made."
 51. **Wren is free** `[C][N#6]`, route A beat 77: "I was right about them. I was wrong about this." Wren helps in the remaining Knots.
-52. **The rest of the Knots** `[C]`: Adam Smasher, Sukuna and Aizen, Johan, Homura, Sailor Moon, Kurumi, Nessie (route A v3).
+52. **The rest of the Knots** `[C]`: Knot 4 (Adam Smasher), Knot 5 (Sukuna and Aizen, together), Knot 6 (Johan and the rival's Revenant), plus the summit-road legendaries (Homura, Sailor Moon, Kurumi) (route A v3). Six city Knots in all, then the seat.
 53. **The summit Knot** `[P][N#9]`, route A v3's climax: under the summit, formed from the core's pooled pressure. **Gojo forms there.** Kári binds him. The merge stops speeding up. Nothing is fixed; nothing else falls.
-54. **The lighthouse** `[P][D7]`, the post-game's last scene. Dusk (as dark as June gets). Viti at the hall mirror, the towel still on it. Voiced, slow:
+54. **The lighthouse** `[P][D7]`, the post-game's last scene. Dusk (as dark as June gets). Viti at the hall mirror, the towel still on it. Text only, typed slowly (Viti is not voiced):
     - Viti: "The first night, they didn't know where the cups were."
     - Viti: "I always got the cups down. Nobody ever saw them do it."
     - Viti: "Everything else was right. Their laugh. Their shoes by the door."
@@ -417,7 +410,7 @@ Twelve numbered seeds. Counting every scripted repeat, a full-E player meets **a
 | S3 | "Somewhere safe." | P7 | evasive parent | canon's "Hrafn hides things" | 1 | 2 | L3 |
 | S4 | Hrafn's pocket: the stoop on the hill, the stopped hand in Kyoto, the hand after the hug | P7, 29, 32 | a phone, a prototype part | small gestures | 3 | 1 | L3 (stoop only) |
 | S5 | Seen: 1 / entry 000; Hrafn registers you with the prototype | P8, 12 | launch bug; string-pulling | gag lines | 2 | 3 for dataminers | L4 (Seen: 1 only) |
-| S6 | The floor bar: Patrick, the swap, 3 dips, zero in the hug, white at the win | 11 to 35 | noisy device; drained like Ari | a pet errand; a joke; Ari's static | 7 | 3 | no |
+| S6 | The floor bar: Patrick, 3 touch dips, zero in the hug, white at the win | 11 to 35 | noisy device; drained like Ari | a pet errand; a joke; Ari's static | 7 | 3 | no |
 | S7 | Ambient strays sit by you | 18 on; 33 | "you're a natural" | reads as cute | 2 | 2 | no |
 | S8 | The covered mirror; "How are they holding up?"; the cups logbook line | 9 | superstition, small talk | a skippable montage | 1 (3 shots) | 1 | no |
 | S9 | BOUND 2, 23:07, the Shepherd Gate clock | 26, 33 | Hrafn hides a familiar | the midpoint triumph | 1 | 3 | L5 |
@@ -429,7 +422,7 @@ Twelve numbered seeds. Counting every scripted repeat, a full-E player meets **a
 
 **Decoys planted on purpose:** "Kári is the clone" (C3), "Hrafn's secret legendary" (BOUND 2), "you're being drained like Ari" (the floor bar). Each half-right.
 
-**Guessability check (honest, N6).** This is a game called **Familiar** whose City 1 shows that a faint bar is a familiar's stretched thread and then that the bar follows *your* hand. Assume "I already am one" is a **visible minority theory on Discord by City 1 to 2 of launch week** and a leading one by the ceremony. That's acceptable because the reveal sits after canon's twist: being guessed costs E's surprise, never canon's. If r wants it harder, cut the swap (beat 16) and keep the floor bar alone, or ship E-lite.
+**Guessability check (honest, N6).** This is a game called **Familiar** whose City 1 shows that a faint bar is a familiar's stretched thread and then that the bar follows *your* hand. Assume "I already am one" is a **visible minority theory on Discord by City 1 to 2 of launch week** and a leading one by the ceremony. That's acceptable because the reveal sits after canon's twist: being guessed costs E's surprise, never canon's. (Production v2 cut the swap, so this is now lower: the bar has three candidate meanings until Act 3. E-lite + Act 3 is the hard-to-guess version that still confirms.)
 
 ---
 
@@ -465,9 +458,7 @@ The main story carries exactly canon's twist. E's answer is the version of NieR'
 | Archive Seen: 1 / entry 000 | Yes | Yes | Only if VS1 has an Archive (open question). |
 | Covered mirror, Hrafn's call to Viti, news ticker | No | Yes | 3 montage shots, 1 voiced line. |
 | Floor bar on the meter | No | Yes | A HUD state; dips **scripted per cutscene**, no live distance check. |
-| Palm-scan registration tablet | No | Yes | A tablet prop + 1 line. |
 | Patrick dock quest (hand-hold walk) | No | Yes | 1 NPC familiar with a follow/hand-hold state, 1 item, 1 voiced line + collar note. |
-| Device swap scene | No | Yes | 40 s, 4 lines. |
 | Ambient strays sit by you | No | Yes | Client-side ambient strays only. |
 
 - **Engine.** The battle engine is a parity port (`sim/battle.js` ↔ `Engine.luau`, checked by `lune run tests/run`). Give the stray **Neutral** in data and show "—" only in the UI, so no type-chart lookup breaks. Reach and Hold On are status moves whose text compiles to no effect (`sim/compile.js` lists them as unsimulated, which is fine). Run the tutorial as a **scripted battle outside the parity set**, so the trainer AI never chooses between two do-nothing moves. The post-game Hold On (raise defences) uses wording `compile.js` already handles.
@@ -476,13 +467,13 @@ The main story carries exactly canon's twist. E's answer is the version of NieR'
 
 **Shared servers**
 - Every E seed is per-client: the floor bar, the dips, ambient strays, the Archive. Other players always see your avatar normally.
-- Prologue and tutorial in the solo place `[N#12]`; the swap, the servers run, Prague's maze, the ceremony and Act 3 are solo scenes, as route A. Patrick on the dock is a normal NPC; the hand-hold walk is per-client.
+- Prologue and tutorial in the solo place `[N#12]`; the servers run, Prague's maze, the ceremony and Act 3 are solo scenes, as route A. Patrick on the dock is a normal NPC; the hand-hold walk is per-client.
 
 **Extra production cost vs route A (full E)**
-- Cutscenes: the white cut (replaces A's rescue), the waking, the stoop, the swap, Patrick's walk, the hug's HUD beat, Hrafn's pocket at the ceremony, Sól's phone clip (audio over a sky shot), Act 3 on the hill (replaces A's summit layer 3), the lighthouse mirror. The non-cut handclasp is the one shot needing real animation work.
+- Cutscenes: the white cut (replaces A's rescue), the waking, the stoop, Patrick's walk, the hug's HUD beat, Hrafn's pocket at the ceremony, Sól's phone clip (audio over a sky shot), Act 3 on the hill (replaces A's summit layer 3), the lighthouse mirror. The non-cut handclasp is the one shot needing real animation work.
 - Voice lines on top of A: **about 27**. Kári ~9, Sól ~9, Hrafn ~6 (the Act 3 offer lines are A's), Viti 7, Wren 1 (in A's scene). E-lite alone: about 10. Familiar-you stays text-only.
 - Branches: none.
-- Art: one static shader on the class-photo model, the bracelet (3 states), the prototype screen prop, the tablet, the Shepherd Gate clock face on the seventh city's tower.
+- Art: one static shader on the class-photo model, the bracelet (3 states), the prototype screen prop, the Shepherd Gate clock face on the seventh city's tower.
 - Schedule risk: low to medium. Everything structural is route A's.
 
 ---
@@ -509,9 +500,9 @@ Most players meet this story on YouTube and Discord, so it's built to survive sp
 3. **Patrick**, the dumbest character in the game, teaches the rule that solves it.
 4. **Kon and Shawn Frost**: a soul in someone else's body, and a boy carrying someone lost in a fall. Never explained.
 5. **The shutter click**: the class photo, the grab, the Kyoto rehearsal, the ending and the handclasp share one sound.
-6. **Senku's examine text**: "Once asked Hrafn for a device. Hrafn said no."
-7. **Viti's logbook**: "Light's for us, not the boats." on page one; "Light on." every night of the post-game.
-8. **Sól's margin note**: "dud? swapped. it's YOU, lol". In the menu from City 1 to the end, never mentioned again.
+6. (Cut in v2: Senku's examine text.)
+7. **Viti's logbook**: "Light's for us, not the boats." on page one; "Light lit 23:07." every night of the post-game.
+8. **Sól's margin note**: "your device: static floor? ask H." In the menu from City 1 to the end, never followed up.
 
 ---
 
@@ -522,7 +513,7 @@ Most players meet this story on YouTube and Discord, so it's built to survive sp
 3. **"Was I Hrafn's Pokémon?"** Hrafn never forces anything on screen and says so, truthfully: "I never once made them do anything." Three pocket gestures show Hrafn choosing not to act.
 4. **"Why does Hrafn want Kári on the core if Hrafn has a copy that…"** D4 is off the screen, so nothing claims a copy wouldn't drain. Hrafn's motive is canon's; Hrafn's private hope (if r wants one, see open questions) is never said.
 5. **"Ordinary Frays should be full of human copies."** Rule 6's surge minute (41 on the ticker) and rule 8 (alone, it frays; "Nothing answers.") answer it.
-6. **"The swap contradicts Patrick."** Fixed: both teach "a device reads what touches it".
+6. **"The swap contradicts Patrick."** Moot: the swap is cut (production v2).
 7. **"Too guessable."** Accepted and priced in (see the guessability check). E-lite is the hard-to-guess version.
 8. **Remaining weak spot:** rule 8's "near" is loose. Viti in the lighthouse counts as near a copy on the hill; a shelter clerk across town wouldn't. Keep every on-screen case obviously close (same hill, same room) and never measure it.
 
@@ -534,7 +525,7 @@ r hasn't re-read the 11 picks. Everything below moves if its pick changes.
 
 | Pick | How E depends on it | If r changes the pick |
 |---|---|---|
-| #1 the mentor never knows the key | The hug (beat 32) and the ceremony prop only land if Hrafn doesn't know. | If Hrafn knew, the hug becomes Hrafn letting you go; Act 3's "I couldn't catch them" still works, the prop doesn't. |
+| #1 the mentor never knows the key | The hug (beat 32) and the ceremony prop only land if Hrafn doesn't know. | If Hrafn knew, the hug becomes Hrafn letting you go; Act 3's "I was too late to catch them" still works, the prop doesn't. |
 | #2 the Champion's bond drains | Ari paler; rule 4 of the box. | No drain: canon's twist changes; E's copy twist survives untouched. |
 | #3 the key consumes the bond-holder | The ending's second white cut. | If the key doesn't consume, there's no second copy; D5 and Viti's "Twice now." go. |
 | #4 bindings hold when the core dies | The `BOUND · 2` / `0%` prop; familiar-you's bind. | No change needed. |
@@ -549,7 +540,7 @@ r hasn't re-read the 11 picks. Everything below moves if its pick changes.
 ## Open questions for r
 
 1. **Before the tutorial is built:** route A's clear rescue, or the E-family prologue? Lean: the E-family prologue. It keeps both E-lite and full E open at about A's cost.
-2. **E-lite or full E?** Lean: **E-lite now**, full E only if the post-game budget allows a hill scene, a phone clip and a mirror scene. Must be decided before City 1's swap scene is built.
+2. **E-lite, E-lite + Act 3, or full E?** Lean: **E-lite + Act 3** (production v2). City 1 ships as E-lite in all three; Act 3 is decided when the post-game is built.
 3. **Does Hrafn have a private hope for the copy?** (Never on screen.) Options: (a) none: Hrafn let it climb because it chose to; (b) Hrafn hoped a copy wouldn't drain like Ari, untested. Lean (a): simplest, and it matches what the game shows.
 4. **The season of patch day.** 23:07 assumes the last day of school around 26 May. Another season changes the stamp and the frozen clock to that day's sunset.
 5. **Is there an Archive (dex) screen in VS1?** If yes, reserving entry 000 and "Seen: 1" costs nothing now.
