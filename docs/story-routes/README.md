@@ -4,6 +4,7 @@ Proposals only. Nothing here is decided or merged into the Story page or the Des
 Visual board (comparison, detail behind clicks): https://claude.ai/artifact/WytZYGUHcwWzB9EyA6KXoJ
 
 - `routes/`: five full routes, round 3. A = canon sharpened (the base, its "Rules" section is shared). B = the villain's name. C = release (A + epilogue). D = eyes open (two endings, plus Half-open). E = the copy (plus E-lite).
+- `routes-detail/`: routes B-E as production plans (delta tables on A's city files, full scripts where they diverge).
 - `cities/`: route A, city by city, as production plans (scenes, shots, every line, Fray tables, trainers, side quests, clues, eggs, open questions).
 - `compare/judge.md`: scores, drop-in modules M1-M16, recommendation, decide-first list, chapter grid. `compare/consistency.md`: facts unified across files.
 - `lore/bible.md`: lore bible (timeline, cast, factions, glossary, places, seventh city).

@@ -299,7 +299,7 @@ The rehearsal of the ending. It's staged so that the first reading lands on the 
 - **When:** that night. **Where:** the ryokan room. Sól pins the paper map to the shoji screen. Lanterns drift on the river outside. **Who:** you, Sól.
 - **What we see:** four lines are on the map already (Reykjavík, Hawaii, Cape Town, Akihabara) `[P]`. Sól draws the fifth: from the Kyoto arena through the torn street, and on. Five pencil lines lean toward one point in the middle of the region. Your device lies open on the futon between you, and the gold thread lights Sól's face.
 - **Lines**
-  1. Sól: "Wren said open it. Show me." (You turn the device. The static is the same as ever, but a thin gold thread runs through it and won't settle. Gold lights Sól's face.)
+  1. Sól: "Wren said open it. Show me." (You turn the device. The static is the same as ever, but a thin gold thread runs through it and won't settle. Sól squints at it and sees only grey static: the gold is on your screen alone, rule 8.)
   2. Sól: "Their villains tore that street. Not the node."
   3. Sól: "The core keeps the vents open. Shut it, and they close."
   4. Sól: "Only at the top. The lines meet there." (Sól points. Their finger is on the summit.)
