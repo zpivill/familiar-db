@@ -807,6 +807,11 @@
               "t": "2026-12-11",
               "n": "Prologue: on patch day the hill's edge gives way and Kári grabs you; the screen cuts to white at the grab and you wake on the grass. Small odd seeds follow (the first stray only Reaches and Holds On, \"Somewhere safe.\", the booth device's \"Seen: 1\"). Nothing in the game ever explains them. (Route E-lite.)",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Reykjavík's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
+              "s": "decided"
             }
           ]
         }
