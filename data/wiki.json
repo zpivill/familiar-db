@@ -11,8 +11,12 @@
           "title": "Where we paused",
           "items": [
             {
+              "t": "2026-12-11",
+              "n": "r is re-reading the 12 plot-hole picks one by one. #8 re-picked (the core skims every bond), #2 and #3 confirmed. Prologue: E-lite cut chosen. 2026-12-11: all 12 picks re-read and kept (#8 re-picked). Left: write the patch-day fall and E-lite seeds into City 1, then r starts the plot freeze. Legendary placement and Knot echoes are parked for the post-game. Plot freeze starts once r signs off."
+            },
+            {
               "t": "2026-12-09",
-              "n": "Story board built on the Story page (#story). Next: one day on the 11 open plot holes, one at a time, starting with #5 (League age vs the \"longest-serving\" Warden) and #6 (were characters real before patch day), then the plot freeze. Each settled hole: change its cards, add a log line here, turn the pin green."
+              "n": "All 12 plot holes have a first pick (see the decision log and the Story page's plot holes). r is re-reading them and may adjust some; the plot freeze starts once r signs them off. Then: a playable City 1."
             },
             {
               "t": "2026-12-09",
@@ -44,7 +48,7 @@
             },
             {
               "t": "The one premise",
-              "n": "Kith's tech turns data into matter: characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
+              "n": "Kith's tech turns data into matter (in the trend era only as device projections, solid since patch day): characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
               "s": "decided"
             },
             {
@@ -54,7 +58,7 @@
             },
             {
               "t": "What is true",
-              "n": "Bindings anchor copies; anything unanchored builds pressure toward a total merge. Frays are vents the Ward opened on purpose. Each Warden's arena sits on a node over a vent, all linked to a core keyed to the Champion. Shutting the core releases the pressure, consumes you, and the system rebuilds you as a familiar.",
+              "n": "Bindings anchor copies; anything unanchored builds pressure toward a total merge. Frays are vents the Ward opened on purpose. Each Warden's arena sits on a node over a vent, all linked to a core keyed to the Champion. Shutting the core lets every vent run uncontrolled, speeding up the merge; it consumes you, and the system rebuilds you as a familiar.",
               "s": "decided"
             },
             {
@@ -114,7 +118,7 @@
             ],
             [
               "Wardens and the League",
-              "Strong Keepers holding each city stable. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
+              "Strong Keepers holding each city stable. The League began as Kith's trend-era tournament circuit; the Ward took it over. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
               "Each arena caps the city's main vent, the high-concentration source sealed under the floor with the node (no encounters inside); the node hums under glass, a clue in plain sight. Separate from the Knot, where pressure pools on its own",
               "A short type-themed challenge, then the Warden",
               "Decided"
@@ -122,7 +126,7 @@
             [
               "No-abandoning law",
               "Protects familiars",
-              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls",
+              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries",
               "Re-home familiars you don't want at Ward shelters for a small reward; there is no true release",
               "Decided"
             ],
@@ -164,7 +168,7 @@
             [
               "The Champion",
               "The strongest Keeper and the face of the Ward's \"own a familiar, save the world\" campaign",
-              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and Kári are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into",
+              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and Kári are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into. Holding the title anchors the core and slowly drains the holder; losing it moves the load to the winner.",
               "Beat them, then shut down the core",
               "Decided"
             ],
@@ -178,7 +182,7 @@
             [
               "The ending",
               "You beat the Champion and shut it down",
-              "Pressure tears open and the system rebuilds you as a familiar",
+              "Every vent runs uncontrolled, the merge speeds up, and the system rebuilds you as a familiar",
               "Post-game as Kári; first quest: bind yourself",
               "Decided"
             ]
@@ -258,7 +262,7 @@
               "Prague",
               "Dark + Blood",
               "Hellsing Manor (Hellsing), the Infinity Castle (Demon Slayer), Kinderheim 511 (Monster), the Great Tomb of Nazarick (Overlord), Anteiku (Tokyo Ghoul)",
-              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden",
+              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden, since Kith's trend-era League",
               "Revenants, tougher aggressive strays in Prague's Frays; binding one calms it. Arena challenge: a dark maze where your device's static guides you to the node",
               "Big moment: alone again and angrier; the darkest city before the Circle",
               "the Warden half-knows the truth: 'Every Warden before you was a guard, not a champion'",
@@ -646,7 +650,7 @@
             },
             {
               "t": "2026-11-05",
-              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls.",
+              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls, pooled next to the nodes as batteries.",
               "s": "decided"
             },
             {
@@ -722,6 +726,101 @@
             {
               "t": "2026-12-09",
               "n": "The story board gets a storyboard: each scene drawn as simple comic panels from data (sets, cast faces, roster pictures, speech bubbles from the script). Low detail on purpose, no generated art. City 1 is done (key scenes get 2 to 4 panels); the rest of the story gets panels once the plot holes are settled. City 1 panels double as the VS1 cutscene shot list.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #5 (League age): the League is Kith's trend-era tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over and rebuilt the arenas over the vents. The Champion and the four are trend-era stars, and Prague's aristocrat has held that seat since the Kith days, hence \"longest-serving\". The time skip stays 3 months.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #6 (were they real before patch day): trend-era characters were device projections, seen only by device owners. Each projection leaked a little data into the world, which is where the pressure came from. Patch day's vents overflowed and made every copy solid, so everyone sees them.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #1 (does the mentor know about the key): no. The Unbound leader slips the key into your device as data during the Kyoto duo battle, and nobody sees the hand-off.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #2 (what being Champion costs): the Champion's bond anchors the core and slowly drains them (\"kind, tired\"). Beating them moves the load to you, so the old Champion walks away free. Had you never turned the key, you would simply have been the next one drained.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #3 (where the shutdown key comes from): the founders built it as an emergency off switch for the core, and the Unbound leader stole it when they quit the Ward.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #4 (wording): shutting the core \"lets every vent run uncontrolled\" and speeds up the merge, instead of \"releases the pressure\", so the spine matches the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #7 (why villains tear the render): a villain's source data is full of destroying worlds, so the copy carries that pressure. That is why a node can grab only villains.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #8 (legendaries only after the story): \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device's Threads, so when the core dies in the ending the cap goes too, and Kári can bind legendaries in the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #9 (why re-homing is sinister): Ward shelters pool re-homed familiars next to the nodes as batteries, the same rule as the Champion's drain at a smaller scale. That is why nobody sees one come out. The shelter sits next to the arena (over the node) in every city.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #10 (which city was sacrificed): a lost seventh city, swallowed by a vent the Ward opened. It shows as a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is left for the Later lane.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #11 (why Kári if there are four spares): the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you and the best backup.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "All 12 plot holes have a first pick. r is re-reading them and may adjust some; the plot freeze starts once r signs them off. After that, new story ideas go to the Story page's Later lane until VS1 is playable.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #8 re-picked: the core skims a small share of every bond to stay powered, so everyone's Threads are weak, the Ward's too. \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops and legendaries become bindable. Replaces the 12-09 \"Ward lie\" wording, which raised: why didn't the Ward bind them itself?",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #2 confirmed on re-read: the Champion's bond powers the core and drains them; the bond moves only to whoever beats them. The visible drain is a decoy: players guess the title is the trap and the key the escape, but the key is the trap.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #3 kept with its why: the key was built for a dying holder (a death in the seat breaks the core inward); it shuts the core quietly and the holder goes with it. The leader's copy lacks the cost page, so they don't know it kills you or that the core was also the dam.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Prologue: on patch day the hill's edge gives way and Kári grabs you; the screen cuts to white at the grab and you wake on the grass. Small odd seeds follow (the first stray only Reaches and Holds On, \"Somewhere safe.\", the booth device's \"Seen: 1\"). Nothing in the game ever explains them. (Route E-lite.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Reykjavík's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #6 kept with a new rule: data can be anchored, never deleted. That is why switching off Kith's devices could not stop the pressure, why patch day had to bleed it through vents, and why familiars can't be truly released.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Tweaks kept for now on #1 (the key hides in the static as a gold flicker; the leader's callout \"When you stand where the lines meet, open it.\"), #7 (villains tear only at full power) and #10 (the seventh city is the one vent left uncapped on purpose, a clock tower frozen at 23:07; name still open). #4, #5, #9, #11 confirmed as picked. All 12 picks re-read.",
               "s": "decided"
             }
           ]
@@ -835,8 +934,8 @@
             "c": "trend",
             "l": "main",
             "t": "Kith launches the device",
-            "n": "A fun, Pokémon Go-style trend. Only device owners can see the characters.",
-            "tr": "Kith's tech turns data into matter. The characters are copies rebuilt from everything that exists about them.",
+            "n": "A fun, Pokémon Go-style trend with its own League: Wardens, the four and a Champion. Only device owners can see the characters.",
+            "tr": "Kith's device projects copies rebuilt from everything that exists about the characters. Projections only, but each one leaks a little data into the world: the pressure starts here.",
             "holes": [
               6
             ]
@@ -852,7 +951,7 @@
             "c": "trend",
             "l": "champion",
             "t": "Groomed as the trend era's best",
-            "n": "The trend era's best battler.",
+            "n": "The trend-era League's Champion.",
             "tr": "The mentor's earlier recruit, groomed before patch day exactly as you and Kári are now.",
             "holes": [
               5
@@ -862,7 +961,7 @@
             "c": "trend",
             "l": "unbound",
             "t": "Works for the Ward, sees half",
-            "tr": "A Ward worker who saw half the truth and left. Their city was later sacrificed to a vent.",
+            "tr": "A Ward worker who saw half the truth and left, stealing the founders' emergency off switch for the core: the shutdown key. Their home, a seventh city, was later sacrificed to a vent: now a dead Fray at the edge of the map.",
             "holes": [
               3,
               10
@@ -873,7 +972,7 @@
             "l": "main",
             "t": "Patch day: everyone sees them",
             "n": "Class photo, then the trend you can't see. At sunset a Fray opens below the lighthouse, everyone can suddenly see the characters, and Reykjavík tears.",
-            "tr": "Patch day is the night the founders opened the vents on purpose.",
+            "tr": "Patch day is the night the founders opened the vents on purpose. The overflow turns every projection into matter.",
             "holes": [
               6
             ],
@@ -910,8 +1009,8 @@
             "c": "skip",
             "l": "main",
             "t": "The Ward's live debut",
-            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone: own a familiar, help hold the world.",
-            "tr": "Every word is true. Each binding is one more anchor.",
+            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone and takes over Kith's League: own a familiar, help hold the world.",
+            "tr": "Every word is true. Each binding is one more anchor. The \"new\" League is Kith's old one with nodes under the arenas.",
             "holes": [
               5
             ],
@@ -1010,7 +1109,7 @@
             "l": "clue",
             "t": "The lagoon runs colder; shelter",
             "n": "\"The lagoon has run colder since they built this place.\" Familiars go into the Ward shelter; nobody sees one come out.",
-            "tr": "The node chills the vent. Re-homed familiars stay bound as anchors the Ward controls.",
+            "tr": "The node chills the vent. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries.",
             "holes": [
               9
             ]
@@ -1020,7 +1119,7 @@
             "l": "main",
             "t": "First clash with the Unbound",
             "n": "A Fray tears open where the Unbound struck. The Ward blames them.",
-            "tr": "True: their villain attack spiked the pressure and the Ward vented it there.",
+            "tr": "True: a villain copy carries its world-destroying data as pressure; their attack spiked it and the Ward vented it there.",
             "holes": [
               7
             ]
@@ -1077,7 +1176,7 @@
             "l": "main",
             "t": "Kári turns cold",
             "n": "The mentor starts nudging Kári.",
-            "tr": "The core is keyed to the Champion, and the Ward wants a spare with your team and habits.",
+            "tr": "The core is keyed to the Champion and holds best on the strongest bond. The four already lost; the Ward wants a near-copy of you as backup.",
             "holes": [
               11
             ]
@@ -1115,7 +1214,7 @@
             "l": "champion",
             "t": "First meeting: kind, tired",
             "n": "\"I was like you once.\"",
-            "tr": "They are what you are being turned into.",
+            "tr": "They are what you are being turned into. The title anchors the core and slowly drains whoever holds it.",
             "holes": [
               2
             ]
@@ -1188,7 +1287,7 @@
             "c": "c5",
             "l": "main",
             "t": "Team-up: node attack, villains freeze",
-            "n": "The node freezes only the villains. The leader is taken and passes you the key.",
+            "n": "The node freezes only the villains. The leader is taken, but in the duo battle slipped the key into your device.",
             "tr": "A node can only grab what tears it. Frozen villains are anchored, not jailed.",
             "holes": [
               7,
@@ -1203,7 +1302,8 @@
             "holes": [
               1,
               3
-            ]
+            ],
+            "tr": "The founders' own fail-safe, stolen by the leader. It works, and it will consume you."
           },
           {
             "c": "c5",
@@ -1221,7 +1321,7 @@
             "l": "mentor",
             "t": "Arrives late, lets you go",
             "n": "Wants you to keep climbing.",
-            "tr": "Does the mentor know you have the key?",
+            "tr": "Never saw the hand-off. Has no idea you carry the key.",
             "holes": [
               1
             ]
@@ -1236,7 +1336,7 @@
             "c": "c5",
             "l": "unbound",
             "t": "Fights beside you, is taken",
-            "n": "Duo at the node. Passes you the shutdown key.",
+            "n": "Duo at the node. Slips the shutdown key into your device as data, unseen.",
             "tr": "Right that the Frays are on purpose, wrong that breaking the nodes frees the world.",
             "holes": [
               1,
@@ -1263,7 +1363,7 @@
             "l": "you",
             "t": "Prague badge from the aristocrat",
             "n": "\"Every Warden before you was a guard, not a champion.\"",
-            "tr": "The longest-serving Warden half-knows the truth.",
+            "tr": "The longest-serving Warden (held the seat since Kith's League) half-knows the truth.",
             "holes": [
               5
             ]
@@ -1309,7 +1409,7 @@
             "l": "main",
             "t": "The Circle's four",
             "n": "The region's elite. Each sends you off: \"Champions don't step down. Make sure you're ready to stay.\"",
-            "tr": "Earlier recruits who lost to the Champion, kept near the core as spares. Every line is true and sends you to be consumed.",
+            "tr": "Earlier recruits who lost to the Champion, kept near the core as spares for when a Champion runs dry. Every line is true and sends you to be consumed.",
             "holes": [
               2,
               5
@@ -1327,7 +1427,7 @@
             "l": "main",
             "t": "You turn the key",
             "n": "You beat the Champion and shut the core down at the ceremony. It goes dark: victory.",
-            "tr": "The pressure tears open. You are consumed and rebuilt as a familiar. Your character never learns they were wrong.",
+            "tr": "Every vent runs uncontrolled and the merge speeds up. You are consumed and rebuilt as a familiar. Your character never learns they were wrong.",
             "holes": [
               4,
               2
@@ -1347,7 +1447,7 @@
             "l": "champion",
             "t": "The talk never happens",
             "n": "Beaten.",
-            "tr": "Their message is never delivered.",
+            "tr": "Their message is never delivered: winning moves the drain onto you.",
             "holes": [
               2
             ]
@@ -1357,7 +1457,7 @@
             "l": "main",
             "t": "Hold the world, not fix it",
             "n": "As Kári: bind the legendaries in the Knots so they stop pooling pressure.",
-            "tr": "With the core gone the merge speeds up. Binding is the last thing that anchors.",
+            "tr": "With the core gone the merge speeds up. Binding is the last thing that anchors. The core capped every device's Threads; with it gone, legendaries can be bound.",
             "holes": [
               8
             ]
@@ -1577,7 +1677,7 @@
             "id": "w6",
             "name": "The aristocrat",
             "role": "Warden 6, Prague (Dark + Blood)",
-            "seems": "Old money, the longest-serving Warden.",
+            "seems": "Old money, the longest-serving Warden: held the Prague seat since Kith's trend-era League.",
             "true": "Half-knows the truth: \"Every Warden before you was a guard.\"",
             "face": {
               "skin": "#ead2c4",
@@ -1637,8 +1737,8 @@
             "who": {
               "you": "c5",
               "unbound": "c5",
-              "mentor": "?",
-              "champion": "?"
+              "mentor": "never",
+              "champion": "never"
             },
             "holes": [
               1
@@ -1676,7 +1776,7 @@
           {
             "t": "The one premise",
             "n": "Kith's device lets you see and battle anime characters.",
-            "tr": "Kith's tech turns data into matter. Characters are copies rebuilt from episodes, art, scripts and fan data, so duplicates exist, and myth characters too."
+            "tr": "Kith's tech turns data into matter. Before patch day the copies were only device projections that leaked data (the pressure); the vents' overflow made them solid. Characters are copies rebuilt from episodes, art, scripts and fan data, so duplicates exist, and myth characters too."
           },
           {
             "t": "Why worlds merge",
@@ -1701,12 +1801,12 @@
           {
             "t": "Knots",
             "n": "Forbidden places.",
-            "tr": "Each city's hidden high-concentration Fray, where legendary strays form."
+            "tr": "Each city's hidden high-concentration Fray, where legendary strays form. Your device says your Threads can't hold that much yet. True, but it leaves out why: the core skims a share of every bond, everyone's included, until it dies."
           },
           {
             "t": "Node lock",
             "n": "The Ward holds captured villains securely.",
-            "tr": "A node can only grab what is tearing it, and freezes it. Villain copies tear the render; frozen ones are anchored to the node."
+            "tr": "A node can only grab what is tearing it, and freezes it. Villain copies tear the render, because their source data is full of destroying worlds; frozen ones are anchored to the node."
           },
           {
             "t": "Evolution",
@@ -1716,7 +1816,7 @@
           {
             "t": "No-abandoning law",
             "n": "Protects familiars.",
-            "tr": "Broken bindings become loose threads. Re-homed familiars stay bound as anchors the Ward controls."
+            "tr": "Broken bindings become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries."
           },
           {
             "t": "The device",
@@ -1731,7 +1831,7 @@
         ],
         "holes": [
           {
-            "s": "open",
+            "s": "settled",
             "n": 1,
             "t": "Does the mentor know you have the shutdown key?",
             "q": "The leader passes you the key in Kyoto, in front of the Ward. If the mentor knows, why let you climb with it? If not, how did the Ward miss it?",
@@ -1739,10 +1839,11 @@
               "A. They don't know: the leader hides the hand-off (the key is data passed into your device during the duo battle). Lean.",
               "B. They know but think the key is a myth or a fake.",
               "C. They know and want it turned (changes the mentor's whole truth)."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the mentor never knows. The leader slips the key into your device as data during the duo battle at the node; nobody sees the hand-off."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 2,
             "t": "What does being Champion cost?",
             "q": "Holding the title seems to tie you to the core, yet the beaten Champion walks away fine. What does it cost, and what did the Ward plan for you if you never turned the key?",
@@ -1750,28 +1851,31 @@
               "A. The Champion's bond is the core's anchor and slowly drains them (\"kind, tired\"). Winning moves the load to you, which is why they wanted to warn you.",
               "B. Holding the title costs nothing; only shutting it down consumes you. Then the four's lines need rewording.",
               "C. The Champion must live at the summit for good (a gilded cage)."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the Champion's bond anchors the core and slowly drains them, which is why they look kind but tired. Beating them moves the load to you, so they walk away free. If you never turned the key, the Ward's plan was simple: you become the next battery."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 3,
             "t": "Why does a shutdown key exist, and how did the leader get it?",
             "options": [
               "A. The founders built it as a fail-safe; the leader stole it when they left the Ward. Lean.",
               "B. Kith built it into the original design; the Ward never found it."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A; 2026-12-11, r kept it with the why: the founders built the key as an emergency off switch for one case, a holder dying in the seat (that would break the core inward and tear every node and bound familiar). The key shuts the core down quietly from the holder's end, and the holder goes with it, which cost nothing extra when the holder was already dying. The leader took a copy of a founder's drive when they quit over the seventh city. The copy is missing the cost page, so the leader believes it simply switches off the Ward's machine (true: the drain, shelters and skim stop) and never knows it kills the holder or that the core was also the dam."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 4,
             "t": "\"Releases the pressure\" vs \"the merge speeds up\"",
             "q": "The spine says shutting the core releases the pressure (reads as good); the post-game says the merge speeds up.",
             "options": [
               "A. Reword the spine line to \"dumps the pressure all at once\". Lean."
-            ]
+            ],
+            "fix": "2026-12-09, r chose B: the spine now says shutting the core lets every vent run uncontrolled and speeds up the merge, matching the post-game."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 5,
             "t": "The League is 3 months old, but Prague's Warden is \"longest-serving\"",
             "q": "The Ward builds arenas in weeks, yet the Champion and the four were groomed and beaten before you start, and Prague's Warden has history.",
@@ -1779,29 +1883,32 @@
               "A. A trend-era League existed under Kith (tournaments, a Champion, the four) and the Ward took it over. Prague's aristocrat held the trend-era seat. Lean.",
               "B. Stretch the skip (r chose 3 months on 2026-11-04).",
               "C. Reword Prague's lines."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the League is Kith's. In the trend era Kith ran it as a fun tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over, rebuilt the arenas over the vents in weeks and relaunched it as its own. The Champion and the four are trend-era stars; Prague's aristocrat has held that seat since the Kith days."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 6,
             "t": "Before patch day, were the characters real?",
             "q": "Only device owners could see them. Were they matter and invisible, or projections? Why does opening the vents make everyone see them?",
             "options": [
               "A. Trend-era copies were projections through the device; patch day's overflow made them matter. Simple, but where did pressure come from before patch day?",
               "B. They were always matter but phased out of view; the vents \"finished the render\"."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them. 2026-12-11, r added the rule that closes it: data can be anchored, never deleted. Each projection had already left half a copy in the world, so switching Kith's devices off would only leave those halves loose and still pulling. The founders could only bind them or bleed the pressure through controlled vents; patch day was the bleed. The same rule is why no familiar is ever truly released."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 7,
             "t": "Why do villain copies tear the render?",
             "q": "The node lock and the Unbound's plan depend on villains being special, with no in-world reason.",
             "options": [
               "A. A villain's data is full of destroying worlds, so the copy carries that pressure. Lean."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: a villain's source data is full of destroying worlds, so the copy carries that pressure with it and tears the render. That is why nodes can grab only villains."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 8,
             "t": "Why can you bind legendaries only after the story?",
             "q": "\"Your Threads can't hold that much data yet.\" What changes at the end?",
@@ -1809,31 +1916,35 @@
               "A. Dead nodes thin the pressure in the Knots, so legendaries become holdable.",
               "B. A late device update from Sól (not the Ward) gives stronger Threads.",
               "C. Familiar-you, rebuilt with the core's data, can hold them."
-            ]
+            ],
+            "fix": "2026-12-11, r locked: the core skims a small share of every bond to stay powered (it can't run on the Champion alone; every bind takes weight off the top). So everyone's Threads are weaker than they should be, the Ward's included, and \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops, Threads reach full strength, and Kári can bind legendaries in the post-game to tie the Knots down by hand. (Replaces the 2026-12-09 pick \"a Ward lie, the core caps devices\", which was none of the options and left the hole: why didn't the Ward bind them itself?)"
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 9,
             "t": "Why is re-homing sinister if anchoring is good?",
             "options": [
               "A. Shelters pool familiars near the nodes to strengthen them: batteries. Lean.",
               "B. Leave it as a small grey note, not a twist."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: shelters pool re-homed familiars next to the nodes to power them, like batteries. Same rule as the Champion's drain, smaller scale: the Ward runs on bonds. Nobody sees one come out because none do."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 10,
             "t": "Which city did the Ward sacrifice?",
             "q": "The leader's backstory needs a place. A lost seventh city? Visible on the map?",
-            "options": []
+            "options": [],
+            "fix": "2026-12-09, r chose A: a lost seventh city, swallowed by a vent the Ward opened. It is a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is picked later."
           },
           {
-            "s": "open",
+            "s": "settled",
             "n": 11,
             "t": "Why does the Ward need Kári if it has four spares?",
             "options": [
               "A. The four lost; Kári trains on your team and habits, so they are a near-copy of you, the strongest bond. Lean."
-            ]
+            ],
+            "fix": "2026-12-09, r chose A: the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you: the best backup if you fail."
           },
           {
             "s": "settled",
@@ -1848,6 +1959,11 @@
           {
             "t": "Opening length (time to first bind)",
             "n": "Class photo, patch day and the 3-month skip all come before your first bind. Review once VS1 is playable and the minutes can be timed.",
+            "at": "2026-12-09"
+          },
+          {
+            "t": "Name the lost seventh city, and maybe enter it",
+            "n": "Hole #10 settled that the lost city is seen, never entered. Its name, and whether the post-game lets you walk in, wait until VS1 is playable.",
             "at": "2026-12-09"
           }
         ]
@@ -2309,7 +2425,7 @@
             },
             {
               "t": "5. Patch day",
-              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it.",
+              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it. Then the hill's edge cracks into the Fray's seam and the ground drops under you. Kári grabs for you, and the screen cuts to white. You wake on the grass with Kári still holding on.",
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "You, both friends",
@@ -2372,12 +2488,48 @@
                       "Is that... a city falling?"
                     ]
                   ]
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "kari",
+                    "you"
+                  ],
+                  "fx": [
+                    "tear",
+                    "shake"
+                  ],
+                  "close": true,
+                  "cap": "The hill's edge gives way under you.",
+                  "say": [
+                    [
+                      "kari",
+                      "I've got you!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [],
+                  "fx": [
+                    "white"
+                  ],
+                  "cap": "White."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "kari",
+                    "sol"
+                  ],
+                  "cap": "You wake on the grass. Kári hasn't let go."
                 }
               ]
             },
             {
               "t": "6. The first battle (tutorial)",
-              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. They get you home and leave town that night.",
+              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "Parent, a stray",
@@ -2419,7 +2571,13 @@
                     "mentor"
                   ],
                   "close": true,
-                  "cap": "They get you home, and leave town that night."
+                  "cap": "They pocket something, get you home, and leave town that night.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Somewhere safe."
+                    ]
+                  ]
                 }
               ]
             },
@@ -2439,11 +2597,15 @@
             },
             {
               "t": "8. The broadcast",
-              "n": "The Ward goes public live from the new Reykjavík arena. The Champion fronts it; the parent stands among the unnamed founders.",
+              "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; the parent stands among the unnamed founders.",
               "s": "decided",
               "where": "TV, hometown",
               "who": "Champion, parent (on screen)",
               "lines": [
+                [
+                  "Champion",
+                  "The League is back, and now it matters."
+                ],
                 [
                   "Ward broadcast",
                   "We can stop the tears. We can't undo them. Own a familiar and help hold the world together."
@@ -2460,7 +2622,7 @@
                   "say": [
                     [
                       "champion",
-                      "Own a familiar and help hold the world together."
+                      "The League is back, and now it matters. Own a familiar and help hold the world together."
                     ]
                   ]
                 },
@@ -2483,7 +2645,7 @@
             },
             {
               "t": "9. Breaking the promise",
-              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did.",
+              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
               "where": "Hometown booth",
               "who": "You, both friends, booth staff",
@@ -2503,6 +2665,17 @@
                     ]
                   ],
                   "cap": "Breaking the promise, on purpose."
+                },
+                {
+                  "set": "booth",
+                  "who": [
+                    "you"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "close": true,
+                  "cap": "First boot. One odd line: Seen: 1."
                 }
               ]
             },
