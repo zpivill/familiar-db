@@ -812,6 +812,11 @@
               "t": "2026-12-11",
               "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Reykjavík's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #6 kept with a new rule: data can be anchored, never deleted. That is why switching off Kith's devices could not stop the pressure, why patch day had to bleed it through vents, and why familiars can't be truly released.",
+              "s": "decided"
             }
           ]
         }
@@ -1885,7 +1890,7 @@
               "A. Trend-era copies were projections through the device; patch day's overflow made them matter. Simple, but where did pressure come from before patch day?",
               "B. They were always matter but phased out of view; the vents \"finished the render\"."
             ],
-            "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them."
+            "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them. 2026-12-11, r added the rule that closes it: data can be anchored, never deleted. Each projection had already left half a copy in the world, so switching Kith's devices off would only leave those halves loose and still pulling. The founders could only bind them or bleed the pressure through controlled vents; patch day was the bleed. The same rule is why no familiar is ever truly released."
           },
           {
             "s": "settled",
