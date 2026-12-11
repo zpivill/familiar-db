@@ -11,6 +11,10 @@
           "title": "Where we paused",
           "items": [
             {
+              "t": "2026-12-11",
+              "n": "r is re-reading the 12 plot-hole picks one by one. #8 re-picked (the core skims every bond). Next: #2 (Champion's drain), #3 (the key), then prologue A (clear rescue) vs E-lite (white cut). Legendary placement and Knot echoes are parked for the post-game. Plot freeze starts once r signs off."
+            },
+            {
               "t": "2026-12-09",
               "n": "All 12 plot holes have a first pick (see the decision log and the Story page's plot holes). r is re-reading them and may adjust some; the plot freeze starts once r signs them off. Then: a playable City 1."
             },
@@ -782,6 +786,11 @@
             {
               "t": "2026-12-09",
               "n": "All 12 plot holes have a first pick. r is re-reading them and may adjust some; the plot freeze starts once r signs them off. After that, new story ideas go to the Story page's Later lane until VS1 is playable.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #8 re-picked: the core skims a small share of every bond to stay powered, so everyone's Threads are weak, the Ward's too. \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops and legendaries become bindable. Replaces the 12-09 \"Ward lie\" wording, which raised: why didn't the Ward bind them itself?",
               "s": "decided"
             }
           ]
@@ -1762,7 +1771,7 @@
           {
             "t": "Knots",
             "n": "Forbidden places.",
-            "tr": "Each city's hidden high-concentration Fray, where legendary strays form. Your device says your Threads can't hold that much yet; really the core caps every device, until it dies."
+            "tr": "Each city's hidden high-concentration Fray, where legendary strays form. Your device says your Threads can't hold that much yet. True, but it leaves out why: the core skims a share of every bond, everyone's included, until it dies."
           },
           {
             "t": "Node lock",
@@ -1878,7 +1887,7 @@
               "B. A late device update from Sól (not the Ward) gives stronger Threads.",
               "C. Familiar-you, rebuilt with the core's data, can hold them."
             ],
-            "fix": "2026-12-09, r chose A: \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device so nobody outside the Ward can bind a legendary. When the core dies, the cap dies with it."
+            "fix": "2026-12-11, r locked: the core skims a small share of every bond to stay powered (it can't run on the Champion alone; every bind takes weight off the top). So everyone's Threads are weaker than they should be, the Ward's included, and \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops, Threads reach full strength, and Kári can bind legendaries in the post-game to tie the Knots down by hand. (Replaces the 2026-12-09 pick \"a Ward lie, the core caps devices\", which was none of the options and left the hole: why didn't the Ward bind them itself?)"
           },
           {
             "s": "settled",
