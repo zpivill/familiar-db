@@ -191,6 +191,7 @@ const FX = {
   scorch: '<g fill="#3a2a1a" opacity=".7"><ellipse cx="110" cy="165" rx="24" ry="6"/><ellipse cx="220" cy="172" rx="16" ry="5"/></g><path d="M80 120l20-20M90 130l25-10" stroke="#e8613c" stroke-width="3"/>',
   shake: '<g stroke="#1d1d22" stroke-width="2" opacity=".35">' + Array.from({ length: 8 }, (_, i) => `<path d="M${i * 40} 0L${160} 100"/>`).join('') + '</g>',
   thread: '<path d="M60 150Q160 60 260 150" stroke="#d6a72c" stroke-width="4" fill="none" stroke-dasharray="10 6"/>',
+  white: '<rect width="320" height="200" fill="#fff"/>',
   node: '<ellipse cx="160" cy="180" rx="90" ry="16" fill="#6fcfe0" opacity=".7"/><path d="M160 166l8 14-8 14-8-14z" fill="#fff"/>',
 };
 

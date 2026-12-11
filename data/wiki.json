@@ -2425,7 +2425,7 @@
             },
             {
               "t": "5. Patch day",
-              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it.",
+              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it. Then the hill's edge cracks into the Fray's seam and the ground drops under you. Kári grabs for you, and the screen cuts to white. You wake on the grass with Kári still holding on.",
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "You, both friends",
@@ -2488,12 +2488,48 @@
                       "Is that... a city falling?"
                     ]
                   ]
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "kari",
+                    "you"
+                  ],
+                  "fx": [
+                    "tear",
+                    "shake"
+                  ],
+                  "close": true,
+                  "cap": "The hill's edge gives way under you.",
+                  "say": [
+                    [
+                      "kari",
+                      "I've got you!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [],
+                  "fx": [
+                    "white"
+                  ],
+                  "cap": "White."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "kari",
+                    "sol"
+                  ],
+                  "cap": "You wake on the grass. Kári hasn't let go."
                 }
               ]
             },
             {
               "t": "6. The first battle (tutorial)",
-              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. They get you home and leave town that night.",
+              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "Parent, a stray",
@@ -2535,7 +2571,13 @@
                     "mentor"
                   ],
                   "close": true,
-                  "cap": "They get you home, and leave town that night."
+                  "cap": "They pocket something, get you home, and leave town that night.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Somewhere safe."
+                    ]
+                  ]
                 }
               ]
             },
@@ -2603,7 +2645,7 @@
             },
             {
               "t": "9. Breaking the promise",
-              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did.",
+              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
               "where": "Hometown booth",
               "who": "You, both friends, booth staff",
@@ -2623,6 +2665,17 @@
                     ]
                   ],
                   "cap": "Breaking the promise, on purpose."
+                },
+                {
+                  "set": "booth",
+                  "who": [
+                    "you"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "close": true,
+                  "cap": "First boot. One odd line: Seen: 1."
                 }
               ]
             },
