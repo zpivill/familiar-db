@@ -12,7 +12,7 @@
           "items": [
             {
               "t": "2026-12-11",
-              "n": "r is re-reading the 12 plot-hole picks one by one. #8 re-picked (the core skims every bond). Next: #2 (Champion's drain), #3 (the key), then prologue A (clear rescue) vs E-lite (white cut). Legendary placement and Knot echoes are parked for the post-game. Plot freeze starts once r signs off."
+              "n": "r is re-reading the 12 plot-hole picks one by one. #8 re-picked (the core skims every bond), #2 confirmed. Next: #3 (the key), then prologue A (clear rescue) vs E-lite (white cut). Legendary placement and Knot echoes are parked for the post-game. Plot freeze starts once r signs off."
             },
             {
               "t": "2026-12-09",
@@ -791,6 +791,11 @@
             {
               "t": "2026-12-11",
               "n": "Plot hole #8 re-picked: the core skims a small share of every bond to stay powered, so everyone's Threads are weak, the Ward's too. \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops and legendaries become bindable. Replaces the 12-09 \"Ward lie\" wording, which raised: why didn't the Ward bind them itself?",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #2 confirmed on re-read: the Champion's bond powers the core and drains them; the bond moves only to whoever beats them. The visible drain is a decoy: players guess the title is the trap and the key the escape, but the key is the trap.",
               "s": "decided"
             }
           ]
