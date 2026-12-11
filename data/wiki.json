@@ -12,11 +12,7 @@
           "items": [
             {
               "t": "2026-12-11",
-              "n": "r is re-reading the 12 plot-hole picks one by one. #8 re-picked (the core skims every bond), #2 and #3 confirmed. Prologue: E-lite cut chosen. 2026-12-11: all 12 picks re-read and kept (#8 re-picked). Left: write the patch-day fall and E-lite seeds into City 1, then r starts the plot freeze. Legendary placement and Knot echoes are parked for the post-game. Plot freeze starts once r signs off."
-            },
-            {
-              "t": "2026-12-09",
-              "n": "All 12 plot holes have a first pick (see the decision log and the Story page's plot holes). r is re-reading them and may adjust some; the plot freeze starts once r signs them off. Then: a playable City 1."
+              "n": "Plot freeze started: all 12 plot holes settled after r's re-read (#8 re-picked: the core skims every bond), prologue uses the white cut (E-lite) with a nameless tutorial stray, and the Fray/fence rule is logged. New story ideas go to the Story page's Later lane. Next: VS1 planning, then a playable City 1."
             },
             {
               "t": "2026-12-09",
@@ -821,6 +817,16 @@
             {
               "t": "2026-12-11",
               "n": "Tweaks kept for now on #1 (the key hides in the static as a gold flicker; the leader's callout \"When you stand where the lines meet, open it.\"), #7 (villains tear only at full power) and #10 (the seventh city is the one vent left uncapped on purpose, a clock tower frozen at 23:07; name still open). #4, #5, #9, #11 confirmed as picked. All 12 picks re-read.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Tutorial (E-lite): the parent binds a stray Senku instantly, then you play the parent fighting a nameless stray whose only moves are Reach and Hold On; the parent binds it and says \"Somewhere safe.\" The type-matchup hint moves to your first wild battle on the coast road. The nameless stray needs its own familiar entry when the tutorial is built.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot freeze started. All 12 plot holes are settled. The story is frozen: new story ideas go to the Story page's Later lane. Next: VS1 planning and a playable City 1.",
               "s": "decided"
             }
           ]
@@ -2529,35 +2535,47 @@
             },
             {
               "t": "6. The first battle (tutorial)",
-              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
+              "n": "The parent runs up with the prototype as if they knew where to go and binds a stray Senku on the spot, clean and instant. Then a second stray crawls toward you: no name, no face you can read. It never attacks; its only moves are Reach and Hold On. You play this battle as the parent, with Senku, and the parent binds it too. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
               "where": "Lighthouse hill",
-              "who": "Parent, a stray",
+              "who": "Parent, Senku, a nameless stray",
               "shots": [
+                {
+                  "set": "hill",
+                  "who": [
+                    "mentor",
+                    "fam:senku"
+                  ],
+                  "fx": [
+                    "thread"
+                  ],
+                  "cap": "The parent binds a stray Senku on the spot."
+                },
                 {
                   "set": "hill",
                   "who": [
                     "you",
                     "sol",
                     "kari",
-                    "fam:murata"
+                    "fam:stray"
                   ],
                   "fx": [
                     "static"
                   ],
-                  "cap": "A stray crawls toward you."
+                  "cap": "A second stray crawls toward you. It only reaches."
                 },
                 {
                   "set": "hill",
                   "who": [
                     "mentor",
-                    "fam:murata"
+                    "fam:senku",
+                    "fam:stray"
                   ],
                   "fx": [
                     "tear",
                     "thread"
                   ],
-                  "cap": "Tutorial: you play as the parent.",
+                  "cap": "Tutorial: you play as the parent, with Senku.",
                   "say": [
                     [
                       "mentor",
