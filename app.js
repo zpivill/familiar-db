@@ -364,7 +364,7 @@ $('#clear').addEventListener('click', () => {
 
 // ---- pages: home hub, roster tabs, wiki pages ----
 
-// Every page has its own link: #home, #roster, #roster-types, #lore and so on.
+// Every page has its own link: #home, #roster, #roster-types, #story and so on.
 const TABS = [
   ['roster', 'Characters'], ['roster-types', 'Types'], ['roster-anime', 'Anime'],
   ['roster-villains', 'Villains & gags'], ['roster-rarity', 'Rarity'], ['roster-stats', 'Stats'],
@@ -379,7 +379,8 @@ const animeList = () => {
 };
 
 function route() {
-  const id = location.hash.slice(1) || 'home';
+  let id = location.hash.slice(1) || 'home';
+  if (id === 'lore') id = 'story';  // the Lore page was retired into the Story board
   const page = wiki.pages.find(p => p.id === id);
   const tab = TABS.find(t => t[0] === id);
   // A character's page is #c/<id>, or #c/<id>/<form> for a later form.
@@ -508,7 +509,7 @@ document.addEventListener('click', e => {
   if (b) openDetail(b.dataset.editChar);
 });
 
-const written = p => p.sections.reduce((n, s) => n + (s.rows || s.items.filter(i => i.n)).length, 0);
+const written = p => p.board ? p.board.cards.length : p.sections.reduce((n, s) => n + (s.rows || s.items.filter(i => i.n)).length, 0);
 
 function renderHome() {
   const tile = (href, title, sub, meta) => `<a class="tile" href="#${href}"><strong>${esc(title)}</strong><span>${esc(sub)}</span><small>${esc(meta)}</small></a>`;
@@ -527,6 +528,7 @@ function renderHome() {
 }
 
 function renderPage(p) {
+  if (p.board) return renderBoard(p);  // board.js
   const slug = s => p.id + '-' + s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   // A section is a list of items, or a table (cols + rows) on the Design page.
   const table = s => `<div class="scroll"><table class="design"><thead><tr>${s.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead>
@@ -536,11 +538,18 @@ function renderPage(p) {
   // City pages: an event can say when, where and who, and carry dialogue lines as [speaker, line].
   const meta = i => [['When', i.when], ['Where', i.where], ['Who', i.who]].filter(m => m[1])
     .map(([k, v]) => `<b>${k}:</b> ${esc(v)}`).join(' · ');
-  const lines = i => i.lines ? `<ul class="lines">${i.lines.map(([who, l]) => `<li><b>${esc(who)}:</b> ${esc(l)}</li>`).join('')}</ul>` : '';
+  // Name tokens ({you}, {sol}, {kari}) show as the default names ([Name] = the player); the game fills in the player's names.
+  const named = t => t.replace(/\{(you|sol|kari)\}/g, (_, k) => ({ you: '[Name]', sol: 'Sól', kari: 'Kári' })[k]);
+  const say = ls => ls.map(([who, l]) => `<li><b>${esc(named(who) || 'Narration')}:</b> ${esc(named(l))}</li>`).join('');
+  const lines = i => i.lines ? `<ul class="lines">${say(i.lines)}</ul>` : '';
+  // City pages: trainers carry a team of [familiar key, level]; "starter" is the rival's cycled starter.
+  const famLink = ([key, lv]) => { const [id, f = 1] = key.split('/'), ch = roster.find(x => x.id === id);
+    return (ch ? `<a href="${charLink(ch, f - 1)}">${esc(ch.stages[f - 1]?.name || ch.name)}</a>` : esc(key === 'starter' ? 'Starter (cycle)' : key)) + ` Lv ${lv}`; };
+  const trainers = i => i.trainers ? `<ul class="lines">${i.trainers.map(t => `<li><b>${esc(t.name)}</b> (${esc(t.where)}): ${t.team.map(famLink).join(', ')}${t.before ? `<ul>${say([...t.before, ...t.after || []])}</ul>` : ''}</li>`).join('')}</ul>` : '';
   const status = i => i.s ? ` <span class="badge ${i.s}">${i.s[0].toUpperCase() + i.s.slice(1)}</span>` : '';
   const body = p.soon ? `<p class="soon">${esc(p.soon)}</p>` : p.sections.map(s => `
     <section id="${slug(s)}"><h2>${esc(s.title)}</h2>${s.image ? `<img class="map" src="${esc(s.image)}" alt="${esc(s.alt || s.title)}">` : ''}${s.rows ? table(s) : `<dl>${s.items.map(i => `
-      <div><dt>${esc(i.t)}${i.plan ? ' <span class="badge plan">Plan</span>' : ''}${status(i)}</dt>${meta(i) ? `<dd class="hint">${meta(i)}</dd>` : ''}${i.n ? `<dd>${esc(i.n)}</dd>` : '<dd class="tbd">Not written yet</dd>'}${lines(i)}</div>`).join('')}
+      <div><dt>${esc(i.t)}${i.plan ? ' <span class="badge plan">Plan</span>' : ''}${status(i)}</dt>${meta(i) ? `<dd class="hint">${meta(i)}</dd>` : ''}${i.n ? `<dd>${esc(i.n)}</dd>` : '<dd class="tbd">Not written yet</dd>'}${lines(i)}${trainers(i)}</div>`).join('')}
     </dl>`}</section>`).join('');
   const toc = p.sections.length > 1 ? `<nav class="toc" aria-label="On this page">${p.sections.map(s =>
     `<a href="#${p.id}" data-jump="${slug(s)}">${esc(s.title)}</a>`).join('')}</nav>` : '';

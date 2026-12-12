@@ -145,6 +145,7 @@ batch.runBatch(opts) ─ for each battle:
 | `mcts.js` | The **search AI** (see section 6): slow but much stronger, for measuring and later teaching the fast AI, not for big batches. `playSearch` plays one battle, `replay` checks it. |
 | `bots/baselines.js` | The fixed opponents (random, greedy, frozen v1, mirror = current AI) shared by the bench, the tuner and the search AI. |
 | `bots/ai-v1.js` | Frozen copy of ai.js from 2026-10-29, a fixed opponent for the bench. Never edit it; freeze a new copy (ai-v2.js) when a version is worth keeping. ai-v2.js is the step-2 AI, ai-v3.js the AI after gaps #4-#6 (2026-10-31), before foe prediction. |
+| `tm-check.mjs` | Checks the TM/HM proposal in `docs/tm-hm-proposal.json` (see [TM-HM.md](TM-HM.md)): no pair may be a move the character already has, or a near-copy of one. `--patch=dir` writes a scratch `characters.json` with the Patterns added, for sim tests. Reads data, changes nothing. |
 | `test/mechanics.mjs` | 63 rule checks. Run after every engine, AI, draft or data change. |
 | `test/scenarios.mjs` | 12 hand-made doubles positions with a known right answer; prints how often the fast and search AI pick it. A measuring stick for AI changes, not a pass/fail check. |
 
@@ -368,6 +369,8 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 6. **Targets to balance toward** (proposals until r confirms): no character above about 70% picked with its best build, or on nearly every meta team; each tier's median inside its expected band, with legendaries above pseudos above post-mid; every archetype between about 30% and 50% under the search AI; and weak-for-tier fixed by canon tools, not raw stats.
    - **One-shots (decided by r, 2026-12-09):** one-shots can happen, but not often. The game plays at Vitality x3 (`COMPETITIVE.hpScale`, Play page default), where about 15% of first hits on a full-Vitality character KO it (x2: 24%, x1: 44%). Targets: about 15% overall, and no character above about 1 one-shot per battle (now Poseidon 1.2, Gojo 1.1, Aizen 1.0). Method in balance-history, "One-shot KOs".
 7. **What only r can do:** hand-play combo teams on `#play` (Water field, Trick Room, Kaido), and confirm the unconfirmed defaults in section 3.
+
+**TM/HM proposal 2026-11-15:** [TM-HM.md](TM-HM.md) proposes 16 Move Threads (TMs) and 6 Field Skills (HMs), with who can learn what and sim tests. Proposal only, nothing changed in data; waits on r. `node sim/tm-check.mjs` checks the proposal against the learnsets, and with `--ranks=docs/tm-hm-ranks.json` against the tier ranking.
 
 **Possible next tooling:**
 - Team-aware builds: search a build per core or team, not per character.
