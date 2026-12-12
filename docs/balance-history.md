@@ -997,3 +997,18 @@ r asked to test characters with their Move Threads. `prepare(characters, moves, 
 - Checks: mechanics all passed; parity identical with and without Move Threads; the Roblox export is byte-identical.
 - They get used: in a 30k smart-moveset batch (comp, draft, Vitality x3, every form, no books, seed 1) Yuta carried Shadow Ball in 943 games, Arima Swords Dance in 578 (used 724 times), Shinji Iron Head in 958, Takemichi Trick Room in 420; Protect was used 94k times.
 - **Every baseline before this date is without Move Threads.** Batches with build books only use a Move Thread move once the books are re-fitted (`--optimize`), so re-fit before comparing.
+
+### Blackbeard buff options (2026-12-12)
+
+Blackbeard (legendary) was 38% picked. Same method as Homura (re-fit 2 fits on P1 chains 91-96, 4 seeds of 300k, no Move Threads).
+
+| option | picked | turns on the field | KO'd per battle |
+|---|---|---|---|
+| control re-fit | 38.4 | 3.0 | 0.89 |
+| A: Darkness heals 1/2 (still takes 1.25x) | 37.5 | 3.4 | 0.86 |
+| B: Darkness without the 1.25x damage taken | 39.3 | 3.0 | 0.88 |
+| C: Gura Gura Earth moves also 1.3x | 35.8 | 2.5 | 0.87 |
+| D: Black Hole 3 → 5 uses | 38.6 | 3.5 | 0.87 |
+
+- None helps. The fits mostly keep Yami Yami, so ability buffs to Darkness or Gura Gura barely get used. His limit is staying alive (Guard 85, Will 85, Speed 85).
+- Not adopted.
