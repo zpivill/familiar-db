@@ -25,6 +25,10 @@
             {
               "t": "2026-11-11",
               "n": "Game build (VS1 Phase 4, saves): player saves (party, box, bag, flags, story progress, a slot per playable character) and binding wild strays with Plain Threads."
+            },
+            {
+              "t": "2026-12-12",
+              "n": "TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test)."
             }
           ]
         },
@@ -178,6 +182,20 @@
               "A more complete copy is a stronger anchor. The Ward celebrates evolving because it ties the world down tighter, which is why every Warden's team is fully evolved",
               "Level up and build the bond; characters grow into later-arc forms (57 of 175 evolve)",
               "Decided"
+            ],
+            [
+              "Move Threads (TMs)",
+              "A Warden's reward: a technique their city is known for. 'It will make your familiar more itself'",
+              "Every line is true. A Move Thread fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
+              "Stitch a Move Thread into any familiar whose source already holds that move; reusable, one copy each; 16 proposed. Protect goes to every character except legendaries and mythicals",
+              "Proposal, except who gets Protect (decided 2026-12-09), the names and reusable, one copy each (decided 2026-12-12); rules, lists and sim tests in docs/TM-HM.md"
+            ],
+            [
+              "Field Skills (HMs)",
+              "Device updates from the Ward after each badge, so your familiars can help you travel: cross water, melt rock, fly, power doors, light the dark, slip through mist",
+              "Each update opens the next stretch of seam to Keepers, in the order the pressure needs binding; the update notes say which Fray you can now reach",
+              "Teach each familiar one Field Skill its type allows (shown on its status screen, swapped for free from the device); use it in the field; no move slot is used",
+              "Proposal, except the name and the rules (no move slot, one per familiar, free swap; decided 2026-12-12): docs/TM-HM.md"
             ],
             [
               "The ending",
@@ -891,6 +909,41 @@
             {
               "t": "2026-12-12",
               "n": "City 1 gaps (Claude's fills, accepted with the leans): the starter nobody picks runs back into the coast road Fray; the ice arena is 3 short slide rooms with the 2 arena trainers between; the badge comes with 5 Plain Threads and coins.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "TM/HM (Patterns): the Protect Pattern goes to every character except legendaries and mythicals (r: B). The rest of the TM/HM proposal (rules, names, the other 15 Patterns, Seam skills) is still a proposal in docs/TM-HM.md.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "TM/HM names: TMs are Move Threads and HMs are Field Skills, picked for being easy to understand (r). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip). Replaces the draft names Patterns and Seam skills.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Move Threads are reusable: each one is found once and can teach any number of familiars (r: A). Single-use copies and crafting were the other option.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Field Skills use no move slot. Each familiar can learn only one Field Skill (from those its type allows), and its status screen shows which one it has learned (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "A familiar can swap its Field Skill for free from the device, so no player can lock themselves out (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Relearning moves: the same rule as Pokémon today (Scarlet and Violet). A familiar gets back any forgotten level-up move for free, from the device, anywhere outside battle. Move Thread moves need no relearning because Move Threads are reusable (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
               "s": "decided"
             }
           ]

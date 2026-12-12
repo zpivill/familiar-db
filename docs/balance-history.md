@@ -661,3 +661,87 @@ Step 3 of the [simulated-meta plan](https://claude.ai/artifact/3B6snowJaAmGMfy82
 - Best together, lift in seed 1 / seed 2: Lelouch (form 2) + Nezuko 8.2 / 7.7, Lelouch (form 2) + Shawn Frost 6.4 / 7.8, All Might + Dio 6.9 / 6.9, Lelouch (form 2) + Yuno 6.2 / 7.0, Homura + Misaka 6.2 / 4.9, Eren (form 3) + Frieza 5.3 / 5.0, All Might + Madara 5.1 / 5.1, and Homura with Jin-woo (form 3), Tatsumaki and All Might. Lelouch (form 2) appears in many of the top pairs.
 - Worst together: Dio with Komatsu (-13 / -9), with Lelouch (base form), Escanor, Tsuna and Jin-woo; Whitebeard with Escanor, Lelouch and Tsuna; Sukuna with Mumen Rider and Mr. Satan. Whitebeard's book moves are Earthquake and Bulldoze, which in doubles also hit the partner; that is the likely reason for his, not checked.
 - Caveats: pairs are counted only when the draft picked both, so the lift is "when this draft picks them together". The lift comes from per-character books; team-aware builds (gap #10) would raise some pairs further.
+
+## Balance pass: Zebra, All Might, Water field (2026-11-07), nothing changed in data
+
+Rust sim, comp, bring 8, Vitality x3, every form, archetype rounds, the 4 averaged books. **Baseline:** 12 meta chains (200k; seeds 31-34 with `--check=2000`, seeds 35-42 with the final round robin replayed by the fast AI, `--recheck --ai=fast`, 40k) and plain 300k batches on seeds 1-2. **Options** were applied to a scratch copy of the data (and, for the field multiplier, `FIELD_BOOST` in a scratch build of engine/), then the same 8 chains (35-42) and 2 plain batches. The books were not re-fitted, except All Might for the option that moved him. "Picked" = win rate when the draft picked him, pooled over the 2 plain seeds (about 35k picks, ±0.5). Meta teams are the 6 non-archetype teams each chain ends with.
+
+**Baseline**
+
+- **All Might** (post-mid, 560 total): picked 62.0%, rank 15 of 257, the best post-mid (post-mid median rank 82). He's on 16 of 72 meta teams, 7th overall (Demon Emperor Lelouch 70, Jin-woo 29, Ayanokoji 27, Pain 27, Goku 24, Poseidon 23), and the draft picks him about 100% of the time when he's brought. Books always choose I Am Here! (Intimidate plus ally Power +1). Time Limit and Last Embers are almost never played (never in plain batches with books, about 5% of his games in a meta chain), so his "real drawback" (roleNote) almost never happens in the competitive format.
+- **Zebra** (post-mid, 560): picked 55.3%, rank 48; 7 of 72 meta teams. About 70% of his actions are Voice Missile (priority, never misses, boosted 1.3x by Sound Knocking).
+- **Water field:** final round robin 39.9% under the fast AI on seeds 35-42 (all archetypes 38.0), and on seeds 31-34 32.8% fast / **25.0% search** (all archetypes 39.7 / 38.7). Under the search AI it ties Redirection for last, which repeats the gap #7 note (8-20 points worse under search on seeds 1-2). It has one setter, Juvia (pre-mid, 430 total), and all 4 of her book fits choose Gray-sama! over Rain Woman (seed 31: Rain Woman games won 16.5%, Gray-sama! 26.9%). Its attackers are weak apart from Poseidon, who has his own 1.3x and shares the legendary slot with Hanako-kun and Nessie: Giyu, Oni Rem, Rudeus, Fern rank 150-240 by picked win rate.
+
+**Options tested**
+
+| option | picked (rank) | meta teams of 48 | median rank in chains | Water field round robin, fast |
+|---|---|---|---|---|
+| baseline | All Might 62.0% (15), Zebra 55.3% (48) | 9, 4 | 18.5, 32 | 39.9 |
+| I Am Here! without the ally boost (plain Intimidate) | All Might 58.6% (25) | 2 | 55.5 | |
+| same, All Might re-fitted (2 fits, 3 chains each) | 58.7% (23), vs 63.1% (14) for a control re-fit on current data | | | |
+| Time Limit folded into I Am Here! (always on) | 61.7% (15) | 6 | 28.5 | |
+| All Might Power 140 to 130 | 61.9% (16) | 12 | 33 | |
+| Thunder Noise counts as a sound move | Zebra 55.0% (48) | 6 | 20 | |
+| every field 1.3x to 1.5x | | | | 39.4 (Fire 34 to 41, Lightning 29 to 38) |
+| second Water setter: Rudeus (form 2) learns Cumulonimbus (Rain Dance) | | | | 38.4 |
+| both | | | | 36.8; search, seeds 31-34: **23.8** (base 25.0); Fire field 28 to 48 under search |
+
+What it shows:
+
+- **All Might's edge is the ally boost on I Am Here!**, not his Power. Removing it costs about 3.5-4.5 points and most of his meta share (9 to 2 of 48); he stays top 25. Power 130 and an always-on Time Limit change nothing: he rarely reaches his sixth turn, and United States of Smash plus Brave Bird do the damage either way.
+- **Zebra is a healthy upper-middle pick.** Thunder Noise isn't flagged as a sound move because the name rule in `compile.js` (`FLAG_WORDS.sound`) has no "noise"; adding it doubles his Hurricane use and raises its damage per use about 30% (69 to 91) but doesn't move his win rate, since Voice Missile does most of his work. "noise" matches only Thunder Noise in the current data.
+- **Water field's limit is its attackers, not the setter or the multiplier.** A second setter and 1.5x fields together move it nowhere under either AI, while the same 1.5x lifts Fire field by about 19 points under the search AI. Not tested yet: a stronger non-legendary Water attacker (Giyu or Oni Rem).
+- Single-chain numbers (meta teams, median rank, Water field round robin) swing a lot: the Water field round robin has sd 8-12 across seeds, so only the plain picked rates and the 1.5x Fire field jump are past the noise.
+
+**Decided by r (2026-11-09):** fix Thunder Noise (done: `noise` added to the sound name rule in `sim/compile.js`, with a mechanics check; effect on results as measured above, Zebra 55.3% to 55.0%, within noise), leave All Might as he is, and test a Giyu buff for Water field (below).
+
+### Giyu options for Water field (2026-11-09), nothing changed in data
+
+Same setup as above, on data with the Thunder Noise fix. Giyu was re-fitted for each option (2 fits, `--only=giyu`, 3 chains each, `--per=2000`) and those books played the 8 fast chains (seeds 35-42), 2 plain batches and 4 search-checked chains (seeds 31-34). A control re-fit on unchanged data moved Giyu from 44.3% to 47.0%, so options are compared to 47.0%.
+
+| option | Giyu picked (rank) | in the Water field team | Water field, fast | Water field, search |
+|---|---|---|---|---|
+| baseline (control re-fit) | 47.0% (133) | 0 of 8 | 37.4 (all 38.1) | 25.0 (all 38.7) |
+| G1: Vitality 80 to 90, Power 110 to 125 | 50.0% (97) | 4 of 8 | 37.8 (all 38.5) | 24.5 (all 37.8) |
+| G2: Water Hashira ("His Water moves do 1.2x.") replaces Calm Surface | 47.4% (128) | 1 of 8 | 34.5 (all 38.2) | 34.5 (all 36.9) |
+
+- **G1 makes Giyu better (+3 points) but not Water field.** He joins half the Water teams, and the team does no better under either AI.
+- **G2 does little for Giyu:** only 1 of 2 fits picks Water Hashira (Demon Slayer Mark is about as good). The +9.5 under search is under the noise floor (one seed at 50, the others 25-35), the fast AI goes the other way, and Giyu was in only 1 of the 8 Water teams, so it isn't his doing.
+- **Together with the first pass:** 1.5x fields, a second setter and a better Water attacker all leave Water field where it was. The one member every Water team must bring and pick is Juvia (430 total, the only setter, forced to Rain Woman), so a stronger setter is the lever left untested.
+
+## TM/HM proposal tests (2026-11-15), nothing changed in data
+
+Full write-up, the move list and who can learn what: [TM-HM.md](TM-HM.md) (proposal; r decides). The lists are in `docs/tm-hm-proposal.json`, checked by `node sim/tm-check.mjs` (no pair may be a move the character already has in any form, or a near-copy of one).
+
+Rust sim, comp, bring 8, Vitality x3, every form, the 4 averaged books (the old ones, before the 2026-11-15 refresh). Baseline: plain 300k batches on seeds 1-2 and six 200k meta chains with archetype rounds (seeds 51-56). All moves were added to a scratch copy of the data.
+
+**Screen (the main evidence).** For each character-move pair, the book build against the same build with one move swapped for the new one (4 variants), on the same 1,000 battles each, the character joining the meta teams of 3 chains; reported as best variant minus unchanged build, in team win-rate points. 722 pairs, twice (seed 1 on chains 51-53, seed 2 on chains 54-56). The two runs agree at 0.81. The scale is small (one character in a team of 8): +1 on both runs is real but small, +2 is clear. A scratch-only engine mode, not in the repo.
+
+- **Protect for everyone:** mean -0.1 over 189 forms. Only 8 gain +1 on both runs and 7 are legendaries (Ainz +2.9, Saitama +2.4, Whitebeard +2.4, Kaido +1.7, Vergil +1.6, Muzan +1.5, Yhwach +1.4). By tier: legendary +0.9, everyone else -0.3 to +0.4.
+- **The 16 hand-made Pattern lists:** mean -0.4 over 149 forms. Gains on both runs: Shinji (Shadow Ball +2.2, Iron Head +2.1, Rest +1.5), Giyu (Flip Turn +1.9), Frieza (Taunt +1.7), Mob form 2 (Psychic +1.3), Nanami (Rest +1.3). No strong character gains.
+- **Moves tested to show why they stay off:** Recover lifted all 9 testers (mean +1.7; Whitebeard +3.9, Madara +2.5, Kaido +2.1). Rest for everyone without a heal: mean +0.5, Whitebeard +3.2. Calm Mind: Frieza +1.4, Tatsumaki +1.1. Extreme Speed: Saitama +2.2. Earthquake: Saitama +2.1. Tailwind: All Might +1.7, the other six negative. Fake Out: at most +1.0. Follow Me and Helping Hand for everyone: negative (the fast AI plays them poorly, so this clears nothing).
+
+**Re-fit against a control.** 49 characters re-fitted with the 17 Patterns available (2 fits, `--per=2000`, 3 chains each, book movesets and their one-swap variants added to the candidates) against a control re-fit of the same characters on unchanged data, then plain 300k batches on seeds 1-2.
+
+- **Noise finding:** with 2 fits, a re-fitted character moves up to about 4 points with no change in its build (Vergil +4.2, Dio -4.3), and legendaries move 5-13 (the control alone took Ainz from 53.7 to 44.6 and Poseidon from 64.3 to 71.7). The two seeds agree almost exactly, but only because both replay the same two fits. Untouched characters moved 0.55 (rms). So a 2-fit re-fit can only confirm large effects; use 4 fits, or the paired screen above, for small ones.
+- Large enough to read: Shirou form 2 +6.4 (47.6 to 54.0, Swords Dance in both fits), Arima +10.9 (40.3 to 51.2, Swords Dance in both fits). Protect was taken by both fits of Ainz (+13.0, or +3.9 against the 4-book baseline), Yhwach (+6.9), Boros (+5.7), Whitebeard (+2.3). Giyu +2.4 (Flip Turn), Nanami +2.9. Shinji -0.9: not confirmed.
+- The same method on 8 characters given Recover, Calm Mind, Fake Out, Tailwind, Extreme Speed, Earthquake or Hyperspace Fury: 15 of 16 fits took the new move. Tatsumaki +4.4 and Frieza +5.7 (Calm Mind), Kaido +4.2 (Recover), All Might +1.6; Whitebeard -4.3 and Saitama -5.9 are inside the legendary noise.
+
+**Not done:** universal Protect with every book re-fitted and meta chains under the search AI; any search-AI check (the fast AI under-rates pivots such as Flip Turn: a switch-out is worth +4, or +18 under threat); a re-check on the refreshed books.
+
+### Re-check on the refreshed books (2026-11-16)
+
+Same paired screen on the 4 refreshed books (commit 75edf16 on `claude/brave-hopper-8k4ufi`): plain 300k batches on seeds 1-2, six new chains (seeds 61-66), 193 pairs (every non-Protect pair; Protect on legendaries, mythicals and Juvia), two runs.
+
+- The two runs agree at 0.78; old books against new agree at 0.86 over the same pairs.
+- Still +1 or more on both runs, all weak for their tier: Nanami +2.5 (Rest), Arima +1.7 (Swords Dance), Vegeta form 3 +1.7 (Taunt), Shinji +1.6 (Iron Head) and +1.4 (Shadow Ball), Soma +1.6 and Natsu +1.1 (Will-O-Wisp), Hisoka +1.2 (Taunt). No longer repeating: Giyu's Flip Turn (+1.2 / +0.5), Frieza's Taunt, Shirou's Swords Dance.
+- Protect on legendaries and mythicals: mean +0.2 over 44; Ainz +1.9 and Kaido +1.6 repeat, Whitebeard and Saitama do not. Juvia gains nothing.
+- The ranking moved (Frieza 42.6 to 53.2, Kaido 53.6 to 59.5, Mob form 2 49.6 to 52.4, Rimuru form 2 51.5 to 53.7), so Mob came off three lists and Rimuru off Ice Beam, and Psychic, left with one learner, is no longer a Pattern: 16 Patterns, 109 pairs plus Protect. The re-fit, demo and archetype results above were not re-run on the new books.
+
+### Protect options and the Trick Room Pattern (2026-12-09)
+
+Refreshed books. The 151 forms that can gain Protect re-fitted with it available, against a control re-fit (fast: `--per=1000`, 1 pass, 2 fits on chains 61-63 / 64-66); plain 200k on seeds 1-2. Tier means: no option moves any tier by more than 0.5. Top 25 of the control: A (everyone) -1.3, B (no legendaries or mythicals) +0.1, C (4 canon guards) 0.0. The fits took Protect on 8-9 of 27 legendary and 5 of 15 mythical forms, 0-3 per other tier. Per-character changes in A (Vergil +12, Poseidon -17) are fit noise: no re-fitted build matched its control, and the non-legendaries who took Protect lost 1-4 points on fresh battles. Trick Room Pattern (5 learners re-fitted at per=2000): Trick Room archetype 28.3 without, 26.2 with (fast AI, 6 chains); search AI, 4 chains: 26.5 without, 24.6 with. **r chose B (2026-12-09).** Details in TM-HM-details.md 9.9.
+
+### Pattern lists on their strongest learners (2026-12-09)
+
+28 forms (the 3-5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the paired screen's gainers) re-fitted at `--per=2000`, 2 passes, 2 fits, with the Patterns available, against two independent control fits; refreshed books, plain 300k on seeds 1-2. The controls differ by 0.8 for the median form (max 4.3). Outside both controls: Arima +7.3 (Swords Dance; 43-45 to 52.5), Nanami +3.7 (Rest; to 50.8, just over the mid top quarter), Hisoka +2.6 (Taunt), Aqua +2.4 (since removed), Shinji +2.1; Adam Smasher +2.0 without taking any Pattern, so +2 is noise level. The strongest learners (Guts, Sanemi, Inuyasha, Yuta, Sanji, Yoruichi, David, Jiraiya, Minato, Makima) all stayed inside the controls; Demon Lord Rimuru +1.4 (Substitute). Takemichi -1.2 and Yhwach -2.4 with Trick Room, Giyu -2.4 with Flip Turn (fast AI; pivots are under-rated).

@@ -143,6 +143,7 @@ batch.runBatch(opts) ─ for each battle:
 | `mcts.js` | The **search AI** (see section 6): slow but much stronger, for measuring and later teaching the fast AI, not for big batches. `playSearch` plays one battle, `replay` checks it. |
 | `bots/baselines.js` | The fixed opponents (random, greedy, frozen v1, mirror = current AI) shared by the bench, the tuner and the search AI. |
 | `bots/ai-v1.js` | Frozen copy of ai.js from 2026-10-29, a fixed opponent for the bench. Never edit it; freeze a new copy (ai-v2.js) when a version is worth keeping. ai-v2.js is the step-2 AI, ai-v3.js the AI after gaps #4-#6 (2026-10-31), before foe prediction. |
+| `tm-check.mjs` | Checks the TM/HM proposal in `docs/tm-hm-proposal.json` (see [TM-HM.md](TM-HM.md)): no pair may be a move the character already has, or a near-copy of one. `--patch=dir` writes a scratch `characters.json` with the Patterns added, for sim tests. Reads data, changes nothing. |
 | `test/mechanics.mjs` | 63 rule checks. Run after every engine, AI, draft or data change. |
 | `test/scenarios.mjs` | 12 hand-made doubles positions with a known right answer; prints how often the fast and search AI pick it. A measuring stick for AI changes, not a pass/fail check. |
 
@@ -310,7 +311,7 @@ Balance (bring these to r, don't fix alone):
 
 - **Trick Room is structurally weak:** its setters are fast (Shinra 150, Homura 140, Dio 120...), four of six are legendary/mythical, and there are few strong slow characters.
 - **Protect-ignoring signatures one-shot setters:** Devil Union Asta's Black Divider (140 power, ignores Protect) knocks setters out on turn 1.
-- **Fields are weak:** 1.3x on one type doesn't pay for the turn spent setting it.
+- **Fields are weak:** 1.3x on one type doesn't pay for the turn spent setting it. Tested 2026-11-07 (balance-history): 1.5x lifts Fire field but not Water field, whose limit is its attackers.
 - **Mythicals** (~600 stats) share the slot with 660 legendaries and almost never get picked. A separate mythical slot was offered; r hasn't chosen it.
 - **Mid tier** (~505) loses the race to pseudos (~600) even with the new canon team tools.
 - **Long tail of legendaries:** two or three take most of the legendary slot.
@@ -343,6 +344,10 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 - Books: `engine/books/book-fit1..4.json` (also in the Windows zip and in `familiar/builds/` in the project files), plus the averaged table `engine/books/best-builds-avg.md`.
 - Options doc for r: https://claude.ai/artifact/YSWfFQyc2yj3cruogWtddL
 - Play the books with `familiar-sim ... --builds=books/book-fit1.json,books/book-fit2.json,books/book-fit3.json,books/book-fit4.json` (from engine/ or the unzipped folder). Re-fit with `--optimize` after character, move, ability or item changes.
+
+**Balance pass 2026-11-07 (Zebra, All Might, Water field):** results and options in balance-history; nothing changed in data. All Might's edge is the ally boost on I Am Here!; Zebra is fine; Water field needs a better Water attacker, not a rule change. All wait on r, as above.
+
+**TM/HM proposal 2026-11-15:** [TM-HM.md](TM-HM.md) proposes 16 Move Threads (TMs) and 6 Field Skills (HMs), with who can learn what and sim tests. Proposal only, nothing changed in data; waits on r. `node sim/tm-check.mjs` checks the proposal against the learnsets, and with `--ranks=docs/tm-hm-ranks.json` against the tier ranking.
 
 **Possible next tooling:**
 - Team-aware builds: search a build per core or team, not per character.
