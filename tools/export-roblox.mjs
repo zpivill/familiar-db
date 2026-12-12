@@ -48,7 +48,23 @@ const Rules = { TYPES, CHART, RULES, COMPETITIVE, TRAINING, STAT_KEYS, STAT_NAME
 const byName = new Map();
 for (const e of entrants) { byName.set(e.name, e.key); if (!byName.has(e.charName)) byName.set(e.charName, e.key); }
 const page = wiki.pages.find(p => p.id === 'city-reykjavik');
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ t, n, when, where, who, lines }) => ({ title: t, text: n, when, where, who, lines: lines || [] }));
+// Story fields (the game's StoryService): id = the event's flag and scene id, needs = flags that must be
+// set first, goal = the quest tracker line, target = the Studio part the marker points at and that starts
+// the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target.
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, sets, steps, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, recap, lines: lines || [] }));
+{
+  const flags = new Set();
+  for (const e of events) {
+    if (!/^[a-z0-9-]+$/.test(e.id || '')) throw new Error(`City 1 event "${e.title}" needs a kebab-case id`);
+    for (const f of e.needs) if (!flags.has(f)) throw new Error(`event ${e.id} needs "${f}", which no earlier event sets`);
+    if (e.target && !e.goal) throw new Error(`event ${e.id} has a target but no goal line`);
+    for (const st of e.steps) if (!st.goal || !st.target) throw new Error(`event ${e.id}: every step needs a goal and a target`);
+    if (flags.has(e.id)) throw new Error(`duplicate event id ${e.id}`);
+    flags.add(e.id);
+    for (const f of e.sets) flags.add(f);
+  }
+}
 const frays = {};
 for (const s of page.sections.filter(s => s.rows && s.cols.includes('Character'))) {
   const ci = s.cols.indexOf('Character'), ri = s.cols.indexOf('How often'), li = s.cols.indexOf('Levels'), wi = s.cols.indexOf('Weight');
