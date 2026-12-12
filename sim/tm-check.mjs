@@ -109,7 +109,7 @@ for (const d of P.demo || []) for (const k of d.on) {
 }
 for (const f of P.field || []) for (const id of Object.keys(f.cannot || {})) if (!byId.has(id.split('/')[0])) fail(`field ${f.name}: no character ${id}`);
 
-console.log(`${P.patterns.length} Patterns, ${pairs} character-move pairs (${all.length} with forms), ${(P.field || []).length} field techniques`);
+console.log(`${P.patterns.length} Move Threads (Patterns), ${pairs} character-move pairs (${all.length} with forms), ${(P.field || []).length} Field Skills`);
 
 if (arg('pairs')) {
   const list = arg('demo') ? [...all, ...demo] : all;

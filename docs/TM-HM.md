@@ -10,9 +10,9 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 2. [How Pokémon did it, and the lean for Familiar](#2-how-pokémon-did-it-and-the-lean-for-familiar)
 3. [The system proposed for Familiar](#3-the-system-proposed-for-familiar)
 4. [The three tests every character-move pair must pass](#4-the-three-tests-every-character-move-pair-must-pass)
-5. [The Pattern list](#5-the-pattern-list)
-6. [Moves that should stay off Patterns](#6-moves-that-should-stay-off-patterns)
-7. [Compatibility: who can and cannot learn each Pattern](#7-compatibility-who-can-and-cannot-learn-each-pattern)
+5. [The Move Thread list](#5-the-pattern-list)
+6. [Moves that should stay off Move Threads](#6-moves-that-should-stay-off-patterns)
+7. [Compatibility: who can and cannot learn each Move Thread](#7-compatibility-who-can-and-cannot-learn-each-pattern)
 8. [Field techniques (the HM replacement)](#8-field-techniques-the-hm-replacement)
 9. [Test results](#9-test-results)
 10. [Open questions for r](#10-open-questions-for-r)
@@ -21,13 +21,13 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 
 ## 1. The short version
 
-- **Names:** TMs are **Patterns** (a sewing pattern: a template you cut from again and again). HMs become **Seam skills**: field techniques that use no move slot.
-- **In-world reason:** a Pattern can only be stitched into a copy whose source data already holds that move. So a Pattern never teaches anything new, it surfaces something the character did in its anime. That is r's canon rule, with a reason inside the world.
-- **Two readings:** a Pattern is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Seam skills touch the device row.
+- **Names (decided by r, 2026-12-12):** TMs are **Move Threads**, HMs are **Field Skills** (field techniques that use no move slot).
+- **In-world reason:** a Move Thread can only be stitched into a copy whose source data already holds that move. So a Move Thread never teaches anything new, it surfaces something the character did in its anime. That is r's canon rule, with a reason inside the world.
+- **Two readings:** a Move Thread is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Field Skills touch the device row.
 - **Rules (lean):** reusable, one copy each; no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
-- **List:** 16 Patterns, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
-- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Pattern is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
-- **Kept off Patterns for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
+- **List:** 16 Move Threads, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
+- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Move Thread is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
+- **Kept off Move Threads for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
 - **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found was universal Protect, which mostly helps bulky legendaries; r chose to leave legendaries and mythicals out.**
 - **Decisions needed from r:** section 10, one at a time.
 
@@ -47,14 +47,14 @@ Each rule below says what the games did, what it does for balance and for the st
 
 - **Balance:** single-use doesn't make a strong move rarer in competitive play, it only makes it slower to get. In the story it does limit power: one Earthquake per run. Reusable TMs make trying a build free.
 - **Story:** a single-use TM feels like treasure and is often never used ("too good to spend"). A reusable one is used at once.
-- **Lean for Familiar: reusable, one copy of each.** Pillar 4 (depth to discover) needs cheap experiments, ranked play is planned, and the hard rule (no pay to win) means scarcity must never be something to sell. Getting each Pattern once, as a story reward, keeps the treasure feeling. The Scarlet and Violet model (craft from stray drops) is the runner-up: it feeds the Fray loop but adds grind.
+- **Lean for Familiar: reusable, one copy of each.** Pillar 4 (depth to discover) needs cheap experiments, ranked play is planned, and the hard rule (no pay to win) means scarcity must never be something to sell. Getting each Move Thread once, as a story reward, keeps the treasure feeling. The Scarlet and Violet model (craft from stray drops) is the runner-up: it feeds the Fray loop but adds grind.
 
 ### 2.2 TRs
 
 Sword and Shield split the list in two: 100 reusable TMs with ordinary moves, and 100 single-use TRs with the strong ones (Earthquake, Swords Dance, Close Combat), farmed from raids. A TR move could be relearned for free afterwards.
 
 - **Balance:** a soft gate on strong moves in the story, a grind tax in competitive play.
-- **Lean: no second class.** Familiar's strong Patterns are gated by *where* they are (the summit road, band 4 below), not by being used up.
+- **Lean: no second class.** Familiar's strong Move Threads are gated by *where* they are (the summit road, band 4 below), not by being used up.
 
 ### 2.3 Move tutors and egg moves
 
@@ -88,7 +88,7 @@ Pokémon uses four overlapping lists:
 4. **By theme:** ghosts get Shadow Ball, psychics get Trick Room.
 
 - **Balance:** the wide lists are where counters disappear. Ice Beam on every Water type means Water has an answer to Grass and Dragon everywhere. Gen 8 and 9 pulled back (Toxic went from near-universal to a short list).
-- **Lean:** Familiar already has a stricter rule than Pokémon: off-type moves need a written canon reason and "coverage stays rare and lore-backed". So: **one universal Pattern (Protect), and every other Pattern is a hand-made canon list**, each pair passing the three tests in section 4. There is no "every Water type learns it" list.
+- **Lean:** Familiar already has a stricter rule than Pokémon: off-type moves need a written canon reason and "coverage stays rare and lore-backed". So: **one universal Move Thread (Protect), one near-universal (Rest), and every other Move Thread is a hand-made canon list**, each pair passing the three tests in section 4. There is no "every Water type learns it" list.
 
 ### 2.6 Where TMs come from, and pacing
 
@@ -98,7 +98,7 @@ Pokémon uses four overlapping lists:
 - Scarlet and Violet: recipes unlock with badges, and the materials for strong TMs only drop from late-area Pokémon.
 
 - **Balance and story:** TM placement is the main way the games pace power. Early TMs are 40 to 60 power or plain status; 90 power arrives mid-game; 100 and up arrives late.
-- **Lean:** four bands tied to the six cities (section 5). **Band 1 holds no move over 60 power**, so an early Pattern can't hand a first-route character late-game power. Each Warden gives one Pattern that fits their city. Nothing is sold for real money.
+- **Lean:** four bands tied to the six cities (section 5). **Band 1 holds no move over 60 power**, so an early Move Thread can't hand a first-route character late-game power. Each Warden gives one Move Thread that fits their city. Nothing is sold for real money.
 
 ### 2.7 Relearning moves
 
@@ -107,7 +107,7 @@ Pokémon uses four overlapping lists:
 - Legends Arceus, Scarlet and Violet: from the menu, anywhere, free. TM moves count once learned.
 
 - **Balance:** free relearning plus reusable TMs means a team can be rebuilt between any two battles. That is what competitive players want and it removes a "trap" (deleting a move by mistake).
-- **Lean: free, from the device, anywhere outside battle.** Every level-up move and every Pattern the familiar has used before. In-world: the move is in the copy's data; the device only chooses which four threads are pulled tight. Re-threading (Akihabara) stays about stat spreads and abilities.
+- **Lean: free, from the device, anywhere outside battle.** Every level-up move and every Move Thread the familiar has used before. In-world: the move is in the copy's data; the device only chooses which four threads are pulled tight. Re-threading (Akihabara) stays about stat spreads and abilities.
 
 ## 3. The system proposed for Familiar
 
@@ -117,30 +117,29 @@ Everything in this section is tagged `proposal`.
 
 The world's central image is thread and fabric, so:
 
-- **TMs are Patterns.** A sewing pattern is the template a piece is cut from, and you can cut from it again and again. Options: **Pattern** (lean), Spool, Swatch.
-- **HMs are field techniques,** working name **Seam skills** (they let you travel the seams between cities). Options: Seam skills (lean), Shuttles (the tool that carries thread across a loom), Crossings.
+- **TMs are Move Threads, HMs are Field Skills.** Decided by r, 2026-12-12, for being easy to understand: the name says what each one does. A Move Thread is stitched into a familiar like the rest of the world's thread language (the first draft called them Patterns and Seam skills).
 
-**Why a Pattern works on some characters and not others:** Kith's tech rebuilds a character "from everything that exists about them". A Pattern is a clean cut of move data. The device can only stitch it into a copy whose own source already holds something like it. So a Pattern never teaches a familiar anything new: it surfaces something the character already did in its anime. That is the same rule as r's canon rule for moves, given a reason inside the world (pillar 3), and it is why compatibility lists are short.
+**Why a Move Thread works on some characters and not others:** Kith's tech rebuilds a character "from everything that exists about them". A Move Thread is a clean cut of move data. The device can only stitch it into a copy whose own source already holds something like it. So a Move Thread never teaches a familiar anything new: it surfaces something the character already did in its anime. That is the same rule as r's canon rule for moves, given a reason inside the world (pillar 3), and it is why compatibility lists are short.
 
-**Why a learned Pattern keeps the character's own name:** the Pattern is the generic move ("Pattern 02: Flip Turn"). Once stitched in, it shows as the character's version with the generic name in brackets, like every other renamed move: "Third Form: Flowing Dance (Flip Turn)". Basic moves (Protect, Rest, Helping Hand, Swords Dance, Close Combat) keep their plain name.
+**Why a learned Move Thread keeps the character's own name:** the Move Thread is the generic move ("Move Thread 02: Flip Turn"). Once stitched in, it shows as the character's version with the generic name in brackets, like every other renamed move: "Third Form: Flowing Dance (Flip Turn)". Basic moves (Protect, Rest, Helping Hand, Swords Dance, Close Combat) keep their plain name.
 
 ### 3.2 Which rows of the two readings table it touches
 
-Patterns touch **Evolution** and **Wardens and the League**. Field techniques touch **The device (Familiar)**. Both serve the hook: every reward quietly runs the machine.
+Move Threads touch **Evolution** and **Wardens and the League**. Field techniques touch **The device (Familiar)**. Both serve the hook: every reward quietly runs the machine.
 
 | System | First reading | The truth | What the player does |
 |---|---|---|---|
-| Patterns | A Warden's reward: a technique their city is known for. "It will make your familiar more itself." | Every line is true. A Pattern fills in more of the copy from its source data, and a more complete copy is a stronger anchor. Wardens are told to give one to every Keeper strong enough to matter. | Stitch a Pattern into any familiar whose source holds that move. Reusable. |
+| Move Threads | A Warden's reward: a technique their city is known for. "It will make your familiar more itself." | Every line is true. A Move Thread fills in more of the copy from its source data, and a more complete copy is a stronger anchor. Wardens are told to give one to every Keeper strong enough to matter. | Stitch a Move Thread into any familiar whose source holds that move. Reusable. |
 | Field techniques | Device updates from the Ward after each badge, so your familiars can help you travel. | Each update opens the next stretch of seam to Keepers, in the order the pressure needs binding. The update notes say so, truthfully: "Keepers can now reach the Northern Plateau Fray." | Use a party familiar of the right type to cross water, melt rock, fly, power doors, light the dark, slip through mist. |
 
 Clue planted (pillar 2): the Warden's line "it will make your familiar more itself" rereads as "it will tie it down harder".
 
 ### 3.3 The rules, in one list
 
-1. **Reusable.** One copy of each Pattern per save, unlimited uses.
+1. **Reusable.** One copy of each Move Thread per save, unlimited uses.
 2. **No second class** (no TRs), **no egg moves, no tutors at launch.**
-3. **Free relearning** from the device, anywhere outside battle: level-up moves and Patterns already used.
-4. **A Pattern is one more option for the four open slots.** The signature stays fixed.
+3. **Free relearning** from the device, anywhere outside battle: level-up moves and Move Threads already used.
+4. **A Move Thread is one more option for the four open slots.** The signature stays fixed.
 5. **Compatibility is by character and form,** hand-made, and passes the three tests in section 4. A later form keeps what an earlier form could learn.
 6. **Four bands** pace power: band 1 (Reykjavík, Hawaii) has nothing over 60 power; band 2 (Cape Town, Akihabara) up to 90; band 3 (Kyoto, Prague) tools and setup; band 4 (the summit road) Time moves and the 120-power move.
 7. **Never sold for money.** Rewards, pickups and in-game shops only.
@@ -150,13 +149,13 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 
 1. **Not a copy.** The character must not have the move in any form, as a learnset move or signature, and must not have a near-copy: for attacks, same type and category, same role (single target or spread, priority, switches out, guaranteed stat drop) and power within 10; for status moves, the same job (raises the same stats, heals, the same status, the same screen or field). `node sim/tm-check.mjs` checks every pair and fails on the first two; it caught 15 pairs in the first draft (Killua's signature Narukami is Thunderbolt in all but name; Mr. Satan's Double-Edge already is a 120-power Neutral hit).
 2. **Canon fit.** Name the scene or trait. No generic filler. Gags are the only exception, and are marked (gag).
-3. **Not too strong.** Measured in section 9. In short: the top quarter of each tier gets nothing but Protect; a Pattern that lifts a character must lift one that is weak for its tier; and the doubles tools in section 6 stay off Patterns entirely.
+3. **Not too strong.** Measured in section 9. In short: the top quarter of each tier gets nothing but Protect; a Move Thread that lifts a character must lift one that is weak for its tier; and the doubles tools in section 6 stay off Move Threads entirely.
 
-## 5. The Pattern list
+## 5. The Move Thread list
 
-16 Patterns. All are generic moves already in `data/moves.json`; no new move was needed. Five are basic moves (no rename). "Learners" counts characters, not forms.
+16 Move Threads. All are generic moves already in `data/moves.json`; no new move was needed. Five are basic moves (no rename). "Learners" counts characters, not forms.
 
-| # | Pattern | Type | What it is | Band | Where it comes from | Learners |
+| # | Move Thread | Type | What it is | Band | Where it comes from | Learners |
 |---|---|---|---|---|---|---|
 | P01 | Protect (basic) | Neutral | Blocks every move aimed at the user this turn. Likely to fail if used twice in a row. | 1 | Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle. | everyone |
 | P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.' | 5 |
@@ -175,33 +174,33 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 | P15 | Trick Room | Time | Field for 5 turns: slower characters move first. | 4 | The summit road, near the core. | 5 |
 | P16 | Close Combat (basic) | Neutral | Physical 120. Lowers the user's Guard and Will by 1. | 4 | The summit road: a prize from the Circle's sparring hall. | 6 |
 
-**Why so few.** Pokémon has 50 to 229 TMs. Familiar's learnsets were written move by move from canon, so almost every character already has the type moves that fit it. A 100-move list would be 90% empty. Thunderbolt and Flamethrower were dropped for that reason: only two characters each passed all three tests. Psychic was dropped after testing left it with one (Pucci). Seven more (Surf, Waterfall, Air Slash, Dark Pulse, Night Slash, X-Scissor, Earth Power) had nobody left to teach. What Patterns can add is narrow and worth having: Protect for everyone, a few tools and setup moves where canon backs them, and one missing move for characters who are weak for their tier.
+**Why so few.** Pokémon has 50 to 229 TMs. Familiar's learnsets were written move by move from canon, so almost every character already has the type moves that fit it. A 100-move list would be 90% empty. Thunderbolt and Flamethrower were dropped for that reason: only two characters each passed all three tests. Psychic was dropped after testing left it with one (Pucci). Seven more (Surf, Waterfall, Air Slash, Dark Pulse, Night Slash, X-Scissor, Earth Power) had nobody left to teach. What Move Threads can add is narrow and worth having: Protect for everyone, a few tools and setup moves where canon backs them, and one missing move for characters who are weak for their tier.
 
-**Wind, Beast, Blood, Cosmic and (apart from Trick Room) Time have no attack Pattern.** Their characters are covered. Cosmic is meant to be rare and strong, so leaving it out is on purpose.
+**Wind, Beast, Blood, Cosmic and (apart from Trick Room) Time have no attack Move Thread.** Their characters are covered. Cosmic is meant to be rare and strong, so leaving it out is on purpose.
 
-**Pacing check.** Band 1 is Protect, a 60-power pivot, a 60-power Speed drop, Burn and +1/+1 setup. No first-route character gets more than that before City 3. The only 120-power Pattern arrives on the summit road.
+**Pacing check.** Band 1 is Protect, a 60-power pivot, a 60-power Speed drop, Burn and +1/+1 setup. No first-route character gets more than that before City 3. The only 120-power Move Thread arrives on the summit road.
 
-## 6. Moves that should stay off Patterns
+## 6. Moves that should stay off Move Threads
 
 These are the moves Pokémon keeps off its wide TM lists, or learned to. Each was put on a few strong and weak characters in a scratch copy and screened (section 9.2 explains the number: team win-rate points, same battles with and without the move, two seeds).
 
 | Move | Kind of risk | What the sim showed | Verdict |
 |---|---|---|---|
-| Recover (and Slack Off, Roost, Shore Up, Moonlight, Morning Sun) | Recovery | **All 9 testers gained** (mean +1.7): Whitebeard +3.9, Madara +2.5, Kaido +2.1, Frieza +1.8, Gyomei +1.1. The biggest effect of anything tested. | Never a Pattern |
+| Recover (and Slack Off, Roost, Shore Up, Moonlight, Morning Sun) | Recovery | **All 9 testers gained** (mean +1.7): Whitebeard +3.9, Madara +2.5, Kaido +2.1, Frieza +1.8, Gyomei +1.1. The biggest effect of anything tested. | Never a Move Thread |
 | Rest, given to everyone without a heal | Recovery | Mean +0.5 over 188 forms; 23 repeat gains, led by Whitebeard +3.2, Giyu +2.3, Kaido +1.7, Vergil +1.7, Muzan +1.7, Asta (form 3) +1.3, Zero +1.2. | Not universal: a 7-character canon list |
-| Calm Mind, Nasty Plot | Setup | Frieza +1.4, Tatsumaki +1.1 on both seeds. Removing Calm Mind was also the only thing that moved Pain and Aizen (2026-10-30). | Never a Pattern |
-| Extreme Speed (and other priority) | Priority | Mean +1.1 over 8. Saitama +2.2 on both seeds; Kenpachi +1.6 and Gon (form 3) +1.3 on average. | Never a Pattern |
-| Earthquake (strong spread moves) | Spread | Saitama +2.1, Kaido +1.1. | Never a Pattern |
-| Tailwind | Speed control | All Might +1.7 on both seeds (the best post-mid getting better). The other six lost value: the fast AI spends the turn badly. | Never a Pattern |
-| Fake Out | Doubles tool | Small: Zebra +1.0, All Might +0.8, Mahito +0.7. | Never a Pattern (judgment, see below) |
-| Follow Me | Redirection | Nobody gained (mean -1.1). | Never a Pattern (judgment) |
-| Hyperspace Fury (hits through Protect) | Protect-ignoring | Gon (form 3) +1.1, others flat. | Never a Pattern |
+| Calm Mind, Nasty Plot | Setup | Frieza +1.4, Tatsumaki +1.1 on both seeds. Removing Calm Mind was also the only thing that moved Pain and Aizen (2026-10-30). | Never a Move Thread |
+| Extreme Speed (and other priority) | Priority | Mean +1.1 over 8. Saitama +2.2 on both seeds; Kenpachi +1.6 and Gon (form 3) +1.3 on average. | Never a Move Thread |
+| Earthquake (strong spread moves) | Spread | Saitama +2.1, Kaido +1.1. | Never a Move Thread |
+| Tailwind | Speed control | All Might +1.7 on both seeds (the best post-mid getting better). The other six lost value: the fast AI spends the turn badly. | Never a Move Thread |
+| Fake Out | Doubles tool | Small: Zebra +1.0, All Might +0.8, Mahito +0.7. | Never a Move Thread (judgment, see below) |
+| Follow Me | Redirection | Nobody gained (mean -1.1). | Never a Move Thread (judgment) |
+| Hyperspace Fury (hits through Protect) | Protect-ignoring | Gon (form 3) +1.1, others flat. | Never a Move Thread |
 | Helping Hand, given to everyone | Doubles tool | Mean -2.6 over 169 forms: under this AI nobody is better off carrying it. | Not universal: a canon list (identity, not balance) |
-| Trick Room, Wide Guard, Encore, sleep moves, Blood Pact / Shift Gear / Belly Drum, hazards, field setters | Tools that define a character's job | Not screened (Trick Room is the exception: see the Trick Room Pattern and 9.5). | Stay in learnsets |
+| Trick Room, Wide Guard, Encore, sleep moves, Blood Pact / Shift Gear / Belly Drum, hazards, field setters | Tools that define a character's job | Not screened (Trick Room is the exception: see the Trick Room Move Thread and 9.5). | Stay in learnsets |
 
-**Where the sim backs the rule and where it is judgment.** Recovery, setup, priority and strong spread moves show up clearly, on both seeds, and help strong characters most. Fake Out, Follow Me and Helping Hand do not show a risk in this sim. BALANCE.md section 11 says why: the fast AI plays combo plans poorly, and Redirection scores 8 to 20 points worse under the search AI. So the sim can't clear them. They stay off Patterns because every Pokémon generation kept Fake Out and Follow Me off TMs (they are level-up or egg moves), and because here they are what gives Sanemi, Takemichi, Mumen Rider, Gintoki, Spike and Kazuma their jobs.
+**Where the sim backs the rule and where it is judgment.** Recovery, setup, priority and strong spread moves show up clearly, on both seeds, and help strong characters most. Fake Out, Follow Me and Helping Hand do not show a risk in this sim. BALANCE.md section 11 says why: the fast AI plays combo plans poorly, and Redirection scores 8 to 20 points worse under the search AI. So the sim can't clear them. They stay off Move Threads because every Pokémon generation kept Fake Out and Follow Me off TMs (they are level-up or egg moves), and because here they are what gives Sanemi, Takemichi, Mumen Rider, Gintoki, Spike and Kazuma their jobs.
 
-## 7. Compatibility: who can and cannot learn each Pattern
+## 7. Compatibility: who can and cannot learn each Move Thread
 
 Generated from [tm-hm-proposal.json](tm-hm-proposal.json) by `node sim/tm-check.mjs --md`. "Can" names the scene or trait (test 2). "Cannot" lists the characters a player would expect to see, with the reason: **Canon** (the anime says no), **Near-copy** or **Already built in** (test 1), or **Balance** (test 3, section 9). A character on no list simply has nothing in its anime that fits. A later form keeps what an earlier form could learn.
 
@@ -248,7 +247,7 @@ Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* R
 
 | Cannot | Why |
 |---|---|
-| Megumin | Canon: every skill point goes into Explosion. She learns no Pattern except Protect. |
+| Megumin | Canon: every skill point goes into Explosion. She learns no Move Thread except Protect. |
 | Mob | Balance: on the refreshed books (2026-11-16) Mob ???% is in the top quarter of mid tier. |
 | Yamcha | Balance: top quarter of its tier on the refreshed books (yamcha 41.5% picked, first-route, rank 205). Canon would fit: Psyches himself up before the Wolf Fang Fist. |
 | Koby | Balance: top quarter of its tier on the refreshed books (koby 42.1% picked, first-route, rank 197). Canon would fit: Shouts down his own fear at Marineford. |
@@ -449,7 +448,7 @@ Basic move, raises Power by 2. Setup is the strongest thing in the sim, so only 
 | Mikasa | Balance: top of mid tier. |
 | Kizaru | Balance: second-best mythical (his light sword would fit). |
 | Darkness | Balance: best first-router by 12 points. Canon: can't hit a thing anyway. |
-| Dante | Balance: above the middle of his tier; setup is the highest-upside Pattern. |
+| Dante | Balance: above the middle of his tier; setup is the highest-upside Move Thread. |
 | Rukia | Canon: Sode no Shirayuki's dances are Ice techniques, not swordplay. |
 | Shirou | Balance: top quarter of its tier on the refreshed books (shirou/2 49.9% picked, mid, rank 96). Canon would fit: Trace On: projects the blade and the skill of whoever wielded it. |
 | Inuyasha | Balance: top quarter of its tier after the Lelouch change, 2026-12-09 (inuyasha/2 50.4% picked, mid, rank 89; on the cut-off, within batch noise). Canon would fit: Tessaiga. |
@@ -481,7 +480,7 @@ Dark, the target can only attack for 3 turns. Shuts down supports, so trash-talk
 
 #### P14 Rest (Neutral, status), band 3
 
-Basic move: full heal, then 2 turns asleep. Tested as a near-universal Pattern first: it gave recovery to top legendaries (Whitebeard +3.2, Kaido +1.7 team points, both seeds), so it is a short canon list of weak-for-tier sleepers instead. *Source:* Prague: with a coffee at Anteiku.
+Basic move: full heal, then 2 turns asleep. Tested as a near-universal Move Thread first: it gave recovery to top legendaries (Whitebeard +3.2, Kaido +1.7 team points, both seeds), so it is a short canon list of weak-for-tier sleepers instead. *Source:* Prague: with a coffee at Anteiku.
 
 | Can | Why |
 |---|---|
@@ -546,9 +545,9 @@ Basic move: Neutral, 120 power, lowers the user's Guard and Will. For martial ar
 
 ## 8. Field techniques (the HM replacement)
 
-Working name: **Seam skills.** Six of them, one per Warden badge, each tied to that city's two types. They are **not battle moves**, take **no move slot**, and can't be forgotten because there is nothing to forget. Any familiar in your party of the right type can do it, so the player picks who, and sees their own character do it (pillar 3).
+Working name: **Field Skills.** Six of them, one per Warden badge, each tied to that city's two types. They are **not battle moves**, take **no move slot**, and can't be forgotten because there is nothing to forget. Any familiar in your party of the right type can do it, so the player picks who, and sees their own character do it (pillar 3).
 
-| # | Seam skill | Like | Unlocked by | Who can do it | What it does | What it opens |
+| # | Field Skill | Like | Unlocked by | Who can do it | What it does | What it opens |
 |---|---|---|---|---|---|---|
 | 1 | Crossing | Surf | Reykjavík badge | Water or Ice | A Water familiar carries you over water; an Ice one freezes a path | The canals of Water 7, the lagoon, the far side of the Northern Plateau |
 | 2 | Smelt | Rock Smash / Cut | Hawaii badge | Fire or Earth | Fire melts cooled lava crust; Earth breaks or moves boulders | Fire Mountain's upper paths, the sealed forges, shortcuts on the crater route |
@@ -559,7 +558,7 @@ Working name: **Seam skills.** Six of them, one per Warden badge, each tied to t
 
 **Compatibility is by type, with canon exceptions.** A character of the right type can do it unless its anime says otherwise:
 
-| Seam skill | Cannot | Why |
+| Field Skill | Cannot | Why |
 |---|---|---|
 | Crossing | Hanako-kun | Bound to his toilet (gag) |
 | Crossing | Patrick | Does not move (gag) |
@@ -582,7 +581,7 @@ Working name: **Seam skills.** Six of them, one per Warden badge, each tied to t
 **What Pokémon's HM problems teach, and how this avoids them:**
 
 - *The HM slave.* Solved: no slot is used.
-- *Getting stranded.* The reason HMs couldn't be forgotten. Solved: each city's Frays hold that city's two types (decided 2026-11-04 for City 1), so a familiar who can do the city's Seam skill is always catchable right there.
+- *Getting stranded.* The reason HMs couldn't be forgotten. Solved: each city's Frays hold that city's two types (decided 2026-11-04 for City 1), so a familiar who can do the city's Field Skill is always catchable right there.
 - *Type variety.* A soft push to keep a mixed party: a mono-type team will meet doors it can't open yet. Lean: only optional areas need a type the player may lack; the main path needs only the skill of the city you are in.
 - *Battle balance.* None: they are not moves. Surf stays a normal learnset move for the seven characters who have it.
 
@@ -598,7 +597,7 @@ Rust sim, `comp --draft --hp=3 --forms=all`, bring 8, the 4 averaged books (`eng
 
 Baseline picked win rate, by tier (best and worst final forms), used for test 3:
 
-| Tier | Strong for tier (get only Protect) | Weak for tier (where Patterns go) |
+| Tier | Strong for tier (get only Protect) | Weak for tier (where Move Threads go) |
 |---|---|---|
 | Legendary | Pain 78, Aizen 74, Sailor Moon 66, Gojo 65, Poseidon 64, Whitebeard 63 | Blackbeard 39, Pucci 39, Homura 39, Arima 40.5, Frieza 43 |
 | Mythical | Mahito 58, Kizaru 52 | Vergil chair 37, Toga 38, Hanako-kun 39, Reborn 41, Doraemon 41, Akainu 42 |
@@ -618,16 +617,16 @@ Baseline picked win rate, by tier (best and worst final forms), used for test 3:
 - Picking the best of four variants adds about +0.5 to +1 of upward bias, so a pair under +1 is "no measurable effect".
 - This mode is a small addition to the scratch engine only (`--tmscreen`). It is not in the repo.
 
-**What repeated on both seeds, proposed Patterns only:**
+**What repeated on both seeds, proposed Move Threads only:**
 
-| Pattern | Pairs screened (forms) | Mean | Gains of +1 or more on both seeds |
+| Move Thread | Pairs screened (forms) | Mean | Gains of +1 or more on both seeds |
 |---|---|---|---|
 | Protect, everyone | 189 | -0.1 | Ainz +2.9, Saitama +2.4, Whitebeard +2.4, Kaido +1.7, Vergil +1.6, Muzan +1.5, Yhwach +1.4, Deku (form 2) +1.4. **Seven of eight are legendaries.** |
-| All the other 16 Patterns | 149 | -0.4 | Shinji +2.2 (Shadow Ball), +2.1 (Iron Head), +1.5 (Rest); Giyu +1.9 (Flip Turn); Frieza +1.7 (Taunt); Mob (form 2) +1.3 (Psychic); Nanami +1.3 (Rest) |
+| All the other 16 Move Threads | 149 | -0.4 | Shinji +2.2 (Shadow Ball), +2.1 (Iron Head), +1.5 (Rest); Giyu +1.9 (Flip Turn); Frieza +1.7 (Taunt); Mob (form 2) +1.3 (Psychic); Nanami +1.3 (Rest) |
 
-Read this as: **the hand-made lists do what they were built to do.** The only characters they lift measurably are weak for their tier (Shinji, Giyu, Frieza, Nanami), plus Mob, who is mid-table. No strong character gains from any list. Most pairs are flat: for most characters a Pattern is flavour and an option, not power.
+Read this as: **the hand-made lists do what they were built to do.** The only characters they lift measurably are weak for their tier (Shinji, Giyu, Frieza, Nanami), plus Mob, who is mid-table. No strong character gains from any list. Most pairs are flat: for most characters a Move Thread is flavour and an option, not power.
 
-By Pattern, the rest: Flip Turn mean +0.6 (8 forms), Will-O-Wisp +0.8 (Todoroki +1.9 and Natsu +1.3 on average, not on both seeds), Rock Tomb +0.8 (Hashirama form 2 +1.6 average), Substitute +0.5, Iron Head +0.9, Ice Beam +0.2, Light Screen -0.3 (Aqua +1.3 average), Shadow Ball +0.8, Swords Dance -0.5 (Shirou form 2 +1.6, Arima and Sanemi +0.9; Guts form 1 and Inuyasha lose 2 if they take it), Taunt +0.5, Work Up -0.5, Psychic +1.0, Trick Room +0.2, Close Combat +0.4, Helping Hand (the 20 listed) -3: nobody is better off for carrying it under this AI.
+By Move Thread, the rest: Flip Turn mean +0.6 (8 forms), Will-O-Wisp +0.8 (Todoroki +1.9 and Natsu +1.3 on average, not on both seeds), Rock Tomb +0.8 (Hashirama form 2 +1.6 average), Substitute +0.5, Iron Head +0.9, Ice Beam +0.2, Light Screen -0.3 (Aqua +1.3 average), Shadow Ball +0.8, Swords Dance -0.5 (Shirou form 2 +1.6, Arima and Sanemi +0.9; Guts form 1 and Inuyasha lose 2 if they take it), Taunt +0.5, Work Up -0.5, Psychic +1.0, Trick Room +0.2, Close Combat +0.4, Helping Hand (the 20 listed) -3: nobody is better off for carrying it under this AI.
 
 **Changes made to the proposal because of the screen:**
 
@@ -648,18 +647,18 @@ Options for r are in section 10.
 
 ### 9.4 Confirmation: re-fit against a control, then plain batches
 
-**Method.** All 17 Patterns applied to a scratch copy. 49 characters re-fitted (every screen gain of +0.8 or more, plus the characters the proposal hopes to help): 2 fits, `--optimize --only=... --per=2000`, each against 3 chains, with the book's movesets and their one-swap Pattern variants added to the build search's candidates (scratch engine only; without that, the search only tries the 6 movesets it draws most and rarely sees a Pattern). A **control** re-fit of the same characters on unchanged data, same seeds, same extra candidates minus the Patterns. Then plain 300k batches on seeds 1 and 2 for each.
+**Method.** All 17 Move Threads applied to a scratch copy. 49 characters re-fitted (every screen gain of +0.8 or more, plus the characters the proposal hopes to help): 2 fits, `--optimize --only=... --per=2000`, each against 3 chains, with the book's movesets and their one-swap Move Thread variants added to the build search's candidates (scratch engine only; without that, the search only tries the 6 movesets it draws most and rarely sees a Move Thread). A **control** re-fit of the same characters on unchanged data, same seeds, same extra candidates minus the Move Threads. Then plain 300k batches on seeds 1 and 2 for each.
 
 **What it showed first: this method is too noisy for single characters, above all legendaries.**
 
 - The 208 characters that were not re-fitted moved 0.55 points (rms) between the two runs, 1.8 at most. That is the floor.
-- But re-fitted characters moved a lot **with no Pattern in their build**: Vergil +4.2, Adam Smasher +3.3, Emilia +2.5, Dio -4.3.
+- But re-fitted characters moved a lot **with no Move Thread in their build**: Vergil +4.2, Adam Smasher +3.3, Emilia +2.5, Dio -4.3.
 - The control alone moved legendaries far from the 4-book baseline with nothing changed: Ainz 53.7 to 44.6, Frieza 42.6 to 53.7, Kaido 53.6 to 61.9, Poseidon 64.3 to 71.7. BALANCE.md says a re-fit moves a character about 3 points; with 2 fits instead of 4, and for legendaries (one slot per team, so they compete with each other), it is 5 to 13.
 - So: **differences under about 4 points for ordinary characters and 10 for legendaries are noise here.** Both seeds agree with each other almost exactly in every row, because both replay the same two fits; that agreement is not evidence.
 
 **What is big enough to read:**
 
-| Character | Tier | Control | With Patterns | Change | Took |
+| Character | Tier | Control | With Move Threads | Change | Took |
 |---|---|---|---|---|---|
 | Shirou (form 2) | mid | 47.6 (rank 120) | 54.0 (rank 55) | **+6.4** | Swords Dance, both fits (screen +1.6) |
 | Arima | legendary | 40.3 (rank 215) | 51.2 (rank 83) | **+10.9** | Swords Dance, both fits (screen +0.9) |
@@ -670,16 +669,16 @@ Options for r are in section 10.
 | Giyu | mid | 44.4 | 46.9 | +2.4 | Flip Turn, both fits (screen +1.9) |
 | Whitebeard | legendary | 62.8 (rank 11) | 65.2 (rank 7) | +2.3 | Protect, both fits (screen +2.4) |
 
-- **Swords Dance on Shirou and Arima is the one clear "Pattern helps a weak character" result.** Arima goes from a bottom-five legendary to the middle. Shirou goes from below the mid median to the top quarter of mid, which is further than test 3 wants: see section 10.
+- **Swords Dance on Shirou and Arima is the one clear "Move Thread helps a weak character" result.** Arima goes from a bottom-five legendary to the middle. Shirou goes from below the mid median to the top quarter of mid, which is further than test 3 wants: see section 10.
 - **Protect on legendaries is real** (screen and re-fit agree for Ainz, Yhwach, Whitebeard), and is the one place the proposal makes strong characters stronger.
 - Giyu and Nanami: small, in the right direction, agree with the screen.
 - Everything else is inside the noise, including the drops (Kaido, Poseidon, Dio, Natsu, Tanjiro): their fits simply landed on different builds. Shinji, the screen's best case, came out at -0.9: not confirmed, not refuted.
 
 ### 9.5 Trick Room and the other archetypes
 
-Trick Room is "structurally weak: its setters are fast, four of six are legendary or mythical" (BALANCE.md section 12). The Trick Room Pattern adds Takemichi (mid, Speed 65) and Jotaro (mid, Speed 85) as setters, plus Kurumi, Adam Smasher and Yhwach. Archetype teams' win rate in each chain's final round robin, fast AI, six chains (seeds 51 to 56), baseline against all 17 Patterns applied:
+Trick Room is "structurally weak: its setters are fast, four of six are legendary or mythical" (BALANCE.md section 12). The Trick Room Move Thread adds Takemichi (mid, Speed 65) and Jotaro (mid, Speed 85) as setters, plus Kurumi, Adam Smasher and Yhwach. Archetype teams' win rate in each chain's final round robin, fast AI, six chains (seeds 51 to 56), baseline against all 17 Move Threads applied:
 
-| Archetype | Baseline (6 chains) | With Patterns (6 chains) |
+| Archetype | Baseline (6 chains) | With Move Threads (6 chains) |
 |---|---|---|
 | Trick Room | 21.1 (14 to 31) | 28.3 (21 to 49) |
 | Water field | 23.1 (17 to 33) | 31.8 (23 to 45) |
@@ -726,18 +725,18 @@ The first balance session refreshed the 4 build books (r approved; branch `claud
 - **Still lifting weak-for-tier characters, +1 or more on both seeds:** Nanami +2.5 (Rest), Arima +1.7 (Swords Dance), Vegeta form 3 +1.7 (Taunt), Shinji +1.6 (Iron Head) and +1.4 (Shadow Ball), Soma +1.6 and Natsu +1.1 (Will-O-Wisp), Hisoka +1.2 (Taunt).
 - **No longer repeating:** Giyu's Flip Turn (+1.2 / +0.5), Frieza's Taunt (+0.7 / +0.2; he is no longer weak), Shirou's Swords Dance (+1.0 / -0.4).
 - **Protect on legendaries is smaller but still there:** mean +0.2 over 44 legendaries and mythicals. Ainz +1.9 and Kaido +1.6 repeat (Kaido is now rank 22); Whitebeard's and Saitama's gains do not. Juvia still gains nothing.
-- **Three pairs broke the rule on the new ranking and were removed:** Mob ???% is now 5th in mid tier, so Mob came off Work Up, Light Screen and Psychic; Demon Lord Rimuru is now above the middle of post-mid and gained +1.1 from Ice Beam on both seeds, so he came off Ice Beam. That left Psychic with one learner, so **Psychic is no longer a Pattern** (17 became 16). Sections 9.2 to 9.6 describe the 17-Pattern draft as it was tested.
+- **Three pairs broke the rule on the new ranking and were removed:** Mob ???% is now 5th in mid tier, so Mob came off Work Up, Light Screen and Psychic; Demon Lord Rimuru is now above the middle of post-mid and gained +1.1 from Ice Beam on both seeds, so he came off Ice Beam. That left Psychic with one learner, so **Psychic is no longer a Move Thread** (17 became 16). Sections 9.2 to 9.6 describe the 17-Move Thread draft as it was tested.
 - This is the rule working as intended: the principle stays, the lists follow the ranking.
 
 ### 9.8 The lists re-derived from the refreshed books (2026-12-09)
 
-`docs/tm-hm-ranks.json` is a snapshot of every form's picked win rate on the refreshed books (the 2026-11-16 baseline above). `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json` applies test 3 to it: no Pattern but Protect may go to a character with a learning form in the top quarter of its tier, and every "Balance:" reason in a cannot-list should still name a character above its tier's median. Re-make the snapshot and re-run the check after every balance patch.
+`docs/tm-hm-ranks.json` is a snapshot of every form's picked win rate on the refreshed books (the 2026-11-16 baseline above). `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json` applies test 3 to it: no Move Thread but Protect may go to a character with a learning form in the top quarter of its tier, and every "Balance:" reason in a cannot-list should still name a character above its tier's median. Re-make the snapshot and re-run the check after every balance patch.
 
 Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59.9 and up (median 54.0), mythical 48.9 (43.7), pseudo 57.4 (47.8), post-mid 54.3 (50.8), mid 49.9 (47.4), pre-mid 46.2 (43.7), first-route 41.5 (39.1), starter 52.5 (43.7).
 
 **21 pairs failed and moved to the cannot-lists**, each with its picked win rate and its canon reason kept, so r can see what was given up:
 
-| Pattern | Removed (picked %, tier) |
+| Move Thread | Removed (picked %, tier) |
 |---|---|
 | Flip Turn | Tanjiro (Sun Breathing 52.5, starter) |
 | Work Up | Yamcha (41.5), Koby (42.1), first-route |
@@ -756,13 +755,13 @@ Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59
 
 **Again after r's Lelouch change (Zero Requiem L3, commit 4ab1bc3, 2026-12-09).** New snapshot from plain 300k batches on seeds 1-2 with that commit's data and books. Demon Emperor Lelouch fell from 83.8 to 63.4 and Zero from 68.8 to 44.8; nobody else moved more than 2 points. The cut-offs barely moved (legendary 61.0, mythical 49.3, pseudo 57.4, post-mid 54.6, mid 50.3, pre-mid 46.2, first-route 41.6, starter 52.8). Three pairs sat right on a cut-off and came off: Mr. Satan's Work Up (41.6), Asuna's Helping Hand (46.2), Tessaiga Inuyasha's Swords Dance (50.4). Those three are within batch noise (±0.5) of the line, so the next patch may put them back; r can ask for a noise margin if the churn is unwelcome. **85 pairs plus Protect.**
 
-### 9.9 Protect options and the Trick Room Pattern, re-fitted (2026-12-09)
+### 9.9 Protect options and the Trick Room Move Thread, re-fitted (2026-12-09)
 
 Asked for by the first balance session before Q1 went to r. Refreshed books; the 151 forms that can gain Protect re-fitted with Protect available, against a control re-fit of the same forms on unchanged data (fast fits for the deadline: `--per=1000`, 1 pass, 2 fits each against chains 61-63 and 64-66). Options composed from those fits, then plain 200k batches on seeds 1 and 2.
 
 | Option | Legendary | Mythical | Pseudo | Post-mid | Mid | Top 25 change |
 |---|---|---|---|---|---|---|
-| No Protect Pattern (control) | 53.7 | 45.1 | 50.5 | 51.1 | 47.0 | |
+| No Protect Move Thread (control) | 53.7 | 45.1 | 50.5 | 51.1 | 47.0 | |
 | A. Everyone | 53.7 | 44.6 | 50.1 | 50.9 | 46.9 | -1.3 |
 | **B. No legendaries or mythicals (decided)** | 53.7 | 45.1 | 50.2 | 50.9 | 47.0 | +0.1 |
 | C. Homura, Gilgamesh, Doraemon, Reborn | 53.7 | 45.2 | 50.6 | 50.9 | 47.0 | 0.0 |
@@ -773,9 +772,9 @@ Asked for by the first balance session before Q1 went to r. Refreshed books; the
 - Archetypes, fast AI, 6 chains: control against A: Tailwind 43.8 to 35.9, Snow 30.8 to 25.7, Water field 26.4 to 22.7, Screens 30.1 to 33.1, the rest within 2.5. All under the 15-point line. Tailwind dropping is the one sign that Protect on everyone hurts a fast plan (Tailwind turns get blocked).
 - Giyu and Mark Evans can't get Protect: test 1 finds a near-copy in their signatures (Dead Calm, God Hand), so C is 4 characters, not 6.
 
-**The Pattern lists on their strongest learners (the first balance session's challenge: the paired screen is a lower bound).** The 3 to 5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the screen's gainers (28 forms), re-fitted at full precision (`--per=2000`, 2 passes, 2 fits) with the Patterns available, against **two** independent control fits of the same forms on unchanged data. Refreshed books, plain 300k on seeds 1-2. The two controls differ by 0.8 points for the median form (4.3 at most), so a change counts only when it falls outside both.
+**The Move Thread lists on their strongest learners (the first balance session's challenge: the paired screen is a lower bound).** The 3 to 5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the screen's gainers (28 forms), re-fitted at full precision (`--per=2000`, 2 passes, 2 fits) with the Move Threads available, against **two** independent control fits of the same forms on unchanged data. Refreshed books, plain 300k on seeds 1-2. The two controls differ by 0.8 points for the median form (4.3 at most), so a change counts only when it falls outside both.
 
-| Form | Tier | Control 1 / 2 | With Patterns | Outside both | Took |
+| Form | Tier | Control 1 / 2 | With Move Threads | Outside both | Took |
 |---|---|---|---|---|---|
 | Arima | legendary | 45.1 / 43.2 | 52.5 | **+7.3** | Swords Dance |
 | Nanami | mid | 47.1 / 45.2 | 50.8 | **+3.7** | Rest |
@@ -793,21 +792,21 @@ Asked for by the first balance session before Q1 went to r. Refreshed books; the
 - **One lift goes a little too far:** Nanami (Rest) reaches 50.8, just over the mid top quarter (50.3). Within batch noise of the line; lean: keep him, and recheck at the next balance patch.
 - Trick Room lowered both Takemichi and Yhwach a little, and Giyu's Flip Turn cost 2.4. The fast AI under-rates pivots, so Flip Turn needs a search-AI check before it is judged.
 
-**Trick Room Pattern.** Its 5 learners re-fitted at `--per=2000`. The fits took it for Yhwach (both fits), Takemichi and Kurumi (one each), and never for Jotaro or Adam Smasher. Trick Room archetype, fast AI, 6 chains: 28.3 without the Pattern, 26.2 with it. Search AI: see the end of this section. **No sign that it helps.**
+**Trick Room Move Thread.** Its 5 learners re-fitted at `--per=2000`. The fits took it for Yhwach (both fits), Takemichi and Kurumi (one each), and never for Jotaro or Adam Smasher. Trick Room archetype, fast AI, 6 chains: 28.3 without the Move Thread, 26.2 with it. Search AI: see the end of this section. **No sign that it helps.**
 
-Search AI (`--check=2000`, 4 chains, seeds 81-84), Trick Room archetype's final round robin: **26.5 without the Pattern, 24.6 with it** (seeds: 44, 29, 15, 19 against 14, 30, 36, 18). A new setter made the Trick Room team in 2 of the 4 chains (Yhwach once, Takemichi once). Under both AIs the Pattern does not lift Trick Room. It is harmless (the 5 learners did not get stronger either), so it can stay as a canon option, but it does not fix the archetype; that needs a stronger slow abuser or a sturdier setter, not another setter.
+Search AI (`--check=2000`, 4 chains, seeds 81-84), Trick Room archetype's final round robin: **26.5 without the Move Thread, 24.6 with it** (seeds: 44, 29, 15, 19 against 14, 30, 36, 18). A new setter made the Trick Room team in 2 of the 4 chains (Yhwach once, Takemichi once). Under both AIs the Move Thread does not lift Trick Room. It is harmless (the 5 learners did not get stronger either), so it can stay as a canon option, but it does not fix the archetype; that needs a stronger slow abuser or a sturdier setter, not another setter.
 
 ### 9.10 What these tests can't say
 
 - **The screen is a lower bound.** It swaps one move into a build that was fitted without it, so it answers "is this move better than the build's fourth move", not "what is the best build now". Setup, Substitute, Rest and Trick Room can pay off more once the spread, item or partner change with them. "No strong character gains" is therefore safest for attacks and weakest for those four. Before any list is final, re-fit its 3 to 5 strongest learners against several control fits (the first balance session's challenge).
 - **Which number carries each claim:** the paired screen. Giyu's Flip Turn is "+1.9 on both seeds"; his +2.4 after a re-fit is inside that method's noise and proves nothing on its own. Only Shirou and Arima are large enough to read from the re-fit.
-- **The Trick Room Pattern is untested in practice,** not shown to help: Takemichi and Jotaro never made a Trick Room team.
+- **The Trick Room Move Thread is untested in practice,** not shown to help: Takemichi and Jotaro never made a Trick Room team.
 - **Universal Protect was measured in a world built without it.** The AI's weights, its guess at when a foe will Protect, the draft and the books were all tuned while 191 of 257 forms had no Protect. With everything re-fitted the effect could be larger than the screen shows.
 - **The lists follow the ranking, and the ranking will move** with the new books and with any nerf r accepts (Lelouch, Pain). The rule is the principle (top quarter of a tier gets nothing extra; a lift must go to a weak-for-tier character). The "Balance" rows in section 7 should be re-derived after each balance patch.
 - **The fast AI under-rates pivots and combo plans.** It scores a switch-out move's switch at +4, or +18 under threat, so Flip Turn is under-rated; Helping Hand, Follow Me, Fake Out and Trick Room are played simply (BALANCE.md section 11). No search-AI run was done here.
 - **Only the screen was re-run on the refreshed books** (9.7). The re-fit table in 9.4, the demo in 9.6 and the archetype chains in 9.5 are on the old books.
 - **The second balance session's roster scan did not reach this doc.** My message to it was blocked by a permission rule and its results had not arrived when this was written. The strong and weak lists in 9.1 are from my own two batches; if the scan disagrees, the "Balance" rows in section 7 are the ones to revisit.
-- **Story balance is untested.** The sim plays level-50 doubles. Whether a 60-power Pattern is right for City 1 is a design judgment taken from how Pokémon paces TMs.
+- **Story balance is untested.** The sim plays level-50 doubles. Whether a 60-power Move Thread is right for City 1 is a design judgment taken from how Pokémon paces TMs.
 
 ## 10. Open questions for r
 
@@ -815,20 +814,20 @@ One at a time, in this order. Each has options and a lean.
 
 **Q1. Who gets Protect? Decided by r, 2026-12-09: B.** Every character except legendaries and mythicals (91 characters), skipping Giyu and Mark Evans, whose signatures already block. The tests behind it are in 9.9.
 
-**Q2. Reusable Patterns, one copy each?** Lean yes. The other option is Scarlet and Violet's: single-use, crafted from stray drops.
+**Q2. Reusable Move Threads, one copy each?** Lean yes. The other option is Scarlet and Violet's: single-use, crafted from stray drops.
 
-**Q3. Seam skills with no move slot, usable by any party familiar of the right type?** Lean yes. The other option is Pokémon's old HMs (a move in a slot that can't be forgotten).
+**Q3. Field Skills with no move slot, usable by any party familiar of the right type?** Lean yes. The other option is Pokémon's old HMs (a move in a slot that can't be forgotten).
 
-**Q4. The names.** Pattern (lean), Spool or Swatch. Seam skills (lean), Shuttles or Crossings.
+**Q4. The names. Decided by r, 2026-12-12:** Move Thread (TMs) and Field Skill (HMs). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip).
 
-**Q5. Is 16 Patterns the right size?** Lean yes: more would be lists of two. If r wants more, the honest way is new generic moves, which is a bigger job than this proposal.
+**Q5. Is 16 Move Threads the right size?** Lean yes: more would be lists of two. If r wants more, the honest way is new generic moves, which is a bigger job than this proposal.
 
 **Q6. Swords Dance on Shirou.** On the old books a re-fit took him from below the middle of mid tier to its top quarter (+6.4). On the refreshed books he already sits mid-table (49.9) and the paired gain no longer repeats (+1.0 / -0.4). Lean: keep him on the list.
 
 **Q7. Free relearning from the device anywhere, or only at Akihabara's terminals as part of Re-threading?** Lean anywhere: locking it until City 4 punishes experimenting in the first half of the game.
 
-**Q8. Keep the Trick Room Pattern?** It doesn't lift the Trick Room archetype under either AI (9.9) and doesn't make its learners stronger. Lean: keep it as a canon option for Takemichi, Jotaro, Kurumi, Adam Smasher and Yhwach, and stop counting it as a Trick Room fix.
+**Q8. Keep the Trick Room Move Thread?** It doesn't lift the Trick Room archetype under either AI (9.9) and doesn't make its learners stronger. Lean: keep it as a canon option for Takemichi, Jotaro, Kurumi, Adam Smasher and Yhwach, and stop counting it as a Trick Room fix.
 
-**Q9. Where each Pattern comes from** (section 5, last column) is a first sketch written to fit each city's Warden. It belongs to the city pages when each city is built; nothing depends on it yet.
+**Q9. Where each Move Thread comes from** (section 5, last column) is a first sketch written to fit each city's Warden. It belongs to the city pages when each city is built; nothing depends on it yet.
 
 **Not asked, but flagged:** Megumin learns nothing but Protect (canon: every skill point goes into Explosion). If r dislikes a character being shut out, she is the one to change.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "pages": [
     {
       "id": "design",
@@ -11,8 +11,8 @@
           "title": "Where we paused",
           "items": [
             {
-              "t": "2026-12-09",
-              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Patterns and Seam skills): proposal in docs/TM-HM.md; r decided Protect goes to everyone except legendaries and mythicals. Next questions, one at a time: reusable Patterns, Seam skills with no move slot, the names; it comes last in the balance queue."
+              "t": "2026-12-12",
+              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names. Next question: are Move Threads reusable, one copy each (lean yes)? Swords Dance results wait on the balance test of Swords Dance +1."
             }
           ]
         },
@@ -168,18 +168,18 @@
               "Decided"
             ],
             [
-              "Patterns (TMs)",
+              "Move Threads (TMs)",
               "A Warden's reward: a technique their city is known for. 'It will make your familiar more itself'",
-              "Every line is true. A Pattern fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
-              "Stitch a Pattern into any familiar whose source already holds that move; reusable; 16 proposed. Protect goes to every character except legendaries and mythicals",
-              "Proposal, except who gets Protect (decided 2026-12-09); rules, lists and sim tests in docs/TM-HM.md"
+              "Every line is true. A Move Thread fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
+              "Stitch a Move Thread into any familiar whose source already holds that move; reusable; 16 proposed. Protect goes to every character except legendaries and mythicals",
+              "Proposal, except who gets Protect (decided 2026-12-09) and the names (decided 2026-12-12); rules, lists and sim tests in docs/TM-HM.md"
             ],
             [
-              "Seam skills (HMs)",
+              "Field Skills (HMs)",
               "Device updates from the Ward after each badge, so your familiars can help you travel: cross water, melt rock, fly, power doors, light the dark, slip through mist",
               "Each update opens the next stretch of seam to Keepers, in the order the pressure needs binding; the update notes say which Fray you can now reach",
               "Use a party familiar of the right type in the field; no move slot is used",
-              "Proposal (2026-11-15): docs/TM-HM.md, section 8"
+              "Proposal, except the name (decided 2026-12-12): docs/TM-HM.md, section 8"
             ],
             [
               "The ending",
@@ -437,6 +437,11 @@
         {
           "title": "Decision log",
           "items": [
+            {
+              "t": "2026-12-12",
+              "n": "TM/HM names: TMs are Move Threads and HMs are Field Skills, picked for being easy to understand (r). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip). Replaces the draft names Patterns and Seam skills.",
+              "s": "decided"
+            },
             {
               "t": "2026-12-09",
               "n": "TM/HM (Patterns): the Protect Pattern goes to every character except legendaries and mythicals (r: B). The rest of the TM/HM proposal (rules, names, the other 15 Patterns, Seam skills) is still a proposal in docs/TM-HM.md.",
