@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "pages": [
     {
       "id": "design",
@@ -10,6 +10,10 @@
         {
           "title": "Where we paused",
           "items": [
+            {
+              "t": "2026-12-12",
+              "n": "VS1 plan locked (see decision log): playtest of City 1 on 9 Jan 2027. Week 1: save v3, story flags and quest tracker, dialogue runner, XP/HP rules, every City 1 line drafted, style board for the team call. Waiting on r: map changes by 15 Dec, ID verification and 2-step on the Roblox account. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB"
+            },
             {
               "t": "2026-12-11",
               "n": "Plot freeze started: all 12 plot holes settled after r's re-read (#8 re-picked: the core skims every bond), prologue uses the white cut (E-lite) with a nameless tutorial stray, and the Fray/fence rule is logged. New story ideas go to the Story page's Later lane. Next: VS1 planning, then a playable City 1."
@@ -827,6 +831,66 @@
             {
               "t": "2026-12-11",
               "n": "Plot freeze started. All 12 plot holes are settled. The story is frozen: new story ideas go to the Story page's Later lane. Next: VS1 planning and a playable City 1.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "VS1 plan locked (r took the leans, open to change along the way): VS1 = City 1 scenes 1-16 playable on PC and phone, greybox except Ayanokoji as the gold-standard familiar, outside playtest 9 Jan 2027 with 5-10 testers. Hidden dev tests (doubles arena, you as a familiar, play as Kári) move to after the playtest. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "UI is phone-ready from day one (touch buttons, scale-based layout). One Device button is the whole menu: party, bag, dex, map, Memories, settings (r's idea); M opens the map on PC.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Navigation: a one-line goal top-left, a 3D marker on the next target, and a map tab showing a top-down render of City 1. No minimap in VS1. Each story event carries its goal text and target.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Cutscenes: hold 1 second to skip, then a one-line recap; a skip-all setting; replay from Memories on the device. Built in-engine from camera points placed in Studio; the montage uses drawn panels and the broadcast is a TV screen.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Dialogue: name and face portrait, tap to advance, auto mode and a log, no choices except yes/no, at most about 90 characters a line. Claude drafts every City 1 line in one pass; r reviews in one sitting.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Opening: no cuts planned in advance. r expects the real opening to run shorter than the estimate and will tune it after playing; the playtest measures minutes to the first bind.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "You play as your own Roblox avatar (R6); the class photo sets your name and an accent colour. Kári is a tinted copy of your avatar; Sól is a made model. Typed names are filtered by Roblox, with a dice button for preset names; other players see your Roblox display name.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Story runs per player in shared servers: story people and cutscenes exist only on your screen, the server keeps your flags. Route trainers challenge on sight, once per save; everyone else has a Talk prompt. City 1 has 8 townsfolk.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "After battles: XP and level-ups, HP carries over, heal at the Krusty Krab; if your whole team faints you wake at the last heal spot and lose nothing. Trainers pay a small amount of coins for Plain Threads and potions.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Art and audio for VS1: art style agreed with the team on a one-page style board before any brief to Paul; 2 fighting styles (brawler, sword) of about 30 clips in total; Ayanokoji full signature, Tanjiro cheap one; free Creator Store music and sound as placeholders; no voice shipped, each line has an optional voice id and scene 11 is recorded as a test.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Rating target Mild (open to Roblox Kids 5-8 and Select 9-15): no blood, keep tears and static mildly scary. Nothing is sold in VS1. Later only looks may be sold (thread colours, device skins, emotes, name tags); never XP or odds boosts, extra Threads, box space or skips.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "City 1 gaps (Claude's fills, accepted with the leans): the starter nobody picks runs back into the coast road Fray; the ice arena is 3 short slide rooms with the 2 arena trainers between; the badge comes with 5 Plain Threads and coins.",
               "s": "decided"
             }
           ]
