@@ -4,7 +4,7 @@
 //   node sim/tm-check.mjs --patch=dir     also write characters.json with the Patterns added to learnsets into dir
 //                                         (a scratch copy for sim tests; refuses to write into the repo's data/)
 //   node sim/tm-check.mjs --md            print the compatibility tables as Markdown
-// The pair test (test 1 in docs/TM-HM.md): the character must not already have the move in any form, and must not
+// The pair test (test 1 in docs/TM-HM-details.md): the character must not already have the move in any form, and must not
 // have a near-copy of it, in its learnsets or as a signature. A near-copy is:
 //   attacks: same type and category, same role (single target / spread, priority, switches out) and power within 10 (a guaranteed stat drop counts as a different role);
 //   status moves: the same job (raises the same stats, heals, the same status, the same screen or field, Protect...).
