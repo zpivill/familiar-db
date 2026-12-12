@@ -12,7 +12,23 @@
           "items": [
             {
               "t": "2026-12-12",
-              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test). Swords Dance results wait on the balance test of Swords Dance +1."
+              "n": "VS1 plan locked (see decision log): playtest of City 1 on 9 Jan 2027. Week 1: save v3, story flags and quest tracker, dialogue runner, XP/HP rules, every City 1 line drafted, style board for the team call. Waiting on r: map changes by 15 Dec, ID verification and 2-step on the Roblox account. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot freeze started: all 12 plot holes settled after r's re-read (#8 re-picked: the core skims every bond), prologue uses the white cut (E-lite) with a nameless tutorial stray, and the Fray/fence rule is logged. New story ideas go to the Story page's Later lane. Next: VS1 planning, then a playable City 1."
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Big picture: a playable City 1 (VS1). City 1 design is on the City 1: Reykjavík page. Open for City 1: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, move builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. Opening length (time to first bind) is parked on the board's Later lane for review."
+            },
+            {
+              "t": "2026-11-11",
+              "n": "Game build (VS1 Phase 4, saves): player saves (party, box, bag, flags, story progress, a slot per playable character) and binding wild strays with Plain Threads."
+            },
+            {
+              "t": "2026-12-12",
+              "n": "TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test)."
             }
           ]
         },
@@ -36,7 +52,7 @@
             },
             {
               "t": "The one premise",
-              "n": "Kith's tech turns data into matter: characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
+              "n": "Kith's tech turns data into matter (in the trend era only as device projections, solid since patch day): characters are rebuilt from everything that exists about them. They are copies, so duplicates exist.",
               "s": "decided"
             },
             {
@@ -46,7 +62,7 @@
             },
             {
               "t": "What is true",
-              "n": "Bindings anchor copies; anything unanchored builds pressure toward a total merge. Frays are vents the Ward opened on purpose. Each Warden's arena sits on a node over a vent, all linked to a core keyed to the Champion. Shutting the core releases the pressure, consumes you, and the system rebuilds you as a familiar.",
+              "n": "Bindings anchor copies; anything unanchored builds pressure toward a total merge. Frays are vents the Ward opened on purpose. Each Warden's arena sits on a node over a vent, all linked to a core keyed to the Champion. Shutting the core lets every vent run uncontrolled, speeding up the merge; it consumes you, and the system rebuilds you as a familiar.",
               "s": "decided"
             },
             {
@@ -106,7 +122,7 @@
             ],
             [
               "Wardens and the League",
-              "Strong Keepers holding each city stable. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
+              "Strong Keepers holding each city stable. The League began as Kith's trend-era tournament circuit; the Ward took it over. Each city's League arena is a public landmark where anyone can challenge the Warden: League signage, crowds, broadcasts, recognisable Ward-branded architecture around a local landmark",
               "Each arena caps the city's main vent, the high-concentration source sealed under the floor with the node (no encounters inside); the node hums under glass, a clue in plain sight. Separate from the Knot, where pressure pools on its own",
               "A short type-themed challenge, then the Warden",
               "Decided"
@@ -114,19 +130,19 @@
             [
               "No-abandoning law",
               "Protects familiars",
-              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls",
+              "Broken contracts become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries",
               "Re-home familiars you don't want at Ward shelters for a small reward; there is no true release",
               "Decided"
             ],
             [
               "Companions (your two friends)",
-              "The copycat is your rival who copies your picks (you fight a mirror of your own team). The Maker's child stays off the battle path and investigates the Ward through their parent",
-              "The copycat starts out of pure admiration; then the mentor quietly encourages it, because the core is keyed to the Champion and the Ward wants a spare with your team and habits. On a replay, the rivalry reads as training your replacement. The Maker's child's truth runs through their parent (the mentor row)",
-              "Design both at the start; battle the copycat as your rival; follow the Maker's child's leads; play as the copycat in the post-game",
+              "Kári is your rival who copies your picks (you fight a mirror of your own team). Sól stays off the battle path and investigates the Ward through their parent",
+              "Kári starts out of pure admiration; then the mentor quietly encourages it, because the core is keyed to the Champion and the Ward wants a spare with your team and habits. On a replay, the rivalry reads as training your replacement. Sól's truth runs through their parent (the mentor row)",
+              "Design both at the start; battle Kári as your rival; follow Sól's leads; play as Kári in the post-game",
               "Roles and copycat's truth decided"
             ],
             [
-              "The mentor (the Maker's child's parent)",
+              "The mentor (Sól's parent)",
               "Ex-Kith engineer now at the Ward; the professor figure who helps you",
               "Knows everything: quit Kith after seeing the flaw, helped design the vents, joined the Ward. Coaches you to climb because strong Keepers anchor the world. Every piece of advice is true; they never say what reaching the top leads to",
               "Gets advice and help from them",
@@ -142,7 +158,7 @@
             [
               "Your starter",
               "Your first familiar, who reacts and talks a little",
-              "Your starter is your first bind: one of three strays (Tanjiro, Deku, Ayanokoji) on the coast road out of your hometown; the copycat takes the next one on a fixed cycle",
+              "Your starter is your first bind: one of three strays (Tanjiro, Deku, Ayanokoji) on the coast road out of your hometown; Kári takes the next one on a fixed cycle",
               "Travels with you from the start",
               "Decided"
             ],
@@ -156,7 +172,7 @@
             [
               "The Champion",
               "The strongest Keeper and the face of the Ward's \"own a familiar, save the world\" campaign",
-              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and the copycat are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into",
+              "The mentor's earlier recruit, the trend era's best battler, groomed before patch day exactly as you and Kári are now; learns the truth too late and tries to tell you after the ceremony. On a replay, they are what you were being turned into. Holding the title anchors the core and slowly drains the holder; losing it moves the load to the winner.",
               "Beat them, then shut down the core",
               "Decided"
             ],
@@ -184,8 +200,8 @@
             [
               "The ending",
               "You beat the Champion and shut it down",
-              "Pressure tears open and the system rebuilds you as a familiar",
-              "Post-game as the copycat; first quest: bind yourself",
+              "Every vent runs uncontrolled, the merge speeds up, and the system rebuilds you as a familiar",
+              "Post-game as Kári; first quest: bind yourself",
               "Decided"
             ]
           ]
@@ -211,7 +227,7 @@
               "Water 7 canals (One Piece), the Great Naruto Bridge (Naruto), Emilia's frozen forest (Re:Zero), the Krusty Krab (SpongeBob, gag), the Northern Plateau (Frieren), Loch Ness on the route (sealed until the post-game; Nessie)",
               "The harbour-master: knew the old harbour before Water 7 merged in; warm and proud",
               "entering a Fray, first bind with Threads, Water/Ice matchups, first Warden battle; arena challenge is an ice-sliding floor over the lagoon",
-              "devices from the Ward's re-release; you corner the mentor at the launch and they register you as Keepers; first copycat rival battle on the Great Naruto Bridge; the Maker's child starts asking questions; a glimpse of the Unbound leaving the frozen forest (the Knot)",
+              "devices from the Ward's re-release; you corner the mentor at the launch and they register you as Keepers; first rival battle with Kári on the Great Naruto Bridge; Sól starts asking questions; a glimpse of the Unbound leaving the frozen forest (the Knot)",
               "The lagoon has run colder since the arena was built. your device fills with static on the arena's glass floor over the node",
               "frost-cracked ground with dark water seeping through the seams; ice crystals glitch into the space texture"
             ],
@@ -223,7 +239,7 @@
               "the forge master of Swordsmith Village; blunt, tests your team like steel",
               "duo battles (first one beside the Swordsmith Keeper against the Unbound) and your first evolution; arena challenge: platforms rise and sink with the volcano's breathing",
               "Big moment: first real clash with the Unbound; a Fray tears open where they struck and the Ward truthfully blames them",
-              "the volcano 'breathes on a schedule' since the arena was built; the Maker's child's hunch that the new Fray lies between two arenas",
+              "the volcano 'breathes on a schedule' since the arena was built; Sól's hunch that the new Fray lies between two arenas",
               "cooling lava crust with glowing cracks; ash glitches into the space texture"
             ],
             [
@@ -233,7 +249,7 @@
               "Skypiea above Table Mountain (One Piece), Biotope 1 (Toriko), the Forest of Giant Trees (Attack on Titan), the Tracen racecourse on the route (Umamusume, gag)",
               "the head keeper of Biotope 1; raises beast familiars, gruff but fair",
               "The Ward's first big device update: better Threads. Attunement training at anime-themed training spots, starting at Biotope 1, is how you train a familiar's stat spread. Arena challenge: ride updrafts between floating platforms on Table Mountain",
-              "Big moment: the copycat turns as the mentor starts nudging them",
+              "Big moment: Kári turns as the mentor starts nudging them",
               "Biotope's beasts migrate along a straight line between the arenas (backs up the seam hunch)",
               "grass flattened in wind-torn streaks that whip into the space texture; dust devils glitch at the edges"
             ],
@@ -244,7 +260,7 @@
               "Academy City (A Certain Scientific Railgun), San Fransokyo (Big Hero 6), Night City megabuildings (Cyberpunk: Edgerunners), NERV's GeoFront (Evangelion), plus Kith's original headquarters (in-world)",
               "A pro-gamer streamer who broadcasts every challenge",
               "Re-threading at Kith's old terminals: rebuild part of a familiar's copy from its data, which means moving its trained stat spread or switching its ability among its own. Limit (proposal): it never changes what a familiar was caught with (its Fidelity, the per-stat render quality, like IVs, or its source arc), so repeat catching in Frays for the best copy still matters. Arena challenge: a circuit puzzle routing power through switches",
-              "Big moment: the Maker's child finds proof the Frays were opened on purpose",
+              "Big moment: Sól finds proof the Frays were opened on purpose",
               "the district has run on free power from the arena since it opened (the vent powers the city)",
               "neon static and scanlines; electric arcs crawl into the space texture"
             ],
@@ -264,7 +280,7 @@
               "Prague",
               "Dark + Blood",
               "Hellsing Manor (Hellsing), the Infinity Castle (Demon Slayer), Kinderheim 511 (Monster), the Great Tomb of Nazarick (Overlord), Anteiku (Tokyo Ghoul)",
-              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden",
+              "an old-money aristocrat who has owned the arena grounds for generations; the longest-serving Warden, since Kith's trend-era League",
               "Revenants, tougher aggressive strays in Prague's Frays; binding one calms it. Arena challenge: a dark maze where your device's static guides you to the node",
               "Big moment: alone again and angrier; the darkest city before the Circle",
               "the Warden half-knows the truth: 'Every Warden before you was a guard, not a champion'",
@@ -274,84 +290,12 @@
         },
         {
           "title": "Story threads by city",
-          "cols": [
-            "City",
-            "Big moment",
-            "Copycat",
-            "Maker's child",
-            "Mentor",
-            "Device",
-            "Unbound",
-            "Champion",
-            "Guest ally"
-          ],
-          "rows": [
-            [
-              "1 Reykjavík",
-              "Setup: devices, starter, first rival battle, a glimpse of the Unbound",
-              "First rival battle on the Great Naruto Bridge, picking a team that counters your starter",
-              "Asks their parent why they quit Kith and gets a dodge",
-              "Cornered at the launch, registers you as Keepers: strong Keepers keep cities safe (true); mentors from a distance from here on",
-              "Static on its screen on the arena's glass floor",
-              "Figures leaving the frozen forest (the Knot)",
-              "Only on the arena's screens: the campaign ad",
-              "None yet"
-            ],
-            [
-              "2 Hawaii",
-              "First real clash with the Unbound; a Fray tears open where they struck and the Ward truthfully blames them",
-              "Beat the Warden a day before you and brags about it",
-              "Notices the new Fray lies on a line between two arenas; keeps it as a hunch",
-              "Turns up after the tear to help the Ward, oddly calm, knows too much",
-              "Buzzes a moment before the Fray tears",
-              "First clash at Fire Mountain, with a lieutenant; the leader is not seen",
-              "Photo op in the torn district: it's handled",
-              "A Swordsmith Village Keeper, duo against the Unbound"
-            ],
-            [
-              "3 Cape Town",
-              "The copycat turns as the mentor starts nudging them",
-              "Private training with the mentor; starts copying your exact team; the rivalry turns cold",
-              "Notices their parent spending time with the copycat; jealous, then suspicious",
-              "Offers the copycat what they want: to be as strong as you",
-              "Stutters near the copycat's mirror familiars, as if it sees double",
-              "A member warns you they are grooming you; you dismiss it (it's true)",
-              "First meeting in person: kind, tired, says they were like you once",
-              "A ranger Keeper, duo against a stray stampede"
-            ],
-            [
-              "4 Akihabara",
-              "The Maker's child finds proof that the Frays were opened on purpose",
-              "Refuses to believe the proof and sides with the mentor: the first rift",
-              "Gets into old Kith servers and finds vent schematics",
-              "Nearly catches their child, then quietly lets it go and keeps recruiting",
-              "Overloads in the server rooms near the node",
-              "After the same servers; a standoff ends in a truce offer",
-              "Broadcast interview about stability numbers (all true)",
-              "A local tech Keeper, duo against strays from a tear in the server district"
-            ],
-            [
-              "5 Kyoto",
-              "Team-up: node attack, villains freeze, leader taken, key passed to you",
-              "Arrives on the Ward's side to stop you: a battle at the shrine",
-              "Confronts their parent",
-              "Arrives after the freeze and lets you go: they want you to keep climbing",
-              "Quiet at the shrines, a wall of static at the node",
-              "Leader fights beside you, is taken, passes you the key",
-              "Present at the arrest; sees something that plants the first doubt",
-              "The Unbound leader, duo at the node"
-            ],
-            [
-              "6 Prague",
-              "Alone again and angrier; the darkest city before the Circle",
-              "Final rival battle before the Circle with a perfect mirror team",
-              "Goes quiet; the friend group splits",
-              "Congratulates you before the Circle: the most chilling scene on a replay",
-              "Never stops buzzing",
-              "Scattered; a member blames you for the leader's capture",
-              "Sends a message: wants to talk after the ceremony",
-              "None: you are alone on purpose"
-            ]
+          "items": [
+            {
+              "t": "Moved to the Story board",
+              "n": "Each city's threads (big moment, Kári, Sól, the mentor, the device, the Unbound, the Champion, guest allies) are now cards on the Story page (#story), one lane per person.",
+              "s": "decided"
+            }
           ]
         },
         {
@@ -374,7 +318,7 @@
             },
             {
               "t": "Three months later",
-              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Reykjavík arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road, three strays come out of a fenced Fray. The Maker's child teaches binding from the prototype's manual. You bind your starter and the copycat takes the counter.",
+              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Reykjavík arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road, three strays come out of a fenced Fray. Sól teaches binding from the prototype's manual. You bind your starter and Kári takes the counter.",
               "s": "decided"
             },
             {
@@ -394,12 +338,12 @@
           "items": [
             {
               "t": "The League summit",
-              "n": "Sits at the dead centre of the region, where the six cities' Fray seam lines converge. It holds the Circle and the core. The Maker's child's hunch that Frays lie on lines between the arenas pays off on the map: every line points here. The road up is the endgame Fray route, home to the Cosmic and Time characters.",
+              "n": "Sits at the dead centre of the region, where the six cities' Fray seam lines converge. It holds the Circle and the core. Sól's hunch that Frays lie on lines between the arenas pays off on the map: every line points here. The road up is the endgame Fray route, home to the Cosmic and Time characters.",
               "s": "decided"
             },
             {
               "t": "The Circle's four",
-              "n": "All four are the mentor's earlier recruits. Each was groomed for Champion, lost to the current one, and was kept near the core as a backup. First time through, they are the region's elite; on a replay, they are what the copycat is being turned into.",
+              "n": "All four are the mentor's earlier recruits. Each was groomed for Champion, lost to the current one, and was kept near the core as a backup. First time through, they are the region's elite; on a replay, they are what Kári is being turned into.",
               "s": "decided"
             },
             {
@@ -409,27 +353,27 @@
             },
             {
               "t": "Your character never learns the truth",
-              "n": "The Champion's talk never happens; you turn the key during the ceremony. Your character dies believing they were right: the last thing they see is the core going dark, which looks like victory, and they are consumed in the flash. The tearing comes after, seen from outside. Only the player, playing as the copycat in the post-game, learns you were wrong.",
+              "n": "The Champion's talk never happens; you turn the key during the ceremony. Your character dies believing they were right: the last thing they see is the core going dark, which looks like victory, and they are consumed in the flash. The tearing comes after, seen from outside. Only the player, playing as Kári in the post-game, learns you were wrong.",
               "s": "decided"
             },
             {
               "t": "How the truth comes out (post-game)",
-              "n": "In layers, as the copycat: 1) the Champion's unsent message ('I wanted to tell you after the ceremony'); 2) the Maker's child, who was right about half of it, pieces the rest together; 3) the mentor confirms it without meaning to, by trying to recruit the copycat as the next spare.",
+              "n": "In layers, as Kári: 1) the Champion's unsent message ('I wanted to tell you after the ceremony'); 2) Sól, who was right about half of it, pieces the rest together; 3) the mentor confirms it without meaning to, by trying to recruit Kári as the next spare.",
               "s": "decided"
             },
             {
               "t": "The familiar you",
-              "n": "The post-game's first quest is binding yourself. The familiar version of you is rebuilt from everything that exists about you, including your certainty, so it joins the copycat's team still believing it was right. It speaks a little, like the starter, while the player knows the truth.",
+              "n": "The post-game's first quest is binding yourself. The familiar version of you is rebuilt from everything that exists about you, including your certainty, so it joins Kári's team still believing it was right. It speaks a little, like the starter, while the player knows the truth.",
               "s": "decided"
             },
             {
               "t": "What the post-game is for",
-              "n": "Hold the world, not fix it. With the core gone, the merge speeds up. Binding is the one thing that still anchors copies, and the Knots hold the most data, so the copycat binds the legendaries (locked until after the main story) and the Knots stop pooling pressure one by one. Collecting everything becomes the world's last stand. The copycat refuses the mentor's offer to become the next Champion and rebuild the core.",
+              "n": "Hold the world, not fix it. With the core gone, the merge speeds up. Binding is the one thing that still anchors copies, and the Knots hold the most data, so Kári binds the legendaries (locked until after the main story) and the Knots stop pooling pressure one by one. Collecting everything becomes the world's last stand. Kári refuses the mentor's offer to become the next Champion and rebuild the core.",
               "s": "decided"
             },
             {
               "t": "The nodes and the Unbound after the shutdown",
-              "n": "Shutting the core kills the nodes. That fits the lore: there are two layers of stability. Bindings anchor copies, and the nodes control the vents. With the nodes dead, the vents run uncontrolled (the merge speeds up, and cities like Akihabara lose their free power), but bindings still hold, which is why binding in the post-game still matters. The frozen Unbound were anchored to the Kyoto node, so they are released, adding unanchored villains to the pressure. The leader wanted exactly this, sees the tearing, realises they were half wrong too, and helps the copycat in the Knots as a guest ally.",
+              "n": "Shutting the core kills the nodes. That fits the lore: there are two layers of stability. Bindings anchor copies, and the nodes control the vents. With the nodes dead, the vents run uncontrolled (the merge speeds up, and cities like Akihabara lose their free power), but bindings still hold, which is why binding in the post-game still matters. The frozen Unbound were anchored to the Kyoto node, so they are released, adding unanchored villains to the pressure. The leader wanted exactly this, sees the tearing, realises they were half wrong too, and helps Kári in the Knots as a guest ally.",
               "s": "decided"
             }
           ]
@@ -437,41 +381,6 @@
         {
           "title": "Decision log",
           "items": [
-            {
-              "t": "2026-12-12",
-              "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-12",
-              "n": "Relearning moves: the same rule as Pokémon today (Scarlet and Violet). A familiar gets back any forgotten level-up move for free, from the device, anywhere outside battle. Move Thread moves need no relearning because Move Threads are reusable (r).",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-12",
-              "n": "A familiar can swap its Field Skill for free from the device, so no player can lock themselves out (r).",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-12",
-              "n": "Field Skills use no move slot. Each familiar can learn only one Field Skill (from those its type allows), and its status screen shows which one it has learned (r).",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-12",
-              "n": "Move Threads are reusable: each one is found once and can teach any number of familiars (r: A). Single-use copies and crafting were the other option.",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-12",
-              "n": "TM/HM names: TMs are Move Threads and HMs are Field Skills, picked for being easy to understand (r). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip). Replaces the draft names Patterns and Seam skills.",
-              "s": "decided"
-            },
-            {
-              "t": "2026-12-09",
-              "n": "TM/HM (Patterns): the Protect Pattern goes to every character except legendaries and mythicals (r: B). The rest of the TM/HM proposal (rules, names, the other 15 Patterns, Seam skills) is still a proposal in docs/TM-HM.md.",
-              "s": "decided"
-            },
             {
               "t": "2026-11-05",
               "n": "Shutting the core kills the nodes: the vents run uncontrolled, but bindings still anchor copies. The frozen Unbound are released; the leader realises they were half wrong and helps the copycat in the Knots.",
@@ -759,7 +668,7 @@
             },
             {
               "t": "2026-11-05",
-              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls.",
+              "n": "Releasing: there is no true release. You re-home familiars at Ward shelters for a small reward. It seems kind; the truth is the Ward keeps them bound as anchors it controls, pooled next to the nodes as batteries.",
               "s": "decided"
             },
             {
@@ -796,6 +705,246 @@
               "t": "2026-11-05",
               "n": "City 1 map layout approved as a baseline (hometown south-west, coast road, bridge, harbour, Krusty Krab, shelter and arena on the lagoon, frozen forest north-east, Northern Plateau and gatehouse north). Loch Ness is an inland loch off the coast road near the hometown, behind a Ward seal until the post-game.",
               "s": "decided"
+            },
+            {
+              "t": "2026-11-07",
+              "n": "Rig: R6 with split parts (one rigid mesh per part, no skinning), like Anime Vanguards and most anime Roblox games; saves modelling and animation time. Replaces R15 for now (2026-10-26). Vertical Slice 1 proves it with one familiar at final quality plus greybox extremes (Brook, Chiikawa Usagi, Mr. Satan).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-11-11",
+              "n": "City 1 coast road trainer levels: the kid with Mr. Satan is level 4 (first trainer battle), the fisherman with Murata level 6. All City 1 trainer teams are now structured data exported to the game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-11-11",
+              "n": "Wild encounters in City 1: coast road wilds are level 2-4, Northern Plateau wilds level 8-11. Odds by weight: each Common entry 10, Uncommon 4, Rare 1 (Aqua about 2% on the coast road). Scripted starters never roll. Shown as the Levels and Weight columns of the City 1 Fray tables.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-11-11",
+              "n": "Bind odds in the game (Plain Thread): chance = tier rate x (1 - 2/3 of HP left) x status bonus, capped at 100%. Tier rates: starter and first-route 0.9, pre-mid 0.6, mid 0.45, post-mid 0.3, pseudo 0.15, mythical and legendary 0.05. Sleep or freeze x2, any other status x1.5. A first-route stray at full HP is 30%, near 0 HP about 90%. A failed bind costs the turn. Better Threads (Cape Town) will multiply it.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "The Story page (#story) is now the story board: the one main copy of story and lore (timeline of chapters x people, Seems / True switch, cast with simple faces, who knows what, schematic map, rules of the world, plot-hole pins, Later lane). Claude keeps it up to date; teammates read it. The Lore page is retired into it, \"Story threads by city\" moved onto it, and the lore-recap file, the old game map and its Figma copy are no longer kept in sync. One cast list: Sól and Kári are used on every page.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Story progression is solo per player in shared servers: story state, NPCs and cutscenes are per player. No story changes after release: the story is fixed before launch.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot holes: one day of effort on all 12 (starting with #5, #6 and #12, which touch the prologue and City 1); anything still open after that is marked Later. Then a plot freeze: new story ideas go to the board's Later lane and are reviewed once, after VS1 is playable. Only a real contradiction found while building VS1 gets fixed, smallest fix, logged. Hole #12 (stale Lore page) was fixed by building the board.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "The story board gets a storyboard: each scene drawn as simple comic panels from data (sets, cast faces, roster pictures, speech bubbles from the script). Low detail on purpose, no generated art. City 1 is done (key scenes get 2 to 4 panels); the rest of the story gets panels once the plot holes are settled. City 1 panels double as the VS1 cutscene shot list.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #5 (League age): the League is Kith's trend-era tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over and rebuilt the arenas over the vents. The Champion and the four are trend-era stars, and Prague's aristocrat has held that seat since the Kith days, hence \"longest-serving\". The time skip stays 3 months.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #6 (were they real before patch day): trend-era characters were device projections, seen only by device owners. Each projection leaked a little data into the world, which is where the pressure came from. Patch day's vents overflowed and made every copy solid, so everyone sees them.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #1 (does the mentor know about the key): no. The Unbound leader slips the key into your device as data during the Kyoto duo battle, and nobody sees the hand-off.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #2 (what being Champion costs): the Champion's bond anchors the core and slowly drains them (\"kind, tired\"). Beating them moves the load to you, so the old Champion walks away free. Had you never turned the key, you would simply have been the next one drained.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #3 (where the shutdown key comes from): the founders built it as an emergency off switch for the core, and the Unbound leader stole it when they quit the Ward.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #4 (wording): shutting the core \"lets every vent run uncontrolled\" and speeds up the merge, instead of \"releases the pressure\", so the spine matches the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #7 (why villains tear the render): a villain's source data is full of destroying worlds, so the copy carries that pressure. That is why a node can grab only villains.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #8 (legendaries only after the story): \"Your Threads can't hold that much data yet\" is a Ward lie. The core caps every device's Threads, so when the core dies in the ending the cap goes too, and Kári can bind legendaries in the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #9 (why re-homing is sinister): Ward shelters pool re-homed familiars next to the nodes as batteries, the same rule as the Champion's drain at a smaller scale. That is why nobody sees one come out. The shelter sits next to the arena (over the node) in every city.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #10 (which city was sacrificed): a lost seventh city, swallowed by a vent the Ward opened. It shows as a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is left for the Later lane.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "Plot hole #11 (why Kári if there are four spares): the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you and the best backup.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "All 12 plot holes have a first pick. r is re-reading them and may adjust some; the plot freeze starts once r signs them off. After that, new story ideas go to the Story page's Later lane until VS1 is playable.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #8 re-picked: the core skims a small share of every bond to stay powered, so everyone's Threads are weak, the Ward's too. \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops and legendaries become bindable. Replaces the 12-09 \"Ward lie\" wording, which raised: why didn't the Ward bind them itself?",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #2 confirmed on re-read: the Champion's bond powers the core and drains them; the bond moves only to whoever beats them. The visible drain is a decoy: players guess the title is the trap and the key the escape, but the key is the trap.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #3 kept with its why: the key was built for a dying holder (a death in the seat breaks the core inward); it shuts the core quietly and the holder goes with it. The leader's copy lacks the cost page, so they don't know it kills you or that the core was also the dam.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Prologue: on patch day the hill's edge gives way and Kári grabs you; the screen cuts to white at the grab and you wake on the grass. Small odd seeds follow (the first stray only Reaches and Holds On, \"Somewhere safe.\", the booth device's \"Seen: 1\"). Nothing in the game ever explains them. (Route E-lite.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Reykjavík's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot hole #6 kept with a new rule: data can be anchored, never deleted. That is why switching off Kith's devices could not stop the pressure, why patch day had to bleed it through vents, and why familiars can't be truly released.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Tweaks kept for now on #1 (the key hides in the static as a gold flicker; the leader's callout \"When you stand where the lines meet, open it.\"), #7 (villains tear only at full power) and #10 (the seventh city is the one vent left uncapped on purpose, a clock tower frozen at 23:07; name still open). #4, #5, #9, #11 confirmed as picked. All 12 picks re-read.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Tutorial (E-lite): the parent binds a stray Senku instantly, then you play the parent fighting a nameless stray whose only moves are Reach and Hold On; the parent binds it and says \"Somewhere safe.\" The type-matchup hint moves to your first wild battle on the coast road. The nameless stray needs its own familiar entry when the tutorial is built.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-11",
+              "n": "Plot freeze started. All 12 plot holes are settled. The story is frozen: new story ideas go to the Story page's Later lane. Next: VS1 planning and a playable City 1.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "VS1 plan locked (r took the leans, open to change along the way): VS1 = City 1 scenes 1-16 playable on PC and phone, greybox except Ayanokoji as the gold-standard familiar, outside playtest 9 Jan 2027 with 5-10 testers. Hidden dev tests (doubles arena, you as a familiar, play as Kári) move to after the playtest. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "UI is phone-ready from day one (touch buttons, scale-based layout). One Device button is the whole menu: party, bag, dex, map, Memories, settings (r's idea); M opens the map on PC.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Navigation: a one-line goal top-left, a 3D marker on the next target, and a map tab showing a top-down render of City 1. No minimap in VS1. Each story event carries its goal text and target.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Cutscenes: hold 1 second to skip, then a one-line recap; a skip-all setting; replay from Memories on the device. Built in-engine from camera points placed in Studio; the montage uses drawn panels and the broadcast is a TV screen.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Dialogue: name and face portrait, tap to advance, auto mode and a log, no choices except yes/no, at most about 90 characters a line. Claude drafts every City 1 line in one pass; r reviews in one sitting.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Opening: no cuts planned in advance. r expects the real opening to run shorter than the estimate and will tune it after playing; the playtest measures minutes to the first bind.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "You play as your own Roblox avatar (R6); the class photo sets your name and an accent colour. Kári is a tinted copy of your avatar; Sól is a made model. Typed names are filtered by Roblox, with a dice button for preset names; other players see your Roblox display name.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Story runs per player in shared servers: story people and cutscenes exist only on your screen, the server keeps your flags. Route trainers challenge on sight, once per save; everyone else has a Talk prompt. City 1 has 8 townsfolk.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "After battles: XP and level-ups, HP carries over, heal at the Krusty Krab; if your whole team faints you wake at the last heal spot and lose nothing. Trainers pay a small amount of coins for Plain Threads and potions.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Art and audio for VS1: art style agreed with the team on a one-page style board before any brief to Paul; 2 fighting styles (brawler, sword) of about 30 clips in total; Ayanokoji full signature, Tanjiro cheap one; free Creator Store music and sound as placeholders; no voice shipped, each line has an optional voice id and scene 11 is recorded as a test.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Rating target Mild (open to Roblox Kids 5-8 and Select 9-15): no blood, keep tears and static mildly scary. Nothing is sold in VS1. Later only looks may be sold (thread colours, device skins, emotes, name tags); never XP or odds boosts, extra Threads, box space or skips.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "City 1 gaps (Claude's fills, accepted with the leans): the starter nobody picks runs back into the coast road Fray; the ice arena is 3 short slide rooms with the 2 arena trainers between; the badge comes with 5 Plain Threads and coins.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-09",
+              "n": "TM/HM (Patterns): the Protect Pattern goes to every character except legendaries and mythicals (r: B). The rest of the TM/HM proposal (rules, names, the other 15 Patterns, Seam skills) is still a proposal in docs/TM-HM.md.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "TM/HM names: TMs are Move Threads and HMs are Field Skills, picked for being easy to understand (r). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip). Replaces the draft names Patterns and Seam skills.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Move Threads are reusable: each one is found once and can teach any number of familiars (r: A). Single-use copies and crafting were the other option.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Field Skills use no move slot. Each familiar can learn only one Field Skill (from those its type allows), and its status screen shows which one it has learned (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "A familiar can swap its Field Skill for free from the device, so no player can lock themselves out (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Relearning moves: the same rule as Pokémon today (Scarlet and Violet). A familiar gets back any forgotten level-up move for free, from the device, anywhere outside battle. Move Thread moves need no relearning because Move Threads are reusable (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
+              "s": "decided"
             }
           ]
         }
@@ -804,99 +953,1145 @@
     {
       "id": "story",
       "title": "Story",
-      "blurb": "The plot, chapter by chapter.",
-      "sections": [
-        {
-          "title": "Premise",
-          "items": [
-            {
-              "t": "Setting",
-              "n": ""
-            },
-            {
-              "t": "The player",
-              "n": ""
-            },
-            {
-              "t": "The goal",
-              "n": ""
+      "blurb": "The whole story on one board: chapters left to right, people top to bottom, plot holes pinned where they live.",
+      "note": "This is the one main copy of the story and lore. Claude keeps it up to date; teammates read it. Flip Seems / True to see what the player believes or what is actually going on.",
+      "board": {
+        "chapters": [
+          {
+            "id": "trend",
+            "t": "Trend era",
+            "sub": "Before the game"
+          },
+          {
+            "id": "prologue",
+            "t": "Prologue",
+            "sub": "Patch day"
+          },
+          {
+            "id": "skip",
+            "t": "+3 months",
+            "sub": "The Ward arrives"
+          },
+          {
+            "id": "c1",
+            "t": "1 Reykjavík",
+            "sub": "Water + Ice"
+          },
+          {
+            "id": "c2",
+            "t": "2 Hawaii",
+            "sub": "Fire + Earth"
+          },
+          {
+            "id": "c3",
+            "t": "3 Cape Town",
+            "sub": "Wind + Beast"
+          },
+          {
+            "id": "c4",
+            "t": "4 Akihabara",
+            "sub": "Lightning + Tech"
+          },
+          {
+            "id": "c5",
+            "t": "5 Kyoto",
+            "sub": "Light + Spirit"
+          },
+          {
+            "id": "c6",
+            "t": "6 Prague",
+            "sub": "Dark + Blood"
+          },
+          {
+            "id": "circle",
+            "t": "The Circle",
+            "sub": "League summit"
+          },
+          {
+            "id": "ending",
+            "t": "Ending",
+            "sub": "The ceremony"
+          },
+          {
+            "id": "post",
+            "t": "Post-game",
+            "sub": "Playing as Kári"
+          }
+        ],
+        "lanes": [
+          {
+            "id": "main",
+            "t": "Big moment"
+          },
+          {
+            "id": "you",
+            "t": "You"
+          },
+          {
+            "id": "sol",
+            "t": "Sól"
+          },
+          {
+            "id": "kari",
+            "t": "Kári"
+          },
+          {
+            "id": "mentor",
+            "t": "The mentor"
+          },
+          {
+            "id": "champion",
+            "t": "The Champion"
+          },
+          {
+            "id": "unbound",
+            "t": "Unbound leader"
+          },
+          {
+            "id": "clue",
+            "t": "Device and clues"
+          }
+        ],
+        "cards": [
+          {
+            "c": "trend",
+            "l": "main",
+            "t": "Kith launches the device",
+            "n": "A fun, Pokémon Go-style trend with its own League: Wardens, the four and a Champion. Only device owners can see the characters.",
+            "tr": "Kith's device projects copies rebuilt from everything that exists about the characters. Projections only, but each one leaks a little data into the world: the pressure starts here.",
+            "holes": [
+              6
+            ]
+          },
+          {
+            "c": "trend",
+            "l": "mentor",
+            "t": "Quits Kith, joins the founders",
+            "n": "An ex-Kith engineer who quit. Nobody knows why.",
+            "tr": "Saw the flaw (unanchored copies build pressure), helped design the vents, and co-founded the Ward."
+          },
+          {
+            "c": "trend",
+            "l": "champion",
+            "t": "Groomed as the trend era's best",
+            "n": "The trend-era League's Champion.",
+            "tr": "The mentor's earlier recruit, groomed before patch day exactly as you and Kári are now.",
+            "holes": [
+              5
+            ]
+          },
+          {
+            "c": "trend",
+            "l": "unbound",
+            "t": "Works for the Ward, sees half",
+            "tr": "A Ward worker who saw half the truth and left, stealing the founders' emergency off switch for the core: the shutdown key. Their home, a seventh city, was later sacrificed to a vent: now a dead Fray at the edge of the map.",
+            "holes": [
+              3,
+              10
+            ]
+          },
+          {
+            "c": "prologue",
+            "l": "main",
+            "t": "Patch day: everyone sees them",
+            "n": "Class photo, then the trend you can't see. At sunset a Fray opens below the lighthouse, everyone can suddenly see the characters, and Reykjavík tears.",
+            "tr": "Patch day is the night the founders opened the vents on purpose. The overflow turns every projection into matter.",
+            "holes": [
+              6
+            ],
+            "link": "city-reykjavik"
+          },
+          {
+            "c": "prologue",
+            "l": "you",
+            "t": "Design yourself and two friends",
+            "n": "Character creation as the class photo. Tutorial battle played as the mentor.",
+            "link": "city-reykjavik"
+          },
+          {
+            "c": "prologue",
+            "l": "sol",
+            "t": "The promise: no Kith devices",
+            "n": "Their parent tears a device from their hands, shaking.",
+            "tr": "\"It isn't finished.\" The parent knows what tonight is."
+          },
+          {
+            "c": "prologue",
+            "l": "kari",
+            "t": "Begs for a device",
+            "n": "Younger neighbour who looks like you by default."
+          },
+          {
+            "c": "prologue",
+            "l": "mentor",
+            "t": "Knows where to run",
+            "n": "Runs up with the prototype and binds a familiar on the spot, then leaves town that night.",
+            "tr": "They planned for tonight."
+          },
+          {
+            "c": "skip",
+            "l": "main",
+            "t": "The Ward's live debut",
+            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone and takes over Kith's League: own a familiar, help hold the world.",
+            "tr": "Every word is true. Each binding is one more anchor. The \"new\" League is Kith's old one with nodes under the arenas.",
+            "holes": [
+              5
+            ],
+            "link": "city-reykjavik"
+          },
+          {
+            "c": "skip",
+            "l": "you",
+            "t": "Break the promise, bind a starter",
+            "n": "Take a free device on purpose. Bind Tanjiro, Deku or Ayanokoji on the coast road.",
+            "link": "city-reykjavik"
+          },
+          {
+            "c": "skip",
+            "l": "sol",
+            "t": "Takes a device to snoop",
+            "n": "Only takes one to get into the Ward's network. Teaches binding from the prototype's manual."
+          },
+          {
+            "c": "skip",
+            "l": "kari",
+            "t": "Takes the next starter",
+            "n": "Takes a device because you did, and binds the next starter on the cycle."
+          },
+          {
+            "c": "skip",
+            "l": "mentor",
+            "t": "Registers you as Keepers",
+            "n": "Cornered backstage: \"Strong Keepers are what keep cities from tearing.\"",
+            "tr": "Every answer is a true half. You think you're investigating them; they are recruiting you."
+          },
+          {
+            "c": "skip",
+            "l": "champion",
+            "t": "Fronts the broadcast",
+            "n": "The face of the Ward's campaign."
+          },
+          {
+            "c": "skip",
+            "l": "clue",
+            "t": "Static at the Fray's edge",
+            "n": "Your new device flickers near the coast-road Fray. Launch bugs?",
+            "tr": "The device reads pressure. The static was a warning all along."
+          },
+          {
+            "c": "c1",
+            "l": "main",
+            "t": "Setup: starter, rival, first badge",
+            "n": "Water 7 canals, the Krusty Krab, an ice-sliding arena, the harbour-master.",
+            "tr": "The arena caps the city's main vent, with the node under the glass floor.",
+            "link": "city-reykjavik"
+          },
+          {
+            "c": "c1",
+            "l": "you",
+            "t": "First badge from the harbour-master",
+            "n": "Warm and proud Warden."
+          },
+          {
+            "c": "c1",
+            "l": "sol",
+            "t": "Asks their parent why they quit",
+            "n": "Gets a dodge. \"How did they build an arena in weeks?\""
+          },
+          {
+            "c": "c1",
+            "l": "kari",
+            "t": "First rival battle on the bridge",
+            "n": "On the Great Naruto Bridge, with a team that counters your starter."
+          },
+          {
+            "c": "c1",
+            "l": "mentor",
+            "t": "Mentors from a distance",
+            "n": "Strong Keepers keep cities safe.",
+            "tr": "True, and the reason they want you strong."
+          },
+          {
+            "c": "c1",
+            "l": "champion",
+            "t": "Only on the arena screens",
+            "n": "The campaign ad."
+          },
+          {
+            "c": "c1",
+            "l": "unbound",
+            "t": "Figures leaving the frozen forest",
+            "n": "A glimpse after the badge. Nobody says who they are.",
+            "tr": "They were hunting a legendary villain stray in the Knot.",
+            "holes": [
+              8
+            ]
+          },
+          {
+            "c": "c1",
+            "l": "clue",
+            "t": "The lagoon runs colder; shelter",
+            "n": "\"The lagoon has run colder since they built this place.\" Familiars go into the Ward shelter; nobody sees one come out.",
+            "tr": "The node chills the vent. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries.",
+            "holes": [
+              9
+            ]
+          },
+          {
+            "c": "c2",
+            "l": "main",
+            "t": "First clash with the Unbound",
+            "n": "A Fray tears open where the Unbound struck. The Ward blames them.",
+            "tr": "True: a villain copy carries its world-destroying data as pressure; their attack spiked it and the Ward vented it there.",
+            "holes": [
+              7
+            ]
+          },
+          {
+            "c": "c2",
+            "l": "you",
+            "t": "Duo battles, first evolution",
+            "n": "Fight beside a Swordsmith Village Keeper against the Unbound.",
+            "tr": "A more complete copy is a stronger anchor. That's why the Ward loves evolution."
+          },
+          {
+            "c": "c2",
+            "l": "sol",
+            "t": "Hunch: Frays lie between arenas",
+            "n": "The new Fray lies on a line between two arenas. Keeps it as a hunch.",
+            "tr": "Right. The routes are the vent plumbing."
+          },
+          {
+            "c": "c2",
+            "l": "kari",
+            "t": "Beats the Warden first, brags",
+            "n": "A day before you."
+          },
+          {
+            "c": "c2",
+            "l": "mentor",
+            "t": "Oddly calm after the tear",
+            "n": "Turns up to help the Ward. Knows too much."
+          },
+          {
+            "c": "c2",
+            "l": "champion",
+            "t": "Photo op: \"It's handled\"",
+            "n": "In the torn district."
+          },
+          {
+            "c": "c2",
+            "l": "unbound",
+            "t": "A lieutenant at Fire Mountain",
+            "n": "The leader is not seen.",
+            "holes": [
+              10
+            ]
+          },
+          {
+            "c": "c2",
+            "l": "clue",
+            "t": "Device buzzes before the tear",
+            "n": "The volcano \"breathes on a schedule\" since the arena was built."
+          },
+          {
+            "c": "c3",
+            "l": "main",
+            "t": "Kári turns cold",
+            "n": "The mentor starts nudging Kári.",
+            "tr": "The core is keyed to the Champion and holds best on the strongest bond. The four already lost; the Ward wants a near-copy of you as backup.",
+            "holes": [
+              11
+            ]
+          },
+          {
+            "c": "c3",
+            "l": "you",
+            "t": "Better Threads, attunement training",
+            "n": "The Ward's first big device update."
+          },
+          {
+            "c": "c3",
+            "l": "sol",
+            "t": "Jealous, then suspicious",
+            "n": "Notices their parent spending time with Kári."
+          },
+          {
+            "c": "c3",
+            "l": "kari",
+            "t": "Copies your exact team",
+            "n": "Private training with the mentor. The rivalry turns cold.",
+            "tr": "On a replay, the rivalry reads as training your replacement.",
+            "holes": [
+              11
+            ]
+          },
+          {
+            "c": "c3",
+            "l": "mentor",
+            "t": "Offers Kári your strength",
+            "n": "Offers Kári what they want: to be as strong as you."
+          },
+          {
+            "c": "c3",
+            "l": "champion",
+            "t": "First meeting: kind, tired",
+            "n": "\"I was like you once.\"",
+            "tr": "They are what you are being turned into. The title anchors the core and slowly drains whoever holds it.",
+            "holes": [
+              2
+            ]
+          },
+          {
+            "c": "c3",
+            "l": "unbound",
+            "t": "A member warns you",
+            "n": "\"They're grooming you.\" You dismiss it.",
+            "tr": "It's true."
+          },
+          {
+            "c": "c3",
+            "l": "clue",
+            "t": "Beasts migrate along arena lines",
+            "n": "The device stutters near Kári's mirror familiars, as if it sees double."
+          },
+          {
+            "c": "c4",
+            "l": "main",
+            "t": "Proof the Frays were opened",
+            "n": "Sól finds the vent schematics in old Kith servers.",
+            "tr": "True, but the conclusion (the Ward is the villain) is wrong."
+          },
+          {
+            "c": "c4",
+            "l": "you",
+            "t": "Re-threading at Kith terminals",
+            "n": "Move a familiar's trained spread or switch its ability."
+          },
+          {
+            "c": "c4",
+            "l": "sol",
+            "t": "Finds the vent schematics",
+            "n": "Gets into old Kith servers.",
+            "tr": "Right about half of it."
+          },
+          {
+            "c": "c4",
+            "l": "kari",
+            "t": "Sides with the mentor",
+            "n": "Refuses to believe the proof. The first rift."
+          },
+          {
+            "c": "c4",
+            "l": "mentor",
+            "t": "Lets Sól's snooping go",
+            "n": "Nearly catches their child, then quietly lets it go and keeps recruiting."
+          },
+          {
+            "c": "c4",
+            "l": "champion",
+            "t": "Interview about stability numbers",
+            "n": "Broadcast. All the numbers are true."
+          },
+          {
+            "c": "c4",
+            "l": "unbound",
+            "t": "Standoff, then a truce offer",
+            "n": "After the same servers."
+          },
+          {
+            "c": "c4",
+            "l": "clue",
+            "t": "Free power from the arena",
+            "n": "The district runs on free power since the arena opened. The device overloads near the node.",
+            "tr": "The vent powers the city."
+          },
+          {
+            "c": "c5",
+            "l": "main",
+            "t": "Team-up: node attack, villains freeze",
+            "n": "The node freezes only the villains. The leader is taken, but in the duo battle slipped the key into your device.",
+            "tr": "A node can only grab what tears it. Frozen villains are anchored, not jailed.",
+            "holes": [
+              7,
+              1
+            ]
+          },
+          {
+            "c": "c5",
+            "l": "you",
+            "t": "Holding the shutdown key",
+            "n": "The only way to stop the machine is to become Champion.",
+            "holes": [
+              1,
+              3
+            ],
+            "tr": "The founders' own fail-safe, stolen by the leader. It works, and it will consume you."
+          },
+          {
+            "c": "c5",
+            "l": "sol",
+            "t": "Confronts their parent"
+          },
+          {
+            "c": "c5",
+            "l": "kari",
+            "t": "Battle at the shrine",
+            "n": "Arrives on the Ward's side to stop you."
+          },
+          {
+            "c": "c5",
+            "l": "mentor",
+            "t": "Arrives late, lets you go",
+            "n": "Wants you to keep climbing.",
+            "tr": "Never saw the hand-off. Has no idea you carry the key.",
+            "holes": [
+              1
+            ]
+          },
+          {
+            "c": "c5",
+            "l": "champion",
+            "t": "First doubt at the arrest",
+            "n": "Sees something at the arrest."
+          },
+          {
+            "c": "c5",
+            "l": "unbound",
+            "t": "Fights beside you, is taken",
+            "n": "Duo at the node. Slips the shutdown key into your device as data, unseen.",
+            "tr": "Right that the Frays are on purpose, wrong that breaking the nodes frees the world.",
+            "holes": [
+              1,
+              3
+            ]
+          },
+          {
+            "c": "c5",
+            "l": "clue",
+            "t": "Wall of static at the node",
+            "n": "Quiet at the shrines."
+          },
+          {
+            "c": "c6",
+            "l": "main",
+            "t": "Alone again, and angrier",
+            "n": "The darkest city before the Circle. Revenants in the Frays.",
+            "holes": [
+              5
+            ]
+          },
+          {
+            "c": "c6",
+            "l": "you",
+            "t": "Prague badge from the aristocrat",
+            "n": "\"Every Warden before you was a guard, not a champion.\"",
+            "tr": "The longest-serving Warden (held the seat since Kith's League) half-knows the truth.",
+            "holes": [
+              5
+            ]
+          },
+          {
+            "c": "c6",
+            "l": "sol",
+            "t": "Goes quiet; the group splits"
+          },
+          {
+            "c": "c6",
+            "l": "kari",
+            "t": "Final rival battle",
+            "n": "A perfect mirror team."
+          },
+          {
+            "c": "c6",
+            "l": "mentor",
+            "t": "Congratulates you",
+            "n": "Before the Circle.",
+            "tr": "The most chilling scene on a replay."
+          },
+          {
+            "c": "c6",
+            "l": "champion",
+            "t": "Message: talk after the ceremony",
+            "tr": "Learned the truth too late. The talk never happens."
+          },
+          {
+            "c": "c6",
+            "l": "unbound",
+            "t": "A member blames you",
+            "n": "The rest are scattered after the leader's capture."
+          },
+          {
+            "c": "c6",
+            "l": "clue",
+            "t": "The device never stops buzzing",
+            "n": "A dark maze where the static guides you to the node."
+          },
+          {
+            "c": "circle",
+            "l": "main",
+            "t": "The Circle's four",
+            "n": "The region's elite. Each sends you off: \"Champions don't step down. Make sure you're ready to stay.\"",
+            "tr": "Earlier recruits who lost to the Champion, kept near the core as spares for when a Champion runs dry. Every line is true and sends you to be consumed.",
+            "holes": [
+              2,
+              5
+            ]
+          },
+          {
+            "c": "circle",
+            "l": "clue",
+            "t": "Every seam line points here",
+            "n": "The summit is at the dead centre, where all six Fray seam lines meet.",
+            "tr": "Sól's hunch pays off on the map."
+          },
+          {
+            "c": "ending",
+            "l": "main",
+            "t": "You turn the key",
+            "n": "You beat the Champion and shut the core down at the ceremony. It goes dark: victory.",
+            "tr": "Every vent runs uncontrolled and the merge speeds up. You are consumed and rebuilt as a familiar. Your character never learns they were wrong.",
+            "holes": [
+              4,
+              2
+            ]
+          },
+          {
+            "c": "ending",
+            "l": "you",
+            "t": "Consumed in the flash",
+            "n": "The last thing you see is the core going dark.",
+            "holes": [
+              1
+            ]
+          },
+          {
+            "c": "ending",
+            "l": "champion",
+            "t": "The talk never happens",
+            "n": "Beaten.",
+            "tr": "Their message is never delivered: winning moves the drain onto you.",
+            "holes": [
+              2
+            ]
+          },
+          {
+            "c": "post",
+            "l": "main",
+            "t": "Hold the world, not fix it",
+            "n": "As Kári: bind the legendaries in the Knots so they stop pooling pressure.",
+            "tr": "With the core gone the merge speeds up. Binding is the last thing that anchors. The core capped every device's Threads; with it gone, legendaries can be bound.",
+            "holes": [
+              8
+            ]
+          },
+          {
+            "c": "post",
+            "l": "you",
+            "t": "Familiar-you, still certain",
+            "n": "Kári's first quest: bind the familiar version of you. It joins still believing it was right."
+          },
+          {
+            "c": "post",
+            "l": "sol",
+            "t": "Pieces the rest together",
+            "n": "Truth, layer 2."
+          },
+          {
+            "c": "post",
+            "l": "kari",
+            "t": "Refuses to be the next Champion",
+            "n": "Turns down the mentor's offer to rebuild the core."
+          },
+          {
+            "c": "post",
+            "l": "mentor",
+            "t": "Tries to recruit Kári",
+            "n": "Confirms the truth without meaning to. Truth, layer 3."
+          },
+          {
+            "c": "post",
+            "l": "champion",
+            "t": "The unsent message",
+            "n": "\"I wanted to tell you after the ceremony.\" Truth, layer 1."
+          },
+          {
+            "c": "post",
+            "l": "unbound",
+            "t": "Freed, helps in the Knots",
+            "n": "Dead nodes release the frozen villains. The leader sees they were half wrong too."
+          }
+        ],
+        "cast": [
+          {
+            "id": "you",
+            "name": "You",
+            "role": "The player",
+            "also": "Named by the player",
+            "seems": "A kid investigating the Ward by climbing its League.",
+            "true": "Being groomed as the next Champion: the core's anchor.",
+            "face": {
+              "skin": "#f1c9a5",
+              "hair": "#3a3a48",
+              "style": "short",
+              "eyes": "round"
             }
-          ]
-        },
-        {
-          "title": "Characters",
-          "items": [
-            {
-              "t": "The player",
-              "n": ""
-            },
-            {
-              "t": "The Maker's child",
-              "n": ""
-            },
-            {
-              "t": "The copycat",
-              "n": ""
-            },
-            {
-              "t": "The Champion",
-              "n": ""
-            },
-            {
-              "t": "Villain leader",
-              "n": ""
+          },
+          {
+            "id": "sol",
+            "name": "Sól",
+            "role": "Your best friend, the mentor's child",
+            "also": "Was \"the Maker's child\". Default name, the player can rename",
+            "seems": "The investigator, digging into their parent.",
+            "true": "Right about half of it. Finds the vent schematics in Akihabara.",
+            "face": {
+              "skin": "#e0ac7e",
+              "hair": "#e8a92a",
+              "style": "bun",
+              "eyes": "round",
+              "extra": "glasses"
             }
-          ]
-        },
-        {
-          "title": "Factions",
-          "items": [
-            {
-              "t": "Kith (the Maker)",
-              "n": ""
-            },
-            {
-              "t": "The Ward",
-              "n": ""
-            },
-            {
-              "t": "The Unbound",
-              "n": ""
+          },
+          {
+            "id": "kari",
+            "name": "Kári",
+            "role": "Your rival, the younger neighbour",
+            "also": "Was \"the copycat\". Default name, the player can rename. Playable in the post-game",
+            "seems": "Copies your picks out of admiration.",
+            "true": "Nudged by the mentor from Cape Town on, as a spare Champion.",
+            "face": {
+              "skin": "#f1c9a5",
+              "hair": "#3a3a48",
+              "style": "spiky",
+              "eyes": "sharp",
+              "extra": "plaster"
             }
-          ]
-        },
-        {
-          "title": "Chapters",
-          "items": [
-            {
-              "t": "Chapter 1",
-              "n": ""
-            },
-            {
-              "t": "Chapter 2",
-              "n": ""
-            },
-            {
-              "t": "Chapter 3",
-              "n": ""
+          },
+          {
+            "id": "mentor",
+            "name": "The mentor",
+            "role": "Sól's parent, ex-Kith engineer",
+            "also": "Called \"Parent\" in scene lines. No name yet",
+            "seems": "The professor figure who helps you.",
+            "true": "Knows everything and helped design the vents. Every piece of advice is true; never says where the top leads.",
+            "face": {
+              "skin": "#d9a47c",
+              "hair": "#9a9aa4",
+              "style": "slick",
+              "eyes": "tired",
+              "extra": "glasses"
             }
-          ]
-        },
-        {
-          "title": "Ending and post-game",
-          "items": [
-            {
-              "t": "Ending",
-              "n": ""
-            },
-            {
-              "t": "Post-game",
-              "n": ""
+          },
+          {
+            "id": "champion",
+            "name": "The Champion",
+            "role": "Face of the Ward's campaign",
+            "also": "No name yet",
+            "seems": "The strongest Keeper, a celebrity.",
+            "true": "The mentor's earlier recruit. Learns the truth too late; their message is never delivered.",
+            "face": {
+              "skin": "#f3d3b8",
+              "hair": "#f2f2f5",
+              "style": "long",
+              "eyes": "tired",
+              "extra": "circlet"
             }
-          ]
-        }
-      ],
-      "note": "Template: fill in each entry as the story gets settled. Empty entries show as \"Not written yet\"."
+          },
+          {
+            "id": "unbound",
+            "name": "The Unbound leader",
+            "role": "Villain who attacks nodes",
+            "also": "No name yet",
+            "seems": "A villain tearing cities open.",
+            "true": "Ex-Ward worker from a city the Ward sacrificed. Right that the Frays are on purpose, wrong that breaking nodes frees the world.",
+            "face": {
+              "skin": "#b9825c",
+              "hair": "#5a2230",
+              "style": "hood",
+              "eyes": "sharp",
+              "extra": "scar"
+            }
+          },
+          {
+            "id": "circle",
+            "name": "The Circle's four",
+            "role": "The region's elite",
+            "also": "Four people, no names yet",
+            "seems": "The best Keepers in the region.",
+            "true": "Earlier recruits who lost to the Champion, kept near the core as spares.",
+            "face": {
+              "skin": "#e6b893",
+              "hair": "#2b2b33",
+              "style": "short",
+              "eyes": "sharp",
+              "extra": "mask"
+            }
+          },
+          {
+            "id": "w1",
+            "name": "The harbour-master",
+            "role": "Warden 1, Reykjavík (Water + Ice)",
+            "seems": "Warm and proud of the old harbour.",
+            "true": "Sits on the vent; notices the lagoon running colder.",
+            "face": {
+              "skin": "#f0c4a0",
+              "hair": "#c9c9cf",
+              "style": "cap",
+              "eyes": "round",
+              "extra": "beard"
+            }
+          },
+          {
+            "id": "w2",
+            "name": "The forge master",
+            "role": "Warden 2, Hawaii (Fire + Earth)",
+            "seems": "Blunt, tests your team like steel.",
+            "true": "A guard on the vent.",
+            "face": {
+              "skin": "#a8714c",
+              "hair": "#1f1f24",
+              "style": "bandana",
+              "eyes": "sharp"
+            }
+          },
+          {
+            "id": "w3",
+            "name": "The head keeper",
+            "role": "Warden 3, Cape Town (Wind + Beast)",
+            "seems": "Gruff but fair, raises beast familiars.",
+            "true": "A guard on the vent.",
+            "face": {
+              "skin": "#7a4e32",
+              "hair": "#2b2018",
+              "style": "spiky",
+              "eyes": "round",
+              "extra": "beard"
+            }
+          },
+          {
+            "id": "w4",
+            "name": "The streamer",
+            "role": "Warden 4, Akihabara (Lightning + Tech)",
+            "seems": "Pro gamer who broadcasts every challenge.",
+            "true": "A guard on the vent that powers the district.",
+            "face": {
+              "skin": "#f3d3b8",
+              "hair": "#5ad1e6",
+              "style": "short",
+              "eyes": "round",
+              "extra": "headset"
+            }
+          },
+          {
+            "id": "w5",
+            "name": "The shrine priestess",
+            "role": "Warden 5, Kyoto (Light + Spirit)",
+            "seems": "Senses spirits under the arena.",
+            "true": "Feels the vent \"like a held breath\".",
+            "face": {
+              "skin": "#f6dcc6",
+              "hair": "#141418",
+              "style": "tied",
+              "eyes": "calm",
+              "extra": "mark"
+            }
+          },
+          {
+            "id": "w6",
+            "name": "The aristocrat",
+            "role": "Warden 6, Prague (Dark + Blood)",
+            "seems": "Old money, the longest-serving Warden: held the Prague seat since Kith's trend-era League.",
+            "true": "Half-knows the truth: \"Every Warden before you was a guard.\"",
+            "face": {
+              "skin": "#ead2c4",
+              "hair": "#6b1d2a",
+              "style": "slick",
+              "eyes": "sharp",
+              "extra": "monocle"
+            }
+          }
+        ],
+        "knows": [
+          {
+            "t": "The Frays were opened on purpose",
+            "who": {
+              "you": "c4",
+              "sol": "c4",
+              "kari": "c4",
+              "mentor": "always",
+              "champion": "c5",
+              "unbound": "always",
+              "circle": "always",
+              "w6": "always"
+            },
+            "note": "Kári sees the proof in Akihabara and refuses to believe it."
+          },
+          {
+            "t": "Anchoring really holds the world together",
+            "who": {
+              "you": "never",
+              "sol": "post",
+              "kari": "post",
+              "mentor": "always",
+              "champion": "c6",
+              "unbound": "post",
+              "circle": "always"
+            },
+            "note": "This is the truth the player only sees after the ending."
+          },
+          {
+            "t": "Shutting the core consumes whoever does it",
+            "who": {
+              "you": "never",
+              "sol": "post",
+              "kari": "post",
+              "mentor": "always",
+              "champion": "c6",
+              "unbound": "post",
+              "circle": "always"
+            },
+            "holes": [
+              2,
+              4
+            ]
+          },
+          {
+            "t": "You are carrying the shutdown key",
+            "who": {
+              "you": "c5",
+              "unbound": "c5",
+              "mentor": "never",
+              "champion": "never"
+            },
+            "holes": [
+              1
+            ]
+          },
+          {
+            "t": "You are being groomed as the next Champion",
+            "who": {
+              "you": "never",
+              "sol": "post",
+              "kari": "post",
+              "mentor": "always",
+              "champion": "c3",
+              "unbound": "c3",
+              "circle": "always"
+            },
+            "note": "An Unbound member warns you in Cape Town; you dismiss it."
+          },
+          {
+            "t": "Kári is being groomed as a spare",
+            "who": {
+              "you": "never",
+              "sol": "c3",
+              "kari": "post",
+              "mentor": "c3",
+              "circle": "always"
+            },
+            "note": "Sól only suspects in Cape Town.",
+            "holes": [
+              11
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "t": "The one premise",
+            "n": "Kith's device lets you see and battle anime characters.",
+            "tr": "Kith's tech turns data into matter. Before patch day the copies were only device projections that leaked data (the pressure); the vents' overflow made them solid. Characters are copies rebuilt from episodes, art, scripts and fan data, so duplicates exist, and myth characters too."
+          },
+          {
+            "t": "Why worlds merge",
+            "n": "Patch day tore cities open. Nobody knows why.",
+            "tr": "A character makes no sense without its world, so the system renders pieces of it around an unanchored copy."
+          },
+          {
+            "t": "Binding",
+            "n": "You make a partner and help stabilise the world.",
+            "tr": "A binding anchors a copy so the system stops rendering its home. Anything unanchored builds pressure toward a total merge."
+          },
+          {
+            "t": "Frays",
+            "n": "Dangerous chaos zones the Ward contained.",
+            "tr": "Vents the Ward opened on purpose, on the lines between arenas. Strays form from the leaking energy. Binding calms a Fray but never closes it."
+          },
+          {
+            "t": "Arenas",
+            "n": "Public landmarks where anyone can challenge the Warden.",
+            "tr": "Each caps a city's main vent with a node underneath. All six link to a core at the League summit, keyed to the Champion."
+          },
+          {
+            "t": "Knots",
+            "n": "Forbidden places.",
+            "tr": "Each city's hidden high-concentration Fray, where legendary strays form. Your device says your Threads can't hold that much yet. True, but it leaves out why: the core skims a share of every bond, everyone's included, until it dies."
+          },
+          {
+            "t": "Node lock",
+            "n": "The Ward holds captured villains securely.",
+            "tr": "A node can only grab what is tearing it, and freezes it. Villain copies tear the render, because their source data is full of destroying worlds; frozen ones are anchored to the node."
+          },
+          {
+            "t": "Evolution",
+            "n": "Your bond deepens and the copy grows into a later-arc form.",
+            "tr": "A more complete copy is a stronger anchor, which is why the Ward celebrates it."
+          },
+          {
+            "t": "No-abandoning law",
+            "n": "Protects familiars.",
+            "tr": "Broken bindings become loose threads. Re-homed familiars stay bound as anchors the Ward controls, pooled next to the nodes to power them like batteries."
+          },
+          {
+            "t": "The device",
+            "n": "Buzzes and fills with static near Frays: launch bugs.",
+            "tr": "It reads the pressure of loose threads. Familiars are never shown scared."
+          },
+          {
+            "t": "Two layers of stability",
+            "n": "Shut the core and the machine stops.",
+            "tr": "Bindings anchor copies; nodes control the vents. Kill the core and the nodes die, vents run wild and the merge speeds up, but bindings still hold."
+          }
+        ],
+        "holes": [
+          {
+            "s": "settled",
+            "n": 1,
+            "t": "Does the mentor know you have the shutdown key?",
+            "q": "The leader passes you the key in Kyoto, in front of the Ward. If the mentor knows, why let you climb with it? If not, how did the Ward miss it?",
+            "options": [
+              "A. They don't know: the leader hides the hand-off (the key is data passed into your device during the duo battle). Lean.",
+              "B. They know but think the key is a myth or a fake.",
+              "C. They know and want it turned (changes the mentor's whole truth)."
+            ],
+            "fix": "2026-12-09, r chose A: the mentor never knows. The leader slips the key into your device as data during the duo battle at the node; nobody sees the hand-off."
+          },
+          {
+            "s": "settled",
+            "n": 2,
+            "t": "What does being Champion cost?",
+            "q": "Holding the title seems to tie you to the core, yet the beaten Champion walks away fine. What does it cost, and what did the Ward plan for you if you never turned the key?",
+            "options": [
+              "A. The Champion's bond is the core's anchor and slowly drains them (\"kind, tired\"). Winning moves the load to you, which is why they wanted to warn you.",
+              "B. Holding the title costs nothing; only shutting it down consumes you. Then the four's lines need rewording.",
+              "C. The Champion must live at the summit for good (a gilded cage)."
+            ],
+            "fix": "2026-12-09, r chose A: the Champion's bond anchors the core and slowly drains them, which is why they look kind but tired. Beating them moves the load to you, so they walk away free. If you never turned the key, the Ward's plan was simple: you become the next battery."
+          },
+          {
+            "s": "settled",
+            "n": 3,
+            "t": "Why does a shutdown key exist, and how did the leader get it?",
+            "options": [
+              "A. The founders built it as a fail-safe; the leader stole it when they left the Ward. Lean.",
+              "B. Kith built it into the original design; the Ward never found it."
+            ],
+            "fix": "2026-12-09, r chose A; 2026-12-11, r kept it with the why: the founders built the key as an emergency off switch for one case, a holder dying in the seat (that would break the core inward and tear every node and bound familiar). The key shuts the core down quietly from the holder's end, and the holder goes with it, which cost nothing extra when the holder was already dying. The leader took a copy of a founder's drive when they quit over the seventh city. The copy is missing the cost page, so the leader believes it simply switches off the Ward's machine (true: the drain, shelters and skim stop) and never knows it kills the holder or that the core was also the dam."
+          },
+          {
+            "s": "settled",
+            "n": 4,
+            "t": "\"Releases the pressure\" vs \"the merge speeds up\"",
+            "q": "The spine says shutting the core releases the pressure (reads as good); the post-game says the merge speeds up.",
+            "options": [
+              "A. Reword the spine line to \"dumps the pressure all at once\". Lean."
+            ],
+            "fix": "2026-12-09, r chose B: the spine now says shutting the core lets every vent run uncontrolled and speeds up the merge, matching the post-game."
+          },
+          {
+            "s": "settled",
+            "n": 5,
+            "t": "The League is 3 months old, but Prague's Warden is \"longest-serving\"",
+            "q": "The Ward builds arenas in weeks, yet the Champion and the four were groomed and beaten before you start, and Prague's Warden has history.",
+            "options": [
+              "A. A trend-era League existed under Kith (tournaments, a Champion, the four) and the Ward took it over. Prague's aristocrat held the trend-era seat. Lean.",
+              "B. Stretch the skip (r chose 3 months on 2026-11-04).",
+              "C. Reword Prague's lines."
+            ],
+            "fix": "2026-12-09, r chose A: the League is Kith's. In the trend era Kith ran it as a fun tournament circuit (Wardens, the four, a Champion). After patch day the Ward took it over, rebuilt the arenas over the vents in weeks and relaunched it as its own. The Champion and the four are trend-era stars; Prague's aristocrat has held that seat since the Kith days."
+          },
+          {
+            "s": "settled",
+            "n": 6,
+            "t": "Before patch day, were the characters real?",
+            "q": "Only device owners could see them. Were they matter and invisible, or projections? Why does opening the vents make everyone see them?",
+            "options": [
+              "A. Trend-era copies were projections through the device; patch day's overflow made them matter. Simple, but where did pressure come from before patch day?",
+              "B. They were always matter but phased out of view; the vents \"finished the render\"."
+            ],
+            "fix": "2026-12-09, r chose A: in the trend era the characters were projections, seen only through a device. Each projection pulled a little of its data into the world, and that leak is the pressure. On patch day the founders opened the vents; the overflow made every copy solid, so everyone sees them. 2026-12-11, r added the rule that closes it: data can be anchored, never deleted. Each projection had already left half a copy in the world, so switching Kith's devices off would only leave those halves loose and still pulling. The founders could only bind them or bleed the pressure through controlled vents; patch day was the bleed. The same rule is why no familiar is ever truly released."
+          },
+          {
+            "s": "settled",
+            "n": 7,
+            "t": "Why do villain copies tear the render?",
+            "q": "The node lock and the Unbound's plan depend on villains being special, with no in-world reason.",
+            "options": [
+              "A. A villain's data is full of destroying worlds, so the copy carries that pressure. Lean."
+            ],
+            "fix": "2026-12-09, r chose A: a villain's source data is full of destroying worlds, so the copy carries that pressure with it and tears the render. That is why nodes can grab only villains."
+          },
+          {
+            "s": "settled",
+            "n": 8,
+            "t": "Why can you bind legendaries only after the story?",
+            "q": "\"Your Threads can't hold that much data yet.\" What changes at the end?",
+            "options": [
+              "A. Dead nodes thin the pressure in the Knots, so legendaries become holdable.",
+              "B. A late device update from Sól (not the Ward) gives stronger Threads.",
+              "C. Familiar-you, rebuilt with the core's data, can hold them."
+            ],
+            "fix": "2026-12-11, r locked: the core skims a small share of every bond to stay powered (it can't run on the Champion alone; every bind takes weight off the top). So everyone's Threads are weaker than they should be, the Ward's included, and \"Your Threads can't hold that much data yet\" is true but leaves out why. When the core dies the skim stops, Threads reach full strength, and Kári can bind legendaries in the post-game to tie the Knots down by hand. (Replaces the 2026-12-09 pick \"a Ward lie, the core caps devices\", which was none of the options and left the hole: why didn't the Ward bind them itself?)"
+          },
+          {
+            "s": "settled",
+            "n": 9,
+            "t": "Why is re-homing sinister if anchoring is good?",
+            "options": [
+              "A. Shelters pool familiars near the nodes to strengthen them: batteries. Lean.",
+              "B. Leave it as a small grey note, not a twist."
+            ],
+            "fix": "2026-12-09, r chose A: shelters pool re-homed familiars next to the nodes to power them, like batteries. Same rule as the Champion's drain, smaller scale: the Ward runs on bonds. Nobody sees one come out because none do."
+          },
+          {
+            "s": "settled",
+            "n": 10,
+            "t": "Which city did the Ward sacrifice?",
+            "q": "The leader's backstory needs a place. A lost seventh city? Visible on the map?",
+            "options": [],
+            "fix": "2026-12-09, r chose A: a lost seventh city, swallowed by a vent the Ward opened. It is a giant dead Fray at the edge of the region map, seen from routes and the League summit but never entered. Its name is picked later."
+          },
+          {
+            "s": "settled",
+            "n": 11,
+            "t": "Why does the Ward need Kári if it has four spares?",
+            "options": [
+              "A. The four lost; Kári trains on your team and habits, so they are a near-copy of you, the strongest bond. Lean."
+            ],
+            "fix": "2026-12-09, r chose A: the four lost to the Champion, and the core holds best on the strongest bond. Kári trains on your exact team and habits, so they are a near-copy of you: the best backup if you fail."
+          },
+          {
+            "s": "settled",
+            "n": 12,
+            "t": "The Lore page was out of date",
+            "q": "Old names (Maker, Shield, Masters, patches), an old Champion ending, an empty Story page.",
+            "options": [],
+            "fix": "2026-12-09: fixed by building this board. The Lore page is retired (its rules are the \"Rules of the world\" section here), the Story page is this board, and every page uses the cast's names."
+          }
+        ],
+        "later": [
+          {
+            "t": "Opening length (time to first bind)",
+            "n": "Class photo, patch day and the 3-month skip all come before your first bind. Review once VS1 is playable and the minutes can be timed.",
+            "at": "2026-12-09"
+          },
+          {
+            "t": "Name the lost seventh city, and maybe enter it",
+            "n": "Hole #10 settled that the lost city is seen, never entered. Its name, and whether the post-game lets you walk in, wait until VS1 is playable.",
+            "at": "2026-12-09"
+          }
+        ]
+      },
+      "sections": []
     },
     {
       "id": "gameplay",
@@ -1067,149 +2262,6 @@
       ]
     },
     {
-      "id": "lore",
-      "title": "Lore",
-      "blurb": "How the world came to be like this, including what the player doesn't know yet.",
-      "sections": [
-        {
-          "title": "Tone",
-          "items": [
-            {
-              "t": "Bright, then dark",
-              "n": "Starts bright and adventurous. The story opens into dark turns as it goes."
-            },
-            {
-              "t": "Ignorance theme",
-              "n": "The whole world doesn't realize what is really going on. The player does."
-            },
-            {
-              "t": "Twists you look back on",
-              "n": "The story should have major twists and read differently after you finish it, like AOT."
-            }
-          ]
-        },
-        {
-          "title": "The world",
-          "items": [
-            {
-              "t": "Near-future Earth",
-              "n": "A few years from now."
-            },
-            {
-              "t": "The re-imagining tech",
-              "n": "Someone built technology that re-imagines anime characters into the real world."
-            },
-            {
-              "t": "The merge",
-              "n": "Using it also merged parts of the anime worlds with ours, changing the world map."
-            },
-            {
-              "t": "Data into matter",
-              "n": "The one thing the game accepts: the Maker's tech rebuilds characters from everything that exists about them (episodes, art, scripts, fan data) and makes them physical. No real anime worlds. This is also why folklore and myth characters can exist: centuries of data."
-            },
-            {
-              "t": "Characters are copies",
-              "n": "Re-imagined rebuilds, not the originals, so many copies of the same character can exist, each slightly different."
-            },
-            {
-              "t": "Why worlds merge",
-              "n": "A character doesn't make sense without their world, so to keep an unanchored copy stable the system renders pieces of their world around them. That is the merge and the anime cities."
-            },
-            {
-              "t": "Contracts anchor",
-              "n": "A contract gives a character a place in our world, so the system stops rendering their home. Characters are partners, not prisoners."
-            },
-            {
-              "t": "The Maker",
-              "n": "The first company. Created re-imagined characters and the contract device that makes people trainers. Started as a worldwide trend: battles, collecting."
-            },
-            {
-              "t": "Trend era: device-only",
-              "n": "Like Pokémon Go: get the device and catch characters. People without a device can't see them. After the patches appear, people start seeing them, and eventually everyone does and has to live with it."
-            },
-            {
-              "t": "Chaos patches appear",
-              "n": "Patches start appearing worldwide for reasons unknown. The world declares a code red: this is changing the world itself."
-            },
-            {
-              "t": "The Shield",
-              "n": "A second organization claims it stopped the patches but cannot reverse them. Some cities are permanently merged with anime cities."
-            },
-            {
-              "t": "Leaders hold stability",
-              "n": "The Shield says the 6 most affected cities each need a strong trainer to halt the merge, each a different type so powers don't overlap. The Elite Four and Champion maintain the whole world. Any title can be taken by a stronger challenger, and holders get big benefits."
-            },
-            {
-              "t": "Why people keep the device",
-              "n": "Without it they stop being trainers and lose their characters and status."
-            },
-            {
-              "t": "The Shield's campaign",
-              "n": "The Shield re-releases the device to everyone as a way to help save the world and says it is harmless. You don't have to battle: just owning a character helps stabilize the world, even if it only does chores like a fire character lighting kindling. People are pushed into it and mostly believe it. It is literally true."
-            },
-            {
-              "t": "No-abandoning law",
-              "n": "Breaking a contract or abandoning a character is illegal. Secretly: broken contracts become loose threads."
-            },
-            {
-              "t": "Core and nodes",
-              "n": "Every Master's arena sits on its city's biggest chaos zone, with a node underneath controlling that vent. All six link to a core at the League summit, keyed to the Champion. It can only be shut down by the Champion with a hidden shutdown key."
-            },
-            {
-              "t": "Node lock",
-              "n": "A node can only grab what is tearing it, and freezes it. Normal characters don't tear the render, so they can't be taken. Frozen villains become anchored to the node, so they add no pressure."
-            },
-            {
-              "t": "Zones after the Shield",
-              "n": "The Shield stopped new patches but can't reverse existing ones. Secretly, the existing zones are the vents."
-            },
-            {
-              "t": "Wild copies come from vents",
-              "n": "Energy leaking from the vents forms copies on its own. Trainers catching them ties the loose threads down."
-            },
-            {
-              "t": "Titles open to anyone",
-              "n": "Anchoring only works through the strongest bond, so the strongest trainer must hold the seat. The Shield watches you and hopes you'll believe them by the top."
-            },
-            {
-              "t": "Champion learns too late",
-              "n": "They try to tell you, or plan to after the ceremony. After the villains fall you don't believe them, and you act first."
-            },
-            {
-              "t": "Villain leader's past",
-              "n": "A former Maker or Shield worker who saw half the truth and left. That's how they know villain power can break the system."
-            },
-            {
-              "t": "You think you feed it",
-              "n": "You only take the device to investigate and climb, believing you're adding to the problem. You were actually helping."
-            }
-          ]
-        },
-        {
-          "title": "Hidden truths",
-          "items": [
-            {
-              "t": "Hidden truth: loose threads",
-              "n": "Held contracts are stable anchors. Anything unanchored builds pressure toward a total merge: broken or abandoned contracts, and wild copies forming in chaos zones. Catching a wild character ties down a loose thread. Battles strengthen bonds. Ripping off devices would snap millions of anchors loose at once, so the truth can't be told."
-            },
-            {
-              "t": "Hidden truth: patches are vents",
-              "n": "Former Maker scientists founded the Shield and opened the patches on purpose to let pressure out, sacrificing some cities. The League really does anchor the world."
-            }
-          ]
-        },
-        {
-          "title": "Frays",
-          "items": [
-            {
-              "t": "Why zones exist",
-              "n": "Places where the rendering broke or overflowed. The space texture is the unfinished render. Secretly they are the Shield's vents."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "world",
       "title": "World",
       "blurb": "Cities, routes and how they connect.",
@@ -1281,7 +2333,7 @@
             },
             {
               "t": "Great Naruto Bridge",
-              "n": "Crosses the bay into the city; site of the first copycat rival battle.",
+              "n": "Crosses the bay into the city; site of the first rival battle with Kári.",
               "s": "decided"
             },
             {
@@ -1320,103 +2372,889 @@
           "title": "Event script",
           "items": [
             {
+              "id": "class-photo",
               "t": "1. Last day of school",
-              "n": "Character creation as the class photo. You design yourself, then your two friends: the Maker's child (your best friend) and the copycat (a younger neighbour whose default look copies yours).",
+              "n": "Character creation as the class photo. You design yourself, then your two friends: Sól (your best friend) and Kári (a younger neighbour whose default look copies yours).",
               "s": "decided",
               "when": "Game start",
               "where": "Hometown school",
-              "who": "You, the Maker's child, the copycat, classmates"
-            },
-            {
-              "t": "2. The trend you can't see",
-              "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; the copycat begs for one.",
-              "s": "decided",
-              "where": "School yard",
-              "who": "You, both friends, a classmate",
+              "who": "You, Sól, Kári, classmates",
+              "recap": "Class photo on the last day of school with {sol} and {kari}.",
               "lines": [
                 [
-                  "Maker's child",
-                  "We promised."
+                  "Teacher",
+                  "Last photo of the year! Everyone squeeze in."
+                ],
+                [
+                  "Teacher",
+                  "You at the front. Name for the yearbook?"
+                ],
+                [
+                  "{kari}",
+                  "I'm next to {you}! Same pose. Same everything."
+                ],
+                [
+                  "{sol}",
+                  "{kari}, you copied {you} again."
+                ],
+                [
+                  "{kari}",
+                  "It's called style. {you} just had it first."
+                ],
+                [
+                  "Teacher",
+                  "Three, two... smile like it's summer!"
+                ],
+                [
+                  "{sol}",
+                  "Last day. After this it's just the three of us and the summer."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "school",
+                  "who": [
+                    "classmate",
+                    "you",
+                    "sol",
+                    "kari",
+                    "classmate2"
+                  ],
+                  "cap": "Last day of school. Class photo.",
+                  "fx": [
+                    "flash"
+                  ]
+                },
+                {
+                  "set": "school",
+                  "who": [
+                    "sol",
+                    "kari"
+                  ],
+                  "close": true,
+                  "cap": "You design yourself, then your two friends."
+                }
               ]
             },
             {
-              "t": "3. Why the promise is so strong",
-              "n": "A classmate lets the Maker's child hold their device. The parent pulls up, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
+              "id": "the-trend",
+              "needs": [
+                "class-photo"
+              ],
+              "goal": "Find your friends in the school yard",
+              "target": "school-yard",
+              "t": "2. The trend you can't see",
+              "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; Kári begs for one.",
               "s": "decided",
-              "where": "School gate",
-              "who": "Parent, Maker's child, a classmate"
+              "where": "School yard",
+              "who": "You, both friends, a classmate",
+              "recap": "Classmates battle things you three cannot see. {sol} holds you to the promise.",
+              "lines": [
+                [
+                  "Classmate",
+                  "Go! Use your ultimate!"
+                ],
+                [
+                  "Classmate 2",
+                  "Missed! My guy dodged that easy!"
+                ],
+                [
+                  "Classmate",
+                  "{you}, you're cheering at a scorch mark. Get a device already."
+                ],
+                [
+                  "{kari}",
+                  "I want one so bad..."
+                ],
+                [
+                  "{sol}",
+                  "We promised."
+                ],
+                [
+                  "{kari}",
+                  "You promised. {you} promised. I just stood next to you."
+                ],
+                [
+                  "{sol}",
+                  "Same thing. Come on, we walk home."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "yard",
+                  "who": [
+                    "classmate",
+                    "classmate2"
+                  ],
+                  "fx": [
+                    "scorch"
+                  ],
+                  "cap": "They battle things you can't see.",
+                  "say": [
+                    [
+                      "classmate",
+                      "Go! Use your ultimate!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "yard",
+                  "who": [
+                    "kari",
+                    "sol"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "kari",
+                      "I want one so bad..."
+                    ],
+                    [
+                      "sol",
+                      "We promised."
+                    ]
+                  ]
+                }
+              ]
             },
             {
+              "id": "the-promise",
+              "needs": [
+                "the-trend"
+              ],
+              "goal": "Walk out through the school gate",
+              "target": "school-gate",
+              "t": "3. Why the promise is so strong",
+              "n": "A classmate lets Sól hold their device. The parent pulls up, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
+              "s": "decided",
+              "where": "School gate",
+              "who": "Parent, Sól, a classmate",
+              "recap": "{sol}'s parent tears a classmate's device away: none of you touch a Kith device.",
+              "lines": [
+                [
+                  "Classmate",
+                  "Go on, try it! Just hold it."
+                ],
+                [
+                  "{sol}",
+                  "Only to look. It's lighter than I thought..."
+                ],
+                [
+                  "Parent",
+                  "Give me that. Now."
+                ],
+                [
+                  "Classmate",
+                  "Hey, that's mine! I was letting them hold it!"
+                ],
+                [
+                  "Parent",
+                  "None of you touch a Kith device. Not once. Not ever."
+                ],
+                [
+                  "{sol}",
+                  "Why? Everyone else has one."
+                ],
+                [
+                  "Parent",
+                  "In the car. All three of you."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "gate",
+                  "who": [
+                    "classmate",
+                    "sol"
+                  ],
+                  "cap": "A classmate lets Sól hold their device.",
+                  "say": [
+                    [
+                      "classmate",
+                      "Go on, try it!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "gate",
+                  "who": [
+                    "sol",
+                    "mentor"
+                  ],
+                  "fx": [
+                    "shake"
+                  ],
+                  "say": [
+                    [
+                      "mentor",
+                      "Give me that. Now."
+                    ]
+                  ]
+                },
+                {
+                  "set": "gate",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "cap": "Rule: none of you touch a Kith device. No reason given."
+                }
+              ]
+            },
+            {
+              "id": "parents-house",
+              "needs": [
+                "the-promise"
+              ],
+              "goal": "Go home",
+              "target": "parents-house",
               "t": "4. The parent's house",
               "n": "You ask again. The parent sits with an unsold Kith prototype, glancing at their phone. Tonight is the night they planned for.",
               "s": "decided",
               "when": "That evening",
               "where": "Parent's house",
-              "who": "Parent, you, Maker's child",
+              "who": "Parent, you, Sól",
+              "recap": "{sol}'s parent sits with an unfinished prototype, waiting for something tonight.",
               "lines": [
+                [
+                  "{sol}",
+                  "Why won't you tell us?"
+                ],
+                [
+                  "Parent",
+                  "Because you'd go looking. You always go looking."
+                ],
+                [
+                  "{kari}",
+                  "Is that a device? It's way bigger than the normal ones."
+                ],
                 [
                   "Parent",
                   "It isn't finished."
+                ],
+                [
+                  "{sol}",
+                  "You keep checking your phone. Are you waiting for someone?"
+                ],
+                [
+                  "Parent",
+                  "Wherever you go tonight, stay off the square."
+                ],
+                [
+                  "{kari}",
+                  "Lighthouse hill, then! Last sunset of the school year!"
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "house",
+                  "who": [
+                    "you",
+                    "mentor",
+                    "sol"
+                  ],
+                  "cap": "That evening.",
+                  "say": [
+                    [
+                      "sol",
+                      "Why won't you tell us?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "house",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "cap": "Tonight is the night they planned for.",
+                  "say": [
+                    [
+                      "mentor",
+                      "It isn't finished."
+                    ]
+                  ]
+                }
               ]
             },
             {
+              "id": "patch-day",
+              "needs": [
+                "parents-house"
+              ],
+              "goal": "Climb the lighthouse hill at sunset",
+              "target": "lighthouse-hill",
               "t": "5. Patch day",
-              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it.",
+              "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it. Then the hill's edge cracks into the Fray's seam and the ground drops under you. Kári grabs for you, and the screen cuts to white. You wake on the grass with Kári still holding on.",
               "s": "decided",
               "where": "Lighthouse hill",
-              "who": "You, both friends"
+              "who": "You, both friends",
+              "recap": "A Fray tears open, a city falls into the sky, and the hill gives way. {kari} holds on.",
+              "lines": [
+                [
+                  "{kari}",
+                  "Last summer before everything changes!"
+                ],
+                [
+                  "{sol}",
+                  "The square... why are all the lights going out?"
+                ],
+                [
+                  "{kari}",
+                  "I can SEE them! The things from the battles! Everyone can!"
+                ],
+                [
+                  "{sol}",
+                  "Look at the bay. The sky over Reykjavík is tearing open."
+                ],
+                [
+                  "{kari}",
+                  "Is that... a city falling?"
+                ],
+                [
+                  "{kari}",
+                  "{you}! The ground! Grab my hand!"
+                ],
+                [
+                  "{kari}",
+                  "I've got you! I've got you. I didn't let go."
+                ],
+                [
+                  "{sol}",
+                  "{you}? Can you hear me? Nod. Anything."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "cap": "Sunset on the lighthouse hill.",
+                  "say": [
+                    [
+                      "kari",
+                      "Last summer before everything changes!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "fx": [
+                    "flash",
+                    "static"
+                  ],
+                  "cap": "A Fray opens in the square below."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "fam:murata",
+                    "fam:koby",
+                    "fam:mr-satan"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "Everyone can suddenly see them."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "kari",
+                    "you",
+                    "sol"
+                  ],
+                  "fx": [
+                    "tear"
+                  ],
+                  "close": true,
+                  "cap": "Across the bay, the sky over Reykjavík tears.",
+                  "say": [
+                    [
+                      "kari",
+                      "Is that... a city falling?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "kari",
+                    "you"
+                  ],
+                  "fx": [
+                    "tear",
+                    "shake"
+                  ],
+                  "close": true,
+                  "cap": "The hill's edge gives way under you.",
+                  "say": [
+                    [
+                      "kari",
+                      "I've got you!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "hill",
+                  "who": [],
+                  "fx": [
+                    "white"
+                  ],
+                  "cap": "White."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "kari",
+                    "sol"
+                  ],
+                  "cap": "You wake on the grass. Kári hasn't let go."
+                }
+              ]
             },
             {
+              "id": "first-battle",
+              "needs": [
+                "patch-day"
+              ],
               "t": "6. The first battle (tutorial)",
-              "n": "A stray crawls out toward you. The parent runs up with the prototype as if they knew where to go and binds a familiar on the spot. You play this battle as the parent. They get you home and leave town that night.",
+              "n": "The parent runs up with the prototype as if they knew where to go and binds a stray Senku on the spot, clean and instant. Then a second stray crawls toward you: no name, no face you can read. It never attacks; its only moves are Reach and Hold On. You play this battle as the parent, with Senku, and the parent binds it too. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
               "where": "Lighthouse hill",
-              "who": "Parent, a stray"
+              "who": "Parent, Senku, a nameless stray",
+              "recap": "{sol}'s parent binds Senku and a nameless stray, then leaves town that night.",
+              "lines": [
+                [
+                  "Parent",
+                  "Stay down. Don't move."
+                ],
+                [
+                  "Parent",
+                  "Easy... There. Bound."
+                ],
+                [
+                  "{sol}",
+                  "You came straight here. Like you knew where to go."
+                ],
+                [
+                  "{kari}",
+                  "There's another one. It's crawling toward {you}."
+                ],
+                [
+                  "Parent",
+                  "Get behind me!"
+                ],
+                [
+                  "Parent",
+                  "Senku, wear it down. Gently. It isn't fighting us."
+                ],
+                [
+                  "Parent",
+                  "Hold on. Nearly there."
+                ],
+                [
+                  "{sol}",
+                  "Where did it go?"
+                ],
+                [
+                  "Parent",
+                  "Somewhere safe."
+                ],
+                [
+                  "Parent",
+                  "Home, all of you. I'll explain when I can."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "hill",
+                  "who": [
+                    "mentor",
+                    "fam:senku"
+                  ],
+                  "fx": [
+                    "thread"
+                  ],
+                  "cap": "The parent binds a stray Senku on the spot."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "you",
+                    "sol",
+                    "kari",
+                    "fam:stray"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "A second stray crawls toward you. It only reaches."
+                },
+                {
+                  "set": "hill",
+                  "who": [
+                    "mentor",
+                    "fam:senku",
+                    "fam:stray"
+                  ],
+                  "fx": [
+                    "tear",
+                    "thread"
+                  ],
+                  "cap": "Tutorial: you play as the parent, with Senku.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Get behind me!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "house",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "cap": "They pocket something, get you home, and leave town that night.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Somewhere safe."
+                    ]
+                  ]
+                }
+              ]
             },
             {
+              "id": "the-havoc",
+              "needs": [
+                "first-battle"
+              ],
               "t": "7. The havoc",
               "n": "Montage: Frays spread, cities tear and merge, code red on the news. The parent calls twice in three months and never says where they are.",
               "s": "decided",
-              "when": "3 months later"
-            },
-            {
-              "t": "8. The broadcast",
-              "n": "The Ward goes public live from the new Reykjavík arena. The Champion fronts it; the parent stands among the unnamed founders.",
-              "s": "decided",
-              "where": "TV, hometown",
-              "who": "Champion, parent (on screen)",
+              "when": "3 months later",
+              "recap": "Three months of Frays and code red. {sol}'s parent calls twice and never says where.",
               "lines": [
                 [
-                  "Ward broadcast",
-                  "We can stop the tears. We can't undo them. Own a familiar and help hold the world together."
+                  "News",
+                  "Code red. Tears reported in forty cities, and counting."
+                ],
+                [
+                  "News",
+                  "Whole districts are arriving from... somewhere else."
+                ],
+                [
+                  "Parent",
+                  "I'm fine. Is everyone fine? Good. I can't say more yet."
+                ],
+                [
+                  "{sol}",
+                  "Second call in three months. Still won't say where they are."
+                ],
+                [
+                  "{kari}",
+                  "The whole world got weird, and we just watched it on TV."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "montage",
+                  "who": [],
+                  "fx": [],
+                  "cap": "3 months later. Frays everywhere. Code red."
+                }
               ]
             },
             {
+              "id": "the-broadcast",
+              "needs": [
+                "the-havoc"
+              ],
+              "t": "8. The broadcast",
+              "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; the parent stands among the unnamed founders.",
+              "s": "decided",
+              "where": "TV, hometown",
+              "who": "Champion, parent (on screen)",
+              "recap": "The Ward goes public, takes over the League and offers free devices.",
+              "lines": [
+                [
+                  "Champion",
+                  "The League is back, and now it matters."
+                ],
+                [
+                  "Ward broadcast",
+                  "We can stop the tears. We can't undo them."
+                ],
+                [
+                  "Ward broadcast",
+                  "Own a familiar and help hold the world together."
+                ],
+                [
+                  "Champion",
+                  "Free devices at every Ward booth from tomorrow. Find a partner."
+                ],
+                [
+                  "{kari}",
+                  "FREE! Did you hear that? Free!"
+                ],
+                [
+                  "{sol}",
+                  "Wait. Go back a bit. That's... my parent?"
+                ],
+                [
+                  "{sol}",
+                  "Three months of 'I can't say.' And they're on TV."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "tv",
+                  "who": [
+                    "champion"
+                  ],
+                  "close": true,
+                  "cap": "The Ward goes public, live from the new arena.",
+                  "say": [
+                    [
+                      "champion",
+                      "The League is back, and now it matters. Own a familiar and help hold the world together."
+                    ]
+                  ]
+                },
+                {
+                  "set": "tv",
+                  "who": [
+                    "champion",
+                    "mentor",
+                    "sol"
+                  ],
+                  "cap": "The parent stands among the founders.",
+                  "say": [
+                    [
+                      "sol",
+                      "That's... my parent?"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "the-booth",
+              "needs": [
+                "the-broadcast"
+              ],
+              "goal": "Get a free device at the Ward booth",
+              "target": "ward-booth",
+              "sets": [
+                "has-device"
+              ],
               "t": "9. Breaking the promise",
-              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. The Maker's child takes one only to get into the Ward's network; the copycat takes one because you did.",
+              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
               "where": "Hometown booth",
-              "who": "You, both friends, booth staff"
+              "who": "You, both friends, booth staff",
+              "recap": "You three break the promise on purpose and take free devices.",
+              "lines": [
+                [
+                  "Booth staff",
+                  "Free devices! Help save the world!"
+                ],
+                [
+                  "{sol}",
+                  "I know we promised. But the answers are inside the Ward."
+                ],
+                [
+                  "{sol}",
+                  "This gets me into their network. That's the only reason."
+                ],
+                [
+                  "{kari}",
+                  "{you} took one? Then me too. Obviously."
+                ],
+                [
+                  "Booth staff",
+                  "Three Plain Threads each, on the house. Your device explains the rest."
+                ],
+                [
+                  "Device",
+                  "Welcome, Keeper {you}. Seen: 1"
+                ],
+                [
+                  "{sol}",
+                  "Seen: 1? Mine says 0. Launch bug, probably."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "booth",
+                  "who": [
+                    "staff",
+                    "you",
+                    "sol",
+                    "kari"
+                  ],
+                  "say": [
+                    [
+                      "staff",
+                      "Free devices! Help save the world!"
+                    ]
+                  ],
+                  "cap": "Breaking the promise, on purpose."
+                },
+                {
+                  "set": "booth",
+                  "who": [
+                    "you"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "close": true,
+                  "cap": "First boot. One odd line: Seen: 1."
+                }
+              ]
             },
             {
+              "id": "starter",
+              "needs": [
+                "the-booth"
+              ],
+              "goal": "Follow the coast road to the fenced Fray",
+              "target": "coast-fray",
+              "sets": [
+                "has-starter"
+              ],
               "t": "10. The coast road and your starter",
-              "n": "Three strays step out of the fenced Fray. The Maker's child walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; the copycat binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
+              "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
               "s": "decided",
               "where": "Coast road Fray",
-              "who": "You, both friends, three starter strays"
+              "who": "You, both friends, three starter strays",
+              "recap": "At the coast road Fray you bind your starter; {kari} binds another; the third runs.",
+              "lines": [
+                [
+                  "Guard",
+                  "Fray is fenced for a reason. Oh, devices? Fine. Stay on the path."
+                ],
+                [
+                  "{kari}",
+                  "Three of them. They're just standing there, looking at us."
+                ],
+                [
+                  "{sol}",
+                  "I read the prototype's manual. Same system. Lower its HP first."
+                ],
+                [
+                  "{sol}",
+                  "Lower its HP, then stitch the seams shut."
+                ],
+                [
+                  "{sol}",
+                  "Gold stitches mean it held. Pick one, {you}."
+                ],
+                [
+                  "{kari}",
+                  "My turn! That one, that one!"
+                ],
+                [
+                  "{kari}",
+                  "Hey! The last one ran back in!"
+                ],
+                [
+                  "{sol}",
+                  "Let it go. Two Keepers is plenty. I'm not battling."
+                ],
+                [
+                  "{sol}",
+                  "Your device is crackling. Mine too, near the fence. Launch bugs."
+                ],
+                [
+                  "{sol}",
+                  "Check the type icons before you pick a move. They matter."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "coast",
+                  "who": [
+                    "fam:tanjiro",
+                    "fam:deku",
+                    "fam:ayanokoji"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "cap": "Three strays step out of the fenced Fray."
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "sol",
+                    "you"
+                  ],
+                  "say": [
+                    [
+                      "sol",
+                      "Lower its HP, then stitch the seams shut."
+                    ]
+                  ],
+                  "cap": "From the prototype's manual."
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "you",
+                    "fam:tanjiro"
+                  ],
+                  "fx": [
+                    "thread"
+                  ],
+                  "close": true,
+                  "cap": "Your first bind. (Tanjiro, Deku or Ayanokoji.)"
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "kari",
+                    "fam:deku"
+                  ],
+                  "fx": [
+                    "thread",
+                    "static"
+                  ],
+                  "cap": "Kári binds the next. The third escapes."
+                }
+              ]
             },
             {
+              "id": "cornering",
+              "needs": [
+                "starter"
+              ],
+              "goal": "Find the parent backstage at the arena",
+              "target": "arena-backstage",
+              "sets": [
+                "registered"
+              ],
               "t": "11. Cornering the parent",
               "n": "Backstage after the launch. Every answer is a true half. Guilt and the Ward's need for Keepers win: they register the three of you and point you at the six Wardens, then leave again.",
               "s": "decided",
               "where": "Reykjavík arena, backstage",
               "who": "Parent, you, both friends",
+              "recap": "Backstage, {sol}'s parent gives true halves, registers you three and points you at the Wardens.",
               "lines": [
                 [
-                  "Maker's child",
+                  "{sol}",
                   "You made us promise."
                 ],
                 [
@@ -1424,7 +3262,7 @@
                   "I asked you to wait until it was safe."
                 ],
                 [
-                  "Maker's child",
+                  "{sol}",
                   "Is it safe now?"
                 ],
                 [
@@ -1432,57 +3270,460 @@
                   "It's as safe as it will ever be."
                 ],
                 [
+                  "{sol}",
+                  "What happened on the hill? Where did that stray go?"
+                ],
+                [
+                  "Parent",
+                  "I said somewhere safe. That's still true."
+                ],
+                [
                   "Parent",
                   "Strong Keepers are what keep cities from tearing."
+                ],
+                [
+                  "Parent",
+                  "I'm registering all three of you. Six Wardens. Six arenas."
+                ],
+                [
+                  "{kari}",
+                  "Six! Who first?"
+                ],
+                [
+                  "Parent",
+                  "The harbour-master, over the lagoon. I have to go."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "backstage",
+                  "who": [
+                    "sol",
+                    "mentor",
+                    "you",
+                    "kari"
+                  ],
+                  "cap": "Backstage after the launch.",
+                  "say": [
+                    [
+                      "sol",
+                      "You made us promise."
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "mentor"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "mentor",
+                      "I asked you to wait until it was safe."
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "sol"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "sol",
+                      "Is it safe now?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "backstage",
+                  "who": [
+                    "mentor",
+                    "you"
+                  ],
+                  "cap": "Every answer is a true half.",
+                  "say": [
+                    [
+                      "mentor",
+                      "Strong Keepers are what keep cities from tearing."
+                    ]
+                  ]
+                }
               ]
             },
             {
+              "id": "rival-1",
+              "needs": [
+                "cornering"
+              ],
+              "goal": "Kári is waiting on the Great Naruto Bridge",
+              "target": "naruto-bridge",
               "t": "12. First rival battle",
-              "n": "On the Great Naruto Bridge the copycat challenges you with their starter and Shawn Frost, an Ice familiar they caught on the coast road.",
+              "n": "On the Great Naruto Bridge Kári challenges you with their starter and Shawn Frost, an Ice familiar they caught on the coast road.",
               "s": "decided",
               "where": "Great Naruto Bridge",
-              "who": "Copycat"
+              "who": "Copycat",
+              "recap": "{kari} battles you on the Great Naruto Bridge.",
+              "lines": [
+                [
+                  "{kari}",
+                  "{you}! Wait up! Battle me, right here on the bridge!"
+                ],
+                [
+                  "{kari}",
+                  "I picked a team that beats yours!"
+                ],
+                [
+                  "{kari}",
+                  "Caught a new one on the coast road too. Ice type. Very cool."
+                ],
+                [
+                  "{kari}",
+                  "...Okay. Next time I copy better."
+                ],
+                [
+                  "{sol}",
+                  "Registered for one hour and you fight on a bridge. Great start."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "bridge",
+                  "who": [
+                    "kari",
+                    "you"
+                  ],
+                  "cap": "The Great Naruto Bridge.",
+                  "say": [
+                    [
+                      "kari",
+                      "I picked a team that beats yours!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "bridge",
+                  "who": [
+                    "fam:shawn-frost",
+                    "fam:tanjiro"
+                  ],
+                  "fx": [
+                    "flash"
+                  ],
+                  "cap": "First rival battle."
+                }
+              ]
             },
             {
+              "id": "explore-city",
+              "needs": [
+                "rival-1"
+              ],
+              "goal": "Go to the arena door",
+              "target": "arena-door",
+              "steps": [
+                {
+                  "goal": "Meet the harbour-master on the dock",
+                  "target": "harbour-dock"
+                },
+                {
+                  "goal": "Stop at the Krusty Krab",
+                  "target": "krusty-krab"
+                },
+                {
+                  "goal": "Visit the Ward shelter",
+                  "target": "ward-shelter"
+                }
+              ],
               "t": "13. Exploring the city",
               "n": "Off the bridge into the Water 7 canals; the harbour-master greets you on the dock, proud of how the old harbour held when the city tore. The Krusty Krab: heal, buy Plain Threads, a small gag scene with SpongeBob behind the counter. The Ward shelter next to the arena entrance, where re-homing is taught; Sól notices familiars go in but nobody has seen one come out (true, but it reads as a joke about pets sent to a farm upstate). Sól starts asking questions, and your device crackles with static at the arena door.",
               "s": "decided",
               "where": "Water 7 canals, Krusty Krab, Ward shelter, arena door",
               "who": "Harbour-master, SpongeBob, Sól",
+              "recap": "Reykjavík: the harbour-master, the Krusty Krab, the shelter, and static at the arena.",
               "lines": [
                 [
-                  "Sól",
+                  "Harbour-master",
+                  "Welcome to Reykjavík! Mind the canals, they are new."
+                ],
+                [
+                  "Harbour-master",
+                  "The old harbour held when the city tore! Not one plank lost."
+                ],
+                [
+                  "Harbour-master",
+                  "Come find me at the arena when you're ready. Dress warm."
+                ],
+                [
+                  "SpongeBob",
+                  "Welcome to the Krusty Krab!"
+                ],
+                [
+                  "Cashier",
+                  "Heal up, or buy Plain Threads? Coins only, no IOUs."
+                ],
+                [
+                  "{kari}",
+                  "Is that a familiar working the grill?"
+                ],
+                [
+                  "Cashier",
+                  "He came with the building. We stopped arguing."
+                ],
+                [
+                  "Shelter worker",
+                  "Too many familiars? Re-home one here. Small reward, good home."
+                ],
+                [
+                  "{sol}",
+                  "Where do they go after?"
+                ],
+                [
+                  "Shelter worker",
+                  "A lovely place. Lots of room. Very calm."
+                ],
+                [
+                  "{sol}",
+                  "So, a farm upstate."
+                ],
+                [
+                  "{sol}",
+                  "Familiars go in all day. Has anyone ever seen one come out?"
+                ],
+                [
+                  "{sol}",
                   "How did they build an arena in weeks?"
+                ],
+                [
+                  "{sol}",
+                  "Your device is crackling again. It only does that here."
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "canals",
+                  "who": [
+                    "w1",
+                    "you",
+                    "sol"
+                  ],
+                  "say": [
+                    [
+                      "w1",
+                      "The old harbour held when the city tore!"
+                    ]
+                  ]
+                },
+                {
+                  "set": "krusty",
+                  "who": [
+                    "fam:spongebob",
+                    "you"
+                  ],
+                  "say": [
+                    [
+                      "fam:spongebob",
+                      "Welcome to the Krusty Krab!"
+                    ]
+                  ],
+                  "cap": "Heal. Buy Plain Threads."
+                },
+                {
+                  "set": "arena",
+                  "who": [
+                    "sol"
+                  ],
+                  "fx": [
+                    "static"
+                  ],
+                  "close": true,
+                  "say": [
+                    [
+                      "sol",
+                      "How did they build an arena in weeks?"
+                    ]
+                  ]
+                }
               ]
             },
             {
+              "id": "arena",
+              "needs": [
+                "explore-city"
+              ],
+              "goal": "Cross the ice floor of the arena",
+              "target": "arena-floor",
               "t": "14. The arena challenge",
               "n": "The ice-sliding floor over the lagoon, with two arena trainers to beat on the way. Your device fills with static on the glass over the node.",
               "s": "decided",
               "where": "League arena",
-              "who": "Arena trainers"
+              "who": "Arena trainers",
+              "recap": "The ice floor over the lagoon, two arena trainers, and static over the node.",
+              "lines": [
+                [
+                  "Arena guide",
+                  "Ice floor over the lagoon. You slide until you hit something!"
+                ],
+                [
+                  "{sol}",
+                  "I'll watch from the stands. Someone has to take notes."
+                ],
+                [
+                  "{sol}",
+                  "There's a glow under the glass. Right under the middle."
+                ],
+                [
+                  "{sol}",
+                  "Your device just went full static. That's three times now."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "arena",
+                  "who": [
+                    "you"
+                  ],
+                  "fx": [
+                    "static",
+                    "node"
+                  ],
+                  "cap": "Static on the glass over the node."
+                }
+              ]
             },
             {
+              "id": "harbour-master",
+              "needs": [
+                "arena"
+              ],
+              "goal": "Challenge the harbour-master",
+              "target": "arena-warden",
+              "sets": [
+                "badge-1"
+              ],
               "t": "15. The harbour-master battle and first badge",
               "n": "Warm and proud. After the badge, a clue in passing.",
               "s": "proposal",
               "where": "League arena",
               "who": "Harbour-master",
+              "recap": "You beat the harbour-master and win the first badge.",
               "lines": [
                 [
                   "Harbour-master",
+                  "You made it across the ice! The harbour's proud of you already."
+                ],
+                [
+                  "Harbour-master",
+                  "Now show me what a Keeper from the coast can do!"
+                ],
+                [
+                  "Harbour-master",
+                  "Ha! Well held. This badge is yours, Keeper {you}."
+                ],
+                [
+                  "Harbour-master",
+                  "Five Plain Threads and some coins. Don't spend it all on burgers."
+                ],
+                [
+                  "Harbour-master",
                   "The lagoon has run colder since they built this place."
+                ],
+                [
+                  "{sol}",
+                  "Colder since they built it. I am writing that down."
+                ],
+                [
+                  "Harbour-master",
+                  "Next Warden is past the Northern Plateau. North gate. Safe travels!"
                 ]
+              ],
+              "shots": [
+                {
+                  "set": "arena",
+                  "who": [
+                    "w1",
+                    "you"
+                  ],
+                  "fx": [
+                    "flash"
+                  ],
+                  "cap": "The harbour-master battle."
+                },
+                {
+                  "set": "arena",
+                  "who": [
+                    "w1"
+                  ],
+                  "close": true,
+                  "cap": "First badge, and a clue in passing.",
+                  "say": [
+                    [
+                      "w1",
+                      "The lagoon has run colder since they built this place."
+                    ]
+                  ]
+                }
               ]
             },
             {
+              "id": "the-glimpse",
+              "needs": [
+                "harbour-master"
+              ],
+              "goal": "Head out toward the Northern Plateau",
+              "target": "plateau-gate",
               "t": "16. The glimpse",
               "n": "After the badge, on your way out toward the Northern Plateau, you see figures leaving the Knot at the edge of the frozen forest. Nobody tells you who they are. City 1 ends on a question, not a win.",
               "s": "decided",
               "where": "Emilia's frozen forest edge",
-              "who": "Unbound (unnamed)"
+              "who": "Unbound (unnamed)",
+              "recap": "Leaving for the Northern Plateau, you see strangers walk out of the forbidden forest.",
+              "lines": [
+                [
+                  "{kari}",
+                  "Next stop, the plateau! I'm catching something huge up there."
+                ],
+                [
+                  "{kari}",
+                  "Wait. Who's that? Coming out of the frozen forest?"
+                ],
+                [
+                  "{sol}",
+                  "That forest is fenced. Nobody's allowed in there."
+                ],
+                [
+                  "{sol}",
+                  "Then why are people walking out of it?"
+                ],
+                [
+                  "{kari}",
+                  "They're gone. Did they see us?"
+                ],
+                [
+                  "{sol}",
+                  "One badge, and more questions than we started with."
+                ]
+              ],
+              "shots": [
+                {
+                  "set": "forest",
+                  "who": [
+                    "you"
+                  ],
+                  "cap": "On the way to the Northern Plateau."
+                },
+                {
+                  "set": "forest",
+                  "who": [
+                    "hooded",
+                    "hooded2"
+                  ],
+                  "close": true,
+                  "cap": "Who were they? City 1 ends on a question."
+                }
+              ]
             }
           ]
         },
@@ -1493,6 +3734,8 @@
             "Types",
             "Tier",
             "How often",
+            "Levels",
+            "Weight",
             "Tag"
           ],
           "rows": [
@@ -1501,6 +3744,8 @@
               "Water",
               "Starter",
               "Scripted (one of three)",
+              "-",
+              "-",
               "Decided"
             ],
             [
@@ -1508,6 +3753,8 @@
               "Wind",
               "Starter",
               "Scripted (one of three)",
+              "-",
+              "-",
               "Decided"
             ],
             [
@@ -1515,6 +3762,8 @@
               "Neutral",
               "Starter",
               "Scripted (one of three)",
+              "-",
+              "-",
               "Decided"
             ],
             [
@@ -1522,6 +3771,8 @@
               "Water",
               "First route",
               "Common",
+              "2-4",
+              "10",
               "Decided"
             ],
             [
@@ -1529,6 +3780,8 @@
               "Ice",
               "First route",
               "Common",
+              "2-4",
+              "10",
               "Decided"
             ],
             [
@@ -1536,6 +3789,8 @@
               "Neutral",
               "First route",
               "Common",
+              "2-4",
+              "10",
               "Decided"
             ],
             [
@@ -1543,6 +3798,8 @@
               "Neutral",
               "First route",
               "Common",
+              "2-4",
+              "10",
               "Decided"
             ],
             [
@@ -1550,6 +3807,8 @@
               "Neutral",
               "First route",
               "Common",
+              "2-4",
+              "10",
               "Decided"
             ],
             [
@@ -1557,6 +3816,8 @@
               "Neutral, Beast",
               "First route",
               "Uncommon",
+              "2-4",
+              "4",
               "Decided"
             ],
             [
@@ -1564,6 +3825,8 @@
               "Water",
               "Pre-mid",
               "Rare find",
+              "2-4",
+              "1",
               "Decided"
             ]
           ]
@@ -1575,6 +3838,8 @@
             "Types",
             "Tier",
             "How often",
+            "Levels",
+            "Weight",
             "Tag"
           ],
           "rows": [
@@ -1583,6 +3848,8 @@
               "Water",
               "First route",
               "Common",
+              "8-11",
+              "10",
               "Decided"
             ],
             [
@@ -1590,6 +3857,8 @@
               "Ice",
               "First route",
               "Common",
+              "8-11",
+              "10",
               "Decided"
             ],
             [
@@ -1597,6 +3866,8 @@
               "Neutral",
               "First route",
               "Common",
+              "8-11",
+              "10",
               "Decided"
             ],
             [
@@ -1604,6 +3875,8 @@
               "Beast, Neutral",
               "First route",
               "Common",
+              "8-11",
+              "10",
               "Decided"
             ],
             [
@@ -1611,6 +3884,8 @@
               "Beast, Neutral",
               "First route",
               "Common",
+              "8-11",
+              "10",
               "Decided"
             ],
             [
@@ -1618,6 +3893,8 @@
               "Water",
               "Pre-mid",
               "Rare find (the only one)",
+              "8-11",
+              "1",
               "Decided"
             ]
           ]
@@ -1626,24 +3903,168 @@
           "title": "Trainers and battles",
           "items": [
             {
-              "t": "Copycat (rival 1)",
+              "t": "Kári (rival 1)",
               "n": "Great Naruto Bridge. Starter on a fixed cycle: you Tanjiro, they Deku; you Deku, they Ayanokoji; you Ayanokoji, they Tanjiro. Their second familiar is always Shawn Frost (Ice, a coast road catch), which hits Deku super-effectively. Levels: starter 7, Shawn Frost 5.",
-              "s": "decided"
+              "s": "decided",
+              "trainers": [
+                {
+                  "id": "copycat-1",
+                  "name": "Kári",
+                  "where": "Great Naruto Bridge",
+                  "team": [
+                    [
+                      "starter",
+                      7
+                    ],
+                    [
+                      "shawn-frost",
+                      5
+                    ]
+                  ]
+                }
+              ],
+              "cycle": {
+                "tanjiro": "deku",
+                "deku": "ayanokoji",
+                "ayanokoji": "tanjiro"
+              }
             },
             {
               "t": "Harbour-master (Warden 1)",
               "n": "Water + Ice team of three: Rudeus (opener), Brook, Fern (ace). Totals about 1.2x a coast road team, like a first gym. Nothing catchable before the Warden is super-effective on Water (needs Lightning or Blood), so levels do most of the tuning; levels Rudeus 11, Brook 12, Fern 14 (just past her level 13 move).",
-              "s": "decided"
+              "s": "decided",
+              "trainers": [
+                {
+                  "id": "harbour-master",
+                  "name": "Harbour-master",
+                  "where": "Arena",
+                  "warden": true,
+                  "team": [
+                    [
+                      "rudeus",
+                      11
+                    ],
+                    [
+                      "brook",
+                      12
+                    ],
+                    [
+                      "fern",
+                      14
+                    ]
+                  ]
+                }
+              ]
             },
             {
               "t": "Route trainers",
-              "n": "Coast road, levels 4 to 6: a fisherman with Murata, and a kid in a Mr. Satan T-shirt with Mr. Satan (your first trainer battle after binding your starter). Northern Plateau: none in City 1; it comes after the badge, so its trainers wait for the Hawaii route.",
-              "s": "decided"
+              "n": "Coast road: a kid in a Mr. Satan T-shirt with Mr. Satan, level 4 (your first trainer battle after binding your starter), then a fisherman with Murata, level 6. Northern Plateau: none in City 1; it comes after the badge, so its trainers wait for the Hawaii route.",
+              "s": "decided",
+              "trainers": [
+                {
+                  "id": "satan-kid",
+                  "name": "Kid in a Mr. Satan T-shirt",
+                  "where": "Coast road",
+                  "team": [
+                    [
+                      "mr-satan",
+                      4
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Kid",
+                      "Mr. Satan never loses! He told me so himself!"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Kid",
+                      "He says that was a warm-up."
+                    ]
+                  ]
+                },
+                {
+                  "id": "fisherman",
+                  "name": "Fisherman",
+                  "where": "Coast road",
+                  "team": [
+                    [
+                      "murata",
+                      6
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Fisherman",
+                      "Hooked this one out of the Fray with a rod. Let's see it battle."
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Fisherman",
+                      "Back to fishing, then. The fish never beat me."
+                    ]
+                  ]
+                }
+              ]
             },
             {
               "t": "Arena trainers",
               "n": "Two mini trainers on the ice-sliding floor before the harbour-master: a Krusty Krab cook with SpongeBob (level 9), then an ice skater with Shawn Frost and Murata (level 10). They teach the Water/Ice matchups.",
-              "s": "decided"
+              "s": "decided",
+              "trainers": [
+                {
+                  "id": "krusty-krab-cook",
+                  "name": "Krusty Krab cook",
+                  "where": "Arena",
+                  "team": [
+                    [
+                      "spongebob",
+                      9
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Cook",
+                      "I'm on my break. So is he. Let's go!"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Cook",
+                      "Break over. Order up."
+                    ]
+                  ]
+                },
+                {
+                  "id": "ice-skater",
+                  "name": "Ice skater",
+                  "where": "Arena",
+                  "team": [
+                    [
+                      "shawn-frost",
+                      10
+                    ],
+                    [
+                      "murata",
+                      10
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Ice skater",
+                      "Ice is my home turf. Literally, it's the floor."
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Ice skater",
+                      "Okay, I slipped. Don't tell anyone."
+                    ]
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1674,6 +4095,123 @@
               "t": "The Champion",
               "n": "Seen on the broadcast as the face of the Ward's campaign.",
               "s": "decided"
+            }
+          ]
+        },
+        {
+          "title": "Townsfolk",
+          "items": [
+            {
+              "t": "Fisher on the pier",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Fisher",
+                  "Fish don't care about devices. Lucky fish."
+                ]
+              ]
+            },
+            {
+              "t": "Shop owner",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Shop owner",
+                  "Kith devices sold out in an hour. Now the Ward gives them away."
+                ],
+                [
+                  "Shop owner",
+                  "Funny how that works."
+                ]
+              ]
+            },
+            {
+              "t": "Lighthouse keeper",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Lighthouse keeper",
+                  "The square went dark that night. My lighthouse never did."
+                ],
+                [
+                  "Lighthouse keeper",
+                  "You three were up on my hill, weren't you? Lucky."
+                ]
+              ]
+            },
+            {
+              "t": "Kid with a new familiar",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Kid",
+                  "I can see my familiar now! It's way cooler than I thought."
+                ]
+              ]
+            },
+            {
+              "t": "Canal boatman",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Water 7 canals",
+              "lines": [
+                [
+                  "Boatman",
+                  "Water 7 came down in one piece. Bridges, canals, even the pigeons."
+                ]
+              ]
+            },
+            {
+              "t": "Ward volunteer",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Arena square",
+              "lines": [
+                [
+                  "Ward volunteer",
+                  "Six arenas, six Wardens. Beat them all and you reach the summit!"
+                ],
+                [
+                  "Ward volunteer",
+                  "Nobody knows what is up there. Exciting, right?"
+                ]
+              ]
+            },
+            {
+              "t": "Tourist",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Arena square",
+              "lines": [
+                [
+                  "Tourist",
+                  "My device buzzes all day near the arena. Busy signal, I guess."
+                ]
+              ]
+            },
+            {
+              "t": "Old swimmer",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Lagoon shore",
+              "lines": [
+                [
+                  "Old swimmer",
+                  "I swam this lagoon every winter for fifty years."
+                ],
+                [
+                  "Old swimmer",
+                  "Now it is too cold even for me. Since that arena went up."
+                ]
+              ]
             }
           ]
         },
@@ -1762,8 +4300,8 @@
               "n": "Stylized anime units like Anime Vanguards or Anime Expedition: bigger heads, sculpted hair meshes, faces painted as textures."
             },
             {
-              "t": "Rig: R15 for now",
-              "n": "Every humanoid familiar shares one R15 skeleton, chosen over R6 for now because bending elbows, knees and hands suit close-up cinematic moves."
+              "t": "Rig: R6 split parts",
+              "n": "Every humanoid familiar shares one R6 rig (head, torso, two arms, two legs) built from split parts: one rigid mesh per part, no skinning. Chosen 2026-11-07 to match the Anime Vanguards look and most anime Roblox games, and to save modelling and animation time. Replaces R15 (no elbows or knees now)."
             },
             {
               "t": "Fighting-style animation sets",
