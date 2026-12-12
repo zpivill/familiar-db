@@ -888,3 +888,18 @@ Global: all 8 attack setup moves (Swords Dance, Nasty Plot, Calm Mind, Bulk Up, 
 - Not adopted; waiting for r.
 
 **Adopted (r, 2026-12-12): 3-turn Calm Mind for Pain and Hogyoku Aizen only.** New move `calm-mind-t3` (same name and effect, plus "The boost wears off after 3 turns"), in the real JS and Rust sims. Their books use the T33 re-fit (fit A in books 1-2, fit B in books 3-4). Expected from the test above: Pain 67.6%, Aizen 71.4%, one-shots per battle 0.23 / 0.30. Checks: mechanics all passed, parity identical (200 and 1500 battles). The global timed boost is not adopted.
+
+### Poseidon: Swords Dance at 1.75x (r, 2026-12-12)
+
+A half-step Swords Dance for Poseidon only: one use gives 1.75x Power (two give 2.5x). Scratch Rust sim only (`halfStep`); the AI scores it as +1. Data from a1839c0 (Pain and Aizen on the 3-turn Calm Mind). Poseidon re-fitted in both rows (2 fits, chains 91-96, `--per=2000`), then 4 seeds of 300k.
+
+| Poseidon | picked | one-shots per battle |
+|---|---|---|
+| control (Swords Dance +2, re-fit on today's data) | 69.3 | 1.28 |
+| 1.75x, free re-fit | 54.2 | 0.49 |
+| 1.75x, kept in his control builds | 64.0 | 0.97 |
+| earlier: +1 for him only (roster session) | 54.5 | 0.61 |
+| earlier: 3-turn boost (T33) | 56.2 | 0.88 |
+
+- With 1.75x, both re-fits dropped Swords Dance, so the free re-fit row is really Poseidon without it. Kept in his builds, he lands at 64% and still about 1 one-shot per battle.
+- Not adopted; waiting for r.
