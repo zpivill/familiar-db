@@ -475,11 +475,8 @@ function renderChar(i, j) {
       ${m.effect ? `<br><span class="hint">${esc(m.effect)}</span>` : ''}${off && e.why ? `<br><small class="like">${esc(e.why)}</small>` : ''}</td>${moveCells(m)}</tr>`;
   }).join('');
 
-  // Move Threads (the game's TMs) this form can learn; same rule as sim/threads.js. Protect goes to every
-  // character except legendaries and mythicals; the rest come from the character's threads list.
-  const knows = new Set(c.stages.flatMap(f => [...(f.learn || []).map(l => l.move), f.signature]));
+  // Move Threads (the game's TMs) this form can learn: the character's threads list (see sim/threads.js).
   const myThreads = threadDefs.flatMap(d => {
-    if (d.learners === 'non-legendary') return ['legendary', 'mythical'].includes(c.rarity) || (d.except || []).includes(c.id) || knows.has(d.move) ? [] : [{ d, why: '' }];
     const t = (c.threads || []).find(x => x.move === d.move && (x.from || 1) <= j + 1);
     return t ? [{ d, why: t.why || '' }] : [];
   });

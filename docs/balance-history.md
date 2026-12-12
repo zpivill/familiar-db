@@ -989,3 +989,11 @@ Refreshed books. The 151 forms that can gain Protect re-fitted with it available
 ### Pattern lists on their strongest learners (2026-12-09)
 
 28 forms (the 3-5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the paired screen's gainers) re-fitted at `--per=2000`, 2 passes, 2 fits, with the Patterns available, against two independent control fits; refreshed books, plain 300k on seeds 1-2. The controls differ by 0.8 for the median form (max 4.3). Outside both controls: Arima +7.3 (Swords Dance; 43-45 to 52.5), Nanami +3.7 (Rest; to 50.8, just over the mid top quarter), Hisoka +2.6 (Taunt), Aqua +2.4 (since removed), Shinji +2.1; Adam Smasher +2.0 without taking any Pattern, so +2 is noise level. The strongest learners (Guts, Sanemi, Inuyasha, Yuta, Sanji, Yoruichi, David, Jiraiya, Minato, Makima) all stayed inside the controls; Demon Lord Rimuru +1.4 (Substitute). Takemichi -1.2 and Yhwach -2.4 with Trick Room, Giyu -2.4 with Flip Turn (fast AI; pivots are under-rated).
+
+## Move Threads in the simulator (2026-12-12)
+
+r asked to test characters with their Move Threads. `prepare(characters, moves, { threads: true })` now adds each form's Move Thread moves (its `threads` list in data/characters.json, Protect on every character except legendaries and mythicals) to its move pool, learnable from level 1. On by default in `sim/cli.mjs`, the Simulator page, Battle vs AI and `sim/export.mjs` (the Rust sim); `--no-threads` turns them off in the CLI, the export and `engine/tests/parity.mjs`. The game's own learnsets (Roblox export) and the rule tests are unchanged.
+
+- Checks: mechanics all passed; parity identical with and without Move Threads; the Roblox export is byte-identical.
+- They get used: in a 30k smart-moveset batch (comp, draft, Vitality x3, every form, no books, seed 1) Yuta carried Shadow Ball in 943 games, Arima Swords Dance in 578 (used 724 times), Shinji Iron Head in 958, Takemichi Trick Room in 420; Protect was used 94k times.
+- **Every baseline before this date is without Move Threads.** Batches with build books only use a Move Thread move once the books are re-fitted (`--optimize`), so re-fit before comparing.

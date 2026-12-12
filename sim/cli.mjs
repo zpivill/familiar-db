@@ -19,9 +19,7 @@ import { ARCHETYPES } from './archetypes.js';
 
 const here = new URL('..', import.meta.url);
 const chars = JSON.parse(fs.readFileSync(new URL('data/characters.json', here)));
-const movesFile = JSON.parse(fs.readFileSync(new URL('data/moves.json', here))), moves = movesFile.moves;
-// balance runs: every form can also draw the Move Threads (TMs) it can learn
-const threads = { threads: movesFile.threads };
+const moves = JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves;
 const args = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const flag = n => process.argv.find(a => a.startsWith('--' + n + '='))?.split('=')[1] ?? (process.argv.includes('--' + n) ? true : undefined);
 const [count = '1000', format = 'duel', seed = '1', watch] = args;
@@ -29,6 +27,8 @@ const extra = { ...(flag('trained') ? { training: 'ai', items: 'ai' } : {}), ...
   ...(flag('draft') ? { draft: true, bring: +flag('bring') || 8 } : {}), ...(flag('forms') ? { forms: flag('forms') } : {}), ...(flag('hidden') ? { hidden: true } : {}),
   ...(flag('recheck') ? { ai: 'search', ...(flag('iters') ? { iters: +flag('iters') } : {}) } : {}) };
 const rules = flag('hp') ? { hpScale: +flag('hp') } : {};
+// Move Threads (the game's TMs) are in every character's move pool unless --no-threads
+const threads = !flag('no-threads');
 Object.assign(RULES, rules);
 if (watch) {
   const data = prepare(chars, moves, { threads });

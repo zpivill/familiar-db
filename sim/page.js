@@ -23,7 +23,7 @@ function simWorkers() {
     const w = new Worker('sim/worker.js', { type: 'module' });
     w.onmessage = ({ data: msg }) => simMessage(msg, i, () => { if (++ready === n) { SIM.ready = true; simDraw(); } });
     w.onerror = e => { SIM.error = 'The simulator could not start in this browser: ' + (e.message || 'worker error'); simDraw(); };
-    w.postMessage({ cmd: 'init', characters: roster, moves });
+    w.postMessage({ cmd: 'init', characters: roster, moves, threads: true });
     SIM.workers.push(w);
   }
 }
