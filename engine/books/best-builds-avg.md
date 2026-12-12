@@ -2,7 +2,7 @@
 
 Competitive doubles, bring 8, Vitality x3, every form. Win rate = 300k random-team battles with that fit's book, 2 seeds; then the mean over 4 independent fits (books book-fit1..4.json here). Range = lowest to highest fit. Ability, item and moves = the most common pick, with how many of the 4 fits chose it.
 
-Refit 2026-11-16 on current data (Thunder Noise fix): each fit against 3 new meta chains (seeds 35-46), `--per=2000`. Ainz Ooal Gown, Cosmic Boros and Adam Smasher keep their 2026-10-30 entries, which won 4-9 points more than their new ones (docs/balance-history.md). 2026-12-09: Lelouch, Zero and Demon Emperor Lelouch re-fitted after Zero Requiem L3 (fit A in books 1-2, fit B in books 3-4). 2026-12-12: Pain and Hogyoku Aizen re-fitted for the 3-turn Calm Mind (same split); their rows are updated in place, not re-ranked. Poseidon likewise, for his +1 Swords Dance.
+Refit 2026-11-16 on current data (Thunder Noise fix): each fit against 3 new meta chains (seeds 35-46), `--per=2000`. Ainz Ooal Gown, Cosmic Boros and Adam Smasher keep their 2026-10-30 entries, which won 4-9 points more than their new ones (docs/balance-history.md). 2026-12-09: Lelouch, Zero and Demon Emperor Lelouch re-fitted after Zero Requiem L3 (fit A in books 1-2, fit B in books 3-4). 2026-12-12: Pain and Hogyoku Aizen re-fitted for the 3-turn Calm Mind (same split); their rows are updated in place, not re-ranked. Poseidon likewise, for his +1 Swords Dance. Homura likewise, for her Time Stop Shield and 4-use Time Stop Barrage.
 
 seed agreement per fit (corr): 1.00, 1.00, 1.00, 1.00
 fit 1 vs 2: corr 0.90, mean diff 2.3, max 24.3, 24 chars >5 pts
@@ -267,7 +267,7 @@ same ability in all fits: 86, same item: 5, same moves: 18
 | 249 | Soma | 37.3% | 36.9-37.6 | Improviser (2/4) | none (2) | flame-wheel, flamethrower, giga-drain, leech-life (2) |
 | 250 | Melting Bocchi | 37.1% | 36.4-38.0 | Social Anxiety (3/4) | escape-scroll (1) | discharge, growl, protect, thunder-shock (3) |
 | 251 | Konohamaru | 37.0% | 35.0-38.6 | Will of Fire (2/4) | swift-sandals (1) | air-slash, hurricane, quick-attack, substitute (3) |
-| 252 | Homura | 36.8% | 33.4-43.8 | Repeated Time (2/4) | field-anchor (1) | flash-cannon, future-sight, magnet-bomb, steel-beam (2) |
+| 252 | Homura | 48.4% | 47.2-49.2 | Time Stop Shield (4/4) | battle-coat (4) | bullet-punch, future-sight, magnet-bomb, flash-cannon or steel-beam (2) |
 | 253 | Kid Goku | 36.8% | 36.0-37.4 | Big Eater (3/4) | none (2) | headbutt, iron-tail, mega-punch, quick-attack (3) |
 | 254 | Baymax | 36.1% | 35.5-36.7 | Healthcare Companion (4/4) | none (3) | iron-defense, slam, spark, tackle (2) |
 | 255 | Toga | 35.9% | 33.7-37.6 | Crush (3/4) | panacea-leaf (2) | leech-life, night-slash, poison-jab, sucker-punch (1) |

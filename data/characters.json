@@ -9250,7 +9250,7 @@
     "abilities": [
       {
         "name": "Time Stop Shield",
-        "text": "Her first move each time she enters battle goes first.",
+        "text": "Her first move each time she enters battle goes first. Her quick (priority) moves do 1.5x.",
         "like": "Quick Draw"
       },
       {

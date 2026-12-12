@@ -359,7 +359,7 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
    2. Pain and Aizen: done 2026-12-12. Their Calm Mind wears off after 3 turns (Pain 80.4 → 67.6, Aizen 77.9 → 71.4). Poseidon: done 2026-12-12, his Swords Dance (Silent Rage) gives +1 Power instead of +2 (`swords-dance-p1`). Gojo: no change (r, 2026-12-12), about 62% picked with about 1.1 one-shots per battle.
    3. Ultra Instinct Goku and Jin-woo: no change (r, 2026-12-12), about 66% and 65%.
    4. Juvia's Rain Woman also halving physical damage (Water field), once it repeats on fresh seeds.
-   5. Weak legendaries (Blackbeard, Pucci, Homura, Arima): buff candidates (the opener test cleared the draft AI).
+   5. Weak legendaries: Homura done 2026-12-12 (Time Stop Shield also gives her quick moves 1.5x, Time Stop Barrage 4 uses: 36 → 48%). Still to do: Blackbeard, Pucci, Arima.
    6. Kaido: the sim says average (54%), r's play says top. r plays him on `#play`, or names the team he wins with, so the sim can be checked against it.
    7. The TM/HM proposal, after the items above, since strong characters get no TMs.
 4. **One patch at a time.** Per decision: one PR, before and after numbers on 2+ seeds, the changed character re-fitted against a control re-fit (a re-fit alone moves a character about 3 points). After every 3-5 accepted changes: refresh the books, rerun the roster baseline (plain 300k on 2 seeds, 12 chains), and save the per-character picked win rate table in balance-history so each patch can be compared with the last. A change is only done when nobody new has jumped more than about 5 points for a reason nobody intended.

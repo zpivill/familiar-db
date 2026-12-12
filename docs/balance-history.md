@@ -935,3 +935,5 @@ Homura combinations (same method):
 | A + Time Stop Barrage 8 uses | 48.6 | 0.32 | 3.41 |
 
 - 4 and 8 uses give the same win rate: she rarely lives long enough to use more than 3. Her short life (2.8 turns, KO'd in 90% of battles) is the limit.
+
+**Adopted (r, 2026-12-12): Homura A + 4 uses.** Time Stop Shield: "Her first move each time she enters battle goes first. Her quick (priority) moves do 1.5x." Time Stop Barrage: 3 → 4 uses. Books use the HAB4 re-fit (fit A in books 1-2, fit B in books 3-4): 48.4% picked, 0.35 one-shots per battle.

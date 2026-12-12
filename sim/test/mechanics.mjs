@@ -370,6 +370,12 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(ent('poseidon').learn.some(l => l.id === 'swords-dance-p1') && !ent('poseidon').learn.some(l => l.id === 'swords-dance'), 'Poseidon has the +1 Swords Dance');
   ok(data.moves.get('swords-dance-p1').fx.boosts[0].stats.pow === 1 && data.moves.get('swords-dance').fx.boosts[0].stats.pow === 2, 'his gives +1, the normal one +2');
 }
+// Homura (r, 2026-12-12): Time Stop Shield also makes her quick moves do 1.5x; Time Stop Barrage has 4 uses.
+{
+  const ts = ent('homura').abilities.find(a => a.name === 'Time Stop Shield').ab;
+  ok(ts.quickDraw && ts.atk.some(w => w.priority && w.mult === 1.5), 'Time Stop Shield: first move goes first, quick moves do 1.5x');
+  ok(data.moves.get('time-stop-barrage').pp === 4, 'Time Stop Barrage has 4 uses');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 console.log('all passed');

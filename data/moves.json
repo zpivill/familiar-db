@@ -6015,7 +6015,7 @@
       "size": "signature",
       "power": 120,
       "accuracy": 100,
-      "pp": 3,
+      "pp": 4,
       "priority": 1,
       "effect": "Goes first. Can't be stopped by Protect.",
       "signature": true,
