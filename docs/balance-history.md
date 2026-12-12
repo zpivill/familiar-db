@@ -936,3 +936,50 @@ Legendary median picked: 54.0%. Overall share of first hits that KO stays 14-15%
 - **Gojo:** without Nasty Plot he falls to 44.8%, well under the median. The +1 version keeps him at 49.3% with 0.37 one-shots. Smaller cuts (Energy 135, Purple 120 or a charge turn) leave him at 1.1-1.3 one-shots.
 - **Noise:** the two controls differ by 4.6 points for Gojo (68.4 vs 63.8: different fits), so Gojo's smaller options are inside that swing.
 - Aizen was not re-checked: the other session is testing a Calm Mind nerf for all learners instead.
+
+## Roster scan on today's data (2026-12-12), nothing changed in data
+
+Data, sim and books from `claude/brave-hopper-8k4ufi` at 5d88e21 (Lelouch L3, Pain and Aizen's Calm Mind wearing off after 3 turns, Poseidon's +1 Swords Dance, Homura's buff, Move Threads and Field Skills merged; mechanics check passes there). Rust sim, comp, bring 8, Vitality x3, every form, the 4 books from that commit. Plain 300k on seeds 1-4, 12 meta chains (seeds 31-42). One-shots counted with the same scratch counter as the 2026-12-09 Poseidon/Gojo entry. Seeds 1-2 and 3-4 agree within 1.2 points for every character below.
+
+**Tier medians (final forms, no gags):** first-route 38.5, pre-mid 45.0, mid 49.4, post-mid 53.9, pseudo 61.2, mythical 44.1, legendary 54.6. One-shots: 13.9% of first hits on a full-Vitality foe KO it (target about 15%).
+
+**Strongest** (picked, rank of 257, over tier median, meta teams of 72)
+
+| character | tier | 9 Dec | today | over tier | meta teams | one-shots / battle |
+|---|---|---|---|---|---|---|
+| Aizen | legendary | 77.3 (2) | 71.2 (1) | +16.6 | 12 | 0.31 |
+| Pain | legendary | 72.9 (3) | 67.3 (2) | +12.7 | 20 | 0.22 |
+| Ultra Instinct Goku | pseudo | 65.9 (6) | 67.1 (3) | +5.9 | 17 | |
+| Shadow Monarch Jin-woo | pseudo | 65.4 (8) | 66.9 (4) | +5.7 | **48** (most) | |
+| Chainsaw Man Denji | pseudo | 65.7 (7) | 66.7 (5) | +5.5 | 40 | 0.50 |
+| Whitebeard | legendary | 64.6 (10) | 66.0 (6) | +11.4 | 3 | 0.70 |
+| Escanor, The One | post-mid | 62.8 (11) | 63.8 (8) | +9.9 | 7 | |
+| Demon Emperor Lelouch | pseudo | 83.7 (1) | 63.6 (9) | +2.4 | 14 | |
+| Gojo | legendary | 61.8 (14) | 63.0 (12) | +8.4 | 2 | **1.09** (only one above 1) |
+| Kaido | legendary | 59.4 (22) | 60.1 (20) | +5.5 | **27** (was 1) | 0.95 |
+| Poseidon | legendary | 68.0 (5) | 58.9 (25) | +4.3 | 1 (was 26) | 0.69 (was 1.21) |
+| Darkness | **first-route** | 58.2 (28) | 58.7 (26) | **+20.3** | 1 | 0 |
+| Mahito | mythical | 58.4 (27) | 58.4 (28) | +14.3 | 0 | |
+
+**Weakest for tier**
+
+| character | tier | 9 Dec | today | under tier |
+|---|---|---|---|---|
+| Blackbeard | legendary | 38.2 | 37.9 (240) | -16.7 |
+| Pucci | legendary | 39.3 | 38.5 (232) | -16.1 |
+| Arima | legendary | 42.1 | 42.1 (195) | -12.5 |
+| Shinra, Bansho Man | pseudo | 51.0 | 51.3 (82) | -9.9 |
+| Takemichi | mid | | 40.0 (216) | -9.4 |
+| Megumin | post-mid | | 44.6 (166) | -9.3 |
+| Toga | mythical | 36.3 | 36.0 (254) | -8.0 |
+| Homura | legendary | 37.1 | 48.4 (121) | -6.2 (buff worked: +11) |
+
+**What it shows**
+
+- **Today's decisions did what they were meant to.** Lelouch is no longer on every top team (72 to 14 of 72; 63.6%, near the pseudo median). Poseidon's one-shots fell from 1.21 to 0.69 a battle and he is now at the legendary median. Pain and Aizen lost 5-6 points and their one-shots fell to 0.2-0.3. Homura rose 11 points.
+- **Aizen and Pain are still the top two by picked rate** (+17 and +13 over the legendary median), but no longer dominate meta teams (12 and 20 of 72).
+- **The meta now spreads across pseudos:** Jin-woo (48), Denji (40), Naruto (38). Meta counts swing a lot between runs, but these three repeat on both seed halves (Jin-woo 24 and 24 of 36, Denji 22 and 18, Naruto 20 and 18).
+- **Kaido is now often on top teams (27 of 72), which matches r's play.** He was on 1 of 72 before today's changes, so the shift comes from the meta around him (Lelouch and Poseidon nerfed), not from his own data.
+- **Gojo is the only character above 1 one-shot per battle** (1.09), just over the line, as r decided to leave him.
+- **Darkness (first-route, 340 total) wins 58.7% when picked, rank 26.** She was the same on 9 Dec (58.2), so not new, but the earlier scans missed her. She does almost no damage (0.04 of a foe's Vitality a turn); her book build is a Masochist wall with Decoy (redirection, priority 2) and Shore Up, so her partners do the winning. The rules say first-routers can't be overpowered; worth a look.
+- **Still weak:** Blackbeard, Pucci, Arima (legendary, 38-42%) and Shinra's last form. Toga is the weakest mythical.
