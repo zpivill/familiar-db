@@ -51,8 +51,8 @@ const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // Story fields (the game's StoryService): id = the event's flag and scene id, needs = flags that must be
 // set first, goal = the quest tracker line, target = the Studio part the marker points at and that starts
 // the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target.
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, sets, steps, t, n, when, where, who, lines }) =>
-  ({ id, needs: needs || [], goal, target, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, lines: lines || [] }));
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, sets, steps, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, recap, lines: lines || [] }));
 {
   const flags = new Set();
   for (const e of events) {
