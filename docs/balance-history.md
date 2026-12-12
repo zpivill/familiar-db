@@ -850,3 +850,39 @@ Both moves give +1 (1.5x) instead of +2 (2x). The 51 forms whose books use eithe
 
 - It fixes Poseidon and Gojo's one-shots, but it also drops Black Frieza and Ainz, who were at the legendary median (54), 10-11 points below it. Tier medians stay within 0.7.
 - Not adopted unless r chooses it. A per-character change (Poseidon only) avoids the side effects.
+
+### Timed setup boosts: 2 turns vs 3 turns (2026-12-12)
+
+r's idea: a setup move's boost lasts only N turns after use (used on turn 2 with 2 turns, it works on turns 3-4 and is gone at the start of turn 5). Tested in the scratch Rust sim only (`boostTurns`); the real sims don't have it. Control is the setup +1 table's control, 4 seeds of 300k after re-fit (2 fits, chains 81-86, `--per=2000`).
+
+Three characters only (Pain, Aizen, Poseidon; Calm Mind / Swords Dance timed):
+
+| | control | 2 turns | 3 turns |
+|---|---|---|---|
+| Pain | 80.4 (0.89) | 71.2 (0.10) | 67.6 (0.23) |
+| Hogyoku Aizen | 77.9 (1.08) | 72.8 (0.24) | 71.4 (0.30) |
+| Poseidon | 67.8 (1.21) | 53.1 (0.47) | 56.2 (0.88) |
+
+At 2 turns no fit kept the setup move. At 3 turns Poseidon kept Swords Dance in both fits, Pain kept Calm Mind in 1 of 2, Aizen in none.
+
+Global: all 8 attack setup moves (Swords Dance, Nasty Plot, Calm Mind, Bulk Up, Work Up, Shift Gear, Autotomize, Quiver Dance) timed, 108 learners re-fitted:
+
+| | control | 2 turns | 3 turns |
+|---|---|---|---|
+| first hit on a full-HP foe KOs it | 14.8% | 10.3% | 11.3% |
+| re-fitted forms still using a setup move (both fits / one / none) | | 25 / 27 / 56 | 30 / 40 / 38 |
+| mean change of the 108 | | -0.9 | -0.5 |
+| Pain | 80.4 | 75.1 | 77.3 |
+| Hogyoku Aizen | 77.9 | 73.7 | 72.8 |
+| Poseidon | 67.8 | 55.8 | 51.9 |
+| Shinfuku Gojo | 62.4 | 45.3 | 53.8 (0.91 one-shots) |
+| Ainz Ooal Gown | 53.1 | 37.2 | 39.6 |
+| Black Frieza | 53.3 | 43.1 | 44.2 |
+| Adam Smasher | 51.1 | 38.7 | 36.2 |
+| Zebra | 58.0 | 65.9 | 66.5 |
+| tier medians (legendary / mythical / pseudo / post-mid / mid / pre-mid) | 54.6 / 43.0 / 47.4 / 51.6 / 47.8 / 43.5 | 54.0 / 42.5 / 46.7 / 52.3 / 47.9 / 42.8 | 53.5 / 42.3 / 46.6 / 51.5 / 48.1 / 43.5 |
+
+- Both cut one-shots. At 2 turns nobody is above 0.8 one-shots per battle; at 3 turns only Gojo (0.91).
+- 2 turns makes half the learners drop their setup move. 3 turns keeps the moves in use (only 38 of 108 drop it).
+- Both hit the same mid legendaries as setup +1 (Ainz, Black Frieza, Adam Smasher lose 10-15). Zebra gains about 8 because setup users fall.
+- Not adopted; waiting for r.
