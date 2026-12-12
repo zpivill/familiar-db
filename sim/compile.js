@@ -110,6 +110,7 @@ export function compileMove(m) {
     if (/Power doubles each turn it hits in a row/.test(s)) { fx.power = 'fury'; hit(); }
     if (/Power rises by 50 each turn it is used in a row/.test(s)) { fx.power = 'flux'; hit(); }
     if (/Resets if the user switches out/.test(s)) hit();
+    if ((mm = s.match(/The boost wears off after (\d) turns/))) { fx.boostTurns = +mm[1]; hit(); }
     if (/Power is higher the lower the user's Vitality/.test(s)) { fx.power = 'reversal'; hit(); }
     if (/Double power if an ally fainted last turn|Does 1.5x if an ally was knocked out last turn/.test(s)) { fx.power = /1.5x/.test(s) ? 'avenge15' : 'avenge'; hit(); }
     if (/Double damage if the target used an Energy move this turn/.test(s)) { fx.power = 'vsEnergy'; hit(); }
@@ -607,6 +608,7 @@ export function compileAbility(a) {
     }
     if (/^When (?:he|she) (?:is knocked out|faints)(?: from a hit)?, (?:the foe that did it|the attacker) loses 1\/4/.test(s)) { ab.faint.push({ op: 'aftermath', frac: 0.25 }); hit(); }
     if (/^When he is knocked out, all allies' stats rise by 1 and all foes' stats drop by 1/.test(s)) { ab.faint.push({ op: 'requiem' }); hit(); }
+    if (/^When he is knocked out, the ally beside him gets \+1 to all stats/.test(s)) { ab.faint.push({ op: 'requiemAlly' }); hit(); }
     if (/^When he faints, the ally that replaces him gets \+1 Power and \+1 Energy/.test(s)) { ab.faint.push({ op: 'nextBoost', stats: { pow: 1, ene: 1 } }); hit(); }
     // --- switching out ---
     if ((mm = s.match(/^(?:Heals|He heals|She heals) (1\/3)(?: of (?:his|her) max Vitality)? when (?:he|she) switches out/))) { ab.regenerator = 1 / 3; hit(); }

@@ -344,10 +344,37 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(seen[0] === 'None' && seen[1] === 'Fire Dragon Slayer', 'Hidden builds: an ability shows once it absorbs a hit', seen.join(' > '));
 }
 
+// Zero Requiem (r, 2026-12-09, option L3): only Demon Emperor Lelouch has it, and it boosts only the ally beside him.
+{
+  const ab = k => data.entrants.find(e => e.key === k).abilities.map(a => a.name);
+  ok(!ab('lelouch').includes('Zero Requiem') && !ab('lelouch/2').includes('Zero Requiem'), 'Lelouch and Zero have no Zero Requiem');
+  const zr = data.entrants.find(e => e.key === 'lelouch/3').abilities.find(a => a.name === 'Zero Requiem');
+  ok(zr && zr.ab.faint.some(o => o.op === 'requiemAlly') && !zr.ab.faint.some(o => o.op === 'requiem'), 'Demon Emperor Zero Requiem boosts the ally beside him');
+}
 // Sound moves are found by name: Zebra's Thunder Noise (Hurricane) is one, so Sound Knocking boosts it.
 {
   const zebra = data.entrants.find(e => e.key === 'zebra');
   ok(zebra.learn.find(l => l.id === 'hurricane').flags.sound, 'Thunder Noise counts as a sound move');
+}
+// Timed Calm Mind (r, 2026-12-12): Pain and Aizen's boost wears off at the end of the 3rd turn after use.
+{
+  for (const k of ['pain', 'aizen']) {
+    const l = ent(k).learn.find(l => l.id === 'calm-mind-t3');
+    ok(l && data.moves.get('calm-mind-t3').fx.boostTurns === 3 && !ent(k).learn.some(l => l.id === 'calm-mind'), `${k} has the 3-turn Calm Mind`);
+  }
+  const B = battle([build('pain', ['calm-mind-t3', 'psyshock'], 'Preta Path')], [build('tanjiro', ['headbutt'], 'None')], 3);
+  ok(logHas(B, /boost wears off/), 'the timed Calm Mind boost wears off');
+}
+// Poseidon's Swords Dance gives +1 Power (r, 2026-12-12); everyone else keeps +2.
+{
+  ok(ent('poseidon').learn.some(l => l.id === 'swords-dance-p1') && !ent('poseidon').learn.some(l => l.id === 'swords-dance'), 'Poseidon has the +1 Swords Dance');
+  ok(data.moves.get('swords-dance-p1').fx.boosts[0].stats.pow === 1 && data.moves.get('swords-dance').fx.boosts[0].stats.pow === 2, 'his gives +1, the normal one +2');
+}
+// Homura (r, 2026-12-12): Time Stop Shield also makes her quick moves do 1.5x; Time Stop Barrage has 4 uses.
+{
+  const ts = ent('homura').abilities.find(a => a.name === 'Time Stop Shield').ab;
+  ok(ts.quickDraw && ts.atk.some(w => w.priority && w.mult === 1.5), 'Time Stop Shield: first move goes first, quick moves do 1.5x');
+  ok(data.moves.get('time-stop-barrage').pp === 4, 'Time Stop Barrage has 4 uses');
 }
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }

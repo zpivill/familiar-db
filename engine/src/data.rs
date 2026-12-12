@@ -144,6 +144,7 @@ pub struct Fx {
     #[serde(default)] pub recharge: i32,
     #[serde(default)] pub nothing: bool,
     #[serde(default)] pub first_turn: bool,
+    #[serde(default)] pub boost_turns: i32,
     #[serde(default)] pub clear_hazards: Option<String>,
     #[serde(default)] pub yawn: bool,
     #[serde(default)] pub baton_pass: bool,

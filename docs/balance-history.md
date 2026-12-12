@@ -705,9 +705,253 @@ Same setup as above, on data with the Thunder Noise fix. Giyu was re-fitted for 
 | G1: Vitality 80 to 90, Power 110 to 125 | 50.0% (97) | 4 of 8 | 37.8 (all 38.5) | 24.5 (all 37.8) |
 | G2: Water Hashira ("His Water moves do 1.2x.") replaces Calm Surface | 47.4% (128) | 1 of 8 | 34.5 (all 38.2) | 34.5 (all 36.9) |
 
-- **G1 makes Giyu better (+3 points) but not Water field.** He joins half the Water teams, and the team does no better under either AI.
+- **G1 makes Giyu better (+3 points) but not Water field.** He joins half the Water teams, and the team does no better under either AI. Correction (2026-11-16): a re-fit alone moves a character 3-4 points, so the +3 is inside re-fit noise. G1 is not shown to help Giyu either.
 - **G2 does little for Giyu:** only 1 of 2 fits picks Water Hashira (Demon Slayer Mark is about as good). The +9.5 under search is under the noise floor (one seed at 50, the others 25-35), the fast AI goes the other way, and Giyu was in only 1 of the 8 Water teams, so it isn't his doing.
 - **Together with the first pass:** 1.5x fields, a second setter and a better Water attacker all leave Water field where it was. The one member every Water team must bring and pick is Juvia (430 total, the only setter, forced to Rain Woman), so a stronger setter is the lever left untested.
+
+### Juvia options for Water field (2026-11-15), nothing changed in data
+
+Same setup, on data with the Thunder Noise fix: per option 8 fast chains (seeds 35-42, final round robin replayed by the fast AI), 2 plain batches and 4 search-checked chains (seeds 31-34), on the 4 averaged books with no re-fit. Juvia is id `cmvnn1tin`, the only Water field setter, so she is in every Water field team.
+
+| option | Juvia picked (rank) | Water field, fast (8 seeds) | Water field, search (4 seeds) |
+|---|---|---|---|
+| baseline | 50.2% (97) | 37.4 | 25.0 [31, 26, 28, 15] |
+| J1: Vitality 65 to 80, Energy 90 to 105, Speed 70 to 80 (430 to 470) | 52.8% (66) | 42.8 | 35.8 [38, 23, 44, 38] |
+| J2: Rain Woman also halves physical damage to her (Water Body folded in) | 50.2% (97) | 38.4 | 42.2 [35, 57, 58, 19] |
+| J3: J1 + J2 | 52.8% (66) | 43.8 | 39.2 [36, 41, 48, 32] |
+| J4: J3 + Giyu stats (G1) + Rudeus's Cumulonimbus + fields 1.5x | 52.8% (63) | 39.2 | 34.8 [35, 43, 38, 23] |
+
+All archetypes average about 38.5 in every row.
+
+- **Juvia is the first lever that moves Water field.** All four options lift it 10-17 points under the search AI, to about the archetype average, where 1.5x fields, a second setter and a Giyu buff moved nothing. Each single result is near the 15-point noise line (4 seeds, sd up to 16), so the claim rests on four options agreeing, and it needs fresh seeds before it counts as proven.
+- **Under the fast AI only the stat buff helps** (about +6, inside the noise); the ability change alone does nothing there.
+- **J2 is targeted:** her books pick Gray-sama!, so it changes her only as the forced field setter and her own win rate stays 50.2%. J1 lifts her to rank 66, which would make her the best pre-mid character (pre-mid median rank 175).
+- **J4's extras add nothing** over J3, in line with the earlier results for each of them.
+
+## Build book refresh (2026-11-16)
+
+The 4 books (engine/books/book-fit1..4.json, best-builds-avg.md) were re-fitted on current data (with the Thunder Noise fix). Each fit is against 3 new meta chains (200k, meta + archetype rounds, seeds 35-46) with `--per=2000`, and takes about 100 minutes on 4 cores. The average gain of the best build over a plain build per fit was +2.6, +2.3, +2.1 and +2.5.
+
+- **Fits agree with each other as well as before:** fit-vs-fit correlation is 0.91-0.95 (old 0.93-0.95) and the median range over 4 fits is 2.8 points (old 2.7). All 4 fits pick the same ability for 87 of 257 characters (old 91), the same item for 6 (old 5) and the same moves for 18 (old 29).
+- **Kept old entries for 3 characters.** The new fits gave Ainz Ooal Gown, Cosmic Boros and Adam Smasher builds that won fewer random games: 44.1 vs 54.0, 48.8 vs 55.7 and 47.4 vs 52.2 over 4 seeds. With their old entries back they score 53.0, 52.7 and 51.1, so the installed books keep them. The fit scores builds against meta teams, so it can pick a build that is worse in random teams. Check this after every refresh.
+- **Win rates, old vs installed books** (picked win rate, 300k random-team draft battles × 4 seeds). The changes repeat across seed pairs (correlation 0.95 between seeds 1-2 and 3-4, against 0.37 points of seed noise), so they come from the books. The mean change is 1.3 points, and 21 characters moved more than 3. Tier medians stay in order and move under 1.5 points.
+
+| character | old | new | why |
+|---|---|---|---|
+| Black Frieza | 42.4% (193) | 53.2% (62) | Ruthless + Nasty Plot (old book was the artifact the roster check flagged) |
+| Unlimited Blade Works Shirou | 43.1% (181) | 49.8% (96) | Hero of Justice, Swift + Steel Beam |
+| Sin Devil Trigger Vergil | 48.1% (120) | 54.0% (53) | Swords Dance |
+| Hybrid Kaido | 53.6% (55) | 59.4% (22) | Thunder Bagua + Bulk Up |
+| Soul King Yhwach | 50.1% (98) | 54.8% (39) | Psychic + Foul Play, Last Thread |
+| Heian Sukuna | 51.9% (72) | 56.5% (35) | Reverse Cursed Technique, Swords Dance |
+| Pain | 78.5% (2) | 72.9% (3) | same build; field got stronger |
+| Sailor Moon | 65.1% (7) | 59.7% (21) | Crybaby |
+| Kurumi | 48.8% (112) | 44.2% (169) | City of Devouring Time |
+| Ultra Instinct Goku | 69.8% (5) | 65.9% (6) | same build |
+
+Top 3 now: Demon Emperor Lelouch 84.4%, Hogyoku Aizen 77.1%, Pain 73.1% (best-builds-avg). Lelouch remains the outlier, and Kaido's sim-vs-r gap shrinks (59.4%, rank 22).
+
+## Draft opener rule test (2026-12-09): no change
+
+Question from the roster pass: the draft leads legendaries 77-95% of the time, and weak ones (Blackbeard, Pucci, Homura) win about 35% leading vs 46-48% not. Is the draft's lead choice hurting them?
+
+- **The lead-vs-not gap is a counting effect.** On the refreshed books (300k, seed 1), every tier shows it: legendary 55.6 leading vs 57.5 not, post-mid 48.9 vs 53.0, mid 42.4 vs 49.8. So it doesn't show the lead choice is wrong.
+- **A/B test** (scratch build only): side A's draft takes a penalty per legendary/mythical in its lead pair and side B drafts as now. Side A win rate, 300k × 2 seeds, refreshed books:
+
+| side A lead rule | seed 1 | seed 2 |
+|---|---|---|
+| as now (control) | 49.4 | 49.5 |
+| penalty 0.15 | 49.3 | 49.5 |
+| penalty 0.4 | 49.7 | 49.6 |
+| never lead a legendary (penalty 2) | 48.9 | 48.9 |
+| bonus 0.3 for legendary leads | 49.4 | 49.2 |
+
+- **Conclusion:** no lead rule beats the current one by more than noise (±0.2), and banning legendary leads costs 0.5. The draft AI is left as is. Weak legendaries (Blackbeard, Pucci, Homura, Arima) are weak for their own reasons, so they go to r's queue as buff candidates.
+
+### Juvia options re-checked on the refreshed books (2026-12-09): no change
+
+Same options as 2026-11-15, on fresh seeds and the refreshed books (75edf16): per option 4 search-checked chains (seeds 61-64, `--check=2000`), 4 more fast chains (65-68) and 2 plain batches. Data patched in a scratch copy only.
+
+| option | Juvia picked (rank) | Water field, fast (8 seeds) | Water field, search (4 seeds) |
+|---|---|---|---|
+| baseline | 50.6% (89) | 34.4 (all 36.8) | 33.8 [26, 37, 46, 26] (all 38.7) |
+| J1: Vit 65→80, Ene 90→105, Spe 70→80 | 54.3% (49) | 32.2 (all 34.7) | 27.5 [16, 46, 17, 31] (all 37.8) |
+| J2: Rain Woman also halves physical damage | 50.6% (89) | 32.4 (all 36.8) | 23.5 [20, 17, 29, 28] (all 37.4) |
+| J3: J1 + J2 | 54.3% (49) | 32.9 (all 35.1) | 28.8 [36, 41, 26, 12] (all 38.5) |
+
+- **The 2026-11-15 result doesn't repeat.** On the new books the baseline Water field is 33.8 under search (was 25.0), within 5 points of the archetype average, and no Juvia option lifts it. Water field is not clearly weak any more, so Juvia stays as she is.
+- J1 still lifts Juvia herself by about 4 points (rank 89 to 49), but that is a Juvia buff, not a Water field fix.
+
+## One-shot KOs and Vitality x3 (2026-12-09)
+
+r: "in game play i dont want the character hit in one shot and die in same level ... one-shot can happen but not that much." Measured with a scratch build of the Rust sim that counts KOs from full Vitality in one hit (one attack on a foe at full Vitality that faints it). Refreshed books, all at level 50, 300k competitive draft battles, seed 1:
+
+| Vitality | first hit on a full-Vitality foe KOs it | one-shots as a share of KOs | turns per battle |
+|---|---|---|---|
+| x1 | 43.6% | 44.0% | 6.3 |
+| x2 (old Play default) | 24.3% | 25.2% | 8.3 |
+| x3 | 15.1% | 16.4% | 10.5 |
+
+At x3, per tier, the chance a full-Vitality character dies to the first hit is: legendary 5.5%, mythical 10.1%, pseudo 15.0%, post-mid 14.8%, mid 17.3%, pre-mid 17.9%, first-route 24.8%, starter 19.1%.
+
+- **Most one-shots per battle:** Poseidon 1.21, Shinfuku Gojo 1.08, Hogyoku Aizen 1.04, Hybrid Kaido 0.93, Pain 0.81, Saitama 0.72, Whitebeard 0.67.
+- **Easiest to one-shot** (share of first hits that KO): Yamcha 50%, Konohamaru 41%, Deku 39%, Kita 38%, Hanataro 37%, Kid Goku 37%, Mikasa 34%.
+
+**Decided by r (2026-12-09):** the game uses Vitality x3. It is now `COMPETITIVE.hpScale` in sim/rules.js and the default on the Play and Simulator pages, and a Vitality saved in Play before this resets once to x3. The balance runs already used x3, so no results change. Target: one-shots about 15% overall and no character above about 1 per battle. Poseidon and Gojo are the outliers to look at, and Aizen is covered by the Calm Mind decision.
+
+## Lelouch: Zero Requiem L3 (decided by r, 2026-12-09)
+
+r chose option L3 from the roster scan (re-fit numbers: Demon Emperor Lelouch 84.6% to 64.0%, Zero 69.0% to 43.4%, meta teams 47 to 15 of 48). Zero Requiem now belongs to Demon Emperor Lelouch only, as a form-level ability (`stages[2].abilities`): "When he is knocked out, the ally beside him gets +1 to all stats." Lelouch and Zero keep Geass and Weak Body. The new op `requiemAlly` is in sim/compile.js, sim/battle.js and engine/src/battle.rs, with a mechanics check. Parity is identical. The 3 Lelouch entries were taken out of the 4 books until their re-fit is installed (the old entries name an ability Lelouch and Zero no longer have).
+
+### Lelouch L3 re-fit installed (2026-12-09)
+
+The 3 Lelouch forms were re-fitted on the L3 data (2 fits, `--only=lelouch,lelouch/2,lelouch/3`, 3 new meta chains each, seeds 71-76, `--per=2000`; fit A in books 1-2, fit B in books 3-4). Both fits give Demon Emperor Zero Requiem, Flash Cannon, Dark Pulse, Hex and Encore (Focus Seal / Type Emblem Dark). Plain 300k, seeds 1-2:
+
+| | before | after L3 |
+|---|---|---|
+| Demon Emperor Lelouch | 83.8% (1) | 63.4% (10) |
+| Zero | 68.8% (4) | 44.8% (164) |
+| Lelouch | 44.9% (162) | 40.0% (218) |
+
+This matches the roster scan's 64.0 / 43.4. No other character moved more than 2 points. Top now: Aizen 78.0, Pain 73.2, Poseidon 67.7, UI Goku 67.0. best-builds-avg.md was regenerated.
+
+### Calm Mind: "Energy only" tested (2026-12-09), not adopted
+
+r asked whether Calm Mind itself can be nerfed. CM1, Calm Mind raising Energy only (no Will), plain 300k on 2 seeds with no re-fit: Aizen 77.8 to 75.0 (one-shots per battle 1.05 to 0.86), **Pain 73.7 to 73.5**, Ten-Tails Obito 49.7 to 46.2, the other 19 learners within ±1.3. Pain gains nothing from Will (Preta Path already turns Energy hits into healing), so the move nerf misses him and hurts Obito. Lean stays: Pain and Aizen lose Calm Mind (about 65-70%), and the other 20 learners keep it.
+
+## Pain and Aizen options, and setup moves at +1 (2026-12-09)
+
+Data from 4ab1bc3 (Lelouch L3) in scratch copies. The scratch Rust sim adds a once-per-battle move flag, a "foe facing him is Confused" entry and the one-shot counter. Pain and Aizen were re-fitted for every option (2 fits, `--only=pain,aizen`, chains 81-86, `--per=2000`), then plain 300k on 4 seeds. In the control, Pain's ability is unchanged, yet he reads 79.6-82.2 across runs, so re-fit noise is about ±2-3.
+
+| option | Pain picked | Aizen picked | one-shots per battle (Pain / Aizen) |
+|---|---|---|---|
+| control re-fit | 80.4 | 77.9 | 0.89 / 1.08 |
+| A: both lose Calm Mind | 70.8 | 75.0 | 0.10 / 0.33 |
+| A + H (Kyoka Suigetsu confuses only the foe facing him) | 74.2 | 70.4 | 0.15 / 0.36 |
+| G: Preta Path is immunity without healing | 79.6 | (79.5) | 0.89 / - |
+| E: Aizen's Calm Mind once per battle | (82.2) | 77.4 | - / 0.23 |
+| H alone | (82.1) | 77.6 | - / 1.08 |
+| G + E | 81.5 | 78.6 | 0.75 / 0.51 |
+
+- Only losing Calm Mind lowers their win rates. G and H alone do nothing. E cuts Aizen's one-shots to a fifth but not his win rate.
+- With A + H, both land at about 70-74% with low one-shot counts.
+
+### Swords Dance and Nasty Plot at +1 for every learner (r's idea, 2026-12-09)
+
+Both moves give +1 (1.5x) instead of +2 (2x). The 51 forms whose books use either were re-fitted (2 fits, chains 81-86, `--per=2000`) and compared with the control above, 4 seeds. Overall first-hit KO share went from 14.8% to 13.1%.
+
+| | before | after | one-shots per battle |
+|---|---|---|---|
+| Poseidon | 67.8 | 59.9 | 1.21 → 0.69 |
+| Shinfuku Gojo | 62.4 | 49.2 | 1.09 → 0.46 |
+| Black Frieza | 53.3 | 43.2 | 0.59 → 0.07 |
+| Ainz Ooal Gown | 53.1 | 41.8 | 0.54 → 0.03 |
+| other 47 learners | | mean -0.6, median 0.0, all within ±4.3 | |
+
+- It fixes Poseidon and Gojo's one-shots, but it also drops Black Frieza and Ainz, who were at the legendary median (54), 10-11 points below it. Tier medians stay within 0.7.
+- Not adopted unless r chooses it. A per-character change (Poseidon only) avoids the side effects.
+
+### Timed setup boosts: 2 turns vs 3 turns (2026-12-12)
+
+r's idea: a setup move's boost lasts only N turns after use (used on turn 2 with 2 turns, it works on turns 3-4 and is gone at the start of turn 5). Tested in the scratch Rust sim only (`boostTurns`); the real sims don't have it. Control is the setup +1 table's control, 4 seeds of 300k after re-fit (2 fits, chains 81-86, `--per=2000`).
+
+Three characters only (Pain, Aizen, Poseidon; Calm Mind / Swords Dance timed):
+
+| | control | 2 turns | 3 turns |
+|---|---|---|---|
+| Pain | 80.4 (0.89) | 71.2 (0.10) | 67.6 (0.23) |
+| Hogyoku Aizen | 77.9 (1.08) | 72.8 (0.24) | 71.4 (0.30) |
+| Poseidon | 67.8 (1.21) | 53.1 (0.47) | 56.2 (0.88) |
+
+At 2 turns no fit kept the setup move. At 3 turns Poseidon kept Swords Dance in both fits, Pain kept Calm Mind in 1 of 2, Aizen in none.
+
+Global: all 8 attack setup moves (Swords Dance, Nasty Plot, Calm Mind, Bulk Up, Work Up, Shift Gear, Autotomize, Quiver Dance) timed, 108 learners re-fitted:
+
+| | control | 2 turns | 3 turns |
+|---|---|---|---|
+| first hit on a full-HP foe KOs it | 14.8% | 10.3% | 11.3% |
+| re-fitted forms still using a setup move (both fits / one / none) | | 25 / 27 / 56 | 30 / 40 / 38 |
+| mean change of the 108 | | -0.9 | -0.5 |
+| Pain | 80.4 | 75.1 | 77.3 |
+| Hogyoku Aizen | 77.9 | 73.7 | 72.8 |
+| Poseidon | 67.8 | 55.8 | 51.9 |
+| Shinfuku Gojo | 62.4 | 45.3 | 53.8 (0.91 one-shots) |
+| Ainz Ooal Gown | 53.1 | 37.2 | 39.6 |
+| Black Frieza | 53.3 | 43.1 | 44.2 |
+| Adam Smasher | 51.1 | 38.7 | 36.2 |
+| Zebra | 58.0 | 65.9 | 66.5 |
+| tier medians (legendary / mythical / pseudo / post-mid / mid / pre-mid) | 54.6 / 43.0 / 47.4 / 51.6 / 47.8 / 43.5 | 54.0 / 42.5 / 46.7 / 52.3 / 47.9 / 42.8 | 53.5 / 42.3 / 46.6 / 51.5 / 48.1 / 43.5 |
+
+- Both cut one-shots. At 2 turns nobody is above 0.8 one-shots per battle; at 3 turns only Gojo (0.91).
+- 2 turns makes half the learners drop their setup move. 3 turns keeps the moves in use (only 38 of 108 drop it).
+- Both hit the same mid legendaries as setup +1 (Ainz, Black Frieza, Adam Smasher lose 10-15). Zebra gains about 8 because setup users fall.
+- Not adopted; waiting for r.
+
+**Adopted (r, 2026-12-12): 3-turn Calm Mind for Pain and Hogyoku Aizen only.** New move `calm-mind-t3` (same name and effect, plus "The boost wears off after 3 turns"), in the real JS and Rust sims. Their books use the T33 re-fit (fit A in books 1-2, fit B in books 3-4). Expected from the test above: Pain 67.6%, Aizen 71.4%, one-shots per battle 0.23 / 0.30. Checks: mechanics all passed, parity identical (200 and 1500 battles). The global timed boost is not adopted.
+
+### Poseidon: Swords Dance at 1.75x (r, 2026-12-12)
+
+A half-step Swords Dance for Poseidon only: one use gives 1.75x Power (two give 2.5x). Scratch Rust sim only (`halfStep`); the AI scores it as +1. Data from a1839c0 (Pain and Aizen on the 3-turn Calm Mind). Poseidon re-fitted in both rows (2 fits, chains 91-96, `--per=2000`), then 4 seeds of 300k.
+
+| Poseidon | picked | one-shots per battle |
+|---|---|---|
+| control (Swords Dance +2, re-fit on today's data) | 69.3 | 1.28 |
+| 1.75x, free re-fit | 54.2 | 0.49 |
+| 1.75x, kept in his control builds | 64.0 | 0.97 |
+| earlier: +1 for him only (roster session) | 54.5 | 0.61 |
+| earlier: 3-turn boost (T33) | 56.2 | 0.88 |
+
+- With 1.75x, both re-fits dropped Swords Dance, so the free re-fit row is really Poseidon without it. Kept in his builds, he lands at 64% and still about 1 one-shot per battle.
+- Not adopted; waiting for r.
+
+**Adopted (r, 2026-12-12): Poseidon's Swords Dance (Silent Rage) gives +1 Power, for him only** (`swords-dance-p1`). Re-fit on today's data (chains 91-96, fits 131/132), 4 seeds of 300k: **59.0%** (57.6-59.6), **0.69** one-shots per battle (control 69.3, 1.28). Both fits keep the move. Overall first hit on a full-HP foe KOs it: 13.9%.
+
+**Decided (r, 2026-12-12): no change for Shinfuku Gojo.** About 62% picked; his one-shots (about 1.1 per battle) are accepted.
+
+**Decided (r, 2026-12-12): no change for Ultra Instinct Goku and Shadow Monarch Jin-woo** (about 66% and 65% picked, under the 70% ceiling).
+
+### Homura buff options (2026-12-12)
+
+Homura (legendary) was 37.4% picked against a legendary median of 54.9. Her Power is 130, but her strong moves deal Energy damage. Four canon options, scratch data only. Homura re-fitted for each (2 fits, P1 chains 91-96, `--per=2000`), then 4 seeds of 300k. No TM moves.
+
+| option | picked | one-shots per battle |
+|---|---|---|
+| control re-fit | 36.1 | 0.07 |
+| A: Time Stop Shield also "Her quick (priority) moves do 1.5x" | **46.2** | 0.35 |
+| B: Time Stop Barrage 3 → 8 uses | 40.6 | 0.15 |
+| C: Rocket Launcher and Missile Truck physical (80 / 120) | 38.2 | 0.11 |
+| D: Devil Homura +2 instead of +1 | 35.2 | 0.05 |
+
+- Only A moves her much (+10). Fits kept Energy moves (Flash Cannon, Future Sight) even in C, so the Energy/Power mismatch is not her main problem.
+- Not adopted; waiting for r.
+
+Homura combinations (same method):
+
+| option | picked | one-shots per battle | Time Stop Barrage uses per battle |
+|---|---|---|---|
+| control | 36.1 | 0.07 | 1.69 |
+| A | 46.2 | 0.35 | 2.17 |
+| A + Time Stop Barrage 4 uses | 48.4 | 0.35 | 2.58 |
+| A + Time Stop Barrage 8 uses | 48.6 | 0.32 | 3.41 |
+
+- 4 and 8 uses give the same win rate: she rarely lives long enough to use more than 3. Her short life (2.8 turns, KO'd in 90% of battles) is the limit.
+
+**Adopted (r, 2026-12-12): Homura A + 4 uses.** Time Stop Shield: "Her first move each time she enters battle goes first. Her quick (priority) moves do 1.5x." Time Stop Barrage: 3 → 4 uses. Books use the HAB4 re-fit (fit A in books 1-2, fit B in books 3-4): 48.4% picked, 0.35 one-shots per battle.
+
+### Real-game check after the 2026-12-12 changes
+
+Real engine on the committed data and books (87f8e82), plain 300k on 4 seeds. Picked win rate, compared with the start of the day (control) and with the run before Homura's change (P1):
+
+| | start of day | before Homura | now (real game) |
+|---|---|---|---|
+| Pain | 80.4 | 67.7 | 67.3 |
+| Hogyoku Aizen | 77.9 | 71.4 | 71.2 |
+| Poseidon | 67.8 | 59.0 | 58.9 |
+| Homura | 36.4 | 37.4 | 48.4 (seeds 49.2 / 48.7 / 48.3 / 47.2) |
+| Shinfuku Gojo | 62.4 | 63.1 | 63.0 |
+
+- Matches the test results. Nobody else moved more than 3 points against the run before Homura's change. Tier medians moved at most 0.5.
+- Top 5 now: Aizen 71.2, Pain 67.3, Ultra Instinct Goku 67.1, Jin-woo 66.9, Chainsaw Man 66.7.
 
 ## TM/HM proposal tests (2026-11-15), nothing changed in data
 

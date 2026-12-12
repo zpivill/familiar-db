@@ -259,6 +259,7 @@ export function runBattle(data, teams, opts = {}) {
     }
     for (const op of a.faint) {
       if (op.op === 'requiem') { alive(m.side).forEach(x => addPending(x, { pow: 1, grd: 1, ene: 1, wil: 1, spe: 1 })); foesOf(m).forEach(f => boost(f, { pow: -1, grd: -1, ene: -1, wil: -1, spe: -1 }, m)); }
+      if (op.op === 'requiemAlly') { const x = allyOf(m); if (x) addPending(x, { pow: 1, grd: 1, ene: 1, wil: 1, spe: 1 }); }
       if (op.op === 'nextBoost') m.side.gift = { stats: op.stats };
     }
     alive(m.side).forEach(x => {
@@ -1017,7 +1018,12 @@ export function runBattle(data, teams, opts = {}) {
     if (fx.charged) u.vol.charged = true;
     // self and team boosts
     for (const b of fx.boosts || []) {
-      if (b.who === 'self') boost(u, b.stats, u);
+      if (b.who === 'self') {
+        const before = { ...u.boosts };
+        boost(u, b.stats, u);
+        // timed boost: the gain wears off at the end of turn (use turn + boostTurns)
+        if (fx.boostTurns > 0) STATS.forEach(k => { const d = u.boosts[k] - before[k]; if (d) (u.vol.timed ||= []).push([B.turn + fx.boostTurns, k, d]); });
+      }
       if (b.who === 'team') actives(u.side).forEach(x => { if (x === u || !abOf(x).loner) boost(x, b.stats, u); });
       if (b.who === 'ally') { const al = allyOf(u) || u; if (!abOf(al).loner) boost(al, b.stats, u); }
       if (b.who === 'incoming') u.side.gift = { stats: b.stats };
@@ -1067,6 +1073,10 @@ export function runBattle(data, teams, opts = {}) {
 
   // ---- end of turn ----
   function endTurn() {
+    for (const s of B.sides) for (const m of s.mons) {
+      if (!m.vol.timed?.length) continue;
+      m.vol.timed = m.vol.timed.filter(([exp, k, d]) => { if (exp > B.turn) return true; m.boosts[k] = Math.max(-6, Math.min(6, m.boosts[k] - d)); say(`${m.e.name}'s ${k} boost wears off`); return false; });
+    }
     for (const s of B.sides) {
       // delayed hits
       s.futures = s.futures.filter(f => {

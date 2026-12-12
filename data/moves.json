@@ -6015,7 +6015,7 @@
       "size": "signature",
       "power": 120,
       "accuracy": 100,
-      "pp": 3,
+      "pp": 4,
       "priority": 1,
       "effect": "Goes first. Can't be stopped by Protect.",
       "signature": true,
@@ -6203,6 +6203,28 @@
       "owner": "shigaraki",
       "form": 0,
       "source": "Touching the ground and decaying a whole city."
+    },
+    {
+      "id": "calm-mind-t3",
+      "name": "Calm Mind",
+      "type": "Time",
+      "category": "Status",
+      "size": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "Raises the user's Energy and Will by 1. The boost wears off after 3 turns."
+    },
+    {
+      "id": "swords-dance-p1",
+      "name": "Swords Dance",
+      "type": "Neutral",
+      "category": "Status",
+      "size": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "Raises the user's Power by 1."
     }
   ],
   "threads": [

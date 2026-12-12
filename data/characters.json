@@ -1563,7 +1563,7 @@
           },
           {
             "lv": 60,
-            "move": "swords-dance",
+            "move": "swords-dance-p1",
             "as": "Silent Rage"
           },
           {
@@ -8165,7 +8165,7 @@
           },
           {
             "lv": 60,
-            "move": "calm-mind",
+            "move": "calm-mind-t3",
             "as": "Human Path",
             "why": "Off-type (Time): reading souls."
           },
@@ -9479,7 +9479,7 @@
     "abilities": [
       {
         "name": "Time Stop Shield",
-        "text": "Her first move each time she enters battle goes first.",
+        "text": "Her first move each time she enters battle goes first. Her quick (priority) moves do 1.5x.",
         "like": "Quick Draw"
       },
       {
@@ -17169,6 +17169,24 @@
             "move": "destiny-bond",
             "as": "Zero Requiem Plan"
           }
+        ],
+        "abilities": [
+          {
+            "name": "Geass",
+            "text": "When he enters battle, the foe facing him must repeat its last move for 3 turns. Once per foe.",
+            "like": "entry Encore"
+          },
+          {
+            "name": "Weak Body",
+            "text": "His Power is halved, but his status moves go first (gag: he can't run 100 meters).",
+            "like": "Prankster with drawback"
+          },
+          {
+            "name": "Zero Requiem",
+            "text": "When he is knocked out, the ally beside him gets +1 to all stats.",
+            "like": "faint trigger (ally)",
+            "hidden": true
+          }
         ]
       }
     ],
@@ -17182,12 +17200,6 @@
         "name": "Weak Body",
         "text": "His Power is halved, but his status moves go first (gag: he can't run 100 meters).",
         "like": "Prankster with drawback"
-      },
-      {
-        "name": "Zero Requiem",
-        "text": "When he is knocked out, all allies' stats rise by 1 and all foes' stats drop by 1.",
-        "like": "faint trigger",
-        "hidden": true
       }
     ],
     "roles": [
@@ -20422,7 +20434,7 @@
           },
           {
             "lv": 50,
-            "move": "calm-mind",
+            "move": "calm-mind-t3",
             "as": "Thinking Ahead",
             "why": "Off-type (Time): he planned this for a hundred years."
           },

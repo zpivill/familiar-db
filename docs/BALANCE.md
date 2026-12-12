@@ -27,6 +27,7 @@ The results of earlier balance runs are in [balance-history.md](balance-history.
 r owns the game design. These rules come from r and they are not up for change without asking r.
 
 - **Decide balance changes together with r.** Don't change a character's stats, moves or abilities on your own. Run the numbers, then bring r two or three options with your lean and what each one does to the results. AI and tooling fixes (sim/ai.js, sim/draft.js, reports) can go ahead on their own, since they don't change the game, but say what they change in the results.
+- **After every change, test it in the real game before moving on** (r, 2026-12-12). Once a change is in data/ and the books: export, then plain 300k on 4 seeds with the real engine (`cd engine && ./target/release/familiar-sim 300000 comp <seed> --draft --hp=3 --forms=all --builds=books/book-fit1.json,...,books/book-fit4.json`), and report the changed character's picked win rate and anyone else who moved more than about 5 points against the previous run.
 - **Moves and abilities must fit canon.** A fan should recognise every signature move and ability as that character's, and you should be able to name the scene or trait it comes from. No generic filler. The only exception is a pure gag or a well-known funny trait (for example Kaido's Drunk ability). If a balance fix needs a new tool on a character (a barrier, redirection, speed control), only give it where the anime backs it.
 - **Renamed moves keep their generic name.** Only very basic moves are reused without a rename. Every renamed move shows its generic move in brackets in the UI, for example "Water Wheel (Waterfall)", so the power level is obvious. In data that's `"move": "waterfall", "as": "Water Wheel"` in a learnset.
 - **Hidden roles.** Each character has one or two dev roles (`roles` in characters.json: Attack, Support, Speed, Defence, Gimmick, Setter, Terrain, Buffer, Priority...). They describe intent for balancers and are never told to players in the game (they may show on the team site for now). Roles are intent, not locks: an attacking build of a support is fine.
@@ -93,6 +94,7 @@ All tunable numbers live in `sim/rules.js` (`RULES`, `COMPETITIVE`, `TRAINING`, 
 - **Stats:** `battleStat` in rules.js, Pokémon style. Without training every copy has IV 31 and no EVs or natures.
 - **Vitality multiplier (`hpScale`):** multiplies Vitality to make battles last longer. Page default is x1. Singles tests used x2. **Competitive balance runs use x3**, which gives about 10-11 turn battles and lets support moves matter (see history).
 - **Status effects** (type-linked, one at a time; Confuse stacks): Burn (Fire: halves physical damage, 1/16 chip), Freeze (Ice: can't act, 25% thaw a turn, max 3 turns), Stun (Lightning: 25% lose a turn, half Speed), Bleed (Blood: 1/16, 2/16, 3/16... growing), Curse (Spirit/Dark: Energy x0.5, Will x0.75), Sleep (1-3 turns), Confuse (Time/Wind: 2-5 turns, 1/3 self-hit). Own-type status immunity is on (Fire can't be Burned, etc).
+- **Stat stages:** +1 = 1.5x, +2 = 2x, up to ±6. Boosts last until the character switches out or is knocked out, except a move whose text says "The boost wears off after N turns" (`fx.boostTurns`): its gain is taken back at the end of turn (use turn + N), so it works for the N turns after use. Pain and Hogyoku Aizen's Calm Mind (`calm-mind-t3`) wears off after 3 turns (r, 2026-12-12).
 - **Fields** last 5 turns (8 with Field Anchor). Turn cap 100 (a draw) outside the competitive format.
 - **Choices Claude made that r hasn't confirmed:** the damage formula, IV 31, own-type status immunity, Curse strength, 5-turn fields. Ask r before treating them as final.
 
@@ -321,7 +323,7 @@ Balance (bring these to r, don't fix alone):
 
 r paused balancing on 2026-10-29 after the sim checks. Suggested way back in: (1) run each setting 2-3 times and compare, (2) look at Protect-ignoring signatures that one-shot setters, (3) hand-play combo teams on `#play`.
 
-### Status and handoff (2026-10-31)
+### Status and handoff (2026-10-31, plan added 2026-11-15)
 
 **r's stance:** no character changes until the simulated data is trustworthy. Character changes come last. A separate thread is working on trustworthy data. The options tested on 2026-10-30 (balance-history, "Character options tested") are on hold.
 
@@ -346,7 +348,28 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 - Options doc for r: https://claude.ai/artifact/YSWfFQyc2yj3cruogWtddL
 - Play the books with `familiar-sim ... --builds=books/book-fit1.json,books/book-fit2.json,books/book-fit3.json,books/book-fit4.json` (from engine/ or the unzipped folder). Re-fit with `--optimize` after character, move, ability or item changes.
 
-**Balance pass 2026-11-07 (Zebra, All Might, Water field):** results and options in balance-history; nothing changed in data. All Might's edge is the ally boost on I Am Here!; Zebra is fine; Water field needs a better Water attacker, not a rule change. All wait on r, as above.
+**Balance pass 2026-11-07 to 2026-11-15:** results and options are in balance-history; the only game change is Zebra's Thunder Noise counting as a sound move (r, 2026-11-09). All Might's edge is the ally boost on I Am Here! (r chose to leave him). Zebra and Giyu need nothing. Water field is held back by its setter: a sturdier Juvia is the first option that lifts it (needs fresh seeds). Three sessions worked in parallel: this one (branch `claude/brave-hopper-8k4ufi`), a whole-roster scan (`claude/roster-balance-scan`) and a TM/HM design proposal (`claude/tm-hm-design`, `docs/TM-HM.md`). Their branches are not merged; r decides when.
+
+**Plan for future balance** (written 2026-11-15; update it as steps finish):
+
+1. **Refresh the build books first.** Done 2026-11-16 (balance-history, "Build book refresh"). Next: re-check the main claims once on the new books (Lelouch, Pain, Juvia/Water field). A fit takes about 100 minutes on 4 cores, so run one fit per background job. A fit can pick a build that wins fewer random games than the old one (3 did, by 4-9 points), so after a refresh compare each changed character against its old entry and keep the better one.
+2. **Fix the tools before the characters.**
+   - Opener rule: done 2026-12-09, no change. Leaders win less than back-liners in every tier, and in an A/B test no lead rule beat the current one (balance-history, "Draft opener rule test").
+   - Pivot moves are under-valued by the fast AI (+4, or +18 under threat), so judge switch-out moves with the search AI.
+   - Report meta-team share only as always / often / rarely: counts swing 2-4x between runs with nothing relevant changed. Picked win rate is the steady number (±0.5).
+3. **Bring r the decisions one at a time, biggest first.** Each has tested options in balance-history:
+   1. Demon Emperor Lelouch (86%): Zero Requiem. Option "replacement gets +1 Power and Energy" gives about 58%.
+   2. Pain and Aizen: done 2026-12-12. Their Calm Mind wears off after 3 turns (Pain 80.4 → 67.6, Aizen 77.9 → 71.4). Poseidon: done 2026-12-12, his Swords Dance (Silent Rage) gives +1 Power instead of +2 (`swords-dance-p1`). Gojo: no change (r, 2026-12-12), about 62% picked with about 1.1 one-shots per battle.
+   3. Ultra Instinct Goku and Jin-woo: no change (r, 2026-12-12), about 66% and 65%.
+   4. Juvia's Rain Woman also halving physical damage (Water field), once it repeats on fresh seeds.
+   5. Weak legendaries: Homura done 2026-12-12 (Time Stop Shield also gives her quick moves 1.5x, Time Stop Barrage 4 uses: 36 → 48%). Still to do: Blackbeard, Pucci, Arima.
+   6. Kaido: the sim says average (54%), r's play says top. r plays him on `#play`, or names the team he wins with, so the sim can be checked against it.
+   7. The TM/HM proposal, after the items above, since strong characters get no TMs.
+4. **One patch at a time.** Per decision: one PR, before and after numbers on 2+ seeds, the changed character re-fitted against a control re-fit (a re-fit alone moves a character about 3 points). After every 3-5 accepted changes: refresh the books, rerun the roster baseline (plain 300k on 2 seeds, 12 chains), and save the per-character picked win rate table in balance-history so each patch can be compared with the last. A change is only done when nobody new has jumped more than about 5 points for a reason nobody intended.
+5. **Keep the two-agent check.** One session measures and proposes; a second tries to break each claim on seeds the first did not use, and runs archetype claims under the search AI (`--check=2000`, 4+ seeds). It already overturned two claims (meta-team counts as evidence, and "Cosmic is the best type"). Disagreements go to r with both sides.
+6. **Targets to balance toward** (proposals until r confirms): no character above about 70% picked with its best build, or on nearly every meta team; each tier's median inside its expected band, with legendaries above pseudos above post-mid; every archetype between about 30% and 50% under the search AI; and weak-for-tier fixed by canon tools, not raw stats.
+   - **One-shots (decided by r, 2026-12-09):** one-shots can happen, but not often. The game plays at Vitality x3 (`COMPETITIVE.hpScale`, Play page default), where about 15% of first hits on a full-Vitality character KO it (x2: 24%, x1: 44%). Targets: about 15% overall, and no character above about 1 one-shot per battle (now Poseidon 1.2, Gojo 1.1, Aizen 1.0). Method in balance-history, "One-shot KOs".
+7. **What only r can do:** hand-play combo teams on `#play` (Water field, Trick Room, Kaido), and confirm the unconfirmed defaults in section 3.
 
 **TM/HM proposal 2026-11-15:** [TM-HM.md](TM-HM.md) proposes 16 Move Threads (TMs) and 6 Field Skills (HMs), with who can learn what and sim tests. Proposal only, nothing changed in data; waits on r. `node sim/tm-check.mjs` checks the proposal against the learnsets, and with `--ranks=docs/tm-hm-ranks.json` against the tier ranking.
 
