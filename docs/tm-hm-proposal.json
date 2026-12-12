@@ -501,7 +501,7 @@
         "patrick": "Does not move (gag).",
         "juvia": "Only walks on rain while it is raining."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     },
     {
       "name": "Smelt",
@@ -516,7 +516,7 @@
         "rengoku": "Same: his flames don't melt rock.",
         "darkness": "Can't hit a thing."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     },
     {
       "name": "Updraft",
@@ -536,7 +536,7 @@
         "chiikawa-usagi": "Too small to ride.",
         "kon": "Too small to ride."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     },
     {
       "name": "Jack-in",
@@ -549,7 +549,7 @@
         "zenitsu": "Faints first.",
         "bocchi": "Melts first (form 1)."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     },
     {
       "name": "Lantern",
@@ -562,7 +562,7 @@
         "darkness": "Light type by faith only; she gives off no light.",
         "light-yagami": "Light in name only (gag)."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     },
     {
       "name": "Slip",
@@ -575,7 +575,7 @@
         "hinata": "Blood type for stamina only; he is afraid of the dark (gag).",
         "soma": "A cook. No."
       },
-      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
+      "rule": "One Field Skill per familiar, shown on its status screen, swapped for free from the device (r, 2026-12-12)."
     }
   ],
   "dropped": [
@@ -601,7 +601,8 @@
     "2026-12-12": [
       "Names: Move Thread (TMs), Field Skill (HMs)",
       "Move Threads are reusable: one copy of each, unlimited uses",
-      "Field Skills use no move slot; each familiar learns one Field Skill its type allows, shown on its status screen"
+      "Field Skills use no move slot; each familiar learns one Field Skill its type allows, shown on its status screen",
+      "A familiar can swap its Field Skill for free from the device"
     ]
   }
 }

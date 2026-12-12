@@ -21,7 +21,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 
 ## 1. The short version
 
-- **Names (decided by r, 2026-12-12):** TMs are **Move Threads**, HMs are **Field Skills**: no move slot, and each familiar learns one, shown on its status screen (decided 2026-12-12).
+- **Names (decided by r, 2026-12-12):** TMs are **Move Threads**, HMs are **Field Skills**: no move slot, and each familiar learns one, shown on its status screen, swapped for free from the device (decided 2026-12-12).
 - **In-world reason:** a Move Thread can only be stitched into a copy whose source data already holds that move. So a Move Thread never teaches anything new, it surfaces something the character did in its anime. That is r's canon rule, with a reason inside the world.
 - **Two readings:** a Move Thread is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Field Skills touch the device row.
 - **Rules:** reusable, one copy each (**decided by r, 2026-12-12**); the rest are leans: no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
@@ -143,7 +143,7 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 5. **Compatibility is by character and form,** hand-made, and passes the three tests in section 4. A later form keeps what an earlier form could learn.
 6. **Four bands** pace power: band 1 (Reykjavík, Hawaii) has nothing over 60 power; band 2 (Cape Town, Akihabara) up to 90; band 3 (Kyoto, Prague) tools and setup; band 4 (the summit road) Time moves and the 120-power move.
 7. **Never sold for money.** Rewards, pickups and in-game shops only.
-8. **Field Skills use no move slot** (decided by r, 2026-12-12). Badges unlock them; each familiar learns **one** Field Skill its type allows, shown on its status screen. Each city's Frays hold that city's types, so the player can always find one.
+8. **Field Skills use no move slot** (decided by r, 2026-12-12). Badges unlock them; each familiar learns **one** Field Skill its type allows, shown on its status screen, and can swap it for free from the device. Each city's Frays hold that city's types, so the player can always find one.
 
 ## 4. The three tests every character-move pair must pass
 
@@ -545,7 +545,7 @@ Basic move: Neutral, 120 power, lowers the user's Guard and Will. For martial ar
 
 ## 8. Field techniques (the HM replacement)
 
-**Field Skills.** Six of them, one per Warden badge, each tied to that city's two types. **Decided by r, 2026-12-12:** they are **not battle moves** and take **no move slot**. A familiar **learns one Field Skill**, and only one, from those its type allows; it shows on the familiar's **status screen** ("Field Skill: Crossing"). So the player picks who carries each skill, and sees their own character do it (pillar 3).
+**Field Skills.** Six of them, one per Warden badge, each tied to that city's two types. **Decided by r, 2026-12-12:** they are **not battle moves** and take **no move slot**. A familiar **learns one Field Skill**, and only one, from those its type allows; it shows on the familiar's **status screen** ("Field Skill: Crossing"), and can be **swapped for free from the device**. So the player picks who carries each skill, and sees their own character do it (pillar 3).
 
 | # | Field Skill | Like | Unlocked by | Who can do it | What it does | What it opens |
 |---|---|---|---|---|---|---|
@@ -581,7 +581,7 @@ Basic move: Neutral, 120 power, lowers the user's Guard and Will. For martial ar
 **What Pokémon's HM problems teach, and how this avoids them:**
 
 - *The HM slave.* Solved: no move slot is used. The one-per-familiar limit (r's rule) brings back a light version on purpose: to have all six skills, six different familiars carry one each, so the team you travel with matters outside battle too.
-- *Getting stranded.* The reason HMs couldn't be forgotten. Solved: each city's Frays hold that city's two types (decided 2026-11-04 for City 1), so a familiar who can learn the city's Field Skill is always catchable right there. Open: whether a familiar can swap its Field Skill later (section 10).
+- *Getting stranded.* The reason HMs couldn't be forgotten. Solved: each city's Frays hold that city's two types (decided 2026-11-04 for City 1), so a familiar who can learn the city's Field Skill is always catchable right there. And a familiar can swap its Field Skill for free from the device (decided by r, 2026-12-12).
 - *Type variety.* A soft push to keep a mixed party: a mono-type team will meet doors it can't open yet. Lean: only optional areas need a type the player may lack; the main path needs only the skill of the city you are in.
 - *Battle balance.* None: they are not moves. Surf stays a normal learnset move for the seven characters who have it.
 
@@ -818,7 +818,7 @@ One at a time, in this order. Each has options and a lean.
 
 **Q3. Field Skills. Decided by r, 2026-12-12:** no move slot; each familiar learns **one** Field Skill, shown on its status screen.
 
-**Q3b. Can a familiar swap its Field Skill later?** Lean: yes, for free from the device, like relearning moves. Without it, a familiar who learned Crossing early could never take Lantern, and a player could lock themselves out.
+**Q3b. Can a familiar swap its Field Skill later? Decided by r, 2026-12-12: yes, for free, from the device**, like relearning moves, so nobody can lock themselves out.
 
 **Q4. The names. Decided by r, 2026-12-12:** Move Thread (TMs) and Field Skill (HMs). The six Field Skills keep their own names (Crossing, Smelt, Updraft, Jack-in, Lantern, Slip).
 
