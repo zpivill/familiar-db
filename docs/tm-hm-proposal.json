@@ -589,5 +589,12 @@
       "move": "surf, waterfall, air-slash, dark-pulse, night-slash, x-scissor, earth-power",
       "why": "Every character who fits already has it or a near-copy."
     }
-  ]
+  ],
+  "decided": {
+    "2026-12-09": "Protect Move Thread for every character except legendaries and mythicals",
+    "2026-12-12": [
+      "Names: Move Thread (TMs), Field Skill (HMs)",
+      "Move Threads are reusable: one copy of each, unlimited uses"
+    ]
+  }
 }

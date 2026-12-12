@@ -24,7 +24,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Names (decided by r, 2026-12-12):** TMs are **Move Threads**, HMs are **Field Skills** (field techniques that use no move slot).
 - **In-world reason:** a Move Thread can only be stitched into a copy whose source data already holds that move. So a Move Thread never teaches anything new, it surfaces something the character did in its anime. That is r's canon rule, with a reason inside the world.
 - **Two readings:** a Move Thread is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Field Skills touch the device row.
-- **Rules (lean):** reusable, one copy each; no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
+- **Rules:** reusable, one copy each (**decided by r, 2026-12-12**); the rest are leans: no TRs, no egg moves, no tutors at launch; free relearning from the device; four bands that pace power by city; never sold for money.
 - **List:** 16 Move Threads, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
 - **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Move Thread is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
 - **Kept off Move Threads for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
@@ -47,7 +47,7 @@ Each rule below says what the games did, what it does for balance and for the st
 
 - **Balance:** single-use doesn't make a strong move rarer in competitive play, it only makes it slower to get. In the story it does limit power: one Earthquake per run. Reusable TMs make trying a build free.
 - **Story:** a single-use TM feels like treasure and is often never used ("too good to spend"). A reusable one is used at once.
-- **Lean for Familiar: reusable, one copy of each.** Pillar 4 (depth to discover) needs cheap experiments, ranked play is planned, and the hard rule (no pay to win) means scarcity must never be something to sell. Getting each Move Thread once, as a story reward, keeps the treasure feeling. The Scarlet and Violet model (craft from stray drops) is the runner-up: it feeds the Fray loop but adds grind.
+- **Decided by r, 2026-12-12: reusable, one copy of each** (it was the lean). Pillar 4 (depth to discover) needs cheap experiments, ranked play is planned, and the hard rule (no pay to win) means scarcity must never be something to sell. Getting each Move Thread once, as a story reward, keeps the treasure feeling. The Scarlet and Violet model (craft from stray drops) is the runner-up: it feeds the Fray loop but adds grind.
 
 ### 2.2 TRs
 
@@ -136,7 +136,7 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 
 ### 3.3 The rules, in one list
 
-1. **Reusable.** One copy of each Move Thread per save, unlimited uses.
+1. **Reusable** (decided by r, 2026-12-12). One copy of each Move Thread per save, unlimited uses.
 2. **No second class** (no TRs), **no egg moves, no tutors at launch.**
 3. **Free relearning** from the device, anywhere outside battle: level-up moves and Move Threads already used.
 4. **A Move Thread is one more option for the four open slots.** The signature stays fixed.
@@ -814,7 +814,7 @@ One at a time, in this order. Each has options and a lean.
 
 **Q1. Who gets Protect? Decided by r, 2026-12-09: B.** Every character except legendaries and mythicals (91 characters), skipping Giyu and Mark Evans, whose signatures already block. The tests behind it are in 9.9.
 
-**Q2. Reusable Move Threads, one copy each?** Lean yes. The other option is Scarlet and Violet's: single-use, crafted from stray drops.
+**Q2. Reusable Move Threads, one copy each? Decided by r, 2026-12-12: yes (option A).** Each Move Thread is found once and teaches any number of familiars.
 
 **Q3. Field Skills with no move slot, usable by any party familiar of the right type?** Lean yes. The other option is Pokémon's old HMs (a move in a slot that can't be forgotten).
 
