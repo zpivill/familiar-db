@@ -937,3 +937,18 @@ Homura combinations (same method):
 - 4 and 8 uses give the same win rate: she rarely lives long enough to use more than 3. Her short life (2.8 turns, KO'd in 90% of battles) is the limit.
 
 **Adopted (r, 2026-12-12): Homura A + 4 uses.** Time Stop Shield: "Her first move each time she enters battle goes first. Her quick (priority) moves do 1.5x." Time Stop Barrage: 3 → 4 uses. Books use the HAB4 re-fit (fit A in books 1-2, fit B in books 3-4): 48.4% picked, 0.35 one-shots per battle.
+
+### Real-game check after the 2026-12-12 changes
+
+Real engine on the committed data and books (87f8e82), plain 300k on 4 seeds. Picked win rate, compared with the start of the day (control) and with the run before Homura's change (P1):
+
+| | start of day | before Homura | now (real game) |
+|---|---|---|---|
+| Pain | 80.4 | 67.7 | 67.3 |
+| Hogyoku Aizen | 77.9 | 71.4 | 71.2 |
+| Poseidon | 67.8 | 59.0 | 58.9 |
+| Homura | 36.4 | 37.4 | 48.4 (seeds 49.2 / 48.7 / 48.3 / 47.2) |
+| Shinfuku Gojo | 62.4 | 63.1 | 63.0 |
+
+- Matches the test results. Nobody else moved more than 3 points against the run before Homura's change. Tier medians moved at most 0.5.
+- Top 5 now: Aizen 71.2, Pain 67.3, Ultra Instinct Goku 67.1, Jin-woo 66.9, Chainsaw Man 66.7.
