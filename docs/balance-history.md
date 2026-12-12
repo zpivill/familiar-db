@@ -907,3 +907,5 @@ A half-step Swords Dance for Poseidon only: one use gives 1.75x Power (two give 
 **Adopted (r, 2026-12-12): Poseidon's Swords Dance (Silent Rage) gives +1 Power, for him only** (`swords-dance-p1`). Re-fit on today's data (chains 91-96, fits 131/132), 4 seeds of 300k: **59.0%** (57.6-59.6), **0.69** one-shots per battle (control 69.3, 1.28). Both fits keep the move. Overall first hit on a full-HP foe KOs it: 13.9%.
 
 **Decided (r, 2026-12-12): no change for Shinfuku Gojo.** About 62% picked; his one-shots (about 1.1 per battle) are accepted.
+
+**Decided (r, 2026-12-12): no change for Ultra Instinct Goku and Shadow Monarch Jin-woo** (about 66% and 65% picked, under the 70% ceiling).
