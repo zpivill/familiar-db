@@ -602,7 +602,8 @@
       "Names: Move Thread (TMs), Field Skill (HMs)",
       "Move Threads are reusable: one copy of each, unlimited uses",
       "Field Skills use no move slot; each familiar learns one Field Skill its type allows, shown on its status screen",
-      "A familiar can swap its Field Skill for free from the device"
+      "A familiar can swap its Field Skill for free from the device",
+      "Relearning: forgotten level-up moves come back for free from the device, anywhere outside battle (as in Pokemon Scarlet and Violet)"
     ]
   }
 }

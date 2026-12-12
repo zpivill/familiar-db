@@ -12,7 +12,7 @@
           "items": [
             {
               "t": "2026-12-12",
-              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Next question: free relearning of moves from the device anywhere, or only at Akihabara's terminals (lean anywhere)? Swords Dance results wait on the balance test of Swords Dance +1."
+              "n": "Step 4: City 1 (Reykjavík) and the opening are fully designed on the 'City 1: Reykjavík' page, including a baseline map sketch (one section, no loaders; open plots for later). Next for City 1, when r wants: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. After City 1: feed back, then City 2 (Hawaii). TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: free from the device, anywhere (as in Pokémon). Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test). Swords Dance results wait on the balance test of Swords Dance +1."
             }
           ]
         },
@@ -437,6 +437,11 @@
         {
           "title": "Decision log",
           "items": [
+            {
+              "t": "2026-12-12",
+              "n": "Relearning moves: the same rule as Pokémon today (Scarlet and Violet). A familiar gets back any forgotten level-up move for free, from the device, anywhere outside battle. Move Thread moves need no relearning because Move Threads are reusable (r).",
+              "s": "decided"
+            },
             {
               "t": "2026-12-12",
               "n": "A familiar can swap its Field Skill for free from the device, so no player can lock themselves out (r).",
