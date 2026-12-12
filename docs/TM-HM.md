@@ -108,7 +108,6 @@ All tests ran in the battle simulator (competitive doubles), on a copy of the da
 
 ## 7. Still open
 
-- **Swords Dance:** results are on hold. The balance session is testing Swords Dance at +1 instead of +2.
 - **Where each Move Thread is found:** a first idea is in the table above. It gets decided on each city's page when that city is built.
 - **The Move Reminder:** who it is and the price, when the city pages and the money system are designed.
 - **After every balance change:** rerun `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json` with a new rank snapshot. Characters near the top-quarter line may move on or off the lists.
