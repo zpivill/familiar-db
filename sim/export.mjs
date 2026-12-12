@@ -10,7 +10,8 @@ import { moveFlags } from './compile.js';
 const here = new URL('..', import.meta.url);
 const read = f => JSON.parse(fs.readFileSync(new URL(f, here)));
 const chars = read('data/characters.json'), moveList = read('data/moves.json').moves;
-const data = prepare(chars, moveList);
+// balance runs: every form can also draw the Move Threads (TMs) it can learn
+const data = prepare(chars, moveList, { threads: read('data/moves.json') });
 const ab = a => a && { ...a, block: [...a.block], unsupported: undefined };
 const out = {
   // the Rust CLI compares this with the data files to tell when the export is stale

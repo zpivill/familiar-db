@@ -468,7 +468,7 @@ impl Ability {
 pub struct EntAbility { pub name: String, pub ab: Ability }
 #[derive(Deserialize, Clone, Debug)]
 #[serde(deny_unknown_fields)]
-pub struct Learn { pub id: String, #[serde(default)] pub lv: f64, #[serde(rename = "as")] pub as_: String, pub flags: Flags }
+pub struct Learn { pub id: String, #[serde(default)] pub lv: f64, #[serde(rename = "as")] pub as_: String, pub flags: Flags, #[serde(default)] pub thread: bool }
 #[derive(Deserialize, Clone, Debug, Default)]
 #[serde(deny_unknown_fields)]
 pub struct BaseStats { pub vit: f64, pub pow: f64, pub grd: f64, pub ene: f64, pub wil: f64, pub spe: f64 }

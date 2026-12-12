@@ -19,7 +19,9 @@ import { ARCHETYPES } from './archetypes.js';
 
 const here = new URL('..', import.meta.url);
 const chars = JSON.parse(fs.readFileSync(new URL('data/characters.json', here)));
-const moves = JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves;
+const movesFile = JSON.parse(fs.readFileSync(new URL('data/moves.json', here))), moves = movesFile.moves;
+// balance runs: every form can also draw the Move Threads (TMs) it can learn
+const threads = { threads: movesFile.threads };
 const args = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const flag = n => process.argv.find(a => a.startsWith('--' + n + '='))?.split('=')[1] ?? (process.argv.includes('--' + n) ? true : undefined);
 const [count = '1000', format = 'duel', seed = '1', watch] = args;
@@ -29,7 +31,7 @@ const extra = { ...(flag('trained') ? { training: 'ai', items: 'ai' } : {}), ...
 const rules = flag('hp') ? { hpScale: +flag('hp') } : {};
 Object.assign(RULES, rules);
 if (watch) {
-  const data = prepare(chars, moves);
+  const data = prepare(chars, moves, { threads });
   const w = watchBattle(data, { format, seed: +seed, ...extra });
   if (w.drafts) w.drafts.forEach((d, s) => console.log(`--- side ${s ? 'B' : 'A'} draft ---\n` + d.log.join('\n')));
   else console.log(JSON.stringify(w.teams, null, 1));
@@ -50,7 +52,7 @@ const send1 = (w, msg, onProgress) => new Promise((res, rej) => {
   w.on('message', on);
   w.postMessage(msg);
 });
-const ready = await Promise.all(workers.map(w => send1(w, { cmd: 'init', characters: chars, moves }, () => {})));
+const ready = await Promise.all(workers.map(w => send1(w, { cmd: 'init', characters: chars, moves, threads }, () => {})));
 // every counter in the stats is a number inside nested objects, so one deep add merges any of them
 const add = (T, S) => { for (const [k, v] of Object.entries(S || {})) { if (v && typeof v === 'object') add(T[k] || (T[k] = {}), v); else T[k] = (T[k] || 0) + v; } return T; };
 

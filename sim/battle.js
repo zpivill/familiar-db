@@ -1,6 +1,7 @@
 // The battle engine: one battle, start to finish, with no DOM. Runs the same in a Web Worker and in Node.
 // Rules and numbers come from rules.js; move and ability effects come from compile.js.
 
+import { threadLearners } from './threads.js';
 import { RULES, TYPES, typeEff, battleStat, stageMult, natureMult, itemDef, itemName, ITEM_NUM } from './rules.js';
 import { compileMove, compileAbility, moveFlags } from './compile.js';
 import { chooseAction, chooseReplacement } from './ai.js';
@@ -20,7 +21,11 @@ export function rng(seed) {
 // ---------------- data preparation ----------------
 
 // Every form becomes an entrant with its learnable moves and compiled abilities.
-export function prepare(characters, moveList) {
+// opts.threads: the whole moves file ({ moves, threads }); when given, each form can also draw the Move Threads
+// (the game's TMs) it can learn, as in a competitive game where every Move Thread has been found. Balance runs
+// (cli, export for the Rust engine) pass it; the game's own learnsets and the Roblox export do not.
+export function prepare(characters, moveList, opts = {}) {
+  const threads = opts.threads ? threadLearners(characters, opts.threads) : null;
   const moves = new Map();
   for (const m of moveList) moves.set(m.id, { ...m, fx: compileMove(m), cat: m.category, priority: m.priority || 0 });
   const entrants = [];
@@ -31,6 +36,11 @@ export function prepare(characters, moveList) {
       const m = moves.get(l.move);
       if (!m || learn.has(l.move)) continue;
       learn.set(l.move, { id: l.move, lv: l.lv === 'evo' ? (s.level || 1) : l.lv, as: l.as || m.name, flags: moveFlags(m, [l.as || '']) });
+    }
+    for (const t of threads?.get(c.id + (j ? '/' + (j + 1) : '')) || []) {
+      const m = moves.get(t.move);
+      if (!m || learn.has(t.move) || t.move === s.signature) continue;
+      learn.set(t.move, { id: t.move, lv: 1, as: m.name, flags: moveFlags(m, []), thread: true });
     }
     const sig = moves.get(s.signature);
     entrants.push({
