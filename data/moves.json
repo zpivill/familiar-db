@@ -1,5 +1,5 @@
 {
-  "note": "Generic moves are listed once under a plain name; characters learn them under their own anime names. Signature moves belong to one character form. Move Threads (the game's TMs) are listed under threads: each teaches its move to the characters whose threads list names it (Protect: every character except legendaries and mythicals, minus except).",
+  "note": "Generic moves are listed once under a plain name; characters learn them under their own anime names. Signature moves belong to one character form. Move Threads (the game's TMs) are listed under threads: each teaches its move to the characters whose threads list names it. Protect goes to every character except legendaries and mythicals (r, 2026-12-09), listed on each character like the others.",
   "moves": [
     {
       "id": "tackle",
@@ -6232,12 +6232,7 @@
       "no": 1,
       "move": "protect",
       "band": 1,
-      "found": "Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle",
-      "learners": "non-legendary",
-      "except": [
-        "giyu",
-        "mark-evans"
-      ]
+      "found": "Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle"
     },
     {
       "no": 2,

@@ -383,6 +383,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "will-o-wisp",
         "why": "His left side sets whatever he touches alight."
       }
@@ -546,6 +549,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "work-up",
         "why": "'I'm all fired up!' before every fight."
@@ -750,6 +756,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "work-up",
         "why": "Hot-blooded striker firing himself up (gag)."
       },
@@ -843,6 +852,11 @@
         "text": "After using EXPLOSION! she switches out by herself (Kazuma carries her home).",
         "like": "auto-switch",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -942,6 +956,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "rest",
         "why": "Narcolepsy: falls asleep mid-meal and mid-sentence."
@@ -1390,6 +1407,11 @@
         "text": "Her Status moves go first.",
         "like": "Prankster",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -1889,6 +1911,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "flip-turn",
         "why": "Jellyfishing hit-and-run (gag)."
       }
@@ -1989,6 +2014,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "rock-tomb",
         "why": "Drops his rock on you (gag)."
@@ -2292,6 +2320,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "ice-beam",
         "why": "Soul Solid's chill from the underworld: Song of Scratches, Blizzard Slice."
@@ -2636,6 +2667,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Gimmick",
       "Defence"
@@ -2823,6 +2859,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Speed",
       "Fielder"
@@ -2916,6 +2957,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "helping-hand",
         "why": "Assists (gag)."
@@ -3147,6 +3191,11 @@
         "text": "Foes that make contact with him have a 30% chance to be Frozen.",
         "like": "Flame Body (Ice)",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -3402,6 +3451,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "helping-hand",
         "why": "Backs her allies with spirit arts while Puck does the hitting."
@@ -3667,6 +3719,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "helping-hand",
         "why": "Calls plays for Class 1-A; a hero who reaches out a hand."
       }
@@ -3835,6 +3890,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Support",
       "Attack"
@@ -3928,6 +3988,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Support",
       "Buffer"
@@ -4015,6 +4080,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "rest",
         "why": "Wine and Verse: sleeps it off (gag)."
@@ -4331,6 +4399,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "swords-dance",
         "why": "Wind Hashira swordsmanship."
       }
@@ -4521,6 +4592,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Defence",
       "Attack"
@@ -4619,6 +4695,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "rock-tomb",
         "why": "Earth Style: Added-Weight Rock makes the target heavy and slow."
@@ -4782,6 +4861,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "rock-tomb",
         "why": "Wood Style binds and pins his target in place."
       }
@@ -4875,6 +4957,11 @@
         "text": "Duos: her ally takes 1/4 less damage.",
         "like": "Friend Guard",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -5207,6 +5294,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "helping-hand",
         "why": "Fights by powering up the Kingdom of Science's fighters, never himself."
       }
@@ -5454,6 +5544,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Speed",
       "Priority"
@@ -5553,6 +5648,11 @@
         "text": "When an ally faints, her Energy rises by 1.",
         "like": "on ally faint boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -5870,6 +5970,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "close-combat",
         "from": 2,
         "why": "Hakuda master."
@@ -6020,6 +6123,11 @@
         "text": "When hit by a super-effective move, he flees and switches out.",
         "like": "Emergency Exit",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -6405,6 +6513,11 @@
         "text": "The first time he drops below 1/3 Vitality, his Power and Speed rise by 1 and he heals 1/4.",
         "like": "one-time comeback",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -6900,6 +7013,11 @@
         "text": "The first time he drops below 1/4 Vitality, his Speed rises by 2.",
         "like": "one-time boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -7462,6 +7580,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -7610,6 +7733,11 @@
         "text": "Below 1/4 Vitality, all his stats rise by 1 once.",
         "like": "one-time boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -7849,6 +7977,11 @@
         "text": "When he enters battle he yells: sleeping Familiars wake up and foes' Will drops by 1 (gag).",
         "like": "entry shout",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -8289,6 +8422,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "shadow-ball",
         "why": "Yuta pours Rika's cursed energy into a blast."
       },
@@ -8388,6 +8524,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "close-combat",
         "why": "Gorilla Arms."
@@ -8631,6 +8770,11 @@
         "text": "His Speed rises by 1 at the end of each turn.",
         "like": "Speed Boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -8912,6 +9056,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "helping-hand",
         "why": "A party leader who wins through his party's skills."
@@ -9308,6 +9455,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -9604,6 +9756,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "trick-room",
         "why": "Leaps back to change the order of events."
       }
@@ -9805,6 +9960,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "trick-room",
         "why": "Star Platinum: The World. He moves while nobody else can."
       }
@@ -10000,6 +10158,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Fielder",
       "Speed"
@@ -10098,6 +10261,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "taunt",
         "why": "Graffiti, laughter and 'Boo!'."
       }
@@ -10192,6 +10358,11 @@
         "text": "Critical hits do normal damage to her.",
         "like": "Battle Armor",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -10402,6 +10573,11 @@
         "text": "The first time she drops below 1/3 Vitality, her Power rises by 2.",
         "like": "one-time boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -10653,6 +10829,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Gimmick",
       "Speed"
@@ -10746,6 +10927,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "taunt",
         "why": "Trolls everyone (gag)."
       },
@@ -10836,6 +11020,11 @@
         "text": "When she uses a healing move she also raises her Guard by 1.",
         "like": "Cheek Pouch variant",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -10930,6 +11119,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "will-o-wisp",
         "why": "Flambé at the stove (cooking flames)."
@@ -11191,6 +11383,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "iron-head",
         "why": "Off-type (Tech): the Dragonslayer, 'a heap of raw iron'."
@@ -11735,6 +11930,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -12169,6 +12369,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "swords-dance",
         "why": "Dual-blade builds and buff stacking are his whole game."
       }
@@ -12409,6 +12612,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -12565,6 +12773,11 @@
         "text": "Below 1/3 Vitality, his Power rises by 2 and Speed by 1, but he loses 1/16 each turn.",
         "like": "risky boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -12904,6 +13117,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Speed",
       "Terrain"
@@ -13049,6 +13267,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -13141,6 +13364,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "rock-tomb",
         "why": "Buries the target under animated scrap."
@@ -13384,6 +13610,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Fielder"
@@ -13539,6 +13770,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -13629,6 +13865,11 @@
         "text": "Duos: when Kirito is her ally, both get +1 Speed on entry. Rare pair bonus.",
         "like": "pair affinity (rare)",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -14366,6 +14607,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "substitute",
         "why": "Replication: a clone of himself (used against the Orc Lord)."
       }
@@ -14620,6 +14864,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -14714,6 +14963,11 @@
         "text": "When he knocks out a foe, he heals 1/4 of his max Vitality.",
         "like": "on-KO heal",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -15171,6 +15425,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -15514,6 +15773,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "substitute",
         "why": "Sleeping Kogoro is his stand-in for every deduction."
       }
@@ -15765,6 +16027,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Support"
@@ -16000,6 +16267,11 @@
         "text": "While below half Vitality, he heals 1/8 each turn.",
         "like": "low-health regen",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -16239,6 +16511,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack"
     ],
@@ -16469,6 +16746,11 @@
         "text": "The first time he drops below 1/3 Vitality, his Power rises by 4, but he can't be healed for the rest of the battle.",
         "like": "one-time all-in",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -16711,6 +16993,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -16947,6 +17234,11 @@
         "text": "His Power rises by 1 each time he knocks out a foe.",
         "like": "Moxie",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -17431,6 +17723,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -17657,6 +17954,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "taunt",
         "why": "Saiyan pride: mocks every opponent before the fight."
       },
@@ -17834,6 +18134,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -17923,6 +18228,11 @@
         "text": "Slicing moves do 1.3x.",
         "like": "Sharpness (lesser)",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -18334,6 +18644,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "substitute",
         "why": "Shadow clones and marked kunai left behind."
       }
@@ -18432,6 +18745,11 @@
         "text": "The first time he drops below 1/4 Vitality, his Power rises by 3.",
         "like": "one-time boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -18581,6 +18899,11 @@
         "text": "When he enters battle, foes' Speed drops by 1.",
         "like": "entry slow",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -19194,6 +19517,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -19357,6 +19685,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "work-up",
         "why": "Builds up sweat and temper as a fight goes on."
       },
@@ -19458,6 +19789,11 @@
         "text": "When an ally faints, her Power rises by 2.",
         "like": "on ally faint boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -19722,6 +20058,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "swords-dance",
         "why": "Beast Breathing with two chipped blades."
@@ -19993,6 +20332,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Support"
@@ -20089,6 +20433,11 @@
         "text": "Once per battle, a hit that would knock him out leaves him at 1 Vitality.",
         "like": "Focus Sash, once",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -20277,6 +20626,11 @@
         "text": "Duos: when Anya is her ally, her Power rises by 1 on entry and Anya takes 1/4 less damage. Rare pair bonus.",
         "like": "pair affinity (rare)",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -21467,6 +21821,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -21550,6 +21909,11 @@
         "text": "Enters battle disguised as the last ally in the party until hit.",
         "like": "Illusion",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -21720,6 +22084,9 @@
     ],
     "threads": [
       {
+        "move": "protect"
+      },
+      {
         "move": "flip-turn",
         "why": "Survives every mission by striking once and falling back."
       },
@@ -21816,6 +22183,11 @@
         "text": "His quick (priority) moves do 1.3x.",
         "like": "priority boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -21999,6 +22371,11 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "protect"
+      }
+    ],
     "roles": [
       "Gimmick",
       "Attack"
@@ -22088,6 +22465,11 @@
         "text": "The first time he drops below half Vitality he eats a fish and heals 1/4.",
         "like": "berry-style heal",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "protect"
       }
     ],
     "roles": [
@@ -22181,6 +22563,9 @@
       }
     ],
     "threads": [
+      {
+        "move": "protect"
+      },
       {
         "move": "work-up",
         "why": "Will of Fire speeches before he charges in."

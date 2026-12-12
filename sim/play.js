@@ -39,7 +39,7 @@ const save = () => { try { localStorage.setItem(STORE, JSON.stringify(P.opts)); 
 // ---- data ----
 function ensureData() {
   if (P.data && P.src === roster) return;
-  P.data = prepare(roster, moves);
+  P.data = prepare(roster, moves, { threads: true });
   P.src = roster;
   P.byKey = new Map(P.data.entrants.map(e => [e.key, e]));
 }

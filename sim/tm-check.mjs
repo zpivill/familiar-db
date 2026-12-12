@@ -78,8 +78,10 @@ export function pairProblem(c, moveId) {
   P.patterns = defs.map(d => {
     const p = { ...(notes.get(d.move) || { cannot: {} }), no: d.no, move: d.move, band: d.band, source: d.found };
     delete p.rule; p.can = {};
-    if (d.learners === 'non-legendary') { p.rule = 'non-legendary'; for (const id of d.except || []) p.cannot[id] = p.cannot[id] || 'Listed in except.'; }
     for (const c of chars) for (const t of c.threads || []) if (t.move === d.move) p.can[t.from > 1 ? `${c.id}/${t.from}` : c.id] = t.why || '';
+    // Protect (r, 2026-12-09): the data must give it to exactly every character except legendaries and
+    // mythicals, minus those that already have it or a near-copy (listed in this file's cannot)
+    if (d.move === 'protect') { p.rule = 'non-legendary'; p.dataCan = p.can; }
     return p;
   });
   for (const c of chars) for (const t of c.threads || []) if (!defs.some(d => d.move === t.move)) { console.log(`FAIL ${c.id}: "${t.move}" is not a Move Thread`); process.exitCode = 1; }
@@ -114,6 +116,11 @@ for (const p of P.patterns) {
   for (const id of Object.keys(p.cannot || {})) {
     if (!byId.has(id.split('/')[0])) fail(`P${p.no} ${m.name}: cannot-list has no character ${id}`);
     if ((p.can || {})[id]) fail(`P${p.no} ${m.name}: ${id} is on both lists`);
+  }
+  if (p.dataCan) {
+    const want = new Set(L.map(l => l.c.id)), have = new Set(Object.keys(p.dataCan));
+    for (const id of want) if (!have.has(id)) fail(`P${p.no} ${m.name}: ${id} should have it in its threads list (every character except legendaries and mythicals)`);
+    for (const id of have) if (!want.has(id)) fail(`P${p.no} ${m.name}: ${id} has it in its threads list but should not (legendary, mythical, or already has it)`);
   }
   table.push({ p, m, L });
 }

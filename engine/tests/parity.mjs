@@ -9,7 +9,8 @@ const here = new URL('../../', import.meta.url);
 const args = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const flag = n => process.argv.find(a => a.startsWith('--' + n + '='))?.split('=')[1] ?? (process.argv.includes('--' + n) ? true : undefined);
 const [count = '50', format = 'comp', seed = '1'] = args;
-const data = prepare(JSON.parse(fs.readFileSync(new URL('data/characters.json', here))), JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves);
+// Move Threads on, as in sim/export.mjs (which wrote engine/data.json); --no-threads for an export made with it
+const data = prepare(JSON.parse(fs.readFileSync(new URL('data/characters.json', here))), JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves, { threads: !process.argv.includes('--no-threads') });
 if (flag('hp')) RULES.hpScale = +flag('hp');
 const opts = { format, count: +count, seed: +seed, ...(flag('draft') ? { draft: true, bring: +flag('bring') || 8 } : {}), ...(flag('forms') ? { forms: flag('forms') } : {}), ...(flag('trained') ? { training: 'ai', items: 'ai' } : {}), ...(flag('ai') ? { ai: flag('ai'), iters: +flag('iters') || 128 } : {}), ...(flag('hidden') ? { hidden: true } : {}) };
 let t = Date.now();

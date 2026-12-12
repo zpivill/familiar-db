@@ -20,7 +20,9 @@ export function rng(seed) {
 // ---------------- data preparation ----------------
 
 // Every form becomes an entrant with its learnable moves and compiled abilities.
-export function prepare(characters, moveList) {
+// opts.threads: also add each form's Move Thread moves (the game's TMs, a character's `threads`) to its move
+// pool, as learnable from level 1. Off by default, so the game's own learnsets (the Roblox export) never get them.
+export function prepare(characters, moveList, opts = {}) {
   const moves = new Map();
   for (const m of moveList) moves.set(m.id, { ...m, fx: compileMove(m), cat: m.category, priority: m.priority || 0 });
   const entrants = [];
@@ -31,6 +33,11 @@ export function prepare(characters, moveList) {
       const m = moves.get(l.move);
       if (!m || learn.has(l.move)) continue;
       learn.set(l.move, { id: l.move, lv: l.lv === 'evo' ? (s.level || 1) : l.lv, as: l.as || m.name, flags: moveFlags(m, [l.as || '']) });
+    }
+    if (opts.threads) for (const t of c.threads || []) {
+      const m = moves.get(t.move);
+      if (!m || learn.has(t.move) || (t.from || 1) > j + 1) continue;
+      learn.set(t.move, { id: t.move, lv: 1, as: t.as || m.name, flags: moveFlags(m, [t.as || '']) });
     }
     const sig = moves.get(s.signature);
     entrants.push({
