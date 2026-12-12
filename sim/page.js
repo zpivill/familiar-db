@@ -4,7 +4,7 @@
 const SIM = {
   workers: [], ready: false, meta: null, stats: null, running: false, done: 0, target: 0, t0: 0, ms: 0, runId: 0,
   tab: 'overview', sort: {}, q: '', vsKey: '', watch: null, error: '', drawPending: false, lastOpts: null,
-  opts: { format: 'duel', teamSize: 3, count: 5000, forms: 'final', tiers: [], sameTier: false, gags: true, movesets: 'smart', level: 100, hpScale: 3, focus: '', teamSearch: '', ban: 0, arch: '', training: 'base', items: 'none', draft: '8' },
+  opts: { format: 'duel', teamSize: 3, count: 5000, forms: 'final', tiers: [], sameTier: false, gags: true, movesets: 'smart', level: 100, hpScale: 3, focus: '', teamSearch: '', ban: 0, arch: '', training: 'base', items: 'none', draft: '8', threads: true },
   overrides: {},
 };
 const SIM_TABS = [['overview', 'Overview'], ['chars', 'Characters'], ['abilities', 'Abilities'], ['moves', 'Moves'], ['types', 'Types'],
@@ -23,13 +23,13 @@ function simWorkers() {
     const w = new Worker('sim/worker.js', { type: 'module' });
     w.onmessage = ({ data: msg }) => simMessage(msg, i, () => { if (++ready === n) { SIM.ready = true; simDraw(); } });
     w.onerror = e => { SIM.error = 'The simulator could not start in this browser: ' + (e.message || 'worker error'); simDraw(); };
-    w.postMessage({ cmd: 'init', characters: roster, moves, threads: true });
+    w.postMessage({ cmd: 'init', characters: roster, moves, threads: SIM.opts.threads !== false });
     SIM.workers.push(w);
   }
 }
 
 function simMessage(msg, i, onReady) {
-  if (msg.type === 'ready') { if (!SIM.meta) SIM.meta = { ...msg, byKey: new Map(msg.entrants.map(e => [e.key, e])), moveById: new Map(msg.moves.map(m => [m.id, m])) }; onReady(); }
+  if (msg.type === 'ready') { if (!SIM.meta || SIM.metaStale) SIM.metaStale = false, SIM.meta = { ...msg, byKey: new Map(msg.entrants.map(e => [e.key, e])), moveById: new Map(msg.moves.map(m => [m.id, m])) }; onReady(); }
   if (msg.type === 'progress' && msg.id === SIM.runId) {
     SIM.stats = simMerge(SIM.stats || simEmpty(), msg.stats);
     simMergeTeams(SIM.batch, msg.stats);
@@ -139,7 +139,7 @@ function simLoad(file) {
 }
 function simStop() {
   SIM.workers.forEach(w => w.terminate());
-  SIM.workers = []; SIM.ready = false; SIM.running = false; SIM.stopped = true; SIM.resolve = null; SIM.jobId = (SIM.jobId || 0) + 1;
+  SIM.workers = []; SIM.ready = false; SIM.stopped = SIM.running; SIM.running = false; SIM.resolve = null; SIM.jobId = (SIM.jobId || 0) + 1;
   simWorkers();
   simDraw();
 }
@@ -785,6 +785,7 @@ function simSettings() {
     ${o.format !== 'duel' && o.teamSearch === 'meta' ? `<label>Bans in counter rounds <select name="ban">${[[0, 'None'], [3, 'Top 3 picks'], [6, 'Top 6 picks'], [10, 'Top 10 picks']].map(([v, l]) => opt(v, l, o.ban)).join('')}</select></label>` : ''}
     ${o.format === 'comp' && o.teamSearch === 'meta' ? `<label>Archetype rounds <select name="arch">${opt('', 'Off', o.arch)}${opt('all', `All ${SIM.meta?.archetypes?.length || 11}`, o.arch)}</select></label>` : ''}
     <label class="check"><input type="checkbox" name="gags"${o.gags ? ' checked' : ''}> Gag characters</label>
+    <label class="check" title="Characters can pick their Move Thread moves (the game's TMs) as one of their four moves. Untick to run the same battles without them."><input type="checkbox" name="threads"${o.threads !== false ? ' checked' : ''}> Move Threads</label>
     <fieldset class="simtiers"><legend>Tiers <span class="hint">(none ticked = all)</span></legend>${RARITY.map(([k, l]) => `<label class="check"><input type="checkbox" name="tier" value="${k}"${o.tiers.includes(k) ? ' checked' : ''}> ${l}</label>`).join('')}</fieldset>
   </form>
   <p class="hint">${esc(FORMATS.find(f => f[0] === o.format)[2])}${o.format === 'duel' ? '' : o.teamSearch === 'best' ? ' Strongest teams searches over several generations of teams and ranks the best ones on the Teams tab. More battles means more generations: 50,000 or more gives the steadiest results.' : o.teamSearch === 'meta' ? ' Meta chain finds the strongest team, then the best counter to it, then the best counter to that, and so on, and shows who beats whom on the Teams tab. 100,000 battles gives 6 meta teams. With bans, the characters the meta teams pick most sit out each counter round, so niche counters get a chance; the earlier meta teams still use them.' + (o.format === 'comp' && o.arch === 'all' ? ` Archetype rounds then search for the best team of each archetype (${(SIM.meta?.archetypes || []).map(a => a.name).join(', ')}) against the meta teams, using 30% of the battles, so plans the search wouldn't pick on its own still get tested. 200,000 battles or more gives each archetype a fair search.` : '') : ''}</p>`;
@@ -809,7 +810,7 @@ function renderSim() {
     <div class="row"><button type="button" id="simrun" class="primary"${SIM.ready && !SIM.running ? '' : ' disabled'}>${SIM.ready ? 'Run' : 'Starting…'}</button>
       ${SIM.running ? '<button type="button" id="simstop">Stop</button>' : '<button type="button" id="simloadb">Load results</button><input type="file" id="simload" accept=".json,application/json" hidden>'}${prog}</div>
     ${SIM.error ? `<p class="danger">${esc(SIM.error)}</p>` : ''}
-    ${lo && S?.battles ? `<p class="hint">Results for: ${esc(FORMATS.find(f => f[0] === lo.format)[1])}${lo.format !== 'duel' ? `, teams of ${lo.teamSize}` : ''}, ${lo.forms === 'all' ? 'every form' : 'final forms'}, ${lo.tiers.length ? lo.tiers.map(rarityName).join(', ') : 'all tiers'}${lo.sameTier ? ' (same tier only)' : ''}, ${lo.format === 'comp' ? (lo.draft === 'off' ? 'no draft, ' : `bring ${lo.draft} and pick 6, `) : ''}level ${lo.format === 'comp' ? 50 : lo.level}, Vitality ×${lo.hpScale}${lo.training === 'ai' || lo.format === 'comp' ? ', AI training' : ''}${lo.items === 'ai' || lo.format === 'comp' ? ', held items' : ''}${Object.keys(SIM.overrides).length ? `, ${Object.keys(SIM.overrides).length} build override${Object.keys(SIM.overrides).length > 1 ? 's' : ''}` : ''}${lo.focus ? `, always with ${esc(entName(lo.focus))}` : ''}${SIM.mode ? '. Team search run: later rounds replay the best teams a lot, so the other tabs lean toward them' : ''}.</p>` : ''}
+    ${lo && S?.battles ? `<p class="hint">Results for: ${esc(FORMATS.find(f => f[0] === lo.format)[1])}${lo.format !== 'duel' ? `, teams of ${lo.teamSize}` : ''}, ${lo.forms === 'all' ? 'every form' : 'final forms'}, ${lo.tiers.length ? lo.tiers.map(rarityName).join(', ') : 'all tiers'}${lo.sameTier ? ' (same tier only)' : ''}, ${lo.format === 'comp' ? (lo.draft === 'off' ? 'no draft, ' : `bring ${lo.draft} and pick 6, `) : ''}level ${lo.format === 'comp' ? 50 : lo.level}, Vitality ×${lo.hpScale}, ${lo.threads === false ? 'no Move Threads' : 'with Move Threads'}${lo.training === 'ai' || lo.format === 'comp' ? ', AI training' : ''}${lo.items === 'ai' || lo.format === 'comp' ? ', held items' : ''}${Object.keys(SIM.overrides).length ? `, ${Object.keys(SIM.overrides).length} build override${Object.keys(SIM.overrides).length > 1 ? 's' : ''}` : ''}${lo.focus ? `, always with ${esc(entName(lo.focus))}` : ''}${SIM.mode ? '. Team search run: later rounds replay the best teams a lot, so the other tabs lean toward them' : ''}.</p>` : ''}
     <nav class="tabs simtabs" aria-label="Simulator views">${SIM_TABS.map(([k, l]) => `<a href="#sim" data-simtab="${k}"${k === SIM.tab ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
     ${searchable ? `<input id="simq" type="search" placeholder="Filter rows" value="${esc(SIM.q)}">` : ''}
     <div class="simbody">${body}</div>`;
@@ -856,6 +857,8 @@ document.addEventListener('change', e => {
     else if (e.target.type === 'checkbox') o[n] = e.target.checked;
     else o[n] = e.target.value;
     if (n === 'format') o.teamSize = o.format === 'comp' ? 6 : o.format === 'duos' ? 4 : 3;
+    // Move Threads change every character's move pool, so the workers start again with the new data
+    if (n === 'threads') { SIM.metaStale = true; return simStop(); }
     return simDraw();
   }
   const ov = e.target.closest('#simov');
