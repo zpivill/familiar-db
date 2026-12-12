@@ -1,4 +1,6 @@
-// Checks the TM/HM proposal (docs/tm-hm-proposal.json) against the game data. Nothing here changes data/.
+// Checks the Move Threads (TMs) in the game data against the learnsets and the tier ranking. Nothing here changes data/.
+// Who can learn each Move Thread lives in the data: data/moves.json `threads` and each character's `threads` list
+// (read by sim/threads.js). docs/tm-hm-proposal.json keeps the notes: who can't and why, the demo moves, Field Skills.
 //   node sim/tm-check.mjs                 check every character-move pair; exits non-zero on a failure
 //   node sim/tm-check.mjs --pairs=f.txt   also write "key move" lines (one per form that learns it) [--demo adds the demo moves]
 //   node sim/tm-check.mjs --patch=dir     also write characters.json with the Patterns added to learnsets into dir
@@ -14,7 +16,8 @@ import { prepare } from './battle.js';
 
 const here = new URL('..', import.meta.url);
 const read = f => JSON.parse(fs.readFileSync(new URL(f, here)));
-const chars = read('data/characters.json'), moves = read('data/moves.json').moves, P = read('docs/tm-hm-proposal.json');
+const movesFile = read('data/moves.json');
+const chars = read('data/characters.json'), moves = movesFile.moves, P = read('docs/tm-hm-proposal.json');
 const data = prepare(chars, moves);
 const arg = n => { const a = process.argv.find(x => x === '--' + n || x.startsWith('--' + n + '=')); return a ? (a.split('=')[1] ?? true) : null; };
 
@@ -67,7 +70,22 @@ export function pairProblem(c, moveId) {
   return null;
 }
 
-// the pairs of a Pattern: [{ c, from, why }]
+// Who can learn each Move Thread comes from the data; the proposal file adds the notes (who can't, and why).
+{
+  const defs = movesFile.threads || [];
+  const notes = new Map(P.patterns.map(p => [p.move, p]));
+  for (const p of P.patterns) if (!defs.some(d => d.move === p.move)) { console.log(`FAIL notes for ${p.move}, which is not a Move Thread in data/moves.json`); process.exitCode = 1; }
+  P.patterns = defs.map(d => {
+    const p = { ...(notes.get(d.move) || { cannot: {} }), no: d.no, move: d.move, band: d.band, source: d.found };
+    delete p.rule; p.can = {};
+    if (d.learners === 'non-legendary') { p.rule = 'non-legendary'; for (const id of d.except || []) p.cannot[id] = p.cannot[id] || 'Listed in except.'; }
+    for (const c of chars) for (const t of c.threads || []) if (t.move === d.move) p.can[t.from > 1 ? `${c.id}/${t.from}` : c.id] = t.why || '';
+    return p;
+  });
+  for (const c of chars) for (const t of c.threads || []) if (!defs.some(d => d.move === t.move)) { console.log(`FAIL ${c.id}: "${t.move}" is not a Move Thread`); process.exitCode = 1; }
+}
+
+// the pairs of a Move Thread: [{ c, from, why }]
 function learners(p) {
   if (p.rule === 'all' || p.rule === 'non-legendary') {
     // 'non-legendary': everyone except legendaries and mythicals (r, 2026-12-09)

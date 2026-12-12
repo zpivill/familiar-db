@@ -7,11 +7,13 @@ import { join } from 'node:path';
 import { prepare } from '../sim/battle.js';
 import { TYPES, CHART, RULES, COMPETITIVE, TRAINING, STAT_KEYS, STAT_NAMES, ITEMS, ITEM_NUM } from '../sim/rules.js';
 import { moveFlags } from '../sim/compile.js';
+import { threadLearners } from '../sim/threads.js';
 
 const root = new URL('..', import.meta.url).pathname;
 const read = f => JSON.parse(readFileSync(join(root, 'data', f), 'utf8'));
 const characters = read('characters.json');
-const moveList = read('moves.json').moves;
+const movesFile = read('moves.json');
+const moveList = movesFile.moves;
 const wiki = read('wiki.json');
 const out = process.argv[2] || join(root, 'export/roblox');
 
@@ -31,6 +33,12 @@ for (const m of moves.values()) {
   Moves[m.id] = { ...rest, n: n++, flags: moveFlags(m, []) };
 }
 
+// Move Threads (the game's TMs): { no: { move, band, found } }, and each familiar's threads = the Move Thread numbers
+// it can learn (later forms keep an earlier form's). Not level-up moves: they never go in learn.
+const MoveThreads = {};
+for (const d of movesFile.threads || []) MoveThreads[d.no] = { no: d.no, move: d.move, band: d.band, found: d.found };
+const threads = threadLearners(characters, movesFile);
+
 const Familiars = {};
 for (const e of entrants) {
   const c = characters[e.ci];
@@ -38,6 +46,7 @@ for (const e of entrants) {
     key: e.key, id: e.cid, form: e.j + 1, final: e.final, evolvesAt: c.stages[e.j].level,
     name: e.name, charName: e.charName, anime: e.anime, rarity: e.rarity, villain: e.villain, gag: e.gag, early: !!c.early,
     types: e.types, stats: e.stats, signature: e.sig, learn: e.learn, abilities: e.abilities,
+    threads: (threads.get(e.key) || []).map(t => t.no),
   };
 }
 
@@ -98,8 +107,10 @@ const City1 = { id: 'city-reykjavik', name: page.title, events, frays, trainers,
 for (const f of Object.values(Familiars)) {
   for (const l of f.learn) if (!Moves[l.id]) throw new Error(`${f.key} learns missing move ${l.id}`);
   if (f.signature && !Moves[f.signature.id]) throw new Error(`${f.key} has missing signature ${f.signature.id}`);
+  for (const no of f.threads) if (!MoveThreads[no]) throw new Error(`${f.key} has missing Move Thread ${no}`);
 }
-const files = { Moves, Familiars, Rules, City1 };
+for (const t of Object.values(MoveThreads)) if (!Moves[t.move]) throw new Error(`Move Thread ${t.no}: missing move ${t.move}`);
+const files = { Moves, MoveThreads, Familiars, Rules, City1 };
 mkdirSync(out, { recursive: true });
 for (const [name, data] of Object.entries(files)) {
   const json = JSON.stringify(strip(data));
@@ -107,4 +118,4 @@ for (const [name, data] of Object.entries(files)) {
   writeFileSync(join(out, name + '.json'), json + '\n');
   console.log(`${name}.json  ${(json.length / 1024).toFixed(0)} KB`);
 }
-console.log(`${Object.keys(Familiars).length} familiars, ${Object.keys(Moves).length} moves, ${events.length} events, ${Object.keys(frays).length} Fray tables, ${trainers.length} trainers -> ${out}`);
+console.log(`${Object.keys(Familiars).length} familiars, ${Object.keys(Moves).length} moves, ${Object.keys(MoveThreads).length} Move Threads, ${events.length} events, ${Object.keys(frays).length} Fray tables, ${trainers.length} trainers -> ${out}`);

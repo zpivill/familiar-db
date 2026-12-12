@@ -28,7 +28,7 @@
             },
             {
               "t": "2026-12-12",
-              "n": "TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test)."
+              "n": "TM/HM (Move Threads and Field Skills): plan in docs/TM-HM.md; the Move Thread lists are in the game data (2026-12-12). Next to build: the sim picking Move Thread moves, and the game's item, teach menu, Field Skills and Move Reminder. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test)."
             }
           ]
         },
@@ -188,7 +188,7 @@
               "A Warden's reward: a technique their city is known for. 'It will make your familiar more itself'",
               "Every line is true. A Move Thread fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
               "Stitch a Move Thread into any familiar whose source already holds that move; reusable, one copy each; 16 proposed. Protect goes to every character except legendaries and mythicals",
-              "Proposal, except who gets Protect (decided 2026-12-09), the names and reusable, one copy each (decided 2026-12-12); rules, lists and sim tests in docs/TM-HM.md"
+              "Decided: who gets Protect (2026-12-09), the names, reusable (2026-12-12). The 16 Move Threads and who can learn them are in the game data (2026-12-12; Swords Dance waits on the balance test). Plan: docs/TM-HM.md"
             ],
             [
               "Field Skills (HMs)",
@@ -944,6 +944,11 @@
             {
               "t": "2026-12-12",
               "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-12",
+              "n": "The 16 Move Threads and who can learn each are now game data (r asked): data/moves.json threads and each character's threads list, with its reason from the anime. Shown on character pages and in the Roblox export. Swords Dance's list may change after the balance test of Swords Dance +1.",
               "s": "decided"
             }
           ]

@@ -1,9 +1,9 @@
 # TMs and HMs (Move Threads and Field Skills)
 
-The TM/HM system for Familiar. **Proposal**, with the parts r has decided marked. Nothing is in the game data yet.
+The TM/HM system for Familiar, with the parts r has decided marked. **The Move Threads are in the game data** (2026-12-12): `data/moves.json` `threads` and each character's `threads` list in `data/characters.json`; the Roblox export writes them (`MoveThreads.json`, and `threads` on each familiar). The game code that uses them (the item, the teach menu, Field Skills, the Move Reminder) is not built yet, and the simulator does not pick them yet.
 
 - Every detail (how Pokémon does it, each character's canon reason, all test numbers): [TM-HM-details.md](TM-HM-details.md)
-- The lists as data: [tm-hm-proposal.json](tm-hm-proposal.json), checked by `node sim/tm-check.mjs`
+- Who can learn what: the game data (see above), checked by `node sim/tm-check.mjs`. Notes on who can't and why: [tm-hm-proposal.json](tm-hm-proposal.json)
 
 ## 1. In short
 

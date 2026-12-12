@@ -381,6 +381,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "will-o-wisp",
+        "why": "His left side sets whatever he touches alight."
+      }
+    ],
     "roles": [
       "Attack",
       "Support"
@@ -537,6 +543,20 @@
         "text": "Below 1/3 Vitality, his Fire moves do 1.5x and his Speed rises by 1 once.",
         "like": "Blaze +",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "work-up",
+        "why": "'I'm all fired up!' before every fight."
+      },
+      {
+        "move": "will-o-wisp",
+        "why": "Fire Dragon's flames cling and keep burning."
+      },
+      {
+        "move": "close-combat",
+        "why": "Fairy Tail's brawler."
       }
     ],
     "roles": [
@@ -728,6 +748,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "work-up",
+        "why": "Hot-blooded striker firing himself up (gag)."
+      },
+      {
+        "move": "helping-hand",
+        "why": "Fire Tornado off a teammate's pass (gag)."
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -909,6 +939,12 @@
         "text": "Immune to Fire moves. Being hit by one makes his Fire moves do 1.5x.",
         "like": "Flash Fire",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "rest",
+        "why": "Narcolepsy: falls asleep mid-meal and mid-sentence."
       }
     ],
     "roles": [
@@ -1252,6 +1288,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "will-o-wisp",
+        "why": "Magma that keeps burning through what it hits (Ace, Whitebeard)."
+      }
+    ],
     "roles": [
       "Attack",
       "Setter"
@@ -1452,6 +1494,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "flip-turn",
+        "why": "Ninth Form: Splashing Water Flow, Turbulent: footwork that never stays where it lands. (Third Form is already his Aqua Step.)"
+      }
+    ],
     "roles": [
       "Defence",
       "Attack"
@@ -1638,6 +1686,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "will-o-wisp",
+        "why": "Off-type (Fire): his Hakujoudai are hitodama, ghost fires."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Setter"
@@ -1729,6 +1783,12 @@
         "text": "The first hit it takes each battle does neutral damage, whatever the type matchup. Nobody knows what it is.",
         "like": "one-time type mask",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "flip-turn",
+        "why": "Surfaces, strikes and is gone before the photo is taken (Blurry Photo)."
       }
     ],
     "roles": [
@@ -1827,6 +1887,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "flip-turn",
+        "why": "Jellyfishing hit-and-run (gag)."
+      }
+    ],
     "roles": [
       "Support",
       "Gimmick"
@@ -1922,6 +1988,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "rock-tomb",
+        "why": "Drops his rock on you (gag)."
+      }
+    ],
     "roles": [
       "Defence",
       "Gimmick"
@@ -2011,6 +2083,12 @@
         "text": "Heals 1/16 of his max Vitality each turn.",
         "like": "Rain Dish, always on",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "flip-turn",
+        "why": "Steps away across the raindrops held in the air (Rain Walker)."
       }
     ],
     "roles": [
@@ -2110,6 +2188,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "light-screen",
+        "why": "Standard defensive magic, the hexagon barrier every mage learns."
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -2205,6 +2289,20 @@
         "text": "Once per battle, a hit that would knock him out leaves him at 1 Vitality.",
         "like": "Focus Sash, once",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "ice-beam",
+        "why": "Soul Solid's chill from the underworld: Song of Scratches, Blizzard Slice."
+      },
+      {
+        "move": "shadow-ball",
+        "why": "Soul fire thrown from his blade."
+      },
+      {
+        "move": "swords-dance",
+        "why": "A fencer: Three-Verse Humming, Arrow-Notch Slash."
       }
     ],
     "roles": [
@@ -2627,6 +2725,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "The defender who feeds the strikers (gag)."
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -2809,6 +2913,12 @@
         "text": "When he knocks out a foe, every foe's Speed drops by 1.",
         "like": "on-KO slow",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "Assists (gag)."
       }
     ],
     "roles": [
@@ -3291,6 +3401,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "Backs her allies with spirit arts while Puck does the hitting."
+      },
+      {
+        "move": "shadow-ball",
+        "why": "Lesser spirits gathered into a shot (with Puck)."
+      }
+    ],
     "roles": [
       "Attack",
       "Support"
@@ -3543,6 +3663,12 @@
         "text": "Quick (priority) moves aimed at him fail.",
         "like": "Queenly Majesty, user only",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "Calls plays for Class 1-A; a hero who reaches out a hand."
       }
     ],
     "roles": [
@@ -3888,6 +4014,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "rest",
+        "why": "Wine and Verse: sleeps it off (gag)."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Support"
@@ -4197,6 +4329,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "swords-dance",
+        "why": "Wind Hashira swordsmanship."
+      }
+    ],
     "roles": [
       "Attack",
       "Buffer"
@@ -4480,6 +4618,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "rock-tomb",
+        "why": "Earth Style: Added-Weight Rock makes the target heavy and slow."
+      }
+    ],
     "roles": [
       "Attack",
       "Setter"
@@ -4634,6 +4778,12 @@
         "text": "On entry, raises Power or Energy by 1, whichever hits the foe's weaker defence.",
         "like": "Download",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "rock-tomb",
+        "why": "Wood Style binds and pins his target in place."
       }
     ],
     "roles": [
@@ -4816,6 +4966,16 @@
         "text": "Below 1/3 Vitality, his own-type moves do 1.5x.",
         "like": "Blaze",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "work-up",
+        "why": "Tyre training and a shout to the team (gag)."
+      },
+      {
+        "move": "helping-hand",
+        "why": "The captain: lifts the whole team (gag)."
       }
     ],
     "roles": [
@@ -5043,6 +5203,12 @@
         "text": "The first time he drops below half Vitality, he heals 1/4 and cures his status.",
         "like": "one-time heal",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "Fights by powering up the Kingdom of Science's fighters, never himself."
       }
     ],
     "roles": [
@@ -5702,6 +5868,13 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "close-combat",
+        "from": 2,
+        "why": "Hakuda master."
+      }
+    ],
     "roles": [
       "Speed",
       "Attack"
@@ -6325,6 +6498,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Mikami and Misa act as Kira in his place."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Setter"
@@ -6814,6 +6993,12 @@
         "text": "He can always switch out, even when trapped.",
         "like": "Shed Shell",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "trick-room",
+        "why": "The Almighty rewrites what happens next."
       }
     ],
     "roles": [
@@ -8102,6 +8287,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "shadow-ball",
+        "why": "Yuta pours Rika's cursed energy into a blast."
+      },
+      {
+        "move": "close-combat",
+        "why": "Yuta's hand-to-hand, trained by Maki."
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -8190,6 +8385,12 @@
         "text": "Below 1/3 Vitality, his Power rises by 2 but he becomes Confused.",
         "like": "risky boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "close-combat",
+        "why": "Gorilla Arms."
       }
     ],
     "roles": [
@@ -8710,6 +8911,20 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "A party leader who wins through his party's skills."
+      },
+      {
+        "move": "ice-beam",
+        "why": "Off-type (Ice): Freeze, usually after Create Water."
+      },
+      {
+        "move": "rest",
+        "why": "A shut-in who sleeps all day when he can."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Support"
@@ -8894,6 +9109,20 @@
         "text": "His switching moves go first.",
         "like": "pivot priority",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Decoy gadgets from the 4D pocket (gag)."
+      },
+      {
+        "move": "iron-head",
+        "why": "His famous stone-hard head (gag)."
+      },
+      {
+        "move": "light-screen",
+        "why": "Barrier Point gadget (gag)."
       }
     ],
     "roles": [
@@ -9265,6 +9494,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "iron-head",
+        "why": "Swings a golf club before she has her guns (tested as an option 2026-10-30)."
+      },
+      {
+        "move": "light-screen",
+        "why": "Her weapon is a shield."
+      }
+    ],
     "roles": [
       "Speed",
       "Attack"
@@ -9363,6 +9602,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "trick-room",
+        "why": "Leaps back to change the order of events."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Defence"
@@ -9453,6 +9698,12 @@
         "text": "When she enters battle, foes lose 1/16 of their max Vitality each turn for 5 turns, and she heals that much.",
         "like": "field drain",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "trick-room",
+        "why": "Zafkiel's Second Bullet slows time for whoever it hits."
       }
     ],
     "roles": [
@@ -9552,6 +9803,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "trick-room",
+        "why": "Star Platinum: The World. He moves while nobody else can."
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -9642,6 +9899,12 @@
         "text": "The first time he drops below 1/3 Vitality, his Power rises by 2.",
         "like": "one-time boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "trick-room",
+        "why": "A military Sandevistan: everyone else stands still."
       }
     ],
     "roles": [
@@ -9833,6 +10096,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "Graffiti, laughter and 'Boo!'."
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -10016,6 +10285,24 @@
         "text": "Below 1/4 Vitality, his moves do 2x but he becomes Confused.",
         "like": "risky boost",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "iron-head",
+        "why": "Unit-01's Progressive Knife."
+      },
+      {
+        "move": "light-screen",
+        "why": "The A.T. Field."
+      },
+      {
+        "move": "shadow-ball",
+        "why": "Unit-01's cross-shaped blast."
+      },
+      {
+        "move": "rest",
+        "why": "Lies on his bed with the SDAT player until it passes."
       }
     ],
     "roles": [
@@ -10457,6 +10744,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "Trolls everyone (gag)."
+      },
+      {
+        "move": "rest",
+        "why": "Naps wherever she likes (gag)."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Attack"
@@ -10630,6 +10927,12 @@
         "text": "When he enters battle, the foe in front of him can't switch out for 2 turns.",
         "like": "short Shadow Tag",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "will-o-wisp",
+        "why": "Flambé at the stove (cooking flames)."
       }
     ],
     "roles": [
@@ -10887,6 +11190,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "iron-head",
+        "why": "Off-type (Tech): the Dragonslayer, 'a heap of raw iron'."
+      },
+      {
+        "move": "swords-dance",
+        "why": "Swinging a too-big sword since he was a child."
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -10978,6 +11291,12 @@
         "text": "When she transforms, she also copies the target's ability.",
         "like": "full copy",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "swords-dance",
+        "why": "Knife fighter."
       }
     ],
     "roles": [
@@ -11311,6 +11630,12 @@
         "text": "Moves that knock out after a countdown (Death Note, Perish) don't work on him. He has no name.",
         "like": "Perish immunity",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Never acts himself: others do it for him."
       }
     ],
     "roles": [
@@ -11842,6 +12167,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "swords-dance",
+        "why": "Dual-blade builds and buff stacking are his whole game."
+      }
+    ],
     "roles": [
       "Speed",
       "Attack"
@@ -12328,6 +12659,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "swords-dance",
+        "why": "IXA and Narukami: the CCG's undefeated quinque swordsman."
+      }
+    ],
     "roles": [
       "Attack",
       "Defence"
@@ -12801,6 +13138,12 @@
         "text": "A critical hit on him raises his Power to the maximum.",
         "like": "Anger Point",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "rock-tomb",
+        "why": "Buries the target under animated scrap."
       }
     ],
     "roles": [
@@ -14021,6 +14364,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Replication: a clone of himself (used against the Orc Lord)."
+      }
+    ],
     "roles": [
       "Attack",
       "Gimmick"
@@ -14914,6 +15263,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "rock-tomb",
+        "why": "Enkidu, the Chains of Heaven, pin the target down."
+      }
+    ],
     "roles": [
       "Attack"
     ],
@@ -15155,6 +15510,12 @@
         "text": "His first hit taken each battle does half damage. Everyone underestimates a kid.",
         "like": "Multiscale variant",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Sleeping Kogoro is his stand-in for every deduction."
       }
     ],
     "roles": [
@@ -17282,6 +17643,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "Saiyan pride: mocks every opponent before the fight."
+      },
+      {
+        "move": "close-combat",
+        "why": "A martial artist first: the brawls with Goku and Jiren."
+      }
+    ],
     "roles": [
       "Attack",
       "Buffer"
@@ -17947,6 +18318,12 @@
         "text": "When he enters battle, field effects on the foe's side end.",
         "like": "field clear",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "substitute",
+        "why": "Shadow clones and marked kunai left behind."
       }
     ],
     "roles": [
@@ -18636,6 +19013,20 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "will-o-wisp",
+        "why": "Toad Oil Flame Bullet sticks and burns."
+      },
+      {
+        "move": "helping-hand",
+        "why": "Teacher of Minato, Nagato and Naruto."
+      },
+      {
+        "move": "substitute",
+        "why": "Substitution jutsu, and his toads take hits for him."
+      }
+    ],
     "roles": [
       "Attack",
       "Support"
@@ -18952,6 +19343,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "work-up",
+        "why": "Builds up sweat and temper as a fight goes on."
+      },
+      {
+        "move": "taunt",
+        "why": "'DIE!' at friend and foe alike."
+      }
+    ],
     "roles": [
       "Attack",
       "Speed"
@@ -19207,6 +19608,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "close-combat",
+        "why": "Her frenzied kicks against Daki."
+      }
+    ],
     "roles": [
       "Defence",
       "Attack"
@@ -19300,6 +19707,16 @@
         "text": "When he knocks out a foe, his Power rises by 1.",
         "like": "Moxie",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "swords-dance",
+        "why": "Beast Breathing with two chipped blades."
+      },
+      {
+        "move": "taunt",
+        "why": "Challenges everything he meets to a fight."
       }
     ],
     "roles": [
@@ -19396,6 +19813,16 @@
         "text": "When he lands a critical hit, every foe loses 1/8 of its max Vitality from rubble.",
         "like": "crit splash",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "helping-hand",
+        "why": "The mentor who sets up Itadori's hits."
+      },
+      {
+        "move": "rest",
+        "why": "'I hate overtime.' Clocks off."
       }
     ],
     "roles": [
@@ -19932,6 +20359,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "'Know your place, fool.'"
+      }
+    ],
     "roles": [
       "Attack"
     ],
@@ -20206,6 +20639,12 @@
         "text": "If he is at full Vitality, a hit that would knock him out leaves him at 1. He always comes back.",
         "like": "Sturdy",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "Polite, vicious mockery on Namek."
       }
     ],
     "roles": [
@@ -20735,6 +21174,12 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "taunt",
+        "why": "Goads strong opponents so they ripen."
+      }
+    ],
     "roles": [
       "Gimmick",
       "Attack"
@@ -21261,6 +21706,16 @@
         "hidden": true
       }
     ],
+    "threads": [
+      {
+        "move": "flip-turn",
+        "why": "Survives every mission by striking once and falling back."
+      },
+      {
+        "move": "swords-dance",
+        "why": "Water Breathing drills, like every Corps swordsman."
+      }
+    ],
     "roles": [
       "Speed",
       "Gimmick"
@@ -21711,6 +22166,12 @@
         "text": "The first time he drops below half Vitality, a clone appears and takes hits for him (a 1/4 Substitute).",
         "like": "auto Substitute",
         "hidden": true
+      }
+    ],
+    "threads": [
+      {
+        "move": "work-up",
+        "why": "Will of Fire speeches before he charges in."
       }
     ],
     "roles": [

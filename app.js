@@ -50,6 +50,7 @@ const dlg = $('#detail');
 let roster = [];
 let wiki = { pages: [] };  // Story, Gameplay, Lore and the other text pages, from data/wiki.json
 let moves = [];            // generic and signature moves, from data/moves.json
+let threadDefs = [];       // Move Threads (the game's TMs), from data/moves.json threads
 const moveById = id => moves.find(m => m.id === id);
 const picked = new Set();  // type chips that are on
 let selected = null;       // {id, j}: the picture slot the next paste goes into
@@ -474,6 +475,17 @@ function renderChar(i, j) {
       ${m.effect ? `<br><span class="hint">${esc(m.effect)}</span>` : ''}${off && e.why ? `<br><small class="like">${esc(e.why)}</small>` : ''}</td>${moveCells(m)}</tr>`;
   }).join('');
 
+  // Move Threads (the game's TMs) this form can learn; same rule as sim/threads.js. Protect goes to every
+  // character except legendaries and mythicals; the rest come from the character's threads list.
+  const knows = new Set(c.stages.flatMap(f => [...(f.learn || []).map(l => l.move), f.signature]));
+  const myThreads = threadDefs.flatMap(d => {
+    if (d.learners === 'non-legendary') return ['legendary', 'mythical'].includes(c.rarity) || (d.except || []).includes(c.id) || knows.has(d.move) ? [] : [{ d, why: '' }];
+    const t = (c.threads || []).find(x => x.move === d.move && (x.from || 1) <= j + 1);
+    return t ? [{ d, why: t.why || '' }] : [];
+  });
+  const threadRows = myThreads.map(({ d, why }) => { const m = moveById(d.move); if (!m) return '';
+    return `<tr><td class="sv">MT${String(d.no).padStart(2, '0')}</td><td>${moveName(m)}${m.effect ? `<br><span class="hint">${esc(m.effect)}</span>` : ''}${why ? `<br><small class="like">${esc(why)}</small>` : ''}</td>${moveCells(m)}</tr>`; }).join('');
+
   const evo = c.stages.length > 1
     ? `<div class="evoline">${c.stages.map((f, m) => `${m ? '<span class="evoarrow" aria-hidden="true">→</span>' : ''}
         <a class="evo${m === j ? ' here' : ''}" href="${charLink(c, m)}">
@@ -500,7 +512,10 @@ function renderChar(i, j) {
     <section><h2>Moves</h2>
       <p class="hint">The signature is always equipped. The other four slots are picked from the moves below, learned by level (Evo. means on evolving into this form). See every move on the <a href="#moves">Moves page</a>.</p>
       <div class="scroll"><table class="moves"><thead><tr><th>Lv.</th><th>Move</th><th>Type</th><th>Category</th><th>Power</th><th>Acc.</th><th>PP</th></tr></thead>
-      <tbody>${sigRow}${learnRows || `<tr><td></td><td colspan="6">${tbd}</td></tr>`}</tbody></table></div></section>`;
+      <tbody>${sigRow}${learnRows || `<tr><td></td><td colspan="6">${tbd}</td></tr>`}</tbody></table></div></section>
+    ${threadDefs.length ? `<section><h2>Move Threads</h2>
+      <p class="hint">${myThreads.length ? 'Moves this form can learn from a Move Thread (the game\'s TMs). Each Move Thread is reusable. A learned move is one more option for the four slots.' : 'This form can\'t learn any Move Thread.'}</p>
+      ${myThreads.length ? `<div class="scroll"><table class="moves"><thead><tr><th>No.</th><th>Move</th><th>Type</th><th>Category</th><th>Power</th><th>Acc.</th><th>PP</th></tr></thead><tbody>${threadRows}</tbody></table></div>` : ''}</section>` : ''}`;
   markSelected();
 }
 
@@ -664,5 +679,5 @@ function load() {
     .catch(() => alert('Could not load the roster from GitHub. Try signing out and in again.'));
 }
 fetch('data/wiki.json', { cache: 'no-store' }).then(r => r.json()).then(w => { wiki = w; route(); }).catch(() => {});
-fetch('data/moves.json', { cache: 'no-store' }).then(r => r.json()).then(m => { moves = m.moves; route(); }).catch(() => {});
+fetch('data/moves.json', { cache: 'no-store' }).then(r => r.json()).then(m => { moves = m.moves; threadDefs = m.threads || []; route(); }).catch(() => {});
 load();
