@@ -365,6 +365,11 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   const B = battle([build('pain', ['calm-mind-t3', 'psyshock'], 'Preta Path')], [build('tanjiro', ['headbutt'], 'None')], 3);
   ok(logHas(B, /boost wears off/), 'the timed Calm Mind boost wears off');
 }
+// Poseidon's Swords Dance gives +1 Power (r, 2026-12-12); everyone else keeps +2.
+{
+  ok(ent('poseidon').learn.some(l => l.id === 'swords-dance-p1') && !ent('poseidon').learn.some(l => l.id === 'swords-dance'), 'Poseidon has the +1 Swords Dance');
+  ok(data.moves.get('swords-dance-p1').fx.boosts[0].stats.pow === 1 && data.moves.get('swords-dance').fx.boosts[0].stats.pow === 2, 'his gives +1, the normal one +2');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 console.log('all passed');

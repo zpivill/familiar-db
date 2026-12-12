@@ -356,7 +356,7 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
    - Report meta-team share only as always / often / rarely: counts swing 2-4x between runs with nothing relevant changed. Picked win rate is the steady number (±0.5).
 3. **Bring r the decisions one at a time, biggest first.** Each has tested options in balance-history:
    1. Demon Emperor Lelouch (86%): Zero Requiem. Option "replacement gets +1 Power and Energy" gives about 58%.
-   2. Pain and Aizen: done 2026-12-12. Their Calm Mind wears off after 3 turns (Pain 80.4 → 67.6, Aizen 77.9 → 71.4). Still open: Poseidon (Swords Dance +1 for him, or a timed boost) and Gojo.
+   2. Pain and Aizen: done 2026-12-12. Their Calm Mind wears off after 3 turns (Pain 80.4 → 67.6, Aizen 77.9 → 71.4). Poseidon: done 2026-12-12, his Swords Dance (Silent Rage) gives +1 Power instead of +2 (`swords-dance-p1`). Still open: Gojo.
    3. Ultra Instinct Goku (70%) and Jin-woo (64%).
    4. Juvia's Rain Woman also halving physical damage (Water field), once it repeats on fresh seeds.
    5. Weak legendaries (Blackbeard, Pucci, Homura, Arima): buff candidates (the opener test cleared the draft AI).
