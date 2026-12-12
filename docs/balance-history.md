@@ -903,3 +903,5 @@ A half-step Swords Dance for Poseidon only: one use gives 1.75x Power (two give 
 
 - With 1.75x, both re-fits dropped Swords Dance, so the free re-fit row is really Poseidon without it. Kept in his builds, he lands at 64% and still about 1 one-shot per battle.
 - Not adopted; waiting for r.
+
+**Adopted (r, 2026-12-12): Poseidon's Swords Dance (Silent Rage) gives +1 Power, for him only** (`swords-dance-p1`). Re-fit on today's data (chains 91-96, fits 131/132), 4 seeds of 300k: **59.0%** (57.6-59.6), **0.69** one-shots per battle (control 69.3, 1.28). Both fits keep the move. Overall first hit on a full-HP foe KOs it: 13.9%.
