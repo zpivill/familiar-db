@@ -924,3 +924,14 @@ Homura (legendary) was 37.4% picked against a legendary median of 54.9. Her Powe
 
 - Only A moves her much (+10). Fits kept Energy moves (Flash Cannon, Future Sight) even in C, so the Energy/Power mismatch is not her main problem.
 - Not adopted; waiting for r.
+
+Homura combinations (same method):
+
+| option | picked | one-shots per battle | Time Stop Barrage uses per battle |
+|---|---|---|---|
+| control | 36.1 | 0.07 | 1.69 |
+| A | 46.2 | 0.35 | 2.17 |
+| A + Time Stop Barrage 4 uses | 48.4 | 0.35 | 2.58 |
+| A + Time Stop Barrage 8 uses | 48.6 | 0.32 | 3.41 |
+
+- 4 and 8 uses give the same win rate: she rarely lives long enough to use more than 3. Her short life (2.8 turns, KO'd in 90% of battles) is the limit.
