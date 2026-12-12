@@ -909,3 +909,18 @@ A half-step Swords Dance for Poseidon only: one use gives 1.75x Power (two give 
 **Decided (r, 2026-12-12): no change for Shinfuku Gojo.** About 62% picked; his one-shots (about 1.1 per battle) are accepted.
 
 **Decided (r, 2026-12-12): no change for Ultra Instinct Goku and Shadow Monarch Jin-woo** (about 66% and 65% picked, under the 70% ceiling).
+
+### Homura buff options (2026-12-12)
+
+Homura (legendary) was 37.4% picked against a legendary median of 54.9. Her Power is 130, but her strong moves deal Energy damage. Four canon options, scratch data only. Homura re-fitted for each (2 fits, P1 chains 91-96, `--per=2000`), then 4 seeds of 300k. No TM moves.
+
+| option | picked | one-shots per battle |
+|---|---|---|
+| control re-fit | 36.1 | 0.07 |
+| A: Time Stop Shield also "Her quick (priority) moves do 1.5x" | **46.2** | 0.35 |
+| B: Time Stop Barrage 3 → 8 uses | 40.6 | 0.15 |
+| C: Rocket Launcher and Missile Truck physical (80 / 120) | 38.2 | 0.11 |
+| D: Devil Homura +2 instead of +1 | 35.2 | 0.05 |
+
+- Only A moves her much (+10). Fits kept Energy moves (Flash Cannon, Future Sight) even in C, so the Energy/Power mismatch is not her main problem.
+- Not adopted; waiting for r.
