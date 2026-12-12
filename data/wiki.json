@@ -2261,6 +2261,37 @@
               "when": "Game start",
               "where": "Hometown school",
               "who": "You, Sól, Kári, classmates",
+              "recap": "Class photo on the last day of school with {sol} and {kari}.",
+              "lines": [
+                [
+                  "Teacher",
+                  "Last photo of the year! Everyone squeeze in."
+                ],
+                [
+                  "Teacher",
+                  "You at the front. Name for the yearbook?"
+                ],
+                [
+                  "{kari}",
+                  "I'm next to {you}! Same pose. Same everything."
+                ],
+                [
+                  "{sol}",
+                  "{kari}, you copied {you} again."
+                ],
+                [
+                  "{kari}",
+                  "It's called style. {you} just had it first."
+                ],
+                [
+                  "Teacher",
+                  "Three, two... smile like it's summer!"
+                ],
+                [
+                  "{sol}",
+                  "Last day. After this it's just the three of us and the summer."
+                ]
+              ],
               "shots": [
                 {
                   "set": "school",
@@ -2293,10 +2324,35 @@
               "s": "decided",
               "where": "School yard",
               "who": "You, both friends, a classmate",
+              "recap": "Classmates battle things you three cannot see. {sol} holds you to the promise.",
               "lines": [
                 [
-                  "Sól",
+                  "Classmate",
+                  "Go! Use your ultimate!"
+                ],
+                [
+                  "Classmate 2",
+                  "Missed! My guy dodged that easy!"
+                ],
+                [
+                  "Classmate",
+                  "{you}, you're cheering at a scorch mark. Get a device already."
+                ],
+                [
+                  "{kari}",
+                  "I want one so bad..."
+                ],
+                [
+                  "{sol}",
                   "We promised."
+                ],
+                [
+                  "{kari}",
+                  "You promised. {you} promised. I just stood next to you."
+                ],
+                [
+                  "{sol}",
+                  "Same thing. Come on, we walk home."
                 ]
               ],
               "shots": [
@@ -2343,6 +2399,37 @@
               "s": "decided",
               "where": "School gate",
               "who": "Parent, Sól, a classmate",
+              "recap": "{sol}'s parent tears a classmate's device away: none of you touch a Kith device.",
+              "lines": [
+                [
+                  "Classmate",
+                  "Go on, try it! Just hold it."
+                ],
+                [
+                  "{sol}",
+                  "Only to look. It's lighter than I thought..."
+                ],
+                [
+                  "Parent",
+                  "Give me that. Now."
+                ],
+                [
+                  "Classmate",
+                  "Hey, that's mine! I was letting them hold it!"
+                ],
+                [
+                  "Parent",
+                  "None of you touch a Kith device. Not once. Not ever."
+                ],
+                [
+                  "{sol}",
+                  "Why? Everyone else has one."
+                ],
+                [
+                  "Parent",
+                  "In the car. All three of you."
+                ]
+              ],
               "shots": [
                 {
                   "set": "gate",
@@ -2391,10 +2478,35 @@
               "when": "That evening",
               "where": "Parent's house",
               "who": "Parent, you, Sól",
+              "recap": "{sol}'s parent sits with an unfinished prototype, waiting for something tonight.",
               "lines": [
+                [
+                  "{sol}",
+                  "Why won't you tell us?"
+                ],
+                [
+                  "Parent",
+                  "Because you'd go looking. You always go looking."
+                ],
+                [
+                  "{kari}",
+                  "Is that a device? It's way bigger than the normal ones."
+                ],
                 [
                   "Parent",
                   "It isn't finished."
+                ],
+                [
+                  "{sol}",
+                  "You keep checking your phone. Are you waiting for someone?"
+                ],
+                [
+                  "Parent",
+                  "Wherever you go tonight, stay off the square."
+                ],
+                [
+                  "{kari}",
+                  "Lighthouse hill, then! Last sunset of the school year!"
                 ]
               ],
               "shots": [
@@ -2408,7 +2520,7 @@
                   "cap": "That evening.",
                   "say": [
                     [
-                      "you",
+                      "sol",
                       "Why won't you tell us?"
                     ]
                   ]
@@ -2435,6 +2547,41 @@
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "You, both friends",
+              "recap": "A Fray tears open, a city falls into the sky, and the hill gives way. {kari} holds on.",
+              "lines": [
+                [
+                  "{kari}",
+                  "Last summer before everything changes!"
+                ],
+                [
+                  "{sol}",
+                  "The square... why are all the lights going out?"
+                ],
+                [
+                  "{kari}",
+                  "I can SEE them! The things from the battles! Everyone can!"
+                ],
+                [
+                  "{sol}",
+                  "Look at the bay. The sky over Reykjavík is tearing open."
+                ],
+                [
+                  "{kari}",
+                  "Is that... a city falling?"
+                ],
+                [
+                  "{kari}",
+                  "{you}! The ground! Grab my hand!"
+                ],
+                [
+                  "{kari}",
+                  "I've got you! I've got you. I didn't let go."
+                ],
+                [
+                  "{sol}",
+                  "{you}? Can you hear me? Nod. Anything."
+                ]
+              ],
               "shots": [
                 {
                   "set": "hill",
@@ -2539,6 +2686,49 @@
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "Parent, Senku, a nameless stray",
+              "recap": "{sol}'s parent binds Senku and a nameless stray, then leaves town that night.",
+              "lines": [
+                [
+                  "Parent",
+                  "Stay down. Don't move."
+                ],
+                [
+                  "Parent",
+                  "Easy... There. Bound."
+                ],
+                [
+                  "{sol}",
+                  "You came straight here. Like you knew where to go."
+                ],
+                [
+                  "{kari}",
+                  "There's another one. It's crawling toward {you}."
+                ],
+                [
+                  "Parent",
+                  "Get behind me!"
+                ],
+                [
+                  "Parent",
+                  "Senku, wear it down. Gently. It isn't fighting us."
+                ],
+                [
+                  "Parent",
+                  "Hold on. Nearly there."
+                ],
+                [
+                  "{sol}",
+                  "Where did it go?"
+                ],
+                [
+                  "Parent",
+                  "Somewhere safe."
+                ],
+                [
+                  "Parent",
+                  "Home, all of you. I'll explain when I can."
+                ]
+              ],
               "shots": [
                 {
                   "set": "hill",
@@ -2604,6 +2794,29 @@
               "n": "Montage: Frays spread, cities tear and merge, code red on the news. The parent calls twice in three months and never says where they are.",
               "s": "decided",
               "when": "3 months later",
+              "recap": "Three months of Frays and code red. {sol}'s parent calls twice and never says where.",
+              "lines": [
+                [
+                  "News",
+                  "Code red. Tears reported in forty cities, and counting."
+                ],
+                [
+                  "News",
+                  "Whole districts are arriving from... somewhere else."
+                ],
+                [
+                  "Parent",
+                  "I'm fine. Is everyone fine? Good. I can't say more yet."
+                ],
+                [
+                  "{sol}",
+                  "Second call in three months. Still won't say where they are."
+                ],
+                [
+                  "{kari}",
+                  "The whole world got weird, and we just watched it on TV."
+                ]
+              ],
               "shots": [
                 {
                   "set": "montage",
@@ -2619,6 +2832,7 @@
               "s": "decided",
               "where": "TV, hometown",
               "who": "Champion, parent (on screen)",
+              "recap": "The Ward goes public, takes over the League and offers free devices.",
               "lines": [
                 [
                   "Champion",
@@ -2626,7 +2840,27 @@
                 ],
                 [
                   "Ward broadcast",
-                  "We can stop the tears. We can't undo them. Own a familiar and help hold the world together."
+                  "We can stop the tears. We can't undo them."
+                ],
+                [
+                  "Ward broadcast",
+                  "Own a familiar and help hold the world together."
+                ],
+                [
+                  "Champion",
+                  "Free devices at every Ward booth from tomorrow. Find a partner."
+                ],
+                [
+                  "{kari}",
+                  "FREE! Did you hear that? Free!"
+                ],
+                [
+                  "{sol}",
+                  "Wait. Go back a bit. That's... my parent?"
+                ],
+                [
+                  "{sol}",
+                  "Three months of 'I can't say.' And they're on TV."
                 ]
               ],
               "shots": [
@@ -2667,6 +2901,37 @@
               "s": "decided",
               "where": "Hometown booth",
               "who": "You, both friends, booth staff",
+              "recap": "You three break the promise on purpose and take free devices.",
+              "lines": [
+                [
+                  "Booth staff",
+                  "Free devices! Help save the world!"
+                ],
+                [
+                  "{sol}",
+                  "I know we promised. But the answers are inside the Ward."
+                ],
+                [
+                  "{sol}",
+                  "This gets me into their network. That's the only reason."
+                ],
+                [
+                  "{kari}",
+                  "{you} took one? Then me too. Obviously."
+                ],
+                [
+                  "Booth staff",
+                  "Three Plain Threads each, on the house. Your device explains the rest."
+                ],
+                [
+                  "Device",
+                  "Welcome, Keeper {you}. Seen: 1"
+                ],
+                [
+                  "{sol}",
+                  "Seen: 1? Mine says 0. Launch bug, probably."
+                ]
+              ],
               "shots": [
                 {
                   "set": "booth",
@@ -2703,6 +2968,49 @@
               "s": "decided",
               "where": "Coast road Fray",
               "who": "You, both friends, three starter strays",
+              "recap": "At the coast road Fray you bind your starter; {kari} binds another; the third runs.",
+              "lines": [
+                [
+                  "Guard",
+                  "Fray is fenced for a reason. Oh, devices? Fine. Stay on the path."
+                ],
+                [
+                  "{kari}",
+                  "Three of them. They're just standing there, looking at us."
+                ],
+                [
+                  "{sol}",
+                  "I read the prototype's manual. Same system. Lower its HP first."
+                ],
+                [
+                  "{sol}",
+                  "Lower its HP, then stitch the seams shut."
+                ],
+                [
+                  "{sol}",
+                  "Gold stitches mean it held. Pick one, {you}."
+                ],
+                [
+                  "{kari}",
+                  "My turn! That one, that one!"
+                ],
+                [
+                  "{kari}",
+                  "Hey! The last one ran back in!"
+                ],
+                [
+                  "{sol}",
+                  "Let it go. Two Keepers is plenty. I'm not battling."
+                ],
+                [
+                  "{sol}",
+                  "Your device is crackling. Mine too, near the fence. Launch bugs."
+                ],
+                [
+                  "{sol}",
+                  "Check the type icons before you pick a move. They matter."
+                ]
+              ],
               "shots": [
                 {
                   "set": "coast",
@@ -2762,9 +3070,10 @@
               "s": "decided",
               "where": "Reykjavík arena, backstage",
               "who": "Parent, you, both friends",
+              "recap": "Backstage, {sol}'s parent gives true halves, registers you three and points you at the Wardens.",
               "lines": [
                 [
-                  "Sól",
+                  "{sol}",
                   "You made us promise."
                 ],
                 [
@@ -2772,7 +3081,7 @@
                   "I asked you to wait until it was safe."
                 ],
                 [
-                  "Sól",
+                  "{sol}",
                   "Is it safe now?"
                 ],
                 [
@@ -2780,8 +3089,28 @@
                   "It's as safe as it will ever be."
                 ],
                 [
+                  "{sol}",
+                  "What happened on the hill? Where did that stray go?"
+                ],
+                [
+                  "Parent",
+                  "I said somewhere safe. That's still true."
+                ],
+                [
                   "Parent",
                   "Strong Keepers are what keep cities from tearing."
+                ],
+                [
+                  "Parent",
+                  "I'm registering all three of you. Six Wardens. Six arenas."
+                ],
+                [
+                  "{kari}",
+                  "Six! Who first?"
+                ],
+                [
+                  "Parent",
+                  "The harbour-master, over the lagoon. I have to go."
                 ]
               ],
               "shots": [
@@ -2849,6 +3178,29 @@
               "s": "decided",
               "where": "Great Naruto Bridge",
               "who": "Copycat",
+              "recap": "{kari} battles you on the Great Naruto Bridge.",
+              "lines": [
+                [
+                  "{kari}",
+                  "{you}! Wait up! Battle me, right here on the bridge!"
+                ],
+                [
+                  "{kari}",
+                  "I picked a team that beats yours!"
+                ],
+                [
+                  "{kari}",
+                  "Caught a new one on the coast road too. Ice type. Very cool."
+                ],
+                [
+                  "{kari}",
+                  "...Okay. Next time I copy better."
+                ],
+                [
+                  "{sol}",
+                  "Registered for one hour and you fight on a bridge. Great start."
+                ]
+              ],
               "shots": [
                 {
                   "set": "bridge",
@@ -2883,10 +3235,63 @@
               "s": "decided",
               "where": "Water 7 canals, Krusty Krab, Ward shelter, arena door",
               "who": "Harbour-master, SpongeBob, Sól",
+              "recap": "Reykjavík: the harbour-master, the Krusty Krab, the shelter, and static at the arena.",
               "lines": [
                 [
-                  "Sól",
+                  "Harbour-master",
+                  "Welcome to Reykjavík! Mind the canals, they are new."
+                ],
+                [
+                  "Harbour-master",
+                  "The old harbour held when the city tore! Not one plank lost."
+                ],
+                [
+                  "Harbour-master",
+                  "Come find me at the arena when you're ready. Dress warm."
+                ],
+                [
+                  "SpongeBob",
+                  "Welcome to the Krusty Krab!"
+                ],
+                [
+                  "Cashier",
+                  "Heal up, or buy Plain Threads? Coins only, no IOUs."
+                ],
+                [
+                  "{kari}",
+                  "Is that a familiar working the grill?"
+                ],
+                [
+                  "Cashier",
+                  "He came with the building. We stopped arguing."
+                ],
+                [
+                  "Shelter worker",
+                  "Too many familiars? Re-home one here. Small reward, good home."
+                ],
+                [
+                  "{sol}",
+                  "Where do they go after?"
+                ],
+                [
+                  "Shelter worker",
+                  "A lovely place. Lots of room. Very calm."
+                ],
+                [
+                  "{sol}",
+                  "So, a farm upstate."
+                ],
+                [
+                  "{sol}",
+                  "Familiars go in all day. Has anyone ever seen one come out?"
+                ],
+                [
+                  "{sol}",
                   "How did they build an arena in weeks?"
+                ],
+                [
+                  "{sol}",
+                  "Your device is crackling again. It only does that here."
                 ]
               ],
               "shots": [
@@ -2942,6 +3347,25 @@
               "s": "decided",
               "where": "League arena",
               "who": "Arena trainers",
+              "recap": "The ice floor over the lagoon, two arena trainers, and static over the node.",
+              "lines": [
+                [
+                  "Arena guide",
+                  "Ice floor over the lagoon. You slide until you hit something!"
+                ],
+                [
+                  "{sol}",
+                  "I'll watch from the stands. Someone has to take notes."
+                ],
+                [
+                  "{sol}",
+                  "There's a glow under the glass. Right under the middle."
+                ],
+                [
+                  "{sol}",
+                  "Your device just went full static. That's three times now."
+                ]
+              ],
               "shots": [
                 {
                   "set": "arena",
@@ -2962,10 +3386,35 @@
               "s": "proposal",
               "where": "League arena",
               "who": "Harbour-master",
+              "recap": "You beat the harbour-master and win the first badge.",
               "lines": [
                 [
                   "Harbour-master",
+                  "You made it across the ice! The harbour's proud of you already."
+                ],
+                [
+                  "Harbour-master",
+                  "Now show me what a Keeper from the coast can do!"
+                ],
+                [
+                  "Harbour-master",
+                  "Ha! Well held. This badge is yours, Keeper {you}."
+                ],
+                [
+                  "Harbour-master",
+                  "Five Plain Threads and some coins. Don't spend it all on burgers."
+                ],
+                [
+                  "Harbour-master",
                   "The lagoon has run colder since they built this place."
+                ],
+                [
+                  "{sol}",
+                  "Colder since they built it. I am writing that down."
+                ],
+                [
+                  "Harbour-master",
+                  "Next Warden is past the Northern Plateau. North gate. Safe travels!"
                 ]
               ],
               "shots": [
@@ -3002,6 +3451,33 @@
               "s": "decided",
               "where": "Emilia's frozen forest edge",
               "who": "Unbound (unnamed)",
+              "recap": "Leaving for the Northern Plateau, you see strangers walk out of the forbidden forest.",
+              "lines": [
+                [
+                  "{kari}",
+                  "Next stop, the plateau! I'm catching something huge up there."
+                ],
+                [
+                  "{kari}",
+                  "Wait. Who's that? Coming out of the frozen forest?"
+                ],
+                [
+                  "{sol}",
+                  "That forest is fenced. Nobody's allowed in there."
+                ],
+                [
+                  "{sol}",
+                  "Then why are people walking out of it?"
+                ],
+                [
+                  "{kari}",
+                  "They're gone. Did they see us?"
+                ],
+                [
+                  "{sol}",
+                  "One badge, and more questions than we started with."
+                ]
+              ],
               "shots": [
                 {
                   "set": "forest",
@@ -3266,6 +3742,18 @@
                       "mr-satan",
                       4
                     ]
+                  ],
+                  "before": [
+                    [
+                      "Kid",
+                      "Mr. Satan never loses! He told me so himself!"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Kid",
+                      "He says that was a warm-up."
+                    ]
                   ]
                 },
                 {
@@ -3276,6 +3764,18 @@
                     [
                       "murata",
                       6
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Fisherman",
+                      "Hooked this one out of the Fray with a rod. Let's see it battle."
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Fisherman",
+                      "Back to fishing, then. The fish never beat me."
                     ]
                   ]
                 }
@@ -3295,6 +3795,18 @@
                       "spongebob",
                       9
                     ]
+                  ],
+                  "before": [
+                    [
+                      "Cook",
+                      "I'm on my break. So is he. Let's go!"
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Cook",
+                      "Break over. Order up."
+                    ]
                   ]
                 },
                 {
@@ -3309,6 +3821,18 @@
                     [
                       "murata",
                       10
+                    ]
+                  ],
+                  "before": [
+                    [
+                      "Ice skater",
+                      "Ice is my home turf. Literally, it's the floor."
+                    ]
+                  ],
+                  "after": [
+                    [
+                      "Ice skater",
+                      "Okay, I slipped. Don't tell anyone."
                     ]
                   ]
                 }
@@ -3343,6 +3867,123 @@
               "t": "The Champion",
               "n": "Seen on the broadcast as the face of the Ward's campaign.",
               "s": "decided"
+            }
+          ]
+        },
+        {
+          "title": "Townsfolk",
+          "items": [
+            {
+              "t": "Fisher on the pier",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Fisher",
+                  "Fish don't care about devices. Lucky fish."
+                ]
+              ]
+            },
+            {
+              "t": "Shop owner",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Shop owner",
+                  "Kith devices sold out in an hour. Now the Ward gives them away."
+                ],
+                [
+                  "Shop owner",
+                  "Funny how that works."
+                ]
+              ]
+            },
+            {
+              "t": "Lighthouse keeper",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Lighthouse keeper",
+                  "The square went dark that night. My lighthouse never did."
+                ],
+                [
+                  "Lighthouse keeper",
+                  "You three were up on my hill, weren't you? Lucky."
+                ]
+              ]
+            },
+            {
+              "t": "Kid with a new familiar",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Hometown",
+              "lines": [
+                [
+                  "Kid",
+                  "I can see my familiar now! It's way cooler than I thought."
+                ]
+              ]
+            },
+            {
+              "t": "Canal boatman",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Water 7 canals",
+              "lines": [
+                [
+                  "Boatman",
+                  "Water 7 came down in one piece. Bridges, canals, even the pigeons."
+                ]
+              ]
+            },
+            {
+              "t": "Ward volunteer",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Arena square",
+              "lines": [
+                [
+                  "Ward volunteer",
+                  "Six arenas, six Wardens. Beat them all and you reach the summit!"
+                ],
+                [
+                  "Ward volunteer",
+                  "Nobody knows what is up there. Exciting, right?"
+                ]
+              ]
+            },
+            {
+              "t": "Tourist",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Arena square",
+              "lines": [
+                [
+                  "Tourist",
+                  "My device buzzes all day near the arena. Busy signal, I guess."
+                ]
+              ]
+            },
+            {
+              "t": "Old swimmer",
+              "n": "One stop, 1-2 lines. Draft for r to review.",
+              "s": "proposal",
+              "where": "Lagoon shore",
+              "lines": [
+                [
+                  "Old swimmer",
+                  "I swam this lagoon every winter for fifty years."
+                ],
+                [
+                  "Old swimmer",
+                  "Now it is too cold even for me. Since that arena went up."
+                ]
+              ]
             }
           ]
         },
