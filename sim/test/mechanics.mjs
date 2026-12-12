@@ -356,6 +356,15 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   const zebra = data.entrants.find(e => e.key === 'zebra');
   ok(zebra.learn.find(l => l.id === 'hurricane').flags.sound, 'Thunder Noise counts as a sound move');
 }
+// Timed Calm Mind (r, 2026-12-12): Pain and Aizen's boost wears off at the end of the 3rd turn after use.
+{
+  for (const k of ['pain', 'aizen']) {
+    const l = ent(k).learn.find(l => l.id === 'calm-mind-t3');
+    ok(l && data.moves.get('calm-mind-t3').fx.boostTurns === 3 && !ent(k).learn.some(l => l.id === 'calm-mind'), `${k} has the 3-turn Calm Mind`);
+  }
+  const B = battle([build('pain', ['calm-mind-t3', 'psyshock'], 'Preta Path')], [build('tanjiro', ['headbutt'], 'None')], 3);
+  ok(logHas(B, /boost wears off/), 'the timed Calm Mind boost wears off');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 console.log('all passed');

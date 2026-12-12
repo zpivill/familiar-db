@@ -886,3 +886,5 @@ Global: all 8 attack setup moves (Swords Dance, Nasty Plot, Calm Mind, Bulk Up, 
 - 2 turns makes half the learners drop their setup move. 3 turns keeps the moves in use (only 38 of 108 drop it).
 - Both hit the same mid legendaries as setup +1 (Ainz, Black Frieza, Adam Smasher lose 10-15). Zebra gains about 8 because setup users fall.
 - Not adopted; waiting for r.
+
+**Adopted (r, 2026-12-12): 3-turn Calm Mind for Pain and Hogyoku Aizen only.** New move `calm-mind-t3` (same name and effect, plus "The boost wears off after 3 turns"), in the real JS and Rust sims. Their books use the T33 re-fit (fit A in books 1-2, fit B in books 3-4). Expected from the test above: Pain 67.6%, Aizen 71.4%, one-shots per battle 0.23 / 0.30. Checks: mechanics all passed, parity identical (200 and 1500 battles). The global timed boost is not adopted.

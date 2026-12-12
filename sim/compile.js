@@ -110,6 +110,7 @@ export function compileMove(m) {
     if (/Power doubles each turn it hits in a row/.test(s)) { fx.power = 'fury'; hit(); }
     if (/Power rises by 50 each turn it is used in a row/.test(s)) { fx.power = 'flux'; hit(); }
     if (/Resets if the user switches out/.test(s)) hit();
+    if ((mm = s.match(/The boost wears off after (\d) turns/))) { fx.boostTurns = +mm[1]; hit(); }
     if (/Power is higher the lower the user's Vitality/.test(s)) { fx.power = 'reversal'; hit(); }
     if (/Double power if an ally fainted last turn|Does 1.5x if an ally was knocked out last turn/.test(s)) { fx.power = /1.5x/.test(s) ? 'avenge15' : 'avenge'; hit(); }
     if (/Double damage if the target used an Energy move this turn/.test(s)) { fx.power = 'vsEnergy'; hit(); }

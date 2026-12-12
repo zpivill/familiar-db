@@ -2,7 +2,7 @@
 
 Competitive doubles, bring 8, Vitality x3, every form. Win rate = 300k random-team battles with that fit's book, 2 seeds; then the mean over 4 independent fits (books book-fit1..4.json here). Range = lowest to highest fit. Ability, item and moves = the most common pick, with how many of the 4 fits chose it.
 
-Refit 2026-11-16 on current data (Thunder Noise fix): each fit against 3 new meta chains (seeds 35-46), `--per=2000`. Ainz Ooal Gown, Cosmic Boros and Adam Smasher keep their 2026-10-30 entries, which won 4-9 points more than their new ones (docs/balance-history.md). 2026-12-09: Lelouch, Zero and Demon Emperor Lelouch re-fitted after Zero Requiem L3 (fit A in books 1-2, fit B in books 3-4).
+Refit 2026-11-16 on current data (Thunder Noise fix): each fit against 3 new meta chains (seeds 35-46), `--per=2000`. Ainz Ooal Gown, Cosmic Boros and Adam Smasher keep their 2026-10-30 entries, which won 4-9 points more than their new ones (docs/balance-history.md). 2026-12-09: Lelouch, Zero and Demon Emperor Lelouch re-fitted after Zero Requiem L3 (fit A in books 1-2, fit B in books 3-4). 2026-12-12: Pain and Hogyoku Aizen re-fitted for the 3-turn Calm Mind (same split); their rows are updated in place, not re-ranked.
 
 seed agreement per fit (corr): 1.00, 1.00, 1.00, 1.00
 fit 1 vs 2: corr 0.90, mean diff 2.3, max 24.3, 24 chars >5 pts
@@ -16,8 +16,8 @@ same ability in all fits: 86, same item: 5, same moves: 18
 
 | # | Character | Win rate | Range over fits | Ability (fits agreeing) | Item | Moves |
 |---|---|---|---|---|---|---|
-| 1 | Hogyoku Aizen | 78.1% | 77.3-78.8 | Kyoka Suigetsu (4/4) | ward-charm:Dark (4) | calm-mind, recover, shadow-ball, spacial-rend (2) |
-| 2 | Pain | 73.4% | 67.6-78.7 | Preta Path (4/4) | clear-amulet (3) | calm-mind, psyshock, recover, spacial-rend (2) |
+| 1 | Hogyoku Aizen | 71.4% | 71.0-71.9 | Kyoka Suigetsu (4/4) | focus-seal (2) | recover, shadow-ball, shadow-claw, spacial-rend (4) |
+| 2 | Pain | 67.6% | 67.4-67.9 | Preta Path (4/4) | focus-seal (2) | gravity, psyshock, recover, spacial-rend (2) |
 | 3 | Poseidon | 68.7% | 63.8-73.0 | Lonely Tyrant (3/4) | clear-amulet (2) | earthquake, liquidation, swords-dance, waterfall (3) |
 | 4 | Ultra Instinct Goku | 66.6% | 64.0-68.1 | Big Eater (3/4) | spiked-armor (2) | bulk-up, extreme-speed, iron-tail, meteor-mash (3) |
 | 5 | Shadow Monarch Jin-woo | 66.5% | 65.9-68.1 | Shadow Army (4/4) | escape-scroll (2) | night-slash, poison-jab, shadow-sneak, super-fang (2) |

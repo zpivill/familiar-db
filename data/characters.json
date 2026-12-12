@@ -7980,7 +7980,7 @@
           },
           {
             "lv": 60,
-            "move": "calm-mind",
+            "move": "calm-mind-t3",
             "as": "Human Path",
             "why": "Off-type (Time): reading souls."
           },
@@ -20001,7 +20001,7 @@
           },
           {
             "lv": 50,
-            "move": "calm-mind",
+            "move": "calm-mind-t3",
             "as": "Thinking Ahead",
             "why": "Off-type (Time): he planned this for a hundred years."
           },

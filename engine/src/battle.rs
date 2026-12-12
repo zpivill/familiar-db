@@ -83,7 +83,7 @@ pub struct Vol {
     pub eject_now: bool, pub protect: Option<Protect>, pub protect_turn: i32, pub protect_chain: i32, pub endure: i32,
     pub follow_me: i32, pub helped: bool, pub sub: f64, pub flash_fire: bool, pub one_hit: bool,
     pub took_phys: f64, pub took_ene: f64, pub took_turn: i32, pub punched: Vec<usize>, pub hit_keys: Vec<usize>, pub adapted: Vec<Type>,
-    pub destiny_bond: bool, pub taunt: i32, pub seed: Option<SeedV>, pub slow_turn: i32, pub decay: f64, pub countdown: i32,
+    pub timed: Vec<(i32, usize, i32)>, pub destiny_bond: bool, pub taunt: i32, pub seed: Option<SeedV>, pub slow_turn: i32, pub decay: f64, pub countdown: i32,
     pub yawn: i32, pub aqua_ring: bool, pub extra_turn: i32, pub kakuja: bool, pub transformed: bool, pub alt_next: Option<Type>,
     pub moved_turn: i32, pub last_attack_turn: i32, pub planned_attack: bool,
 }
@@ -94,7 +94,7 @@ impl Default for Vol {
             used_energy_turn: NONE, acted_turn: NONE, invuln: false, charged: false, senkai: false, lock_on: 0, lock_crit: false, lock_crit_next: false,
             self_chip: 0.0, eject_now: false, protect: None, protect_turn: NONE, protect_chain: 0, endure: NONE, follow_me: 0, helped: false,
             sub: 0.0, flash_fire: false, one_hit: false, took_phys: 0.0, took_ene: 0.0, took_turn: NONE, punched: vec![], hit_keys: vec![],
-            adapted: vec![], destiny_bond: false, taunt: 0, seed: None, slow_turn: NONE, decay: 0.0, countdown: 0, yawn: 0, aqua_ring: false,
+            adapted: vec![], timed: vec![], destiny_bond: false, taunt: 0, seed: None, slow_turn: NONE, decay: 0.0, countdown: 0, yawn: 0, aqua_ring: false,
             extra_turn: 0, kakuja: false, transformed: false, alt_next: None, moved_turn: NONE, last_attack_turn: NONE, planned_attack: false }
     }
 }
@@ -1135,7 +1135,12 @@ impl<'a> Battle<'a> {
         // self and team boosts
         for b in fx.boosts.as_deref().unwrap_or(&[]) {
             match b.who.as_str() {
-                "self" => { self.boost(u, &b.stats, Some(u), false); }
+                "self" => {
+                    let before = self.mons[u].boosts;
+                    self.boost(u, &b.stats, Some(u), false);
+                    // timed boost: the gain wears off at the end of turn (use turn + boost_turns)
+                    if fx.boost_turns > 0 { let exp = self.turn + fx.boost_turns; for k in 0..5 { let d = self.mons[u].boosts[k] - before[k]; if d != 0 { self.mons[u].vol.timed.push((exp, k, d)); } } }
+                }
                 "team" => for x in self.actives(us) { if x == u || !self.ab_of(x).loner { self.boost(x, &b.stats, Some(u), false); } },
                 "ally" => { let al = self.ally_of(u).unwrap_or(u); if !self.ab_of(al).loner { self.boost(al, &b.stats, Some(u), false); } }
                 "incoming" => self.sides[us].gift = Some(Gift { heal: 0.0, stats: Some(b.stats.clone()) }),
@@ -1188,6 +1193,13 @@ impl<'a> Battle<'a> {
 
     // ---- end of turn ----
     fn end_turn(&mut self) {
+        let turn = self.turn;
+        for m in 0..self.mons.len() {
+            if self.mons[m].vol.timed.is_empty() { continue; }
+            let t = std::mem::take(&mut self.mons[m].vol.timed); let mut keep = vec![];
+            for e in t { if e.0 <= turn { let b = &mut self.mons[m].boosts[e.1]; *b = (*b - e.2).clamp(-6, 6); } else { keep.push(e); } }
+            self.mons[m].vol.timed = keep;
+        }
         let turn = self.turn;
         for s in 0..2 {
             // delayed hits

@@ -92,6 +92,7 @@ All tunable numbers live in `sim/rules.js` (`RULES`, `COMPETITIVE`, `TRAINING`, 
 - **Stats:** `battleStat` in rules.js, Pokémon style. Without training every copy has IV 31 and no EVs or natures.
 - **Vitality multiplier (`hpScale`):** multiplies Vitality to make battles last longer. Page default is x1. Singles tests used x2. **Competitive balance runs use x3**, which gives about 10-11 turn battles and lets support moves matter (see history).
 - **Status effects** (type-linked, one at a time; Confuse stacks): Burn (Fire: halves physical damage, 1/16 chip), Freeze (Ice: can't act, 25% thaw a turn, max 3 turns), Stun (Lightning: 25% lose a turn, half Speed), Bleed (Blood: 1/16, 2/16, 3/16... growing), Curse (Spirit/Dark: Energy x0.5, Will x0.75), Sleep (1-3 turns), Confuse (Time/Wind: 2-5 turns, 1/3 self-hit). Own-type status immunity is on (Fire can't be Burned, etc).
+- **Stat stages:** +1 = 1.5x, +2 = 2x, up to ±6. Boosts last until the character switches out or is knocked out, except a move whose text says "The boost wears off after N turns" (`fx.boostTurns`): its gain is taken back at the end of turn (use turn + N), so it works for the N turns after use. Pain and Hogyoku Aizen's Calm Mind (`calm-mind-t3`) wears off after 3 turns (r, 2026-12-12).
 - **Fields** last 5 turns (8 with Field Anchor). Turn cap 100 (a draw) outside the competitive format.
 - **Choices Claude made that r hasn't confirmed:** the damage formula, IV 31, own-type status immunity, Curse strength, 5-turn fields. Ask r before treating them as final.
 
@@ -355,7 +356,7 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
    - Report meta-team share only as always / often / rarely: counts swing 2-4x between runs with nothing relevant changed. Picked win rate is the steady number (±0.5).
 3. **Bring r the decisions one at a time, biggest first.** Each has tested options in balance-history:
    1. Demon Emperor Lelouch (86%): Zero Requiem. Option "replacement gets +1 Power and Energy" gives about 58%.
-   2. Pain (about 83%) and Aizen: Calm Mind is the lever (Pain without it about 70%).
+   2. Pain and Aizen: done 2026-12-12. Their Calm Mind wears off after 3 turns (Pain 80.4 → 67.6, Aizen 77.9 → 71.4). Still open: Poseidon (Swords Dance +1 for him, or a timed boost) and Gojo.
    3. Ultra Instinct Goku (70%) and Jin-woo (64%).
    4. Juvia's Rain Woman also halving physical damage (Water field), once it repeats on fresh seeds.
    5. Weak legendaries (Blackbeard, Pucci, Homura, Arima): buff candidates (the opener test cleared the draft AI).
