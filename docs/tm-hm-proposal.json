@@ -500,7 +500,8 @@
         "hanako-kun": "Bound to his toilet (gag).",
         "patrick": "Does not move (gag).",
         "juvia": "Only walks on rain while it is raining."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     },
     {
       "name": "Smelt",
@@ -514,7 +515,8 @@
         "tanjiro/3": "His flames are an image, not real fire.",
         "rengoku": "Same: his flames don't melt rock.",
         "darkness": "Can't hit a thing."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     },
     {
       "name": "Updraft",
@@ -533,7 +535,8 @@
         "mikasa": "Same as Levi.",
         "chiikawa-usagi": "Too small to ride.",
         "kon": "Too small to ride."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     },
     {
       "name": "Jack-in",
@@ -545,7 +548,8 @@
       "cannot": {
         "zenitsu": "Faints first.",
         "bocchi": "Melts first (form 1)."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     },
     {
       "name": "Lantern",
@@ -557,7 +561,8 @@
       "cannot": {
         "darkness": "Light type by faith only; she gives off no light.",
         "light-yagami": "Light in name only (gag)."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     },
     {
       "name": "Slip",
@@ -569,7 +574,8 @@
       "cannot": {
         "hinata": "Blood type for stamina only; he is afraid of the dark (gag).",
         "soma": "A cook. No."
-      }
+      },
+      "rule": "One Field Skill per familiar, shown on its status screen (r, 2026-12-12)."
     }
   ],
   "dropped": [
@@ -594,7 +600,8 @@
     "2026-12-09": "Protect Move Thread for every character except legendaries and mythicals",
     "2026-12-12": [
       "Names: Move Thread (TMs), Field Skill (HMs)",
-      "Move Threads are reusable: one copy of each, unlimited uses"
+      "Move Threads are reusable: one copy of each, unlimited uses",
+      "Field Skills use no move slot; each familiar learns one Field Skill its type allows, shown on its status screen"
     ]
   }
 }
