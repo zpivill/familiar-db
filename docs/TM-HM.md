@@ -82,17 +82,17 @@ Moves get stronger as the story goes on: nothing above 60 power before City 3, a
 
 ## 5. The 6 Field Skills
 
-| Field Skill | Badge | Who can learn it | What it does |
-|---|---|---|---|
-| Crossing | Reykjavík | Water or Ice | Carries you over water, or freezes a path |
-| Smelt | Hawaii | Fire or Earth | Melts cooled lava, or breaks big rocks |
-| Updraft | Cape Town | Wind familiars that fly in their anime, or Beasts big enough to ride | Flies you between cities you've beaten |
-| Jack-in | Akihabara | Lightning or Tech | Powers dead doors, lifts and computers |
-| Lantern | Kyoto | Light or Spirit | Lights dark places and shows hidden paths |
-| Slip | Prague | Dark or Blood | Passes through shadows and red mist |
+| Field Skill | Badge | Who can learn it | What it does | What it opens | Who can't |
+|---|---|---|---|---|---|
+| Crossing | Reykjavík | Water or Ice | Carries you over water, or freezes a path | Water 7's canals, the lagoon, the far side of the Northern Plateau | Hanako-kun, Patrick, Catch the Rainbow |
+| Smelt | Hawaii | Fire or Earth | Melts cooled lava, or breaks big rocks | Fire Mountain's upper paths, the sealed forges, crater shortcuts | Megumin, Sun Breathing Tanjiro, Rengoku, Darkness |
+| Updraft | Cape Town | Wind familiars that fly in their anime, or Beasts big enough to ride | Flies you between cities you've beaten | Skypiea, fast travel | Recruit Deku (Dark Deku can), Kita, Sunthorn Phu, Konohamaru, Nami (Zeus Nami can), Levi, Mikasa, Usagi, Kon |
+| Jack-in | Akihabara | Lightning or Tech | Powers dead doors, lifts and computers | Kith's old server floors, the GeoFront, powered doors in earlier cities | Zenitsu, Melting Bocchi |
+| Lantern | Kyoto | Light or Spirit | Lights dark places and shows hidden paths | The Bone-Eater's Well, hidden shrine paths, dark caves | Darkness, Light Yagami |
+| Slip | Prague | Dark or Blood | Passes through shadows and red mist | The Infinity Castle, the way down to each city's Knot (sealed until the post-game) | Hinata, Soma |
 
 - Each city's wild areas have that city's types, so you can always catch someone who can learn its Field Skill.
-- Some can't because of their anime: Patrick won't move, Hanako-kun is stuck to his toilet, Levi and Mikasa need something to hook onto, Rengoku's flames don't really burn.
+- "Who can't" is from their anime: Patrick won't move, Hanako-kun is stuck to his toilet, Levi and Mikasa need something to hook onto, Rengoku's flames don't really burn. Reasons for each are in the details file.
 - **In the story:** each badge looks like a helpful device update from the Ward. The truth: each one opens the next part of the map right when the Ward needs Keepers there.
 
 ## 6. What the tests showed
