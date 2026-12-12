@@ -2255,6 +2255,7 @@
           "title": "Event script",
           "items": [
             {
+              "id": "class-photo",
               "t": "1. Last day of school",
               "n": "Character creation as the class photo. You design yourself, then your two friends: Sól (your best friend) and Kári (a younger neighbour whose default look copies yours).",
               "s": "decided",
@@ -2288,6 +2289,12 @@
               ]
             },
             {
+              "id": "the-trend",
+              "needs": [
+                "class-photo"
+              ],
+              "goal": "Find your friends in the school yard",
+              "target": "school-yard",
               "t": "2. The trend you can't see",
               "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; Kári begs for one.",
               "s": "decided",
@@ -2338,6 +2345,12 @@
               ]
             },
             {
+              "id": "the-promise",
+              "needs": [
+                "the-trend"
+              ],
+              "goal": "Walk out through the school gate",
+              "target": "school-gate",
               "t": "3. Why the promise is so strong",
               "n": "A classmate lets Sól hold their device. The parent pulls up, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
               "s": "decided",
@@ -2385,6 +2398,12 @@
               ]
             },
             {
+              "id": "parents-house",
+              "needs": [
+                "the-promise"
+              ],
+              "goal": "Go home",
+              "target": "parents-house",
               "t": "4. The parent's house",
               "n": "You ask again. The parent sits with an unsold Kith prototype, glancing at their phone. Tonight is the night they planned for.",
               "s": "decided",
@@ -2430,6 +2449,12 @@
               ]
             },
             {
+              "id": "patch-day",
+              "needs": [
+                "parents-house"
+              ],
+              "goal": "Climb the lighthouse hill at sunset",
+              "target": "lighthouse-hill",
               "t": "5. Patch day",
               "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it. Then the hill's edge cracks into the Fray's seam and the ground drops under you. Kári grabs for you, and the screen cuts to white. You wake on the grass with Kári still holding on.",
               "s": "decided",
@@ -2534,6 +2559,10 @@
               ]
             },
             {
+              "id": "first-battle",
+              "needs": [
+                "patch-day"
+              ],
               "t": "6. The first battle (tutorial)",
               "n": "The parent runs up with the prototype as if they knew where to go and binds a stray Senku on the spot, clean and instant. Then a second stray crawls toward you: no name, no face you can read. It never attacks; its only moves are Reach and Hold On. You play this battle as the parent, with Senku, and the parent binds it too. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
@@ -2600,6 +2629,10 @@
               ]
             },
             {
+              "id": "the-havoc",
+              "needs": [
+                "first-battle"
+              ],
               "t": "7. The havoc",
               "n": "Montage: Frays spread, cities tear and merge, code red on the news. The parent calls twice in three months and never says where they are.",
               "s": "decided",
@@ -2614,6 +2647,10 @@
               ]
             },
             {
+              "id": "the-broadcast",
+              "needs": [
+                "the-havoc"
+              ],
               "t": "8. The broadcast",
               "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; the parent stands among the unnamed founders.",
               "s": "decided",
@@ -2662,6 +2699,15 @@
               ]
             },
             {
+              "id": "the-booth",
+              "needs": [
+                "the-broadcast"
+              ],
+              "goal": "Get a free device at the Ward booth",
+              "target": "ward-booth",
+              "sets": [
+                "has-device"
+              ],
               "t": "9. Breaking the promise",
               "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
@@ -2698,6 +2744,15 @@
               ]
             },
             {
+              "id": "starter",
+              "needs": [
+                "the-booth"
+              ],
+              "goal": "Follow the coast road to the fenced Fray",
+              "target": "coast-fray",
+              "sets": [
+                "has-starter"
+              ],
               "t": "10. The coast road and your starter",
               "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
               "s": "decided",
@@ -2757,6 +2812,15 @@
               ]
             },
             {
+              "id": "cornering",
+              "needs": [
+                "starter"
+              ],
+              "goal": "Find the parent backstage at the arena",
+              "target": "arena-backstage",
+              "sets": [
+                "registered"
+              ],
               "t": "11. Cornering the parent",
               "n": "Backstage after the launch. Every answer is a true half. Guilt and the Ward's need for Keepers win: they register the three of you and point you at the six Wardens, then leave again.",
               "s": "decided",
@@ -2844,6 +2908,12 @@
               ]
             },
             {
+              "id": "rival-1",
+              "needs": [
+                "cornering"
+              ],
+              "goal": "Kári is waiting on the Great Naruto Bridge",
+              "target": "naruto-bridge",
               "t": "12. First rival battle",
               "n": "On the Great Naruto Bridge Kári challenges you with their starter and Shawn Frost, an Ice familiar they caught on the coast road.",
               "s": "decided",
@@ -2878,6 +2948,26 @@
               ]
             },
             {
+              "id": "explore-city",
+              "needs": [
+                "rival-1"
+              ],
+              "goal": "Go to the arena door",
+              "target": "arena-door",
+              "steps": [
+                {
+                  "goal": "Meet the harbour-master on the dock",
+                  "target": "harbour-dock"
+                },
+                {
+                  "goal": "Stop at the Krusty Krab",
+                  "target": "krusty-krab"
+                },
+                {
+                  "goal": "Visit the Ward shelter",
+                  "target": "ward-shelter"
+                }
+              ],
               "t": "13. Exploring the city",
               "n": "Off the bridge into the Water 7 canals; the harbour-master greets you on the dock, proud of how the old harbour held when the city tore. The Krusty Krab: heal, buy Plain Threads, a small gag scene with SpongeBob behind the counter. The Ward shelter next to the arena entrance, where re-homing is taught; Sól notices familiars go in but nobody has seen one come out (true, but it reads as a joke about pets sent to a farm upstate). Sól starts asking questions, and your device crackles with static at the arena door.",
               "s": "decided",
@@ -2937,6 +3027,12 @@
               ]
             },
             {
+              "id": "arena",
+              "needs": [
+                "explore-city"
+              ],
+              "goal": "Cross the ice floor of the arena",
+              "target": "arena-floor",
               "t": "14. The arena challenge",
               "n": "The ice-sliding floor over the lagoon, with two arena trainers to beat on the way. Your device fills with static on the glass over the node.",
               "s": "decided",
@@ -2957,6 +3053,15 @@
               ]
             },
             {
+              "id": "harbour-master",
+              "needs": [
+                "arena"
+              ],
+              "goal": "Challenge the harbour-master",
+              "target": "arena-warden",
+              "sets": [
+                "badge-1"
+              ],
               "t": "15. The harbour-master battle and first badge",
               "n": "Warm and proud. After the badge, a clue in passing.",
               "s": "proposal",
@@ -2997,6 +3102,12 @@
               ]
             },
             {
+              "id": "the-glimpse",
+              "needs": [
+                "harbour-master"
+              ],
+              "goal": "Head out toward the Northern Plateau",
+              "target": "plateau-gate",
               "t": "16. The glimpse",
               "n": "After the badge, on your way out toward the Northern Plateau, you see figures leaving the Knot at the edge of the frozen forest. Nobody tells you who they are. City 1 ends on a question, not a win.",
               "s": "decided",
