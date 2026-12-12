@@ -24,7 +24,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Names (decided by r, 2026-12-12):** TMs are **Move Threads**, HMs are **Field Skills**: no move slot, and each familiar learns one, shown on its status screen, swapped for free from the device (decided 2026-12-12).
 - **In-world reason:** a Move Thread can only be stitched into a copy whose source data already holds that move. So a Move Thread never teaches anything new, it surfaces something the character did in its anime. That is r's canon rule, with a reason inside the world.
 - **Two readings:** a Move Thread is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Field Skills touch the device row.
-- **Rules:** reusable, one copy each (**decided by r, 2026-12-12**); the rest are leans: no TRs, no egg moves, no tutors at launch; free relearning of level-up moves from the device (decided 2026-12-12); four bands that pace power by city; never sold for money.
+- **Rules:** reusable, one copy each (**decided by r, 2026-12-12**); the rest are leans: no TRs, no egg moves, no tutors at launch; relearning level-up moves from a person in town for in-game money (decided 2026-12-12); four bands that pace power by city; never sold for money.
 - **List:** 16 Move Threads, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
 - **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Move Thread is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
 - **Kept off Move Threads for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
@@ -107,7 +107,7 @@ Pokémon uses four overlapping lists:
 - Legends Arceus, Scarlet and Violet: from the menu, anywhere, free. TM moves count once learned.
 
 - **Balance:** free relearning plus reusable TMs means a team can be rebuilt between any two battles. That is what competitive players want and it removes a "trap" (deleting a move by mistake).
-- **Decided by r, 2026-12-12: the same rule as Pokémon today (Scarlet and Violet): free, from the device, anywhere outside battle,** for any level-up move the familiar has learned or could have learned by now. Move Thread moves need no relearning, since Move Threads are reusable. In-world: the move is in the copy's data; the device only chooses which four threads are pulled tight. Re-threading (Akihabara) stays about stat spreads and abilities.
+- **Decided by r, 2026-12-12: a person in town relearns forgotten level-up moves for in-game money** (like the older games' Move Reminder, with money instead of a Heart Scale). In-game money only, never bought with real money (the hard rule). Move Thread moves need no relearning, since Move Threads are reusable. Field Skill swaps stay free from the device. In-world: the move is in the copy's data; the device only chooses which four threads are pulled tight. Re-threading (Akihabara) stays about stat spreads and abilities.
 
 ## 3. The system proposed for Familiar
 
@@ -138,7 +138,7 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 
 1. **Reusable** (decided by r, 2026-12-12). One copy of each Move Thread per save, unlimited uses.
 2. **No second class** (no TRs), **no egg moves, no tutors at launch.**
-3. **Free relearning of level-up moves** from the device, anywhere outside battle, like Scarlet and Violet (decided by r, 2026-12-12). Move Thread moves need no relearning: the Move Thread is reusable.
+3. **Relearning level-up moves costs in-game money, at a person in town** (a Move Reminder), like older Pokémon (decided by r, 2026-12-12). The money is earned in the game only, never bought with real money. Move Thread moves need no relearning: the Move Thread is reusable.
 4. **A Move Thread is one more option for the four open slots.** The signature stays fixed.
 5. **Compatibility is by character and form,** hand-made, and passes the three tests in section 4. A later form keeps what an earlier form could learn.
 6. **Four bands** pace power: band 1 (Reykjavík, Hawaii) has nothing over 60 power; band 2 (Cape Town, Akihabara) up to 90; band 3 (Kyoto, Prague) tools and setup; band 4 (the summit road) Time moves and the 120-power move.
@@ -826,7 +826,9 @@ One at a time, in this order. Each has options and a lean.
 
 **Q6. Swords Dance on Shirou.** On the old books a re-fit took him from below the middle of mid tier to its top quarter (+6.4). On the refreshed books he already sits mid-table (49.9) and the paired gain no longer repeats (+1.0 / -0.4). Lean: keep him on the list.
 
-**Q7. Relearning. Decided by r, 2026-12-12:** the same rule as Pokémon today (Scarlet and Violet): forgotten level-up moves come back for free, from the device, anywhere outside battle.
+**Q7. Relearning. Decided by r, 2026-12-12:** a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money. Never real money.
+
+**Q7b. Who the Move Reminder is and the price** belong to the city pages and the economy, when those are designed.
 
 **Q8. Keep the Trick Room Move Thread?** It doesn't lift the Trick Room archetype under either AI (9.9) and doesn't make its learners stronger. Lean: keep it as a canon option for Takemichi, Jotaro, Kurumi, Adam Smasher and Yhwach, and stop counting it as a Trick Room fix.
 
