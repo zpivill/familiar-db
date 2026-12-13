@@ -50,9 +50,10 @@ for (const e of entrants) { byName.set(e.name, e.key); if (!byName.has(e.charNam
 const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // Story fields (the game's StoryService): id = the event's flag and scene id, needs = flags that must be
 // set first, goal = the quest tracker line, target = the Studio part the marker points at and that starts
-// the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target.
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, sets, steps, t, n, when, where, who, recap, lines }) =>
-  ({ id, needs: needs || [], goal, target, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, recap, lines: lines || [] }));
+// the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target,
+// battle = {trainer, at}: a trainer battle after line `at`; the rest of the lines play only after a win.
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, sets, steps, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, battle, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, recap, lines: lines || [] }));
 {
   const flags = new Set();
   for (const e of events) {
@@ -84,6 +85,11 @@ for (const s of page.sections.filter(s => s.rows && s.cols.includes('Character')
 const trainerItems = page.sections.find(s => s.title === 'Trainers and battles').items;
 const trainers = trainerItems.flatMap(i => i.trainers || []).map(({ team, ...t }) => ({ ...t, team: team.map(([familiar, level]) => ({ familiar, level })) }));
 const rivalStarter = trainerItems.find(i => i.cycle).cycle;
+for (const e of events) if (e.battle) {
+  const { trainer, at } = e.battle;
+  if (!trainers.some(t => t.id === trainer)) throw new Error(`event ${e.id} battles unknown trainer "${trainer}"`);
+  if (!(Number.isInteger(at) && at >= 0 && at <= e.lines.length)) throw new Error(`event ${e.id}: battle.at must be a line count (0-${e.lines.length})`);
+}
 for (const t of trainers) for (const { familiar, level } of t.team) {
   if (familiar === 'starter') continue;
   const f = Familiars[familiar];

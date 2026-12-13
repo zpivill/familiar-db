@@ -3360,6 +3360,10 @@
               ],
               "goal": "Kári is waiting on the Great Naruto Bridge",
               "target": "naruto-bridge",
+              "battle": {
+                "trainer": "copycat-1",
+                "at": 3
+              },
               "t": "12. First rival battle",
               "n": "On the Great Naruto Bridge Kári challenges you with their starter and Shawn Frost, an Ice familiar they caught on the coast road.",
               "s": "decided",
@@ -3600,6 +3604,10 @@
               ],
               "goal": "Challenge the harbour-master",
               "target": "arena-warden",
+              "battle": {
+                "trainer": "harbour-master",
+                "at": 2
+              },
               "sets": [
                 "badge-1"
               ],
