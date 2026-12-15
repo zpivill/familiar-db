@@ -2890,6 +2890,40 @@
               "needs": [
                 "patch-day"
               ],
+              "tutorial": {
+                "at": 6,
+                "party": [
+                  [
+                    "senku",
+                    8
+                  ]
+                ],
+                "foe": {
+                  "name": "???",
+                  "level": 8,
+                  "types": [
+                    "Neutral"
+                  ],
+                  "stats": {
+                    "vit": 120,
+                    "pow": 20,
+                    "grd": 40,
+                    "ene": 20,
+                    "wil": 40,
+                    "spe": 30
+                  },
+                  "moves": [
+                    [
+                      "splash",
+                      "Reach"
+                    ],
+                    [
+                      "endure",
+                      "Hold On"
+                    ]
+                  ]
+                }
+              },
               "t": "6. The first battle (tutorial)",
               "n": "The parent runs up with the prototype as if they knew where to go and binds a stray Senku on the spot, clean and instant. Then a second stray crawls toward you: no name, no face you can read. It never attacks; its only moves are Reach and Hold On. You play this battle as the parent, with Senku, and the parent binds it too. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
@@ -3122,6 +3156,9 @@
               "sets": [
                 "has-device"
               ],
+              "gives": {
+                "plain-thread": 5
+              },
               "t": "9. Breaking the promise",
               "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
@@ -3198,6 +3235,10 @@
               "sets": [
                 "has-starter"
               ],
+              "pick": {
+                "at": 5,
+                "level": 5
+              },
               "t": "10. The coast road and your starter",
               "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
               "s": "decided",
@@ -3622,6 +3663,44 @@
               ],
               "goal": "Cross the ice floor of the arena",
               "target": "arena-floor",
+              "ice": [
+                [
+                  "##E######",
+                  "##......#",
+                  "#.......#",
+                  "#.#.....#",
+                  "#..#....#",
+                  "#.......#",
+                  "#.#.....#",
+                  "####S####"
+                ],
+                [
+                  "#######E###",
+                  "#.......#.#",
+                  "#....#....#",
+                  "#........##",
+                  "#..#.#.#..#",
+                  "##........#",
+                  "#........##",
+                  "#.........#",
+                  "#.........#",
+                  "###S#######"
+                ],
+                [
+                  "#########E###",
+                  "#...#.......#",
+                  "#.......#...#",
+                  "#.........#.#",
+                  "#..#...#.#..#",
+                  "#....#..#...#",
+                  "#.##..#.#...#",
+                  "#...........#",
+                  "#...#.#.....#",
+                  "#...........#",
+                  "#...........#",
+                  "###S#########"
+                ]
+              ],
               "t": "14. The arena challenge",
               "n": "The ice-sliding floor over the lagoon, with two arena trainers to beat on the way. Your device fills with static on the glass over the node.",
               "s": "decided",

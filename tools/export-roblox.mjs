@@ -31,15 +31,14 @@ for (const m of moves.values()) {
   Moves[m.id] = { ...rest, n: n++, flags: moveFlags(m, []) };
 }
 
+// A prepared entrant as the game's Familiars.json stores it.
+const familiarOf = (e, c) => ({
+  key: e.key, id: e.cid, form: e.j + 1, final: e.final, evolvesAt: c.stages[e.j].level,
+  name: e.name, charName: e.charName, anime: e.anime, rarity: e.rarity, villain: e.villain, gag: e.gag, early: !!c.early,
+  types: e.types, stats: e.stats, signature: e.sig, learn: e.learn, abilities: e.abilities,
+});
 const Familiars = {};
-for (const e of entrants) {
-  const c = characters[e.ci];
-  Familiars[e.key] = {
-    key: e.key, id: e.cid, form: e.j + 1, final: e.final, evolvesAt: c.stages[e.j].level,
-    name: e.name, charName: e.charName, anime: e.anime, rarity: e.rarity, villain: e.villain, gag: e.gag, early: !!c.early,
-    types: e.types, stats: e.stats, signature: e.sig, learn: e.learn, abilities: e.abilities,
-  };
-}
+for (const e of entrants) Familiars[e.key] = familiarOf(e, characters[e.ci]);
 
 const Rules = { TYPES, CHART, RULES, COMPETITIVE, TRAINING, STAT_KEYS, STAT_NAMES, ITEMS, ITEM_NUM };
 
@@ -54,8 +53,13 @@ const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // battle = {trainer, at}: a trainer battle after line `at`; the rest of the lines play only after a win.
 // cut = cutscene steps [{at, cam, time, move, face, anim, fx, wait}], `at` = lines read so far; the game's
 // src/shared/Cutscene.luau documents and checks the rest.
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, sets, steps, cut, t, n, when, where, who, recap, lines }) =>
-  ({ id, needs: needs || [], goal, target, battle, sets: sets || [], steps: steps || [], cut, title: t, text: n, when, where, who, recap, lines: lines || [] }));
+// pick = {at, level}: after line `at` the player picks a starter (the rival cycle's familiars) at that level.
+// tutorial = {at, party: [[familiar, level]], foe: {name, level, types, stats, moves: [[move id, shown name]]}}:
+// after line `at`, a battle fought with that party (not the save's) against a story-only foe; nothing is saved.
+// gives = {item id: count} added to the bag when the event is done. ice = the arena's slide rooms, each a list
+// of rows: # rock or wall, . ice, S start, E exit (S and E are plain floor; you slide until something stops you).
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, pick, tutorial, gives, ice, sets, steps, cut, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, battle, pick, tutorial, gives, ice, sets: sets || [], steps: steps || [], cut, title: t, text: n, when, where, who, recap, lines: lines || [] }));
 {
   const flags = new Set();
   for (const e of events) {
@@ -92,6 +96,30 @@ for (const e of events) if (e.battle) {
   const { trainer, at } = e.battle;
   if (!trainers.some(t => t.id === trainer)) throw new Error(`event ${e.id} battles unknown trainer "${trainer}"`);
   if (!(Number.isInteger(at) && at >= 0 && at <= e.lines.length)) throw new Error(`event ${e.id}: battle.at must be a line count (0-${e.lines.length})`);
+}
+const atOk = (e, at) => Number.isInteger(at) && at >= 0 && at <= e.lines.length;
+for (const e of events) {
+  if ([e.battle, e.pick, e.tutorial].filter(Boolean).length > 1) throw new Error(`event ${e.id}: only one of battle, pick, tutorial`);
+  if (e.pick && !(atOk(e, e.pick.at) && e.pick.level >= 1 && e.pick.level <= 100)) throw new Error(`event ${e.id}: bad pick`);
+  for (const [item, count] of Object.entries(e.gives || {})) if (!/^[a-z0-9-]+$/.test(item) || !(Number.isInteger(count) && count > 0)) throw new Error(`event ${e.id}: bad gives ${item}`);
+  for (const room of e.ice || []) {
+    const cells = room.join('');
+    if (room.some(r => r.length !== room[0].length) || /[^#.SE]/.test(cells) || cells.split('S').length !== 2 || !cells.includes('E')) throw new Error(`event ${e.id}: ice rooms need equal rows of # . S E, one S and an E`);
+  }
+  if (e.tutorial) {
+    const { at, party, foe } = e.tutorial;
+    if (!atOk(e, at)) throw new Error(`event ${e.id}: tutorial.at must be a line count`);
+    for (const [familiar, level] of party) if (!Familiars[familiar] || !(level >= 1 && level <= 100)) throw new Error(`event ${e.id}: tutorial party ${familiar} ${level}`);
+    // The story-only foe goes through the sim's own prepare(), so its moves compile like everyone else's.
+    const [first, second] = foe.moves.map(([move, as]) => ({ lv: 1, move, as }));
+    const char = { id: 'story-' + e.id, name: foe.name, anime: '', rarity: '', abilities: [{ name: 'Nameless', text: 'Nothing happens.' }],
+      stages: [{ name: foe.name, types: foe.types, stats: foe.stats, signature: (second || first).move, learn: [first, second].filter(Boolean) }] };
+    const [ent] = prepare([char], moveList).entrants;
+    if (ent.learn.length !== foe.moves.length) throw new Error(`event ${e.id}: tutorial foe has a missing move`);
+    const f = familiarOf(ent, char);
+    f.signature = ent.learn[ent.learn.length - 1]; // shown under its story name, not the move's
+    e.tutorial = { at, party: party.map(([familiar, level]) => ({ familiar, level })), foe: f, level: foe.level };
+  }
 }
 for (const t of trainers) for (const { familiar, level } of t.team) {
   if (familiar === 'starter') continue;
