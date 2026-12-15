@@ -4173,6 +4173,7 @@
           "title": "Townsfolk",
           "items": [
             {
+              "id": "pier-fisher",
               "t": "Fisher on the pier",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4185,6 +4186,10 @@
               ]
             },
             {
+              "id": "shop-owner",
+              "needs": [
+                "the-booth"
+              ],
               "t": "Shop owner",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4201,6 +4206,10 @@
               ]
             },
             {
+              "id": "lighthouse-keeper",
+              "needs": [
+                "first-battle"
+              ],
               "t": "Lighthouse keeper",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4217,6 +4226,10 @@
               ]
             },
             {
+              "id": "familiar-kid",
+              "needs": [
+                "the-booth"
+              ],
               "t": "Kid with a new familiar",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4229,6 +4242,7 @@
               ]
             },
             {
+              "id": "canal-boatman",
               "t": "Canal boatman",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4241,6 +4255,7 @@
               ]
             },
             {
+              "id": "ward-volunteer",
               "t": "Ward volunteer",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4257,6 +4272,7 @@
               ]
             },
             {
+              "id": "tourist",
               "t": "Tourist",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4269,6 +4285,7 @@
               ]
             },
             {
+              "id": "old-swimmer",
               "t": "Old swimmer",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4293,6 +4310,26 @@
               "t": "Threads in City 1",
               "n": "Plain Threads only, so binding is just about lowering HP; better Threads arrive with the Cape Town device update. You get a few free from the Ward booth (scene 9), buy more at the Krusty Krab rest stop, and binding a stray sometimes drops one.",
               "s": "decided"
+            },
+            {
+              "id": "krusty-krab-shop",
+              "t": "Krusty Krab shop",
+              "n": "The counter at the Krusty Krab rest stop, next to the heal. Sells Plain Threads for coins. The price is a placeholder until Java balances it.",
+              "s": "proposal",
+              "where": "The Krusty Krab",
+              "shop": [
+                [
+                  "plain-thread",
+                  "Plain Thread",
+                  10
+                ]
+              ],
+              "lines": [
+                [
+                  "Cashier",
+                  "Welcome to the Krusty Krab! We sell Threads now. Long story."
+                ]
+              ]
             }
           ]
         }

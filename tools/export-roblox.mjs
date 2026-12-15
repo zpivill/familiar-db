@@ -43,8 +43,8 @@ for (const e of entrants) {
 
 const Rules = { TYPES, CHART, RULES, COMPETITIVE, TRAINING, STAT_KEYS, STAT_NAMES, ITEMS, ITEM_NUM };
 
-// City 1: the event script, the Fray tables and the trainers. Places and people are prose on the site
-// and get built in Studio by hand, so they are not exported.
+// City 1: the event script, the Fray tables, the trainers, the townsfolk talk and the shop. Places are prose
+// on the site and get built in Studio by hand, so they are not exported.
 const byName = new Map();
 for (const e of entrants) { byName.set(e.name, e.key); if (!byName.has(e.charName)) byName.set(e.charName, e.key); }
 const page = wiki.pages.find(p => p.id === 'city-reykjavik');
@@ -101,7 +101,20 @@ for (const t of trainers) for (const { familiar, level } of t.team) {
 }
 const starters = Object.keys(rivalStarter);
 if (starters.some(k => !Familiars[k]) || [...new Set(Object.values(rivalStarter))].sort().join() !== starters.sort().join()) throw new Error('rival starter cycle must map the starters onto each other');
-const City1 = { id: 'city-reykjavik', name: page.title, events, frays, trainers, rivalStarter };
+// Townsfolk: talk-only people (client-side, no flags). needs = flags before they have this to say.
+// Shop: the rest stop counter, stock = [item id, name, price in coins]. Prices are placeholders until balanced.
+const allFlags = new Set(events.flatMap(e => [e.id, ...e.sets]));
+const folk = page.sections.find(s => s.title === 'Townsfolk').items.map(({ id, needs, t, where, lines }) => ({ id, name: t, where, needs: needs || [], lines: lines || [] }));
+for (const p of folk) {
+  if (!/^[a-z0-9-]+$/.test(p.id || '')) throw new Error(`townsfolk "${p.name}" needs a kebab-case id`);
+  if (folk.filter(q => q.id === p.id).length > 1) throw new Error(`duplicate townsfolk id ${p.id}`);
+  if (!p.lines.length) throw new Error(`townsfolk ${p.id} has no lines`);
+  for (const f of p.needs) if (!allFlags.has(f)) throw new Error(`townsfolk ${p.id} needs unknown flag "${f}"`);
+}
+const shopItem = page.sections.find(s => s.title === 'Threads in City 1').items.find(i => i.shop);
+const shop = { id: shopItem.id, name: shopItem.where, greet: shopItem.lines || [], stock: shopItem.shop.map(([item, name, price]) => ({ item, name, price })) };
+for (const s of shop.stock) if (!/^[a-z0-9-]+$/.test(s.item) || !s.name || !(Number.isInteger(s.price) && s.price > 0)) throw new Error(`shop: bad stock row ${JSON.stringify(s)}`);
+const City1 = { id: 'city-reykjavik', name: page.title, events, frays, trainers, rivalStarter, folk, shop };
 
 // Checks: every learned move and signature exists, no dev keys reach the game.
 for (const f of Object.values(Familiars)) {
@@ -116,4 +129,4 @@ for (const [name, data] of Object.entries(files)) {
   writeFileSync(join(out, name + '.json'), json + '\n');
   console.log(`${name}.json  ${(json.length / 1024).toFixed(0)} KB`);
 }
-console.log(`${Object.keys(Familiars).length} familiars, ${Object.keys(Moves).length} moves, ${events.length} events, ${Object.keys(frays).length} Fray tables, ${trainers.length} trainers -> ${out}`);
+console.log(`${Object.keys(Familiars).length} familiars, ${Object.keys(Moves).length} moves, ${events.length} events, ${Object.keys(frays).length} Fray tables, ${trainers.length} trainers, ${folk.length} townsfolk -> ${out}`);
