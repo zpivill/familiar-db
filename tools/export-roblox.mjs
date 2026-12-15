@@ -52,8 +52,10 @@ const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // set first, goal = the quest tracker line, target = the Studio part the marker points at and that starts
 // the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target,
 // battle = {trainer, at}: a trainer battle after line `at`; the rest of the lines play only after a win.
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, sets, steps, t, n, when, where, who, recap, lines }) =>
-  ({ id, needs: needs || [], goal, target, battle, sets: sets || [], steps: steps || [], title: t, text: n, when, where, who, recap, lines: lines || [] }));
+// cut = cutscene steps [{at, cam, time, move, face, anim, fx, wait}], `at` = lines read so far; the game's
+// src/shared/Cutscene.luau documents and checks the rest.
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, sets, steps, cut, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, battle, sets: sets || [], steps: steps || [], cut, title: t, text: n, when, where, who, recap, lines: lines || [] }));
 {
   const flags = new Set();
   for (const e of events) {
@@ -61,6 +63,7 @@ const events = page.sections.find(s => s.title === 'Event script').items.map(({ 
     for (const f of e.needs) if (!flags.has(f)) throw new Error(`event ${e.id} needs "${f}", which no earlier event sets`);
     if (e.target && !e.goal) throw new Error(`event ${e.id} has a target but no goal line`);
     for (const st of e.steps) if (!st.goal || !st.target) throw new Error(`event ${e.id}: every step needs a goal and a target`);
+    for (const c of e.cut || []) if (!(Number.isInteger(c.at) && c.at >= 0 && c.at <= e.lines.length)) throw new Error(`event ${e.id}: cut step at must be a line count (0-${e.lines.length})`);
     if (flags.has(e.id)) throw new Error(`duplicate event id ${e.id}`);
     flags.add(e.id);
     for (const f of e.sets) flags.add(f);

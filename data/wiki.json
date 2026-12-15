@@ -2434,6 +2434,24 @@
                   "close": true,
                   "cap": "You design yourself, then your two friends."
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "cam": "photo-wide",
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "cam": "photo-front",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 6,
+                  "fx": "flash",
+                  "wait": true
+                }
               ]
             },
             {
@@ -2598,6 +2616,51 @@
                   ],
                   "close": true,
                   "cap": "Rule: none of you touch a Kith device. No reason given."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "cam": "gate-wide",
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "move": [
+                    "Parent",
+                    "parent-grab"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "cam": "parent-close",
+                  "time": 0.3,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "fx": "shake"
+                },
+                {
+                  "at": 5,
+                  "face": [
+                    "Sol",
+                    "Parent"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Parent",
+                    "car"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "gate-wide",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
