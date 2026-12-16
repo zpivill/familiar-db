@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "pages": [
     {
       "id": "design",
@@ -10,6 +10,10 @@
         {
           "title": "Where we paused",
           "items": [
+            {
+              "t": "2026-12-16",
+              "n": "Device design and its summon and bind animations are frozen (see decision log). Reference clips and Blender files: project files familiar/device-katana/ (device_v14_summon, device_summon_short_v1, bind_v4_success, bind_v4_fail) and E:\\Familiar\\art\\device\\ on r's PC. Next: rebuild in Roblox Studio (R6 animations, Beams, particles, sound) and tune timing there, on a phone. Open: does the menu hologram also show the device's Fray static, now that the device has no screen?"
+            },
             {
               "t": "2026-12-12",
               "n": "VS1 plan locked (see decision log): playtest of City 1 on 9 Jan 2027. Week 1: save v3, story flags and quest tracker, dialogue runner, XP/HP rules, every City 1 line drafted, style board for the team call. Waiting on r: map changes by 15 Dec, ID verification and 2-step on the Roblox account. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB"
@@ -96,15 +100,15 @@
               "Binding",
               "You make a partner and help stabilise the world",
               "You tie down a loose thread so pressure stops building",
-              "Lower HP, open glitch seams, stitch them shut in gold (kintsugi)",
-              "Decided, device visuals in progress"
+              "Lower HP, open glitch seams, then bind: the Thread wraps the stray in a thread copy of its own shape and sinks in, and the cracks turn Thread-gold in steps (some, half, all). Full gold: the stray unwinds into Thread and flies into the device (kintsugi)",
+              "Decided"
             ],
             [
               "The device (Familiar)",
               "A friendly tech product. Near Frays, nodes and the core it buzzes and its screen fills with static, which reads as bugs in the unfinished launch version",
               "The anchor that makes every Keeper part of the machine. The device reads the pressure of loose threads: the static was a warning all along",
-              "Flick it open like a lighter, draw the thread like a sword",
-              "Proposal"
+              "A mini katana on the right hip: the round tsuba is the lid. Flick the lid off, it drops and flies back to the sheath bottom, gold veins charge, and the Thread fires out on its own; you steer it with your hand. Pull the tsuba off and expand it into a hologram ring for the menu",
+              "Decided (device and animations frozen 2026-12-16)"
             ],
             [
               "Frays",
@@ -944,6 +948,26 @@
             {
               "t": "2026-12-12",
               "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Device: a mini katana worn on the right hip (short navy sheath, round gold tsuba, no grip). The tsuba is the lid. Kintsugi finish: gold veins on a dark navy glaze by default; body and vein colours are cosmetics and can follow area, Thread, stray type or device upgrade. Replaces the fan idea (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Menu: pull the tsuba off and expand it into a floating hologram ring with swipe panels. Panels sit by context: settings to the side, Thread and bag panels down by the waist next to the device (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Summon (always first, like sending out a partner): flick the lid off, it drops, then floats back and docks on the sheath bottom; the veins charge bottom to top, the Thread fires out like a sword draw while the left arm mimics it, lands with an impact ring, and builds the familiar only from Thread in one messy bottom-up tangle; cracks, burst, the familiar appears; the lid slides back up and docks as the lid. Full cinematic the first time and in Memories; the default every battle is the short version: two cameras (front on the device for the flick, lid and charge; cut to the over-the-right-shoulder battle camera when the Thread fires), with a build 4x faster, about 6 s (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Bind: every animation starts with the lid on top. Flick, charge, Thread fires to the stray, wraps it in a thread copy of its own R6 shape, and shrinks into it. No shakes: the share of cracks that turn Thread-gold shows the odds (some, then half, then all). Success: the stray turns into Thread, unwinds from the top, and flies into the device. Fail: the cracks fight, the Thread snaps into bits, every crack goes back to its own colours, and no new Thread comes back by itself (r).",
               "s": "decided"
             }
           ]
