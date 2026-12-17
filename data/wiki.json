@@ -2434,6 +2434,24 @@
                   "close": true,
                   "cap": "You design yourself, then your two friends."
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "cam": "photo-wide",
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "cam": "photo-front",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 6,
+                  "fx": "flash",
+                  "wait": true
+                }
               ]
             },
             {
@@ -2598,6 +2616,51 @@
                   ],
                   "close": true,
                   "cap": "Rule: none of you touch a Kith device. No reason given."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "cam": "gate-wide",
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "move": [
+                    "Parent",
+                    "parent-grab"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "cam": "parent-close",
+                  "time": 0.3,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "fx": "shake"
+                },
+                {
+                  "at": 5,
+                  "face": [
+                    "Sol",
+                    "Parent"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Parent",
+                    "car"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "gate-wide",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -2827,6 +2890,40 @@
               "needs": [
                 "patch-day"
               ],
+              "tutorial": {
+                "at": 6,
+                "party": [
+                  [
+                    "senku",
+                    8
+                  ]
+                ],
+                "foe": {
+                  "name": "???",
+                  "level": 8,
+                  "types": [
+                    "Neutral"
+                  ],
+                  "stats": {
+                    "vit": 120,
+                    "pow": 20,
+                    "grd": 40,
+                    "ene": 20,
+                    "wil": 40,
+                    "spe": 30
+                  },
+                  "moves": [
+                    [
+                      "splash",
+                      "Reach"
+                    ],
+                    [
+                      "endure",
+                      "Hold On"
+                    ]
+                  ]
+                }
+              },
               "t": "6. The first battle (tutorial)",
               "n": "The parent runs up with the prototype as if they knew where to go and binds a stray Senku on the spot, clean and instant. Then a second stray crawls toward you: no name, no face you can read. It never attacks; its only moves are Reach and Hold On. You play this battle as the parent, with Senku, and the parent binds it too. Asked where the stray went, the parent only says \"Somewhere safe.\" and pockets something. They get you home and leave town that night.",
               "s": "decided",
@@ -3059,6 +3156,9 @@
               "sets": [
                 "has-device"
               ],
+              "gives": {
+                "plain-thread": 5
+              },
               "t": "9. Breaking the promise",
               "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
               "s": "decided",
@@ -3135,6 +3235,10 @@
               "sets": [
                 "has-starter"
               ],
+              "pick": {
+                "at": 5,
+                "level": 5
+              },
               "t": "10. The coast road and your starter",
               "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
               "s": "decided",
@@ -3559,6 +3663,44 @@
               ],
               "goal": "Cross the ice floor of the arena",
               "target": "arena-floor",
+              "ice": [
+                [
+                  "##E######",
+                  "##......#",
+                  "#.......#",
+                  "#.#.....#",
+                  "#..#....#",
+                  "#.......#",
+                  "#.#.....#",
+                  "####S####"
+                ],
+                [
+                  "#######E###",
+                  "#.......#.#",
+                  "#....#....#",
+                  "#........##",
+                  "#..#.#.#..#",
+                  "##........#",
+                  "#........##",
+                  "#.........#",
+                  "#.........#",
+                  "###S#######"
+                ],
+                [
+                  "#########E###",
+                  "#...#.......#",
+                  "#.......#...#",
+                  "#.........#.#",
+                  "#..#...#.#..#",
+                  "#....#..#...#",
+                  "#.##..#.#...#",
+                  "#...........#",
+                  "#...#.#.....#",
+                  "#...........#",
+                  "#...........#",
+                  "###S#########"
+                ]
+              ],
               "t": "14. The arena challenge",
               "n": "The ice-sliding floor over the lagoon, with two arena trainers to beat on the way. Your device fills with static on the glass over the node.",
               "s": "decided",
@@ -4110,6 +4252,7 @@
           "title": "Townsfolk",
           "items": [
             {
+              "id": "pier-fisher",
               "t": "Fisher on the pier",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4122,6 +4265,10 @@
               ]
             },
             {
+              "id": "shop-owner",
+              "needs": [
+                "the-booth"
+              ],
               "t": "Shop owner",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4138,6 +4285,10 @@
               ]
             },
             {
+              "id": "lighthouse-keeper",
+              "needs": [
+                "first-battle"
+              ],
               "t": "Lighthouse keeper",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4154,6 +4305,10 @@
               ]
             },
             {
+              "id": "familiar-kid",
+              "needs": [
+                "the-booth"
+              ],
               "t": "Kid with a new familiar",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4166,6 +4321,7 @@
               ]
             },
             {
+              "id": "canal-boatman",
               "t": "Canal boatman",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4178,6 +4334,7 @@
               ]
             },
             {
+              "id": "ward-volunteer",
               "t": "Ward volunteer",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4194,6 +4351,7 @@
               ]
             },
             {
+              "id": "tourist",
               "t": "Tourist",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4206,6 +4364,7 @@
               ]
             },
             {
+              "id": "old-swimmer",
               "t": "Old swimmer",
               "n": "One stop, 1-2 lines. Draft for r to review.",
               "s": "proposal",
@@ -4230,6 +4389,26 @@
               "t": "Threads in City 1",
               "n": "Plain Threads only, so binding is just about lowering HP; better Threads arrive with the Cape Town device update. You get a few free from the Ward booth (scene 9), buy more at the Krusty Krab rest stop, and binding a stray sometimes drops one.",
               "s": "decided"
+            },
+            {
+              "id": "krusty-krab-shop",
+              "t": "Krusty Krab shop",
+              "n": "The counter at the Krusty Krab rest stop, next to the heal. Sells Plain Threads for coins. The price is a placeholder until Java balances it.",
+              "s": "proposal",
+              "where": "The Krusty Krab",
+              "shop": [
+                [
+                  "plain-thread",
+                  "Plain Thread",
+                  10
+                ]
+              ],
+              "lines": [
+                [
+                  "Cashier",
+                  "Welcome to the Krusty Krab! We sell Threads now. Long story."
+                ]
+              ]
             }
           ]
         }
