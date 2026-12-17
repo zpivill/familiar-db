@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "pages": [
     {
       "id": "design",
@@ -10,6 +10,10 @@
         {
           "title": "Where we paused",
           "items": [
+            {
+              "t": "2026-12-17",
+              "n": "Fray look prototyped (thread 'Design the Fray look properly'): direction A on the real painted house, plus calm tall-grass patches whose colours follow the area. Renders in project files familiar/fray-look/. Next: lock the 'shape is the constant' rule, then build in Studio, and a separate thread for the general lighting and colour grade (the Fray glow reads weak in full daylight)."
+            },
             {
               "t": "2026-12-12",
               "n": "VS1 plan locked (see decision log): playtest of City 1 on 9 Jan 2027. Week 1: save v3, story flags and quest tracker, dialogue runner, XP/HP rules, every City 1 line drafted, style board for the team call. Waiting on r: map changes by 15 Dec, ID verification and 2-step on the Roblox account. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB"
@@ -945,6 +949,21 @@
               "t": "2026-12-12",
               "n": "Relearning moves is not free: a person in town (a Move Reminder) gives back forgotten level-up moves in exchange for in-game money, never real money (r). Replaces the free-from-the-device rule logged earlier the same day.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-17",
+              "n": "Fray look direction: A, 'broken render' (prototype accepted by r). Every Fray is a tear into real space: a starry nebula 'space texture' behind a bright rim. The torn hometown house keeps the big version: the torn half floats in chunks beside a standing rift, with short glitch stutters.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-17",
+              "n": "Everyday Fray patches work like Pokémon tall grass and must stay calm: flat starry holes in the ground, glowing tips on the local plants (or glowing seams in city paving), a few low specks. No floating chunks and nothing standing up from the ground. Clutter (standing tears, ice, lifted ground, more particles) only on important Frays such as Knots.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-17",
+              "n": "Fray colours follow the area (coast road sea-glass green, Reykjavík harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
+              "s": "proposal"
             }
           ]
         }
