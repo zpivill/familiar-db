@@ -2600,6 +2600,34 @@
                   "fx": "fadeout",
                   "time": 1.5,
                   "wait": true
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Kari",
+                    "cheer"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "anim": [
+                    "Sol",
+                    "cross"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Kari",
+                    "shrug"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Teacher",
+                    "wave"
+                  ]
                 }
               ]
             },
@@ -2810,6 +2838,34 @@
                   "fx": "fadeout",
                   "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 0,
+                  "anim": [
+                    "Classmate",
+                    "cheer"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "anim": [
+                    "Kari",
+                    "worry"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Sol",
+                    "nod"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Kari",
+                    "shrug"
+                  ]
                 }
               ]
             },
@@ -3049,6 +3105,27 @@
                   "fx": "fadeout",
                   "time": 1.6,
                   "wait": true
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Parent",
+                    "reach"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Parent",
+                    "point"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Sol",
+                    "shrug"
+                  ]
                 }
               ]
             },
@@ -3219,6 +3296,41 @@
                   "fx": "fadeout",
                   "time": 1.5,
                   "wait": true
+                },
+                {
+                  "at": 0,
+                  "anim": [
+                    "Sol",
+                    "shrug"
+                  ]
+                },
+                {
+                  "at": 1,
+                  "anim": [
+                    "Parent",
+                    "shake"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Kari",
+                    "point"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Parent",
+                    "shake"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "anim": [
+                    "Kari",
+                    "cheer"
+                  ]
                 }
               ]
             },
@@ -3668,6 +3780,34 @@
                   "fx": "fadeout",
                   "time": 2,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "anim": [
+                    "Sol",
+                    "worry"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Kari",
+                    "surprise"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "anim": [
+                    "Sol",
+                    "point"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Kari",
+                    "surprise"
+                  ]
                 }
               ]
             },
@@ -4104,6 +4244,13 @@
                   "fx": "fadeout",
                   "time": 1.5,
                   "wait": true
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Kari",
+                    "shrug"
+                  ]
                 }
               ]
             },
@@ -4290,6 +4437,27 @@
                   "fx": "fadein",
                   "time": 1.5,
                   "wait": true
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Kari",
+                    "cheer"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Sol",
+                    "point"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "anim": [
+                    "Sol",
+                    "cross"
+                  ]
                 }
               ]
             },
@@ -4468,6 +4636,41 @@
                   "fx": "fadein",
                   "time": 0.6,
                   "wait": true
+                },
+                {
+                  "at": 0,
+                  "anim": [
+                    "BoothStaff",
+                    "wave"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Sol",
+                    "think"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "anim": [
+                    "Kari",
+                    "shrug"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "BoothStaff",
+                    "reach"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "anim": [
+                    "Sol",
+                    "think"
+                  ]
                 }
               ]
             },
