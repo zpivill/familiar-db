@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "pages": [
     {
       "id": "design",
@@ -10,6 +10,10 @@
         {
           "title": "Where we paused",
           "items": [
+            {
+              "t": "2026-12-18",
+              "n": "Opening built in the game up to free roam (thread 'Build the opening up to free roam'): every scene now has camera work and blocking (`cut`), scene 10 has r's new lines, and scenes 2 to 5 lost their walk targets (the prologue plays them back to back). Next: playtest the whole opening on a fresh save."
+            },
             {
               "t": "2026-12-17",
               "n": "Fray look prototyped (thread 'Design the Fray look properly'): direction A on the real painted house, plus calm tall-grass patches whose colours follow the area. Renders in project files familiar/fray-look/. Next: lock the 'shape is the constant' rule, then build in Studio, and a separate thread for the general lighting and colour grade (the Fray glow reads weak in full daylight)."
@@ -322,7 +326,7 @@
             },
             {
               "t": "Three months later",
-              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Reykjavík arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road, three strays come out of a fenced Fray. Sól teaches binding from the prototype's manual. You bind your starter and Kári takes the counter.",
+              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Reykjavík arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road, an unstable Fray patch spills three strays that are already weak. There is no battle: you pick one and stitch its seams shut, Kári binds the next, and the third runs back in.",
               "s": "decided"
             },
             {
@@ -964,6 +968,11 @@
               "t": "2026-12-17",
               "n": "Fray colours follow the area (coast road sea-glass green, Reykjavík harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
               "s": "proposal"
+            },
+            {
+              "t": "2026-12-18",
+              "n": "Opening build (r's answers in thread 'Build the opening up to free roam'): no cars in the hometown, so the parent walks the kids home from the school gate ('Home. All three of you. Now.'). The booth gives five Plain Threads. The starter bind is rewritten: an unstable Fray patch beside the coast road, three already-weak strays threaten a knocked-over Ward guard, you bind yours by stitching three seams (no battle), Kári binds the next, the third escapes. Small Fray patches along the coast road give wild battles. The prologue (scenes 1 to 8) plays back to back; you first walk at the booth.",
+              "s": "decided"
             }
           ]
         }
@@ -2342,7 +2351,7 @@
             },
             {
               "t": "Coast road",
-              "n": "The road from the hometown to Reykjavík. Runs past a fenced Fray where you bind your starter. Early Water/Ice and mostly Neutral strays.",
+              "n": "The road from the hometown to Reykjavík. Runs past small Fray patches (wild battles, like tall grass) and an unstable patch where you bind your starter. Early Water/Ice and mostly Neutral strays.",
               "s": "decided"
             },
             {
@@ -2457,8 +2466,110 @@
               "cut": [
                 {
                   "at": 0,
+                  "light": "morning",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "bars": true,
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-photo"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate",
+                    "c1-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate2",
+                    "c2-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate3",
+                    "c3-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate4",
+                    "c4-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Teacher",
+                    "teacher-start"
+                  ]
+                },
+                {
+                  "at": 0,
                   "cam": "photo-wide",
                   "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "caption": "The last day of school",
+                  "time": 3.5
+                },
+                {
+                  "at": 0,
+                  "move": [
+                    "Teacher",
+                    "teacher-photo"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "photo-teacher",
+                  "time": 4,
+                  "wait": 3.5
+                },
+                {
+                  "at": 1,
+                  "cam": "photo-name",
+                  "time": 1.4
+                },
+                {
+                  "at": 2,
+                  "ask": "name",
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "cam": "photo-friends",
+                  "time": 1.2
                 },
                 {
                   "at": 5,
@@ -2468,7 +2579,22 @@
                 },
                 {
                   "at": 6,
+                  "sound": "shutter"
+                },
+                {
+                  "at": 6,
                   "fx": "flash",
+                  "wait": true
+                },
+                {
+                  "at": 6,
+                  "cam": "photo-after",
+                  "time": 5
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.5,
                   "wait": true
                 }
               ]
@@ -2478,8 +2604,6 @@
               "needs": [
                 "class-photo"
               ],
-              "goal": "Find your friends in the school yard",
-              "target": "school-yard",
               "t": "2. The trend you can't see",
               "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; Kári begs for one.",
               "s": "decided",
@@ -2552,6 +2676,135 @@
                     ]
                   ]
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "day",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-watch"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-watch"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-watch"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate",
+                    "c1-battle"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate2",
+                    "c2-battle"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate3",
+                    "c3-watch"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate4",
+                    "c4-watch"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Teacher",
+                    "teacher-door"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "trend-wide",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "cam": "trend-battle",
+                  "time": 3,
+                  "wait": 1.5
+                },
+                {
+                  "at": 2,
+                  "face": [
+                    "Classmate",
+                    "you"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "cam": "trend-you",
+                  "time": 0.8
+                },
+                {
+                  "at": 6,
+                  "face": [
+                    "Sol",
+                    "you"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "trend-leave",
+                  "time": 3
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Sol",
+                    "sol-leave"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Kari",
+                    "kari-leave"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "you",
+                    "you-leave"
+                  ],
+                  "wait": 1.6
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.4,
+                  "wait": true
+                }
               ]
             },
             {
@@ -2559,10 +2812,8 @@
               "needs": [
                 "the-trend"
               ],
-              "goal": "Walk out through the school gate",
-              "target": "school-gate",
               "t": "3. Why the promise is so strong",
-              "n": "A classmate lets Sól hold their device. The parent pulls up, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
+              "n": "A classmate lets Sól hold their device. The parent walks up to the gate to fetch them, sees it and tears it out of their hands, shaking. Rule: none of you touch a Kith device. They won't say why.",
               "s": "decided",
               "where": "School gate",
               "who": "Parent, Sól, a classmate",
@@ -2594,7 +2845,7 @@
                 ],
                 [
                   "Parent",
-                  "In the car. All three of you."
+                  "Home. All three of you. Now."
                 ]
               ],
               "shots": [
@@ -2640,8 +2891,78 @@
               "cut": [
                 {
                   "at": 0,
+                  "light": "day",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-gate"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate",
+                    "classmate-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Teacher",
+                    "teacher-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate2",
+                    "c2-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Classmate4",
+                    "c4-gate"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Parent",
+                    "parent-start"
+                  ]
+                },
+                {
+                  "at": 0,
                   "cam": "gate-wide",
                   "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "cam": "gate-device",
+                  "time": 2.5,
+                  "wait": 1.2
                 },
                 {
                   "at": 2,
@@ -2669,16 +2990,48 @@
                   ]
                 },
                 {
+                  "at": 6,
+                  "cam": "gate-wide",
+                  "time": 1
+                },
+                {
                   "at": 7,
                   "move": [
                     "Parent",
-                    "car"
+                    "parent-exit"
                   ]
                 },
                 {
                   "at": 7,
-                  "cam": "gate-wide",
-                  "time": 1.5,
+                  "move": [
+                    "Sol",
+                    "sol-exit"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Kari",
+                    "kari-exit"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "you",
+                    "you-exit"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "gate-down",
+                  "time": 3,
+                  "wait": 1.8
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.6,
                   "wait": true
                 }
               ]
@@ -2688,8 +3041,6 @@
               "needs": [
                 "the-promise"
               ],
-              "goal": "Go home",
-              "target": "parents-house",
               "t": "4. The parent's house",
               "n": "You ask again. The parent sits with an unsold Kith prototype, glancing at their phone. Tonight is the night they planned for.",
               "s": "decided",
@@ -2757,6 +3108,98 @@
                     ]
                   ]
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "evening",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-kitchen"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-kitchen"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-kitchen"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Parent",
+                    "parent-table"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "home-wide",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "caption": "That evening",
+                  "time": 3,
+                  "wait": 2.5
+                },
+                {
+                  "at": 1,
+                  "cam": "home-parent",
+                  "time": 1.5
+                },
+                {
+                  "at": 2,
+                  "cam": "home-proto",
+                  "time": 1
+                },
+                {
+                  "at": 2,
+                  "face": [
+                    "Kari",
+                    "proto"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "cam": "home-parent",
+                  "time": 0.8
+                },
+                {
+                  "at": 4,
+                  "cam": "home-kids",
+                  "time": 1
+                },
+                {
+                  "at": 5,
+                  "cam": "home-parent",
+                  "time": 0.6
+                },
+                {
+                  "at": 6,
+                  "cam": "home-kids",
+                  "time": 0.8
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
+                }
               ]
             },
             {
@@ -2764,8 +3207,6 @@
               "needs": [
                 "parents-house"
               ],
-              "goal": "Climb the lighthouse hill at sunset",
-              "target": "lighthouse-hill",
               "t": "5. Patch day",
               "n": "At sunset the first Fray opens in the square below. Everyone can suddenly see the characters (the reveal). Across the bay the sky over Reykjavík tears and Water 7 falls into it. Then the hill's edge cracks into the Fray's seam and the ground drops under you. Kári grabs for you, and the screen cuts to white. You wake on the grass with Kári still holding on.",
               "s": "decided",
@@ -2901,6 +3342,151 @@
                     "sol"
                   ],
                   "cap": "You wake on the grass. Kári hasn't let go."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "sunset",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-rail"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-rail"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-rail"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "hill-behind",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "music": "sunset",
+                  "time": 2
+                },
+                {
+                  "at": 1,
+                  "cam": "hill-town",
+                  "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "light": "dusk",
+                  "time": 2
+                },
+                {
+                  "at": 2,
+                  "sound": "tear"
+                },
+                {
+                  "at": 2,
+                  "vfx": [
+                    "tear-open",
+                    "square-tear"
+                  ],
+                  "wait": 1.05
+                },
+                {
+                  "at": 2,
+                  "hide": "IntactHouse"
+                },
+                {
+                  "at": 2,
+                  "show": "TornPlot"
+                },
+                {
+                  "at": 2,
+                  "fx": "shake"
+                },
+                {
+                  "at": 2,
+                  "cam": "hill-friends",
+                  "time": 0.6,
+                  "wait": 2.2
+                },
+                {
+                  "at": 3,
+                  "cam": "hill-bay",
+                  "time": 1.4,
+                  "wait": true
+                },
+                {
+                  "at": 3,
+                  "show": "SkylineTear"
+                },
+                {
+                  "at": 3,
+                  "fx": "flash"
+                },
+                {
+                  "at": 4,
+                  "cam": "hill-bay-close",
+                  "time": 5
+                },
+                {
+                  "at": 5,
+                  "music": "stop"
+                },
+                {
+                  "at": 5,
+                  "sound": "rumble"
+                },
+                {
+                  "at": 5,
+                  "cam": "hill-edge",
+                  "time": 0.2
+                },
+                {
+                  "at": 5,
+                  "fx": "shake"
+                },
+                {
+                  "at": 6,
+                  "fx": "shake"
+                },
+                {
+                  "at": 6,
+                  "fx": "whiteout",
+                  "time": 0.4,
+                  "wait": true
+                },
+                {
+                  "at": 6,
+                  "cam": "hill-wake",
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "fx": "whitein",
+                  "time": 2.5,
+                  "wait": 1.5
+                },
+                {
+                  "at": 8,
+                  "fx": "fadeout",
+                  "time": 2,
+                  "wait": true
                 }
               ]
             },
@@ -3049,6 +3635,121 @@
                     ]
                   ]
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "night",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "tp": "you-down"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-down"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-down"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Parent",
+                    "parent-hill-start"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "hill-run",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "move": [
+                    "Parent",
+                    "parent-hill"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "hill-parent",
+                  "time": 0.6
+                },
+                {
+                  "at": 1,
+                  "sound": "bind"
+                },
+                {
+                  "at": 1,
+                  "fx": "flash",
+                  "wait": true
+                },
+                {
+                  "at": 3,
+                  "cam": "hill-crawl",
+                  "time": 1.2
+                },
+                {
+                  "at": 3,
+                  "face": [
+                    "Kari",
+                    "crawl"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "move": [
+                    "Parent",
+                    "parent-shield"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 4,
+                  "face": [
+                    "Parent",
+                    "crawl"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "hill-parent",
+                  "time": 0.8
+                },
+                {
+                  "at": 7,
+                  "face": [
+                    "Sol",
+                    "Parent"
+                  ]
+                },
+                {
+                  "at": 9,
+                  "cam": "hill-night",
+                  "time": 3
+                },
+                {
+                  "at": 10,
+                  "fx": "fadeout",
+                  "time": 2,
+                  "wait": true
+                }
               ]
             },
             {
@@ -3089,6 +3790,73 @@
                   "who": [],
                   "fx": [],
                   "cap": "3 months later. Frays everywhere. Code red."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "evening",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "screen": "news"
+                },
+                {
+                  "at": 0,
+                  "tp": "you-sofa"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-sofa"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-sofa"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "tv-close",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "caption": "Three months later",
+                  "time": 3.5,
+                  "wait": 3
+                },
+                {
+                  "at": 1,
+                  "cam": "tv-push",
+                  "time": 5
+                },
+                {
+                  "at": 2,
+                  "cam": "living-wide",
+                  "time": 0.8
+                },
+                {
+                  "at": 3,
+                  "cam": "sofa-front",
+                  "time": 1
+                },
+                {
+                  "at": 5,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -3163,6 +3931,115 @@
                     ]
                   ]
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "light": "evening",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "screen": "ward"
+                },
+                {
+                  "at": 0,
+                  "tp": "you-sofa"
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "kari-sofa"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-sofa"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "tv-close",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 3,
+                  "cam": "tv-zoom",
+                  "time": 3
+                },
+                {
+                  "at": 4,
+                  "cam": "sofa-front",
+                  "time": 0.4
+                },
+                {
+                  "at": 5,
+                  "screen": "static",
+                  "wait": 0.5
+                },
+                {
+                  "at": 5,
+                  "screen": "ward"
+                },
+                {
+                  "at": 5,
+                  "cam": "tv-zoom",
+                  "time": 1.2
+                },
+                {
+                  "at": 6,
+                  "cam": "sofa-front",
+                  "time": 0.8
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 7,
+                  "screen": "off"
+                },
+                {
+                  "at": 7,
+                  "tp": "home-out"
+                },
+                {
+                  "at": 7,
+                  "light": "morning",
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "cam": "player",
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "caption": "The next morning",
+                  "time": 3
+                },
+                {
+                  "at": 7,
+                  "bars": false,
+                  "time": 0.6
+                },
+                {
+                  "at": 7,
+                  "fx": "fadein",
+                  "time": 1.5,
+                  "wait": true
+                }
               ]
             },
             {
@@ -3203,7 +4080,7 @@
                 ],
                 [
                   "Booth staff",
-                  "Three Plain Threads each, on the house. Your device explains the rest."
+                  "Five Plain Threads each, on the house. Your device explains the rest."
                 ],
                 [
                   "Device",
@@ -3242,6 +4119,91 @@
                   "close": true,
                   "cap": "First boot. One odd line: Seen: 1."
                 }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "bars": true,
+                  "time": 0.6
+                },
+                {
+                  "at": 0,
+                  "move": [
+                    "you",
+                    "you-booth"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "booth-wide",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "booth-sol",
+                  "time": 0.8
+                },
+                {
+                  "at": 3,
+                  "cam": "booth-kari",
+                  "time": 0.8
+                },
+                {
+                  "at": 4,
+                  "cam": "booth-staff",
+                  "time": 0.8
+                },
+                {
+                  "at": 5,
+                  "sound": "device-boot"
+                },
+                {
+                  "at": 5,
+                  "cam": "booth-you",
+                  "time": 0.8
+                },
+                {
+                  "at": 6,
+                  "cam": "booth-sol",
+                  "time": 0.6
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 0.5,
+                  "wait": true
+                },
+                {
+                  "at": 7,
+                  "put": [
+                    "Sol",
+                    "sol-leave"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "put": [
+                    "Kari",
+                    "kari-leave"
+                  ]
+                },
+                {
+                  "at": 7,
+                  "cam": "player",
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "bars": false,
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "fx": "fadein",
+                  "time": 0.6,
+                  "wait": true
+                }
               ]
             },
             {
@@ -3249,45 +4211,49 @@
               "needs": [
                 "the-booth"
               ],
-              "goal": "Follow the coast road to the fenced Fray",
+              "goal": "Walk the coast road to Reykjavík",
               "target": "coast-fray",
               "sets": [
                 "has-starter"
               ],
               "pick": {
-                "at": 5,
+                "at": 6,
                 "level": 5
               },
               "t": "10. The coast road and your starter",
-              "n": "Three strays step out of the fenced Fray. Sól walks you through binding from the prototype's manual: lower its HP, open the glitch seams, stitch them shut in gold. You bind your starter; Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes. Your device flickers with static at the Fray's edge, the first sign something is off.",
+              "n": "An unstable Fray patch opens beside the coast road and knocks a Ward guard over. Three strays come out flickering and half-made, already too weak to fight, heading for the road. No battle: you pick one and stitch its three glowing seams shut, which binds it. Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes back into the patch. Your device crackles with static near it, the first sign something is off.",
               "s": "decided",
-              "where": "Coast road Fray",
-              "who": "You, both friends, three starter strays",
+              "where": "Coast road, unstable Fray patch",
+              "who": "You, both friends, a Ward guard, three starter strays",
               "recap": "At the coast road Fray you bind your starter; {kari} binds another; the third runs.",
               "lines": [
                 [
                   "Guard",
-                  "Fray is fenced for a reason. Oh, devices? Fine. Stay on the path."
+                  "Back! Get back! This patch wasn't here this morning!"
                 ],
                 [
                   "{kari}",
-                  "Three of them. They're just standing there, looking at us."
+                  "Something's coming out. Three of them!"
                 ],
                 [
                   "{sol}",
-                  "I read the prototype's manual. Same system. Lower its HP first."
+                  "They're flickering. Half-made. The patch can't hold them."
+                ],
+                [
+                  "Guard",
+                  "Ugh, my leg... Don't let them reach the road!"
                 ],
                 [
                   "{sol}",
-                  "Lower its HP, then stitch the seams shut."
+                  "They're already weak. No battle needed. Stitch the seams shut, quick!"
                 ],
                 [
                   "{sol}",
-                  "Gold stitches mean it held. Pick one, {you}."
+                  "Pick one, {you}. Tap the glowing seams. Gold means it held."
                 ],
                 [
                   "{kari}",
-                  "My turn! That one, that one!"
+                  "My turn! Got it! I got one!"
                 ],
                 [
                   "{kari}",
@@ -3298,18 +4264,23 @@
                   "Let it go. Two Keepers is plenty. I'm not battling."
                 ],
                 [
-                  "{sol}",
-                  "Your device is crackling. Mine too, near the fence. Launch bugs."
+                  "Guard",
+                  "Thanks, you three. Reykjavík's that way. Stay on the road."
                 ],
                 [
                   "{sol}",
-                  "Check the type icons before you pick a move. They matter."
+                  "Your device is crackling. Mine too, near the patch. Launch bugs."
+                ],
+                [
+                  "{sol}",
+                  "Wild ones live in these patches now. Check the type icons before you fight."
                 ]
               ],
               "shots": [
                 {
                   "set": "coast",
                   "who": [
+                    "staff",
                     "fam:tanjiro",
                     "fam:deku",
                     "fam:ayanokoji"
@@ -3317,7 +4288,7 @@
                   "fx": [
                     "static"
                   ],
-                  "cap": "Three strays step out of the fenced Fray."
+                  "cap": "An unstable patch spills three half-made strays. A Ward guard is knocked down."
                 },
                 {
                   "set": "coast",
@@ -3328,10 +4299,10 @@
                   "say": [
                     [
                       "sol",
-                      "Lower its HP, then stitch the seams shut."
+                      "Pick one, {you}. Tap the glowing seams. Gold means it held."
                     ]
                   ],
-                  "cap": "From the prototype's manual."
+                  "cap": "Already weak: no battle needed."
                 },
                 {
                   "set": "coast",
@@ -3343,7 +4314,7 @@
                     "thread"
                   ],
                   "close": true,
-                  "cap": "Your first bind. (Tanjiro, Deku or Ayanokoji.)"
+                  "cap": "Your first bind: stitch three seams shut. (Tanjiro, Deku or Ayanokoji.)"
                 },
                 {
                   "set": "coast",
@@ -3356,6 +4327,132 @@
                     "static"
                   ],
                   "cap": "Kári binds the next. The third escapes."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "bars": true,
+                  "time": 0.6
+                },
+                {
+                  "at": 0,
+                  "move": [
+                    "you",
+                    "fray-you"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "fray-sol"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Kari",
+                    "fray-kari"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Guard",
+                    "fray-guard"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "cam": "fray-wide",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 1,
+                  "sound": "fray"
+                },
+                {
+                  "at": 1,
+                  "vfx": [
+                    "fray-burst",
+                    "fray-core"
+                  ],
+                  "wait": 0.4
+                },
+                {
+                  "at": 1,
+                  "fx": "shake"
+                },
+                {
+                  "at": 1,
+                  "cam": "fray-rift",
+                  "time": 0.8
+                },
+                {
+                  "at": 3,
+                  "cam": "fray-guard-close",
+                  "time": 0.6
+                },
+                {
+                  "at": 4,
+                  "cam": "fray-friends",
+                  "time": 0.8
+                },
+                {
+                  "at": 7,
+                  "sound": "bind"
+                },
+                {
+                  "at": 7,
+                  "vfx": [
+                    "fray-burst",
+                    "fray-core"
+                  ],
+                  "wait": 0.6
+                },
+                {
+                  "at": 7,
+                  "cam": "fray-rift",
+                  "time": 0.6
+                },
+                {
+                  "at": 8,
+                  "vfx": [
+                    "fray-burst",
+                    "fray-core"
+                  ],
+                  "wait": 0.3
+                },
+                {
+                  "at": 8,
+                  "fx": "shake"
+                },
+                {
+                  "at": 9,
+                  "cam": "fray-friends",
+                  "time": 0.8
+                },
+                {
+                  "at": 10,
+                  "cam": "fray-guard-close",
+                  "time": 0.6
+                },
+                {
+                  "at": 11,
+                  "cam": "fray-after",
+                  "time": 2
+                },
+                {
+                  "at": 12,
+                  "cam": "player",
+                  "time": 1
+                },
+                {
+                  "at": 12,
+                  "bars": false,
+                  "time": 0.6
                 }
               ]
             },
