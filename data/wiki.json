@@ -4194,6 +4194,18 @@
               "recap": "Three months of Frays and code red. {sol}'s parent calls twice and never says where.",
               "lines": [
                 [
+                  "{sol}",
+                  "After that night, the tear over the bay never closed."
+                ],
+                [
+                  "{sol}",
+                  "Nobody fixed the house. Nobody went near the Fray."
+                ],
+                [
+                  "{sol}",
+                  "And every night, the news got worse."
+                ],
+                [
                   "News",
                   "Code red. Tears reported in forty cities, and counting."
                 ],
@@ -4225,16 +4237,17 @@
               "cut": [
                 {
                   "at": 0,
-                  "light": "evening",
+                  "light": "dusk",
                   "time": 0
                 },
                 {
                   "at": 0,
-                  "screen": "news"
+                  "fx": "grey",
+                  "time": 0
                 },
                 {
                   "at": 0,
-                  "tp": "you-sofa"
+                  "tp": "you-fb"
                 },
                 {
                   "at": 0,
@@ -4252,55 +4265,130 @@
                 },
                 {
                   "at": 0,
-                  "cam": "tv-close",
+                  "cam": "fb-tear-a",
                   "time": 0
                 },
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 1.2,
+                  "time": 1.5,
                   "wait": true
                 },
                 {
                   "at": 0,
-                  "caption": "Three months later",
-                  "time": 3.5,
-                  "wait": 3.9
+                  "cam": "fb-tear-b",
+                  "time": 9.1,
+                  "ease": "linear"
                 },
                 {
                   "at": 1,
-                  "cam": "tv-push",
-                  "time": 6.5
+                  "cam": "fb-torn-a",
+                  "time": 0
+                },
+                {
+                  "at": 1,
+                  "cam": "fb-torn-b",
+                  "time": 7.8,
+                  "ease": "linear"
                 },
                 {
                   "at": 2,
-                  "cam": "living-wide",
-                  "time": 1.04
+                  "cam": "fb-town-a",
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "cam": "fb-town-b",
+                  "time": 7.8,
+                  "ease": "linear"
                 },
                 {
                   "at": 3,
-                  "wait": 1.5
+                  "wait": 1.2
                 },
                 {
                   "at": 3,
-                  "cam": "sofa-front",
-                  "time": 1.3
-                },
-                {
-                  "at": 5,
-                  "wait": 1.0
-                },
-                {
-                  "at": 5,
                   "fx": "fadeout",
                   "time": 1.5,
                   "wait": true
                 },
                 {
+                  "at": 3,
+                  "fx": "colour",
+                  "time": 0
+                },
+                {
+                  "at": 3,
+                  "light": "evening",
+                  "time": 0
+                },
+                {
+                  "at": 3,
+                  "screen": "news"
+                },
+                {
+                  "at": 3,
+                  "tp": "you-sofa",
+                  "wait": true
+                },
+                {
+                  "at": 3,
+                  "cam": "tv-close",
+                  "time": 0
+                },
+                {
+                  "at": 3,
+                  "fx": "fadein",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 3,
+                  "caption": "Three months later",
+                  "time": 3.5,
+                  "wait": 3.9
+                },
+                {
                   "at": 4,
+                  "cam": "tv-push",
+                  "time": 6.5
+                },
+                {
+                  "at": 5,
+                  "cam": "living-wide",
+                  "time": 1.04
+                },
+                {
+                  "at": 6,
+                  "wait": 1.5
+                },
+                {
+                  "at": 6,
+                  "cam": "sofa-front",
+                  "time": 1.3
+                },
+                {
+                  "at": 8,
+                  "wait": 1.0
+                },
+                {
+                  "at": 8,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 7,
                   "anim": [
                     "Kari",
                     "shrug"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Sol",
+                    "worry"
                   ]
                 }
               ]
