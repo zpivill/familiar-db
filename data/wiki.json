@@ -2780,16 +2780,10 @@
                 {
                   "at": 7,
                   "move": [
-                    "Sol",
-                    "sol-leave"
-                  ]
-                },
-                {
-                  "at": 7,
-                  "move": [
                     "Kari",
                     "kari-leave"
-                  ]
+                  ],
+                  "wait": 0.8
                 },
                 {
                   "at": 7,
@@ -2797,7 +2791,15 @@
                     "you",
                     "you-leave"
                   ],
-                  "wait": 1.6
+                  "wait": 0.8
+                },
+                {
+                  "at": 7,
+                  "move": [
+                    "Sol",
+                    "sol-leave"
+                  ],
+                  "wait": 1.2
                 },
                 {
                   "at": 7,
@@ -2965,7 +2967,7 @@
                   "wait": 1.2
                 },
                 {
-                  "at": 2,
+                  "at": 1,
                   "move": [
                     "Parent",
                     "parent-grab"
@@ -2999,14 +3001,16 @@
                   "move": [
                     "Parent",
                     "parent-exit"
-                  ]
+                  ],
+                  "wait": 0.9
                 },
                 {
                   "at": 7,
                   "move": [
                     "Sol",
                     "sol-exit"
-                  ]
+                  ],
+                  "wait": 0.6
                 },
                 {
                   "at": 7,
