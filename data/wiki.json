@@ -5495,6 +5495,42 @@
                   "Now it is too cold even for me. Since that arena went up."
                 ]
               ]
+            },
+            {
+              "id": "coast-healer",
+              "needs": [
+                "has-device"
+              ],
+              "t": "Old fisherman healer",
+              "n": "Tea stall at the start of the coast road; heals your team (QoL, r 2026-12-18). Lines OK'd by r 2026-12-18.",
+              "s": "decided",
+              "where": "Coast road",
+              "lines": [
+                [
+                  "Healer",
+                  "Sit a minute. Your team looks tired."
+                ],
+                [
+                  "Healer",
+                  "Tea's still warm. Off you go, then."
+                ]
+              ]
+            },
+            {
+              "id": "checkpoint-guard",
+              "needs": [
+                "has-device"
+              ],
+              "t": "Ward checkpoint guard",
+              "n": "Stands at the sealed Reykjavík checkpoint at the end of the coast road until the city is built. Line OK'd by r 2026-12-18.",
+              "s": "decided",
+              "where": "Coast road, Reykjavík checkpoint",
+              "lines": [
+                [
+                  "Ward guard",
+                  "Reykjavík's sealed while the Ward finishes the arena. Come back soon."
+                ]
+              ]
             }
           ]
         },
