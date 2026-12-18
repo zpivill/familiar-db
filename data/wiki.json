@@ -4478,11 +4478,11 @@
                 ],
                 [
                   "{sol}",
-                  "They're already weak. No battle needed. Stitch the seams shut, quick!"
+                  "They're already weak. No battle needed. Bind them before they reach the road!"
                 ],
                 [
                   "{sol}",
-                  "Pick one, {you}. Tap the glowing seams. Gold means it held."
+                  "Pick one, {you}. Throw your Thread. Gold means it held."
                 ],
                 [
                   "{kari}",
@@ -4620,6 +4620,14 @@
                 },
                 {
                   "at": 1,
+                  "vfx": [
+                    "rift-open",
+                    "fray-core"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 1,
                   "show": "StrayA"
                 },
                 {
@@ -4634,6 +4642,14 @@
                   "at": 1,
                   "cam": "fray-strays",
                   "time": 0.8
+                },
+                {
+                  "at": 1,
+                  "vfx": [
+                    "crawl-out",
+                    "fray-core"
+                  ],
+                  "wait": true
                 },
                 {
                   "at": 3,
@@ -4677,10 +4693,10 @@
                   "at": 6,
                   "resume": true,
                   "vfx": [
-                    "fray-burst",
+                    "kari-bind",
                     "fray-core"
                   ],
-                  "wait": 0.6
+                  "wait": true
                 },
                 {
                   "at": 6,
@@ -4690,14 +4706,10 @@
                 {
                   "at": 7,
                   "vfx": [
-                    "fray-burst",
+                    "run-back",
                     "fray-core"
                   ],
-                  "wait": 0.3
-                },
-                {
-                  "at": 7,
-                  "fx": "shake"
+                  "wait": true
                 },
                 {
                   "at": 7,
