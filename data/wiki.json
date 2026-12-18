@@ -2529,13 +2529,64 @@
                 },
                 {
                   "at": 0,
-                  "cam": "photo-wide",
+                  "cam": "pan-bay-a",
                   "time": 0
                 },
                 {
                   "at": 0,
                   "fx": "fadein",
                   "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "caption": "Kettlecove",
+                  "time": 4
+                },
+                {
+                  "at": 0,
+                  "cam": "pan-bay-b",
+                  "time": 9.1,
+                  "wait": 8.45
+                },
+                {
+                  "at": 0,
+                  "fx": "fadeout",
+                  "time": 0.6,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "cam": "pan-up-a",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 0.6,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "cam": "pan-up-b",
+                  "time": 7.15,
+                  "wait": 6.5
+                },
+                {
+                  "at": 0,
+                  "fx": "fadeout",
+                  "time": 0.5,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "cam": "photo-wide",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 0.8,
                   "wait": true
                 },
                 {
