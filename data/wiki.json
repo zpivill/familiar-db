@@ -3374,14 +3374,13 @@
                 },
                 {
                   "at": 0,
-                  "cam": "hill-behind",
+                  "cam": "hill-crane-a",
                   "time": 0
                 },
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 2,
-                  "wait": true
+                  "time": 2
                 },
                 {
                   "at": 0,
@@ -3389,15 +3388,51 @@
                   "time": 2
                 },
                 {
-                  "at": 1,
-                  "cam": "hill-town",
-                  "time": 1.5,
+                  "at": 0,
+                  "cam": "hill-crane-b",
+                  "time": 9,
                   "wait": true
                 },
                 {
-                  "at": 2,
+                  "at": 0,
+                  "cam": "hill-front",
+                  "time": 1.2,
+                  "wait": 1.4
+                },
+                {
+                  "at": 1,
+                  "cam": "hill-pov-a",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "hill-pov-b",
+                  "time": 7,
+                  "wait": true
+                },
+                {
+                  "at": 1,
                   "light": "dusk",
-                  "time": 2
+                  "time": 4
+                },
+                {
+                  "at": 1,
+                  "cam": "hill-plaza",
+                  "time": 0.8,
+                  "wait": true
+                },
+                {
+                  "at": 1,
+                  "vfx": [
+                    "lights-out",
+                    "plaza-tear"
+                  ],
+                  "wait": 1.5
+                },
+                {
+                  "at": 2,
+                  "music": "stop"
                 },
                 {
                   "at": 2,
@@ -3407,9 +3442,31 @@
                   "at": 2,
                   "vfx": [
                     "tear-open",
-                    "square-tear"
+                    "plaza-tear"
                   ],
                   "wait": 1.05
+                },
+                {
+                  "at": 2,
+                  "show": "PlazaFray"
+                },
+                {
+                  "at": 2,
+                  "fx": "shake"
+                },
+                {
+                  "at": 2,
+                  "cam": "hill-house",
+                  "time": 0.4,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "vfx": [
+                    "strike",
+                    "house-strike"
+                  ],
+                  "wait": true
                 },
                 {
                   "at": 2,
@@ -3425,9 +3482,65 @@
                 },
                 {
                   "at": 2,
-                  "cam": "hill-friends",
+                  "cam": "hill-plaza-wide",
                   "time": 0.6,
-                  "wait": 2.2
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "vfx": [
+                    "flicker-in",
+                    "plaza-tear"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "cam": "hill-path",
+                  "time": 0.6,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "vfx": [
+                    "flicker-one",
+                    "near-standin"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "face": [
+                    "Kari",
+                    "near-standin"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "cam": "kari-close",
+                  "time": 0.5,
+                  "wait": 0.6
+                },
+                {
+                  "at": 3,
+                  "face": [
+                    "Sol",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "face": [
+                    "Kari",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "face": [
+                    "you",
+                    "sky-seam"
+                  ]
                 },
                 {
                   "at": 3,
@@ -3441,16 +3554,28 @@
                 },
                 {
                   "at": 3,
-                  "fx": "flash"
+                  "vfx": [
+                    "seam-grow",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "cam": "hill-bay-close",
+                  "time": 10
                 },
                 {
                   "at": 4,
-                  "cam": "hill-bay-close",
-                  "time": 5
+                  "cam": "hill-bay",
+                  "time": 1.2
                 },
                 {
-                  "at": 5,
-                  "music": "stop"
+                  "at": 4,
+                  "vfx": [
+                    "city-fall",
+                    "city-drop"
+                  ],
+                  "wait": 3
                 },
                 {
                   "at": 5,
@@ -3458,22 +3583,54 @@
                 },
                 {
                   "at": 5,
-                  "cam": "hill-edge",
-                  "time": 0.2
+                  "cam": "hill-front",
+                  "time": 0.3
+                },
+                {
+                  "at": 5,
+                  "fx": "shake",
+                  "wait": 0.8
+                },
+                {
+                  "at": 5,
+                  "cam": "hill-ground",
+                  "time": 0.3
+                },
+                {
+                  "at": 5,
+                  "vfx": [
+                    "ground-break",
+                    "break"
+                  ],
+                  "wait": true
                 },
                 {
                   "at": 5,
                   "fx": "shake"
                 },
                 {
-                  "at": 6,
-                  "fx": "shake"
+                  "at": 5,
+                  "cam": "hands",
+                  "time": 0.4,
+                  "wait": 0.4
                 },
                 {
                   "at": 6,
                   "fx": "whiteout",
-                  "time": 0.4,
+                  "time": 0.3,
                   "wait": true
+                },
+                {
+                  "at": 6,
+                  "light": "night",
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "vfx": [
+                    "beam",
+                    "lamp"
+                  ]
                 },
                 {
                   "at": 6,
@@ -3804,6 +3961,13 @@
                   "fx": "fadeout",
                   "time": 2,
                   "wait": true
+                },
+                {
+                  "at": 10,
+                  "vfx": [
+                    "reset",
+                    "lamp"
+                  ]
                 }
               ]
             },
