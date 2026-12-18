@@ -4196,9 +4196,23 @@
                   "time": 0.8
                 },
                 {
+                  "at": 1,
+                  "face": [
+                    "Sol",
+                    "you"
+                  ]
+                },
+                {
                   "at": 3,
                   "cam": "booth-kari",
                   "time": 0.8
+                },
+                {
+                  "at": 3,
+                  "face": [
+                    "Kari",
+                    "you"
+                  ]
                 },
                 {
                   "at": 4,
@@ -4482,7 +4496,7 @@
                 {
                   "at": 6,
                   "resume": true,
-                  "cam": "fray-rift",
+                  "cam": "fray-strays",
                   "time": 0.8,
                   "wait": true
                 },
