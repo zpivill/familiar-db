@@ -5,17 +5,9 @@
         "source": "github",
         "repo": "DietrichGebert/ponytail"
       }
-    },
-    "caveman": {
-      "source": {
-        "source": "github",
-        "repo": "JuliusBrussee/caveman"
-      }
     }
   },
   "enabledPlugins": {
-    "ponytail@ponytail": true,
-    "caveman@caveman": true,
-    "claude-md-management@anthropic-plugin-directory": true
+    "ponytail@ponytail": true
   }
 }
