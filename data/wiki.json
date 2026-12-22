@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "pages": [
     {
       "id": "design",
@@ -11,8 +11,8 @@
           "title": "Where we paused",
           "items": [
             {
-              "t": "2026-12-21",
-              "n": "Coast road (Route 1) built in Studio with its Fray patches, the two battle sets (coast and meadow) and tall-grass encounters; the battle clips, the wild stray climbing out of the Fray and the bind on screen are in game PR #40. Next: r tests the whole route in Studio, then fixes and camera tuning. Open: which set the kid trainer fights on; the checkpoint guard's lines are a draft."
+              "t": "2026-12-22",
+              "n": "Route 1 (the coast road) stands in Studio, built from the third plan r approved on 22 Dec: wider ground to walk on, detours with a reward each, bigger landmarks, a wreck cove below the cliffs, a heath above them. The main road is about 77 seconds of walking. Jumping is switched off there, as decided on 15 Dec. Next: r's small fixes. Build files: familiar-game, maps/route1. Open: who the two extra optional trainers are (stand-ins until r picks)."
             },
             {
               "t": "2026-12-17",
@@ -971,7 +971,22 @@
             },
             {
               "t": "2026-12-18",
-              "n": "Coast road (Route 1) layout follows the grid (https://claude.ai/artifact/SjSqhZyF39ftz83Zpivt8G), styled after the look target. The starter's tracker reads 'Follow the coast road to Reykjavík' and its marker sits on the road end, never on a Fray. The rookie Ward guard runs over from the Ward tent: 'Stay back! Oh, devices? Fine. Stay on the path.' Sól and Kári wait at the milestone and walk with you to the surprise. Reykjavík across the bay is somewhat repaired (scaffolding, patched roofs). The headland grass loop stays.",
+              "n": "Coast road (Route 1) layout follows the grid (https://claude.ai/artifact/SjSqhZyF39ftz83Zpivt8G), styled after the look target. The starter's tracker reads 'Follow the coast road to Reykjavík' and its marker sits on the road end, never on a Fray. The rookie Ward guard runs over from the Ward tent: 'Stay back! Oh, devices? Fine. Stay on the path.' Sól and Kári wait at the milestone and walk with you to the surprise. Reykjavík across the bay is somewhat repaired (scaffolding, patched roofs). The headland grass loop stays. (The layout was replaced by the Route 1 redesign on 2026-12-22.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Route 1 redesign approved. Rules for routes: the main path is a guide with open ground beside it, not a corridor and not an open field; no tall cliff between two paths; paths that lead somewhere are wide and climbs gentle; landmarks big enough for Roblox; fillers so it is lively, but not on all free ground.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Route trainers: some are optional, some stand where everyone must walk past (r's example: under the bridge). Four additions accepted: a small heal before that trainer, one reward at the end of every detour, the Device shakes just before Fray ground, two more optional trainers (who they are is open).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Fray ground does not need grass: sand, rock, stone and shallow water work too, in colours that match the ground they lie in.",
               "s": "decided"
             }
           ]
