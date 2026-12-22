@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "pages": [
     {
       "id": "design",
@@ -10,6 +10,10 @@
         {
           "title": "Where we paused",
           "items": [
+            {
+              "t": "2026-12-22",
+              "n": "Route 1 (the coast road) is being rebuilt in Studio from the third plan r approved on 22 Dec: wider ground to walk on, detours with a reward each, bigger landmarks, a wreck cove below the cliffs, a heath above them. Build files: familiar-game, maps/route1. Open: who the two extra optional trainers are (stand-ins until r picks), and when jumping gets switched off."
+            },
             {
               "t": "2026-12-17",
               "n": "Fray look prototyped (thread 'Design the Fray look properly'): direction A on the real painted house, plus calm tall-grass patches whose colours follow the area. Renders in project files familiar/fray-look/. Next: lock the 'shape is the constant' rule, then build in Studio, and a separate thread for the general lighting and colour grade (the Fray glow reads weak in full daylight)."
@@ -964,6 +968,21 @@
               "t": "2026-12-17",
               "n": "Fray colours follow the area (coast road sea-glass green, Reykjavík harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
               "s": "proposal"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Route 1 redesign approved. Rules for routes: the main path is a guide with open ground beside it, not a corridor and not an open field; no tall cliff between two paths; paths that lead somewhere are wide and climbs gentle; landmarks big enough for Roblox; fillers so it is lively, but not on all free ground.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Route trainers: some are optional, some stand where everyone must walk past (r's example: under the bridge). Four additions accepted: a small heal before that trainer, one reward at the end of every detour, the Device shakes just before Fray ground, two more optional trainers (who they are is open).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-22",
+              "n": "Fray ground does not need grass: sand, rock, stone and shallow water work too, in colours that match the ground they lie in.",
+              "s": "decided"
             }
           ]
         }
