@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "pages": [
     {
       "id": "design",
@@ -15,28 +15,8 @@
               "n": "Route 1 (the coast road) has its third pass in Studio (place version 214, not published). r walked the second one on 22 Dec: a massive improvement, the closest to publishable so far, with 13 fixes. All 13 are built: a richer start, the shore cave replaced by a fisher camp, own rocks at their real size, a new waterfall with a round pool, a deeper hut, a garden with warm baths by the steam lid, and sounds that belong to a place. r's verdict: about 80% done and shippable as a map. Small fixes and a trim for speed are in. Jumping stays off, as decided on 15 Dec. Next: the core loop (battle, bind, their screens and cameras, the arenas), r settles its scope first. Build files: familiar-game, maps/route1 (STAGE7.md). Open on Route 1: speed on a real phone, the looks of the shepherd and the hiker (borrowed bodies for now) and the bigger starter cutscene. City 1 scene 10 and the lines on the road are approved and up to date on the city page (23 Dec)."
             },
             {
-              "t": "2026-12-17",
-              "n": "Fray look prototyped (thread 'Design the Fray look properly'): direction A on the real painted house, plus calm tall-grass patches whose colours follow the area. Renders in project files familiar/fray-look/. Next: lock the 'shape is the constant' rule, then build in Studio, and a separate thread for the general lighting and colour grade (the Fray glow reads weak in full daylight)."
-            },
-            {
-              "t": "2026-12-12",
-              "n": "VS1 plan locked (see decision log): playtest of City 1 on 9 Jan 2027. Week 1: save v3, story flags and quest tracker, dialogue runner, XP/HP rules, every City 1 line drafted, style board for the team call. Waiting on r: map changes by 15 Dec, ID verification and 2-step on the Roblox account. Plan doc: https://claude.ai/artifact/WB6SSXDc3GoUzEqBitaJiB"
-            },
-            {
-              "t": "2026-12-11",
-              "n": "Plot freeze started: all 12 plot holes settled after r's re-read (#8 re-picked: the core skims every bond), prologue uses the white cut (E-lite) with a nameless tutorial stray, and the Fray/fence rule is logged. New story ideas go to the Story page's Later lane. Next: VS1 planning, then a playable City 1."
-            },
-            {
-              "t": "2026-12-09",
-              "n": "Big picture: a playable City 1 (VS1). City 1 design is on the City 1: Reykjavík page. Open for City 1: full dialogue for every scene, the patch-day tutorial battle, badge and rewards, move builds for the City 1 trainers, the ice-floor puzzle layout, the escaped third starter, townsfolk. Opening length (time to first bind) is parked on the board's Later lane for review."
-            },
-            {
-              "t": "2026-11-11",
-              "n": "Game build (VS1 Phase 4, saves): player saves (party, box, bag, flags, story progress, a slot per playable character) and binding wild strays with Plain Threads."
-            },
-            {
-              "t": "2026-12-12",
-              "n": "TM/HM (Move Threads and Field Skills): proposal in docs/TM-HM.md. Decided: Protect for everyone except legendaries and mythicals; the names; reusable, one copy each. Field Skills: no move slot, one per familiar, shown on its status screen, free swap from the device. Relearning level-up moves: at a person in town, for in-game money. Still open: where each Move Thread is found (for the city pages), and Swords Dance (waits on the balance test)."
+              "t": "2026-12-23",
+              "n": "Current work: the core loop. The opening of a wild battle on the coast road is approved (r, 23 Dec: the first shippable version, only small fixes from here) and is the template for trainer battles. Code: familiar-game PR #48, which holds #44 and #47 too, docs/WILD-BATTLE.md there. Next: the other to-dos for VS1, the bind among them. Before any publishing the new clips need an upload, and that needs r's yes. Never tested: a real phone, a gamepad, touch. Open from before: where each Move Thread is found, Swords Dance and the Move Reminder (docs/TM-HM.md, section 7); the townsfolk lines in City 1 (drafts for r); the rule that a Fray's shape stays the same everywhere (a proposal); the lighting and colour pass; the ice rooms, which are broken and get fixed with the City 1 build."
             }
           ]
         },
@@ -104,15 +84,15 @@
               "Binding",
               "You make a partner and help stabilise the world",
               "You tie down a loose thread so pressure stops building",
-              "Lower HP, open glitch seams, stitch them shut in gold (kintsugi)",
-              "Decided, device visuals in progress"
+              "Lower HP, open glitch seams, then bind: the Thread wraps the stray in a thread copy of its own shape and sinks in, and the cracks turn Thread-gold in steps (some, half, all). Full gold: the stray unwinds into Thread and flies into the device (kintsugi)",
+              "Decided"
             ],
             [
               "The device (Familiar)",
-              "A friendly tech product. Near Frays, nodes and the core it buzzes and its screen fills with static, which reads as bugs in the unfinished launch version",
+              "A friendly tech product. Near Frays, nodes and the core it buzzes, shakes and its gold veins flicker magenta (the static), which reads as bugs in the unfinished launch version",
               "The anchor that makes every Keeper part of the machine. The device reads the pressure of loose threads: the static was a warning all along",
-              "Flick it open like a lighter, draw the thread like a sword",
-              "Proposal"
+              "A mini katana on the right hip: the round tsuba is the lid. Flick the lid off, it drops and flies back to the sheath bottom, gold veins charge, and the Thread fires out on its own; you steer it with your hand. Pull the tsuba off and expand it into a hologram ring for the menu",
+              "Decided (device and animations frozen 2026-12-16)"
             ],
             [
               "Frays",
@@ -735,6 +715,11 @@
               "s": "decided"
             },
             {
+              "t": "2026-11-11",
+              "n": "Player saves hold the party, box, bag, flags and story progress, with a slot per playable character.",
+              "s": "decided"
+            },
+            {
               "t": "2026-12-09",
               "n": "The Story page (#story) is now the story board: the one main copy of story and lore (timeline of chapters x people, Seems / True switch, cast with simple faces, who knows what, schematic map, rules of the world, plot-hole pins, Later lane). Claude keeps it up to date; teammates read it. The Lore page is retired into it, \"Story threads by city\" moved onto it, and the lore-recap file, the old game map and its Figma copy are no longer kept in sync. One cast list: Sól and Kári are used on every page.",
               "s": "decided"
@@ -955,6 +940,36 @@
               "s": "decided"
             },
             {
+              "t": "2026-12-16",
+              "n": "Device: a mini katana worn on the right hip (short navy sheath, round gold tsuba, no grip). The tsuba is the lid. Kintsugi finish: gold veins on a dark navy glaze by default; body and vein colours are cosmetics and can follow area, Thread, stray type or device upgrade. Replaces the fan idea (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Menu: pull the tsuba off and expand it into a floating hologram ring with swipe panels. Panels sit by context: settings to the side, Thread and bag panels down by the waist next to the device (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Summon (always first, like sending out a partner): flick the lid off, it drops, then floats back and docks on the sheath bottom; the veins charge bottom to top, the Thread fires out like a sword draw while the left arm mimics it, lands with an impact ring, and builds the familiar only from Thread in one messy bottom-up tangle; cracks, burst, the familiar appears; the lid slides back up and docks as the lid. Full cinematic the first time and in Memories; the default every battle is the short version: two cameras (front on the device for the flick, lid and charge; cut to the over-the-right-shoulder battle camera when the Thread fires), with a build 4x faster, about 6 s (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-16",
+              "n": "Bind: every animation starts with the lid on top. Flick, charge, Thread fires to the stray, wraps it in a thread copy of its own R6 shape, and shrinks into it. No shakes: the share of cracks that turn Thread-gold shows the odds (some, then half, then all). Success: the stray turns into Thread, unwinds from the top, and flies into the device. Fail: the cracks fight, the Thread snaps into bits, every crack goes back to its own colours, and no new Thread comes back by itself (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-17",
+              "n": "Device menu frozen (r: shippable). Reference: the clickable prototype https://claude.ai/artifact/MVaTJnm1wUMWVusCusHM6Z. The lid is held out at phone distance and floats, and it opens fully before anything can be tapped. The tabs sit on a small ring on the Device. For each tab your character pushes a floating screen to its place while the camera and head follow. The layout differs per tab, the map is a round disc, and the world behind is dimmed and blurred. Closing catches the lid.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-17",
+              "n": "Fray static on the Device: it has no screen, so the whole Device shakes and its veins flicker magenta (r). Where other pages say 'static', they mean this.",
+              "s": "decided"
+            },
+            {
               "t": "2026-12-17",
               "n": "Fray look direction: A, 'broken render' (prototype accepted by r). Every Fray is a tear into real space: a starry nebula 'space texture' behind a bright rim. The torn hometown house keeps the big version: the torn half floats in chunks beside a standing rift, with short glitch stutters.",
               "s": "decided"
@@ -968,6 +983,36 @@
               "t": "2026-12-17",
               "n": "Fray colours follow the area (coast road sea-glass green, Reykjavík harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
               "s": "proposal"
+            },
+            {
+              "t": "2026-12-18",
+              "n": "Kári is one fixed model, the same for every player (r). Replaces the tinted copy of your avatar (2026-12-12).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-21",
+              "n": "The core loop comes first: battle moves, encounters and bind. Cutscenes come later (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-21",
+              "n": "Battles play on a separate stage, not in the world, and the stage matches where you are: one set per area. The coast road comes first, with a second meadow set for encounters inland (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-21",
+              "n": "Battle menu: a fan of blades with Fight, Bag, Switch and Run (Run is greyed out against trainers). Fight opens four big moves over the lower screen, Bag and Team fill the screen, both HP boxes sit at the top and the text at the bottom (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-21",
+              "n": "Trainer battles: trainers use the same Device as you, a recall takes about 1.2 seconds, a switch in battle plays only the second camera of the short summon at double speed, there are no damage numbers, and the face-off and the send-out overlap (leans accepted by r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-21",
+              "n": "Battle cameras keep moving (r). Claude's fill-in, to be tuned: every shot glides in and then drifts slowly, with cuts only behind a wipe and between the two summon cameras.",
+              "s": "decided"
             },
             {
               "t": "2026-12-18",
@@ -1017,6 +1062,31 @@
             {
               "t": "2026-12-22",
               "n": "Sounds belong to a place: sea by the shore, the waterfall near the waterfall. Nothing plays everywhere at one volume.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Wild battle opening approved (r: the core is amazing, the first shippable version; only small fixes from here). It plays on every Fray, wherever you and the camera stand: your reflection walks on below you, the picture turns over, you sink through space and land in the arena. While the Fray is open, everything around you hangs below once more as a night world, on your own screen only. (Two readings: Fray row.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "The wild familiar first stands there as your own Roblox avatar, turns to you limb by limb with twitches, and breaks into who it is (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Summon, replaces the build and burst of 2026-12-16: the Thread draws the familiar out of thin air, outline first, then the fill, messy and overlapping, with no body under it, no eyes and no explosion. By 30% of the body all Thread has left the Device and the rest flies free around it. At the end a neon light fills the body from the inside, then it pops out, and no Thread is left over (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Battle pace: first who acts, then which move and a feeling for how good it is, then the hit, and the health drains. Texts stay long enough to read. The health plates stay in the corners, clearer than before (r: the slow battle is great).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "The outside playtest waits until VS1 is finished, with no fixed date (r). Replaces 9 Jan 2027.",
               "s": "decided"
             },
             {
@@ -2021,7 +2091,7 @@
           },
           {
             "t": "The device",
-            "n": "Buzzes and fills with static near Frays: launch bugs.",
+            "n": "Near Frays it buzzes, shakes and its gold veins flicker magenta (the static): launch bugs.",
             "tr": "It reads the pressure of loose threads. Familiars are never shown scared."
           },
           {
