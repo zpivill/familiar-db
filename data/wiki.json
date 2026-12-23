@@ -970,6 +970,11 @@
               "s": "proposal"
             },
             {
+              "t": "2026-12-18",
+              "n": "Coast road (Route 1) layout follows the grid (https://claude.ai/artifact/SjSqhZyF39ftz83Zpivt8G), styled after the look target. The starter's tracker reads 'Follow the coast road to Reykjavík' and its marker sits on the road end, never on a Fray. The rookie Ward guard runs over from the Ward tent: 'Stay back! Oh, devices? Fine. Stay on the path.' Sól and Kári wait at the milestone and walk with you to the surprise. Reykjavík across the bay is somewhat repaired (scaffolding, patched roofs). The headland grass loop stays. (The layout was replaced by the Route 1 redesign on 2026-12-22.)",
+              "s": "decided"
+            },
+            {
               "t": "2026-12-22",
               "n": "Route 1 redesign approved. Rules for routes: the main path is a guide with open ground beside it, not a corridor and not an open field; no tall cliff between two paths; paths that lead somewhere are wide and climbs gentle; landmarks big enough for Roblox; fillers so it is lively, but not on all free ground.",
               "s": "decided"
@@ -3298,8 +3303,9 @@
               "needs": [
                 "the-booth"
               ],
-              "goal": "Follow the coast road to the fenced Fray",
+              "goal": "Follow the coast road to Reykjavík",
               "target": "coast-fray",
+              "mark": "coast-road-end",
               "sets": [
                 "has-starter"
               ],
@@ -3316,7 +3322,7 @@
               "lines": [
                 [
                   "Guard",
-                  "Fray is fenced for a reason. Oh, devices? Fine. Stay on the path."
+                  "Stay back! Oh, devices? Fine. Stay on the path."
                 ],
                 [
                   "{kari}",
@@ -3405,6 +3411,16 @@
                     "static"
                   ],
                   "cap": "Kári binds the next. The third escapes."
+                }
+              ],
+              "cut": [
+                {
+                  "at": 0,
+                  "move": [
+                    "Guard",
+                    "guard-stop"
+                  ],
+                  "wait": true
                 }
               ]
             },
@@ -4445,6 +4461,26 @@
                 [
                   "Old swimmer",
                   "Now it is too cold even for me. Since that arena went up."
+                ]
+              ]
+            },
+            {
+              "id": "checkpoint-guard",
+              "needs": [
+                "has-starter"
+              ],
+              "t": "Checkpoint guard",
+              "n": "One stop, 1-2 lines. Draft for r to review. The calm older Ward guard at the checkpoint booth where the coast road meets the bridge.",
+              "s": "proposal",
+              "where": "Coast road checkpoint",
+              "lines": [
+                [
+                  "Guard",
+                  "Devices where I can see them, please. Ward rules, not mine."
+                ],
+                [
+                  "Guard",
+                  "Bridge is still being patched. Mind the gaps on the way in."
                 ]
               ]
             }

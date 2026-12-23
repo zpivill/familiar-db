@@ -49,7 +49,8 @@ for (const e of entrants) { byName.set(e.name, e.key); if (!byName.has(e.charNam
 const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // Story fields (the game's StoryService): id = the event's flag and scene id, needs = flags that must be
 // set first, goal = the quest tracker line, target = the Studio part the marker points at and that starts
-// the scene, sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target,
+// the scene, mark = another Studio part the marker points at instead (the scene still starts at target),
+// sets = extra flags it sets when done, steps = [{goal, target}] to reach before the target,
 // battle = {trainer, at}: a trainer battle after line `at`; the rest of the lines play only after a win.
 // cut = cutscene steps [{at, cam, time, move, face, anim, fx, wait}], `at` = lines read so far; the game's
 // src/shared/Cutscene.luau documents and checks the rest.
@@ -58,14 +59,15 @@ const page = wiki.pages.find(p => p.id === 'city-reykjavik');
 // after line `at`, a battle fought with that party (not the save's) against a story-only foe; nothing is saved.
 // gives = {item id: count} added to the bag when the event is done. ice = the arena's slide rooms, each a list
 // of rows: # rock or wall, . ice, S start, E exit (S and E are plain floor; you slide until something stops you).
-const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, battle, pick, tutorial, gives, ice, sets, steps, cut, t, n, when, where, who, recap, lines }) =>
-  ({ id, needs: needs || [], goal, target, battle, pick, tutorial, gives, ice, sets: sets || [], steps: steps || [], cut, title: t, text: n, when, where, who, recap, lines: lines || [] }));
+const events = page.sections.find(s => s.title === 'Event script').items.map(({ id, needs, goal, target, mark, battle, pick, tutorial, gives, ice, sets, steps, cut, t, n, when, where, who, recap, lines }) =>
+  ({ id, needs: needs || [], goal, target, mark, battle, pick, tutorial, gives, ice, sets: sets || [], steps: steps || [], cut, title: t, text: n, when, where, who, recap, lines: lines || [] }));
 {
   const flags = new Set();
   for (const e of events) {
     if (!/^[a-z0-9-]+$/.test(e.id || '')) throw new Error(`City 1 event "${e.title}" needs a kebab-case id`);
     for (const f of e.needs) if (!flags.has(f)) throw new Error(`event ${e.id} needs "${f}", which no earlier event sets`);
     if (e.target && !e.goal) throw new Error(`event ${e.id} has a target but no goal line`);
+    if (e.mark && !e.target) throw new Error(`event ${e.id} has a mark but no target`);
     for (const st of e.steps) if (!st.goal || !st.target) throw new Error(`event ${e.id}: every step needs a goal and a target`);
     for (const c of e.cut || []) if (!(Number.isInteger(c.at) && c.at >= 0 && c.at <= e.lines.length)) throw new Error(`event ${e.id}: cut step at must be a line count (0-${e.lines.length})`);
     if (flags.has(e.id)) throw new Error(`duplicate event id ${e.id}`);
