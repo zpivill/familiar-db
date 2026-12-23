@@ -16,7 +16,7 @@
             },
             {
               "t": "2026-12-23",
-              "n": "Current work: the core loop. The first Studio version of one wild battle on the coast road is built (familiar-game PR #44, docs/WILD-BATTLE.md there) and waits for r to play it. After r's yes it is logged here and becomes the template for trainer battles, so some of the 21 Dec battle decisions may still change. Open from before: where each Move Thread is found, Swords Dance and the Move Reminder (docs/TM-HM.md, section 7); the townsfolk lines in City 1 (drafts for r); the rule that a Fray's shape stays the same everywhere (a proposal); the lighting and colour pass; the ice rooms, which are broken and get fixed with the City 1 build."
+              "n": "Current work: the core loop. The opening of a wild battle on the coast road is approved (r, 23 Dec: the first shippable version, only small fixes from here) and is the template for trainer battles. Code: familiar-game PR #48, which holds #44 and #47 too, docs/WILD-BATTLE.md there. Next: the other to-dos for VS1, the bind among them. Before any publishing the new clips need an upload, and that needs r's yes. Never tested: a real phone, a gamepad, touch. Open from before: where each Move Thread is found, Swords Dance and the Move Reminder (docs/TM-HM.md, section 7); the townsfolk lines in City 1 (drafts for r); the rule that a Fray's shape stays the same everywhere (a proposal); the lighting and colour pass; the ice rooms, which are broken and get fixed with the City 1 build."
             }
           ]
         },
@@ -1072,6 +1072,26 @@
             {
               "t": "2026-12-23",
               "n": "Coast road lines approved: the starter scene without a battle, the shepherd, the hiker and the checkpoint guard. The young guard's 18 Dec line lives on in two halves: 'Stay back!' opens the scene and 'Stay on the path!' closes it.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Wild battle opening approved (r: the core is amazing, the first shippable version; only small fixes from here). It plays on every Fray, wherever you and the camera stand: your reflection walks on below you, the picture turns over, you sink through space and land in the arena. While the Fray is open, everything around you hangs below once more as a night world, on your own screen only. (Two readings: Fray row.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "The wild familiar first stands there as your own Roblox avatar, turns to you limb by limb with twitches, and breaks into who it is (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Summon, replaces the build and burst of 2026-12-16: the Thread draws the familiar out of thin air, outline first, then the fill, messy and overlapping, with no body under it, no eyes and no explosion. By 30% of the body all Thread has left the Device and the rest flies free around it. At the end a neon light fills the body from the inside, then it pops out, and no Thread is left over (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-23",
+              "n": "Battle pace: first who acts, then which move and a feeling for how good it is, then the hit, and the health drains. Texts stay long enough to read. The health plates stay in the corners, clearer than before (r: the slow battle is great).",
               "s": "decided"
             }
           ]
