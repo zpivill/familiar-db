@@ -4751,7 +4751,13 @@
                 },
                 {
                   "at": 0,
-                  "move": [
+                  "fx": "fadeout",
+                  "time": 0.4,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "put": [
                     "you",
                     "you-booth"
                   ]
@@ -4759,7 +4765,12 @@
                 {
                   "at": 0,
                   "cam": "booth-wide",
-                  "time": 1.44,
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 0.5,
                   "wait": true
                 },
                 {
