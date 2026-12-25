@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "pages": [
     {
       "id": "design",
@@ -1093,6 +1093,16 @@
               "t": "2026-12-23",
               "n": "Coast road lines approved: the starter scene without a battle, the shepherd, the hiker and the checkpoint guard. The young guard's 18 Dec line lives on in two halves: 'Stay back!' opens the scene and 'Stay on the path!' closes it.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-25",
+              "n": "Small exploring rewards come from yarn animals, a lamb first and a different one per area (r's pick out of three designs, after a first round of three was turned down). Lore, accepted by r: Thread left lying winds itself up into a small animal.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-25",
+              "n": "Yarn animals: you draw in the loose end, the animal leaps for joy and unwinds into your Device. It is not a familiar, so it cannot be battled or bound. (Two readings: Binding row. Here you take up a loose thread in the open, and nothing is hidden from you.)",
+              "s": "proposal"
             }
           ]
         }
@@ -2236,6 +2246,11 @@
             "t": "Name the lost seventh city, and maybe enter it",
             "n": "Hole #10 settled that the lost city is seen, never entered. Its name, and whether the post-game lets you walk in, wait until VS1 is playable.",
             "at": "2026-12-09"
+          },
+          {
+            "t": "Yarn animals",
+            "n": "Lore line accepted by r: Thread left lying winds itself up into a small animal. It gives the exploring rewards in the game. No scene or character uses it yet, the story stays frozen.",
+            "at": "2026-12-25"
           }
         ]
       },
