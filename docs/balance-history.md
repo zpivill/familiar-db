@@ -1154,3 +1154,5 @@ Toga Power 120 → 110, Vitality 85 → 90. Megumin Speed 75 → 90. All Might P
 | Final Form Muzan | 47.2 → 43.4 | 54.1 → 50.0 |
 
 Largest move by anyone else: Vergil chair -0.8. Books and `picked-winrates-2026-12-26.json` match the game.
+
+Muzan's new fit was worse than his old one, so he keeps his old builds: **47.7** picked with 3 uses (2 x 150k; 47.2 before), and that is the number in the rates file. His row above is with the rejected fit. The other three keep the new fits (old fits: Toga 35.1, Megumin 47.3, All Might 61.9).
