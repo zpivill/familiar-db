@@ -11,6 +11,10 @@
 // lets the engine's own AI choose (that would draw on the battle's random numbers): every choice for both
 // sides is made here, with separate random numbers, and recorded.
 
+//
+// With `turns` set it looks only that many turns ahead (this one included) and judges the position it reaches:
+// much cheaper, and enough to see what a move sets up or walks into. See lookahead() below.
+
 import { runBattle, rng } from './battle.js';
 import { chooseAction, chooseReplacement, options } from './ai.js';
 import { BOTS } from './bots/baselines.js';
@@ -38,8 +42,10 @@ const withRng = (B, r, f) => { const keep = B.r; B.r = r; try { return f(); } fi
 // me can be [0, 1] for both sides searching (foe is then unused), as the meta re-check does.
 // bo: runBattle options with bo.rng a seeded rng. Returns the finished battle.
 // onPlan(B, side, plan) sees each turn's chosen pair (slot -> choice) as soon as it is made (the scenario tests).
+// memo: a Map that keeps each turn's plan by the choices before it, so a caller that replays the battle over and over
+// (the Battle vs AI page) only thinks once a turn.
 // With record set, B.replay.positions keeps every turn's options and how each scored, for teaching the fast AI.
-export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, record = false, onPlan } = {}) {
+export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, record = false, onPlan, turns = 0, memo } = {}) {
   const seed = Math.floor(bo.rng() * 1e9);              // every replay starts from this luck
   const mine = srng(seed + 1), theirs = srng(seed + 2), search = srng(seed + 3);
   const rec = [], turnStart = {}, positions = [], searching = [].concat(me), plan = [null, null];
@@ -51,7 +57,7 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
   function playout(upto, T, me, pair, style, luck) {
     const r = srng(seed), bot = BOTS[style];
     let i = 0, branched = false;
-    const B = runBattle(data, teams, { ...bo, rng: r, assume: { side: me, turn: T }, decide: (kind, B, x, opts, extra) => {
+    const B = runBattle(data, teams, { ...bo, log: false, rng: r, ...(turns ? { turnCap: Math.min(bo.turnCap || Infinity, T + turns - 1) } : {}), assume: { side: me, turn: T }, decide: (kind, B, x, opts, extra) => {
       if (i < upto) { const d = rec[i++]; return kind === 'replace' ? x.mons[d] : dec(B, x, d); }
       if (!branched) { branched = true; r.swap(luck); }
       if (kind === 'replace') return x.i !== me && bot.replace ? bot.replace(B, x, opts) : null;
@@ -59,7 +65,30 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
       return bot.action(B, x);
     } });
     const hp = s => s.mons.reduce((n, m) => n + (m.fainted ? 0 : m.hp / m.maxhp), 0) / s.mons.length;
+    if (turns) {
+      // the position: characters standing and Vitality left, ours minus theirs; a finished battle beats any position
+      const up = s => s.mons.filter(m => !m.fainted).length / s.mons.length;
+      const v = hp(B.sides[me]) - hp(B.sides[1 - me]) + up(B.sides[me]) - up(B.sides[1 - me]);
+      return v + (B.winner === me ? 2 : B.winner === 1 - me ? -2 : 0);
+    }
     return (B.winner === me ? 1 : 0) + 0.1 * (hp(B.sides[me]) - hp(B.sides[1 - me]));
+  }
+
+  // Which of n pairs does best over short playouts: every pair left plays the same luck and foe style each round, so
+  // they differ only by the choice, and the worse half drops out until the playouts (iters) are spent.
+  function lookahead(n, play) {
+    let left = Array.from({ length: n }, (_, j) => ({ j, s: 0 }));
+    const cuts = Math.max(1, Math.ceil(Math.log2(n)));
+    while (left.length > 1) {
+      const rounds = Math.max(1, Math.floor(iters / cuts / left.length));
+      for (let i = 0; i < rounds; i++) {
+        const style = STYLES[Math.floor(search() * STYLES.length)], luck = Math.floor(search() * 1e9);
+        for (const x of left) x.s += play(x.j, style, luck);
+      }
+      left.sort((a, b) => b.s - a.s);
+      left = left.slice(0, Math.ceil(left.length / 2));
+    }
+    return left[0].j;
   }
 
   // The pair for this turn: candidates per character, then UCB1 over the pairs.
@@ -77,6 +106,7 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
     const slots = team.map(m => m.side.mons.indexOf(m));
     const asMap = p => new Map(p.map((a, j) => [slots[j], a]));
     if (pairs.length === 1) return asMap(pairs[0]);
+    if (turns) return asMap(pairs[lookahead(pairs.length, (j, style, luck) => playout(turnStart[T], T, me, asMap(pairs[j]), style, luck))]);
     const N = pairs.map(() => 0), S = pairs.map(() => 0);
     for (let it = 0; it < Math.max(iters, pairs.length); it++) {
       let j = N.indexOf(0);
@@ -99,10 +129,15 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
     if (turnStart[B.turn] == null) turnStart[B.turn] = rec.length;
     let act;
     const si = x.side.i;
-    if (!searching.includes(si)) act = withRng(B, theirs, () => foe.action(B, x) || chooseAction(B, x, B.api));
+    if (!searching.includes(si)) act = withRng(B, theirs, () => foe.action(B, x, extra) || chooseAction(B, x, B.api));
     else if (extra) act = withRng(B, mine, () => chooseAction(B, x, B.api));
     else {
-      if (plan[si]?.turn !== B.turn) { plan[si] = { turn: B.turn, acts: think(B, B.turn, si) }; onPlan?.(B, si, plan[si].acts); }
+      if (plan[si]?.turn !== B.turn) {
+        const key = memo && si + JSON.stringify(rec.slice(0, turnStart[B.turn]));
+        const acts = memo?.get(key) || think(B, B.turn, si);
+        memo?.set(key, acts);
+        plan[si] = { turn: B.turn, acts }; onPlan?.(B, si, plan[si].acts);
+      }
       const a = plan[si].acts.get(x.side.mons.indexOf(x));
       act = a ? dec(B, x, a) : withRng(B, mine, () => chooseAction(B, x, B.api));
     }

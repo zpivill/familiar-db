@@ -1034,3 +1034,18 @@ Easy, Normal and Hard for trainers (`LEVELS` in sim/ai.js; what each does is in 
 - The order Easy < Normal < Hard holds on every seed against every opponent.
 - Hard with full information plays move for move like the AI before this change (checked in mechanics.mjs), and JS / Rust parity is still identical, so no balance result moves.
 - These are bots, not people. Whether Easy is easy enough for a new player needs r's own play.
+
+### Looking 2 turns ahead: Expert (2026-12-26)
+
+r asked for an AI that predicts 2 turns ahead without seeing the player's moves or items. Each good pair of options is played out for a few turns with the same luck for every pair, and judged by characters standing and Vitality left (sim/mcts.js, `turns`). Against Hard, both sides guessing builds, competitive doubles mirror matches at Vitality x3, win / loss %:
+
+| looks ahead | tries a turn | seeds | battles | won / lost | ms a turn |
+|---|---|---|---|---|---|
+| 1 turn | 48 | 1 | 52 | 50 / 46 | 85 |
+| 2 turns | 48 | 11, 12 | 396 | 57.6 / 40.4 | 100 |
+| 3 turns | 48 | 11, 12 | 282 | 58.2 / 37.9 | 130 |
+| **2 turns (used)** | **160** | 11-14 | 130 | **63.8 / 34.6** | 250 |
+
+- 2 turns beats Hard on every seed. 3 turns is no better than 2 (margins about ±5-6).
+- 160 tries looks better than 48, but the margin at 130 battles is ±8, so that gain is likely, not proven.
+- Not used in balance runs. The mechanics check compares the AI's first turn with two different real builds on the player's side: it never changes when builds are hidden, and does when they are shown.

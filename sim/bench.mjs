@@ -78,7 +78,7 @@ function hidden(battles = 2000, seed = 1) {
 function levels(battles = 1000, seed = 1) {
   const play = arena(), opts = withFormat({ format: 'comp', forms: 'all', movesets: 'smart' });
   const guess = (data, t) => { const g = guessBuilds(data, t.map(b => b.e), makeBuild, opts); return t.map(b => g.find(x => x.e.key === b.e.key)); };
-  const ids = Object.keys(LEVELS);
+  const ids = Object.keys(LEVELS).filter(id => !LEVELS[id].turns);   // Expert runs through mcts.js: bench.mjs search
   console.log(`Each level, fair, ${battles} mirror battles per opponent, Vitality x3, seed ${seed}: won / lost %`);
   for (const id of ids) {
     const row = ['random', 'greedy', 'full AI', ...ids.slice(0, ids.indexOf(id))].map(foe => {

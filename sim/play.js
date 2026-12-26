@@ -10,6 +10,7 @@ import { prepare, runBattle, rng } from './battle.js';
 import { makeBuild } from './batch.js';
 import { estDamage, usable, LEVELS } from './ai.js';
 import { RULES, COMPETITIVE, bringLegendCap, TRAINING, TYPES, STAT_KEYS, STAT_NAMES, NATURES, natureName, ITEMS, itemDef, itemName } from './rules.js';
+import { playSearch } from './mcts.js';
 import { compileAbility } from './compile.js';
 import { PRESETS, kit, trainTeam } from './builds.js';
 import { ARCHETYPES, archetypeById, roster as archRoster, fits, forced, BRING, PICK } from './archetypes.js';
@@ -251,7 +252,10 @@ function step() {
     throw PAUSE;
   };
   try {
-    const B = runBattle(P.data, G.builds, { rng: rng(G.seed), format: G.format === 'duos' ? 'duos' : 'singles', level: G.level, log: true, decide, turnCap: G.turnCap, plans: G.plans, skill: [null, G.skill], beliefs: [null, G.known] });
+    const L = LEVELS[G.skill], bo = { rng: rng(G.seed), format: G.format === 'duos' ? 'duos' : 'singles', level: G.level, log: true, turnCap: G.turnCap, plans: G.plans, beliefs: [null, G.known] };
+    const B = L?.turns
+      ? playSearch(P.data, G.builds, bo, 1, { action: (B, x, extra) => decide('action', B, x, null, extra), replace: (B, s, options) => decide('replace', B, s, options) }, { iters: L.iters, turns: L.turns, memo: G.memo || (G.memo = new Map()) })
+      : runBattle(P.data, G.builds, { ...bo, decide, skill: [null, G.skill] });
     G.B = B; G.pause = null;
   } catch (e) {
     if (e !== PAUSE) throw e;
@@ -482,7 +486,7 @@ function setupView() {
         : `<label>Team size <select name="size">${(o.format === 'duos' ? [2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6]).map(n => opt(n, n, o.size)).join('')}</select></label>`}
       <label>Characters <select name="forms">${opt('final', 'Final forms', o.forms)}${opt('all', 'Every form', o.forms)}</select></label>
       ${comp ? '' : `<label>Level <select name="level">${[30, 50, 70, 100].map(n => opt(n, n, o.level)).join('')}</select></label>`}
-      <label title="Every level plays fair: the AI only knows the moves, items and abilities you have shown">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
+      <label title="The AI never sees your moves, item or ability until you use them. It predicts them from what the wiki shows for each character">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
       <label>Vitality <select name="hpScale">${[1, 1.5, 2, 3].map(n => opt(n, '×' + n, o.hpScale)).join('')}</select></label>
     </form>
     ${P.msg ? `<p class="hint">${esc(P.msg)}</p>` : ''}
@@ -550,7 +554,7 @@ document.addEventListener('click', e => {
   const d = b.dataset, G = P.battle;
   if (b.id === 'pstart') { P.msg = ''; return start(); }
   if (b.id === 'psetup') { P.battle = null; P.preview = null; return draw(); }
-  if (b.id === 'prematch') { G.seed = Math.floor(Math.random() * 1e9); G.choices = []; return step(); }
+  if (b.id === 'prematch') { G.seed = Math.floor(Math.random() * 1e9); G.choices = []; G.memo = null; return step(); }
   if (b.id === 'pforfeit') { P.battle = null; if (!G.comp) P.preview = null; return draw(); }
   if (b.id === 'predraft') { P.battle = null; return draw(); }
   const V = P.preview;

@@ -361,6 +361,36 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(easy.miss > hard.miss * 2 && easy.sw === 0, 'Levels: Easy misses its best move more often than Hard and never switches by choice', JSON.stringify({ easy, hard }));
 }
 
+// The AI only knows what the wiki shows until it sees more: with the same characters but other moves and items on your
+// side, its first turn is the same, for Hard and for Expert (which plays the next turns out). Seeing them, it would differ.
+{
+  const opts = { level: 50, learnLevel: 100, format: 'comp', movesets: 'random' };
+  const pool = data.entrants.filter(e => e.final && e.sig && !['legendary', 'mythical'].includes(e.rarity));
+  const side = (es, r) => trainTeam(data, es.map(e => makeBuild(data, e, r, opts)), r, { training: 'ai', items: 'ai' });
+  const first = (n, luck, expert, seen) => {
+    const pick = rng(n), es = [];
+    while (es.length < 8) { const e = pick.pick(pool); if (!es.some(x => x.cid === e.cid)) es.push(e); }
+    const you = es.slice(0, 4), foes = side(es.slice(4), rng(n + 1)), ability = e => e.abilities[0];
+    // your real builds change with luck; the abilities stay, since entry effects show at once
+    const yours = side(you, rng(luck)).map(b => ({ ...b, ability: ability(b.e) })), known = side(you, rng(7)).map(b => ({ ...b, ability: ability(b.e) }));
+    let got = '';
+    const bo = { rng: rng(n + 2), format: 'duos', level: 50, turnCap: 1, ...(seen ? {} : { beliefs: [null, known] }) };
+    if (expert) playSearch(data, [yours, foes], bo, 1, BOTS.greedy, { turns: 2, iters: 32, onPlan: (B, s, acts) => { got += JSON.stringify([...acts]); } });
+    else runBattle(data, [yours, foes], { ...bo, decide: (kind, B, x) => {
+      if (kind !== 'action') return null;
+      if (x.side.i === 0) return { type: 'move', slot: 0, target: B.api.foesOf(x)[0] };
+      const a = chooseAction(B, x, B.api); got += `${a.type} ${a.slot} ${a.target?.name || a.to?.name}; `; return a;
+    } });
+    return got;
+  };
+  for (const expert of [false, true]) {
+    const N = expert ? 6 : 20, differs = seen => Array.from({ length: N }, (_, n) => first(n + 1, 101, expert, seen) !== first(n + 1, 202, expert, seen)).filter(Boolean).length;
+    const hidden = differs(false), open = differs(true);
+    ok(hidden === 0 && open > 0, `The AI's first turn doesn't depend on your hidden moves and items (${expert ? 'Expert' : 'Hard'})`, `changed in ${hidden} of ${N}; seeing them, ${open} of ${N}`);
+    if (process.env.V) console.log(hidden, open, N);
+  }
+}
+
 // Sound moves are found by name: Zebra's Thunder Noise (Hurricane) is one, so Sound Knocking boosts it.
 {
   const zebra = data.entrants.find(e => e.key === 'zebra');
