@@ -492,7 +492,7 @@ function setupView() {
         : `<label>Team size <select name="size">${(o.format === 'duos' ? [2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6]).map(n => opt(n, n, o.size)).join('')}</select></label>`}
       <label>Characters <select name="forms">${opt('final', 'Final forms', o.forms)}${opt('all', 'Every form', o.forms)}</select></label>
       ${comp ? '' : `<label>Level <select name="level">${[30, 50, 70, 100].map(n => opt(n, n, o.level)).join('')}</select></label>`}
-      <label title="The AI never sees your moves until you use them: it predicts them from what the wiki shows for each character. Medium and Hard predict your item, ability and stats too; Expert knows those">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
+      <label title="The AI never sees your moves until you use them: it predicts them from what the wiki shows for each character. It predicts your stats from the base stats and level. Medium and Hard predict your item and ability too; Expert knows those two">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
       <label>Vitality <select name="hpScale">${[1, 1.5, 2, 3].map(n => opt(n, '×' + n, o.hpScale)).join('')}</select></label>
     </form>
     ${P.msg ? `<p class="hint">${esc(P.msg)}</p>` : ''}

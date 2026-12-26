@@ -383,12 +383,12 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
     } });
     return got;
   };
-  // Hard is told a guess; Expert the real item, ability and stats with guessed moves
+  // Hard is told a guess; Expert the real item and ability with guessed moves and stats
   {
     const es = pool.slice(0, 4), real = side(es, rng(101)), guess = side(es, rng(7));
     const x = beliefsFor('expert', real, guess);
     ok(['medium', 'hard'].every(l => beliefsFor(l, real, guess) === guess), 'Medium and Hard only get the guess');
-    ok(x.every((b, i) => b.item === real[i].item && b.ability === real[i].ability && b.evs === real[i].evs && b.nature === real[i].nature && b.moves === guess[i].moves), 'Expert knows the item, ability and stats but guesses the moves');
+    ok(x.every((b, i) => b.item === real[i].item && b.ability === real[i].ability && b.evs === guess[i].evs && b.nature === guess[i].nature && b.ivs === guess[i].ivs && b.moves === guess[i].moves), 'Expert knows the item and ability but guesses the moves and stats');
   }
   for (const expert of [false, true]) {
     const N = expert ? 6 : 20, differs = seen => Array.from({ length: N }, (_, n) => first(n + 1, 101, expert, seen) !== first(n + 1, 202, expert, seen)).filter(Boolean).length;

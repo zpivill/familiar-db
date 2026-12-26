@@ -31,11 +31,11 @@ export const LEVELS = {
   // turns: the full AI's best options, each played out over that many turns, `iters` playouts in all (mcts.js playSearch,
   // which the caller runs; without it these play the full AI)
   hard: { name: 'Hard (looks 1 turn ahead)', slip: 0, noise: W.noise, predict: true, turns: 1, iters: 48, trust: 1 / 300 },
-  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, predict: true, turns: 2, iters: 160, knowsBuild: true },
+  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, predict: true, turns: 2, iters: 160, knowsItem: true },
 };
-// What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows builds (r,
-// 2026-12-26: Expert) their real item, ability and stats with the guessed moves. Both lists in team order.
-export const beliefsFor = (skill, real, guess) => LEVELS[skill]?.knowsBuild ? real.map((b, i) => ({ ...b, moves: guess[i].moves })) : guess;
+// What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows items (r,
+// 2026-12-26: Expert) the guess with their real item and ability. Both lists in team order.
+export const beliefsFor = (skill, real, guess) => LEVELS[skill]?.knowsItem ? real.map((b, i) => ({ ...guess[i], item: b.item, ability: b.ability })) : guess;
 
 const avgHits = (fx, ab) => !fx.hits ? 1 : ab.skillLink ? fx.hits[1] : fx.hits[0] === 2 && fx.hits[1] === 5 ? 3.1 : (fx.hits[0] + fx.hits[1]) / 2;
 
