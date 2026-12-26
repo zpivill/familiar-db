@@ -953,7 +953,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "City 1 wilds a little easier: coast road wilds are level 2-3 (were 2-4), Northern Plateau wilds level 8-10 (were 8-11). Odds, stats, moves and abilities stay the same. In the simulator a Lv 5 starter alone on the coast road goes from 77-97% wins to 89-100%, and a Lv 12 starter alone on the Plateau from 46-64% to 58-78%. Other cities have no wild levels yet. (Two readings: Strays row.)",
+              "n": "Northern Plateau wilds a little easier: level 8-10 (were 8-11). Coast road wilds stay level 2-4. Odds, moves and abilities stay the same. In the simulator a Lv 12 starter alone on the Plateau goes from 46-64% wins to 58-78%. Other cities have no wild levels yet. (Two readings: Strays row.)",
               "s": "proposal"
             },
             {
@@ -3786,7 +3786,7 @@
               "Water",
               "First route",
               "Common",
-              "2-3",
+              "2-4",
               "10",
               "Decided"
             ],
@@ -3795,7 +3795,7 @@
               "Ice",
               "First route",
               "Common",
-              "2-3",
+              "2-4",
               "10",
               "Decided"
             ],
@@ -3804,7 +3804,7 @@
               "Neutral",
               "First route",
               "Common",
-              "2-3",
+              "2-4",
               "10",
               "Decided"
             ],
@@ -3813,7 +3813,7 @@
               "Neutral",
               "First route",
               "Common",
-              "2-3",
+              "2-4",
               "10",
               "Decided"
             ],
@@ -3822,7 +3822,7 @@
               "Neutral",
               "First route",
               "Common",
-              "2-3",
+              "2-4",
               "10",
               "Decided"
             ],
@@ -3831,7 +3831,7 @@
               "Neutral, Beast",
               "First route",
               "Uncommon",
-              "2-3",
+              "2-4",
               "4",
               "Decided"
             ],
@@ -3840,7 +3840,7 @@
               "Water",
               "Pre-mid",
               "Rare find",
-              "2-3",
+              "2-4",
               "1",
               "Decided"
             ]
