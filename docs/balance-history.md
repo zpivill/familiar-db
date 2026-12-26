@@ -1141,3 +1141,16 @@ New fits, doubles 4 x 300k, solo 2 x 150k. In the game: Aizen (Vitality 100, Wil
 **Pain in the game (r, 2026-12-26):** Energy 135 → 115 and Preta Path halves Energy damage (was immune, heals 1/4). New fits, doubles 4 x 300k: 69.0 (74.3 with his best builds) → **61.8**; solo 55.2 → 49.7. Books and `picked-winrates-2026-12-26.json` are up to date with every change above.
 
 **Gojo, still no change (r, 2026-12-26).** Same builds for each row, 100k, 1 seed (picked win rate, one-shots per battle): now 61.5, 1.06; Nasty Plot +1 48.6, 0.47; Nasty Plot wears off after 3 turns 45.4, 0.65; Energy 135 61.6, 0.99; Hollow Purple 120 power 61.7, 0.99. He uses Nasty Plot about 3 times a battle, so only a change to it matters.
+
+### Toga, Megumin, All Might and Muzan in the game (r, 2026-12-26)
+
+Toga Power 120 → 110, Vitality 85 → 90. Megumin Speed 75 → 90. All Might Power 140 → 125. Muzan's Black Blood Whips 2 → 3 uses. New fits, doubles 4 x 300k, solo 2 x 150k, with every other change of the day in both columns.
+
+| | doubles | solo |
+|---|---|---|
+| Toga | 35.7 → 35.1 | 41.0 → 39.1 |
+| Megumin | 47.0 → 48.1 | 42.6 → 44.2 |
+| All Might | 63.4 → 62.3 | 53.6 → 53.7 |
+| Final Form Muzan | 47.2 → 43.4 | 54.1 → 50.0 |
+
+Largest move by anyone else: Vergil chair -0.8. Books and `picked-winrates-2026-12-26.json` match the game.
