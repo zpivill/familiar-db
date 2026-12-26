@@ -40,7 +40,7 @@ const [cmd = 'strength', ...rest] = process.argv.slice(2);
 export function arena() {
   RULES.hpScale = 3;
   const here = new URL('..', import.meta.url);
-  const data = prepare(JSON.parse(fs.readFileSync(new URL('data/characters.json', here))), JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves);
+  const data = prepare(JSON.parse(fs.readFileSync(new URL('data/characters.json', here))), JSON.parse(fs.readFileSync(new URL('data/moves.json', here))).moves, { threads: true });   // Move Threads on, like the CLI and the Play page
   const opts = withFormat({ format: 'comp', forms: 'all', movesets: 'smart' });
   const pool = entrantPool(data, opts), LEG = new Set(['legendary', 'mythical']);
   const team = r => {

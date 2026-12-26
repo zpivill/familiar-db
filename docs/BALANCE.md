@@ -288,6 +288,8 @@ Keep one-off scripts out of the repo (or in a scratch folder) unless they're wor
 
 Checks done on 2026-10-29 at Vitality x3, bring 8 (full numbers in [balance-history.md](balance-history.md#sim-checks-2026-10-29)):
 
+**Always test on up to date data (r, 2026-12-26).** Before a run: `git fetch origin main`, merge it if it has anything new, and re-run `node sim/export.mjs` for the Rust sim. Say with the numbers which commit's data they come from. Older numbers in balance-history describe the data of their date.
+
 - **No side bias:** mirror matches 47.7% / 47.3% / 5% draws.
 - **The AI beats random play 93%, but beats a greedy "always hit hardest" bot only 60 / 39.** So the sim shows what's strong *when played simply*. Combo plans (Trick Room, setup, redirection) are probably under-rated.
 - **Two identical 200k meta chains disagreed.** Devil Union Asta took 6/6 meta spots in one run and 1/6 in the other; Denji 1 vs 6. Archetype win rates swung by up to 16 points. A meta chain follows whichever team its first search happens to find.

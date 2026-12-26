@@ -1528,3 +1528,5 @@ Expert doesn't use it: no gain there in either format. Expert's lead over Hard i
 Knowing the item and ability but working the stats out from base stats, level and a usual training spread, against knowing nothing, with the fast AI (doubles, seed 111): 48.8 / 46.8 (3,180 battles), and with the stats known too 49.1 / 45.7 (3,786). So the real stats are worth about 1-2 points. Expert predicting stats against Expert knowing them: 15 won, 10 lost of 26, too few to separate. **Decided by r (2026-12-26):** Expert predicts the stats; it still knows the item and ability.
 
 Expert vs Hard with Expert predicting stats, won / lost: doubles 29 / 9 of 40 (seeds 151-152), singles 80 / 63 of 178 (seeds 151-160, ahead on 7 of 10). In singles its lead is small and not certain; in doubles it is clear.
+
+Hard vs the old Hard in doubles, re-run on new seeds (171-174, #91's data, main at 5d7e733): 56.1 / 40.6 of 460 battles, ahead on all 4. Matches the 55.7 / 39.4 above. `bench.mjs` had no Move Threads until now (the results from the #91 re-check on had them switched on by hand), so its older strength numbers were without them.
