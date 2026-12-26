@@ -25,14 +25,12 @@ export const W = {
 // Difficulty levels for a trainer (runBattle opts.skill = [side 0's, side 1's], each an id here or null). A side
 // with no level plays the full AI, so balance runs never use these. Measured by `bench.mjs levels`.
 // slip: the chance a turn that a character misses its best option and takes the next best that still does
-// something; noise: in place of W.noise; joint: plans both characters together; predict: expects Protect;
-// switching: switches out by choice.
+// something; noise: in place of W.noise; predict: expects Protect.
 export const LEVELS = {
-  easy: { name: 'Easy', slip: 0.5, noise: 0.8, joint: false, predict: false, switching: false },
-  normal: { name: 'Normal', slip: 0.2, noise: 0.4, joint: true, predict: false, switching: true },
-  hard: { name: 'Hard', slip: 0, noise: W.noise, joint: true, predict: true, switching: true },
+  medium: { name: 'Medium', slip: 0.2, noise: 0.4, predict: false },
+  hard: { name: 'Hard', slip: 0, noise: W.noise, predict: true },
   // the full AI's best options, each played out over the next `turns` turns (mcts.js playSearch, which the caller runs)
-  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, joint: true, predict: true, switching: true, turns: 2, iters: 160, knowsBuild: true },
+  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, predict: true, turns: 2, iters: 160, knowsBuild: true },
 };
 // What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows builds (r,
 // 2026-12-26: Expert) their real item, ability and stats with the guessed moves. Both lists in team order.
@@ -422,7 +420,7 @@ export function options(B, m, api, quiet = false) {
   }
   // switching, scored on the moves' scale (gap #8): the bench character that does best here, and what it's worth
   const bench = api.bench(m.side);
-  if (!quiet && (!L || L.switching) && bench.length && foes.length && api.canSwitch(m) && m.t.turnsIn >= 1) {
+  if (!quiet && bench.length && foes.length && api.canSwitch(m) && m.t.turnsIn >= 1) {
     const stay = slotParts(api, m, foes, pred);
     let pick = null, pv = -Infinity;
     for (const b of bench) { const v = switchValue(stay, slotParts(api, b, foes, pred)); if (v > pv) { pv = v; pick = b; } }
@@ -501,7 +499,7 @@ export function chooseAction(B, m, api) {
   const P = m.side.jointPlan;
   if (P && P.turn === B.turn && P.acts.has(m)) return P.acts.get(m);
   const team = api.actives(m.side);
-  if (team.length < 2 || LEVELS[m.side.skill]?.joint === false) return options(B, m, api)[0];
+  if (team.length < 2) return options(B, m, api)[0];
   const [L1, L2] = team.map(x => options(B, x, api).slice(0, JOINT));
   let best = null, bv = -Infinity;
   for (const a1 of L1) for (const a2 of L2) {

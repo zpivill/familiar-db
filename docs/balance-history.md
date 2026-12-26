@@ -1075,3 +1075,5 @@ Competitive doubles mirror matches at Vitality x3, won / lost %. The levels know
 | Expert | 80.4 / 12.7 | 64.7 / 27.5 | 67.6 / 23.5 | 72.5 / 15.7 |
 
 Expert beats every older AI without seeing the moves. Hard is about level with v2 and v3 and loses to the full AI, because it guesses builds the others see.
+
+**Decided by r (2026-12-26):** Easy is removed and the levels start at Medium (the "Normal" in the tables above, renamed, same play): Medium, Hard, Expert.
