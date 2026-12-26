@@ -412,10 +412,10 @@ export function compileAbility(a) {
     }
     if (/^The first hit that would knock her out each battle does nothing/.test(s)) { ab.disguise = 'koOnce'; hit(); }
     // --- immunities ---
-    if ((mm = s.match(/^Immune to (Fire|Water|Earth|Lightning|sound) moves/)) || (mm = s.match(/^(Water|Lightning|Energy) moves heal (?:her|him) (?:by )?1\/4 instead/))) {
+    if ((mm = s.match(/^Immune to (Fire|Water|Earth|Lightning|sound) moves/)) || (mm = s.match(/^(Water|Lightning|Energy) moves heal (?:her|him) (?:by )?1\/\d instead/))) {
       const what = mm[1] === 'sound' ? { flag: 'sound' } : mm[1] === 'Energy' ? { cat: 'Energy' } : { type: mm[1] };
       const t = a.text;
-      const then = /heals? (?:him|her) 1\/4|heal (?:her|him) (?:by )?1\/4/.test(t) ? { heal: 0.25 } : /makes (?:his|her)(?: own)? Fire moves do 1.5x/.test(t) ? { flashFire: true }
+      const then = /heals? (?:him|her) (?:by )?1\/\d/.test(t) ? { heal: frac(t.match(/heals? (?:him|her) (?:by )?(1\/\d)/)[1]) } : /makes (?:his|her)(?: own)? Fire moves do 1.5x/.test(t) ? { flashFire: true }
         : /raises her Energy by 1/.test(t) ? { boost: { ene: 1 } } : {};
       ab.immune.push({ ...what, ...then }); hit();
       if (/and Sleep from sound/.test(s)) ab.block.add('soundSleep');
