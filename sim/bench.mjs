@@ -7,8 +7,8 @@
 //     with a 95% margin, and ms per battle.
 //   node sim/bench.mjs search [battles per opponent = 100] [seed = 1] [playouts a turn = 128]
 //     The same, for the search AI (sim/mcts.js) against the current AI, frozen v1 and greedy, on every core.
-//   node sim/bench.mjs levels [battles = 1000] [seed = 1]
-//     Each difficulty level, playing fair, against random, greedy, the full AI and the levels below it.
+//   node sim/bench.mjs levels [battles = 1000] [seed = 1] [ids = medium]
+//     Difficulty levels (medium,hard,expert) against random, greedy, the full AI and the levels below.
 //   node sim/bench.mjs hidden [battles = 2000] [seed = 1]
 //     The current AI seeing foe builds only as it guessed them (batch --hidden) against the same AI seeing them
 //     exactly, same mirror matches. A small gap means hiding builds costs little skill.
@@ -31,7 +31,7 @@ import { trainTeam } from './builds.js';
 import { RULES } from './rules.js';
 import { BOTS } from './bots/baselines.js';
 import { guessBuilds } from './draft.js';
-import { LEVELS } from './ai.js';
+import { LEVELS, beliefsFor } from './ai.js';
 
 const [cmd = 'strength', ...rest] = process.argv.slice(2);
 
@@ -74,20 +74,22 @@ function hidden(battles = 2000, seed = 1) {
   console.log(`hidden-info AI vs full-info AI, ${battles} mirror battles, seed ${seed}: won ${(100 * p).toFixed(1)}% ±${(196 * Math.sqrt(p * (1 - p) / battles)).toFixed(1)}, lost ${(100 * l / battles).toFixed(1)}%`);
 }
 
-// Each difficulty level (LEVELS in ai.js) playing fair (foe builds as guessed) against fixed opponents and the levels below it.
-function levels(battles = 1000, seed = 1) {
+// Difficulty levels (LEVELS in ai.js) as the Play page runs them (each believes what beliefsFor gives it) against fixed
+// opponents, the full AI seeing every build, and the levels below. Levels that look ahead take 0.6-3 s a battle.
+function levels(battles = 1000, seed = 1, only = 'medium') {
   const play = arena(), opts = withFormat({ format: 'comp', forms: 'all', movesets: 'smart' });
   const guess = (data, t) => { const g = guessBuilds(data, t.map(b => b.e), makeBuild, opts); return t.map(b => g.find(x => x.e.key === b.e.key)); };
-  const ids = Object.keys(LEVELS).filter(id => !LEVELS[id].turns);   // Expert runs through mcts.js: bench.mjs search
-  console.log(`Each level, fair, ${battles} mirror battles per opponent, Vitality x3, seed ${seed}: won / lost %`);
-  for (const id of ids) {
+  const ids = Object.keys(LEVELS);
+  console.log(`Levels, ${battles} mirror battles per opponent, Vitality x3, seed ${seed}: won / lost %`);
+  for (const id of only.split(',')) {
     const row = ['random', 'greedy', 'full AI', ...ids.slice(0, ids.indexOf(id))].map(foe => {
       let w = 0, l = 0;
       for (let n = 0; n < battles; n++) {
         const g = play(BOTS[foe] ? foe : 'mirror', seed, n, (data, teams, bo, me, bot) => {
-          const pair = (mine, theirs) => me === 0 ? [mine, theirs] : [theirs, mine], known = guess(data, teams[0]);
-          return runBattle(data, teams, { ...bo, skill: pair(id, LEVELS[foe] ? foe : null), beliefs: pair(known, LEVELS[foe] ? known : null),
-            decide: (kind, B, x, options) => kind === 'action' ? (x.side.i !== me ? bot.action(B, x) : null) : (x.i !== me && bot.replace ? bot.replace(B, x, options) : null) });
+          const pair = (mine, theirs) => me === 0 ? [mine, theirs] : [theirs, mine], G = guess(data, teams[0]), A = LEVELS[id], F = LEVELS[foe];
+          const o = { ...bo, skill: pair(id, F ? foe : null), beliefs: pair(beliefsFor(id, teams[0], G), F ? beliefsFor(foe, teams[0], G) : null) };
+          if (A.turns) return playSearch(data, teams, o, F?.turns ? [0, 1] : me, bot, { turns: pair(A.turns, F?.turns), iters: pair(A.iters, F?.iters) });
+          return runBattle(data, teams, { ...o, decide: (kind, B, x, options) => kind === 'action' ? (x.side.i !== me ? bot.action(B, x) : null) : (x.i !== me && bot.replace ? bot.replace(B, x, options) : null) });
         });
         if (g.res === 'w') w++; else if (g.res === 'l') l++;
       }
@@ -240,7 +242,7 @@ if (!isMainThread && workerData?.searchJob) {
 else if (!isMainThread || import.meta.url !== pathToFileURL(process.argv[1]).href) { /* imported by tune.mjs */ }
 else if (cmd === 'strength') strength(+rest[0] || 1000, +rest[1] || 1, rest[2]);
 else if (cmd === 'search') searchStrength(+rest[0] || 100, +rest[1] || 1, +rest[2] || 128, process.argv.find(a => a.startsWith('--record='))?.slice(9));
-else if (cmd === 'levels') levels(+rest[0] || 1000, +rest[1] || 1);
+else if (cmd === 'levels') levels(+rest[0] || 1000, +rest[1] || 1, rest[2]);
 else if (cmd === 'hidden') hidden(+rest[0] || 2000, +rest[1] || 1);
 else if (cmd === 'stability') stability(rest);
 else if (cmd === 'cores') cores(rest);

@@ -1077,3 +1077,19 @@ Competitive doubles mirror matches at Vitality x3, won / lost %. The levels know
 Expert beats every older AI without seeing the moves. Hard is about level with v2 and v3 and loses to the full AI, because it guesses builds the others see.
 
 **Decided by r (2026-12-26):** Easy is removed and the levels start at Medium (the "Normal" in the tables above, renamed, same play): Medium, Hard, Expert.
+
+### Hard looks 1 turn ahead (2026-12-26)
+
+r asked for Hard to predict one turn. It now plays its best options out over the current turn, as Expert does over two. Competitive doubles mirror matches at Vitality x3, builds as the Play page gives them:
+
+| test | seeds | battles | won / lost % |
+|---|---|---|---|
+| 1 turn, 48 tries, vs the old Hard (used) | 51, 52 | 288 | 52.1 / 44.4 |
+| 1 turn, 160 tries, vs the old Hard | 51, 52 | 118 | 53.4 / 40.7 |
+| new Hard vs Medium | 61-63 | 120 | 58.3 / 40.8 |
+| new Hard vs greedy | 61-63 | 120 | 61.7 / 35.8 |
+| new Hard vs the full AI seeing every build | 61-63 | 120 | 47.5 / 50.8 |
+| Expert vs the new Hard | 71-74 | 102 | 60.8 / 35.3 |
+
+- A small gain over the old Hard: within the margin (about ±6 at 288 battles), though ahead on both seeds. Medium < Hard < Expert still holds on every seed.
+- The "Hard" rows in the tables above are the old Hard.

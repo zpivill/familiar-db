@@ -350,7 +350,7 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   const team = ids => ids.map(id => { const e = data.entrants.find(x => x.cid === id && x.final); return build(e.key, e.learn.slice(-4).map(l => l.id)); });
   const teams = () => [team(['natsu', 'zebra', 'kaido', 'todoroki']), team(['goku', 'giyu', 'levi', 'dio'])];
   const play = (skill, seed) => runBattle(data, teams(), { rng: rng(seed), format: 'duos', log: true, turnCap: 50, skill }).log.join('|');
-  ok([1, 2, 3].every(s => play(undefined, s) === play(['hard', 'hard'], s)), 'Levels: Hard plays exactly like the full AI');
+  ok([1, 2, 3].every(s => play(undefined, s) === play(['hard', 'hard'], s)), 'Levels: without its look-ahead, Hard plays exactly like the full AI');
   const act = skill => { let miss = 0; for (let s = 1; s <= 60; s++) runBattle(data, teams(), { rng: rng(s), turnCap: 3, skill: [skill, null], decide: (kind, B, m) => {
     if (kind !== 'action' || m.side.i !== 0) return null;
     const best = options(B, m, B.api, true)[0], got = chooseAction(B, m, B.api);
