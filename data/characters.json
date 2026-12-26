@@ -21007,12 +21007,6 @@
         "hidden": true
       }
     ],
-    "threads": [
-      {
-        "move": "taunt",
-        "why": "Polite, vicious mockery on Namek."
-      }
-    ],
     "roles": [
       "Attack",
       "Speed"

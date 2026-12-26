@@ -50,7 +50,7 @@ Moves get stronger as the story goes on: nothing above 60 power before City 3, a
 | 10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | Kyoto | Fern, Shinji, Doraemon, Homura |
 | 11 | Shadow Ball | Spirit | Energy 80. 20% chance to lower the target's Will by 1. | Kyoto | Yuta, Shinji, Brook, Emilia |
 | 12 | Swords Dance | Neutral | Raises the user's Power by 2. | Kyoto | Murata, Inosuke, Brook, Sunraku, Guts, Toga, Sanemi, Arima |
-| 13 | Taunt | Dark | The target can only use attacking moves for 3 turns. | Prague | Bakugo, Inosuke, Hisoka, Vegeta, Jinx, Frieza, Gold Ship, Sukuna |
+| 13 | Taunt | Dark | The target can only use attacking moves for 3 turns. | Prague | Bakugo, Inosuke, Hisoka, Vegeta, Jinx, Gold Ship, Sukuna |
 | 14 | Rest | Neutral | Fully heals the user and cures its status, then it Sleeps for 2 turns. | Prague | Ace, Sunthorn Phu, Shinji, Kazuma, Gold Ship, Nanami |
 | 15 | Trick Room | Time | Field for 5 turns: slower characters move first. | The summit road | Takemichi, Jotaro, Kurumi, Adam Smasher, Yhwach |
 | 16 | Close Combat | Neutral | Physical 120. Lowers the user's Guard and Will by 1. | The summit road | Vegeta, Yuta, Nezuko, Yoruichi, Natsu, David Martinez |

@@ -28,7 +28,7 @@ Familiar's Gameplay page already says "a fixed list of moves learned at set leve
 - **Two readings:** a Move Thread is a Warden's gift that "makes your familiar more itself". True: a more complete copy is a stronger anchor. Touches the Evolution and Wardens rows. Field Skills touch the device row.
 - **Rules:** reusable, one copy each (**decided by r, 2026-12-12**); the rest are leans: no TRs, no egg moves, no tutors at launch; relearning level-up moves from a person in town for in-game money (decided 2026-12-12); four bands that pace power by city; never sold for money.
 - **List:** 16 Move Threads, all existing generic moves. Short on purpose: learnsets already hold almost every move that fits, so Thunderbolt, Flamethrower, Psychic and seven more had too few characters left to teach.
-- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Move Thread is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 85 character-move pairs, plus Protect for 91 characters.
+- **Who gets what:** Protect for every character except legendaries and mythicals (**decided by r, 2026-12-09**). Every other Move Thread is a hand-made canon list of 2 to 11 characters. The top quarter of each tier gets nothing else. 84 character-move pairs, plus Protect for 91 characters.
 - **Kept off Move Threads for good:** Recover and other healing, Calm Mind and Nasty Plot, priority moves, strong spread moves, Tailwind, Fake Out, Follow Me, Protect-ignoring moves.
 - **What the sim says:** every pair was screened on two seeds (they agree, correlation 0.81). The lists lift only weak-for-tier characters (Shinji, Nanami, Arima, Giyu, Vegeta) and no strong one; this held on the refreshed books (2026-11-16), after three pairs that no longer fit the rule were removed. The "kept off" moves do lift strong ones (Recover: +3.9 on Whitebeard). **The one risk found was universal Protect, which mostly helps bulky legendaries; r chose to leave legendaries and mythicals out.**
 - **Decisions needed from r:** section 10, one at a time.
@@ -466,13 +466,13 @@ Dark, the target can only attack for 3 turns. Shuts down supports, so trash-talk
 | Hisoka | Goads strong opponents so they ripen. |
 | Vegeta | Saiyan pride: mocks every opponent before the fight. |
 | Jinx | Graffiti, laughter and 'Boo!'. |
-| Frieza | Polite, vicious mockery on Namek. |
 | Gold Ship | Trolls everyone (gag). |
 | Sukuna | 'Know your place, fool.' |
 
 | Cannot | Why |
 |---|---|
 | Dio | Balance: top third of legendaries ('You approach me?' would fit). |
+| Frieza | Balance: top quarter of legendaries on the 2026-12-26 baseline (62.4% picked). Canon would fit: polite, vicious mockery on Namek. |
 | Mahito | Balance: best mythical. |
 | Escanor | Balance: top of his tier ('Who decided that?' would fit). |
 | Kenpachi | Balance: top of his tier. |
@@ -751,7 +751,7 @@ Tier cut-offs on the refreshed books (picked win rate): legendary top quarter 59
 | Close Combat | Ifrit Jambe Sanji (51.0, mid) |
 
 - No "Balance:" reason went stale (nobody on a cannot-list for balance fell below their tier's median). Seven reasons were reworded where a fact changed (All Might is now the second-best post-mid, not the best; Ultra Instinct Goku is now 7th, not 4th; Sasuke, Gyomei and Dante are above the middle of their tier but just under its top quarter).
-- Black Frieza rose from 42.6 to 53.2 and Kaido from 53.6 to 59.5, but neither crossed the legendary top quarter (59.9), so Frieza keeps Taunt. Kaido was on no list.
+- Black Frieza rose from 42.6 to 53.2 and Kaido from 53.6 to 59.5, but neither crossed the legendary top quarter (59.9), so Frieza kept Taunt then. Kaido was on no list. (Removed 2026-12-26: with Move Threads in the re-fitted books he is at 62.4, 5th of 28 legendaries. The rise came from Nasty Plot, not Taunt.)
 - Some removals are strict: first-routers at 41.5 to 44 are in their tier's top quarter but weaker than most of the game. The rule is applied the same way everywhere; r can ask for a floor (for example "only above the roster median") if that feels too strict.
 - The lists then held 88 pairs plus Protect.
 
