@@ -6147,7 +6147,7 @@
       "size": "signature",
       "power": 130,
       "accuracy": 100,
-      "pp": 2,
+      "pp": 3,
       "effect": "Hits all foes. 30% chance to Bleed.",
       "signature": true,
       "owner": "muzan",

@@ -793,7 +793,7 @@
           "grd": 60,
           "ene": 155,
           "wil": 70,
-          "spe": 75
+          "spe": 90
         },
         "signature": "explosion-megumin",
         "learn": [
@@ -11417,8 +11417,8 @@
         ],
         "image": "images/toga-mvnov2es.png",
         "stats": {
-          "vit": 85,
-          "pow": 120,
+          "vit": 90,
+          "pow": 110,
           "grd": 80,
           "ene": 85,
           "wil": 90,
@@ -18674,7 +18674,7 @@
         "image": "",
         "stats": {
           "vit": 100,
-          "pow": 140,
+          "pow": 125,
           "grd": 90,
           "ene": 60,
           "wil": 80,

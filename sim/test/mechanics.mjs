@@ -401,6 +401,14 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   const p = ent('pain'), ab = p.abilities.find(a => a.name === 'Preta Path').ab;
   ok(p.stats.ene === 115 && !ab.immune.length && ab.def.length === 1 && ab.def[0].mult === 0.5 && ab.def[0].cat === 'Energy', 'Pain has Energy 115 and Preta Path halves Energy damage');
 }
+// Toga, Megumin, All Might and Muzan (r, 2026-12-26).
+{
+  const t = ent('toga').stats;
+  ok(t.pow === 110 && t.vit === 90, 'Toga has Power 110, Vitality 90');
+  ok(ent('megumin').stats.spe === 90, 'Megumin has Speed 90');
+  ok(ent('all-might').stats.pow === 125, 'All Might has Power 125');
+  ok(data.moves.get('black-blood-whips').pp === 3, 'Black Blood Whips has 3 uses');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 { // A 'pass' choice spends the turn: the foe still acts, the passer does nothing.
