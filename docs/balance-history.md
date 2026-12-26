@@ -1156,3 +1156,20 @@ Toga Power 120 → 110, Vitality 85 → 90. Megumin Speed 75 → 90. All Might P
 Largest move by anyone else: Vergil chair -0.8. Books and `picked-winrates-2026-12-26.json` match the game.
 
 Muzan's new fit was worse than his old one, so he keeps his old builds: **47.7** picked with 3 uses (2 x 150k; 47.2 before), and that is the number in the rates file. His row above is with the rejected fit. The other three keep the new fits (old fits: Toga 35.1, Megumin 47.3, All Might 61.9).
+
+### City 1 at its real levels (2026-12-26, nothing changed)
+
+Singles at Vitality x3, wild and trainer levels from the City 1 page, each familiar with its last 4 learned moves plus its signature, a random ability, no items or healing, the fast AI on both sides. Catches are drawn from the coast road Fray by weight and sit at the same level as the starter. 2 seeds x 600 battles (largest gap between seeds 8 points). Win % with Tanjiro / Deku / Ayanokoji:
+
+| fight | your level | starter alone | + 1 catch | + 2 | + 3 | + 5 |
+|---|---|---|---|---|---|---|
+| Hiker | 5 | 2 / 32 / 0 | 90 / 96 / 50 | 100 all | | |
+| Kári (bridge) | 7 | 31 / 2 / 0 | 92 / 55 / 50 | 100 / 99 / 94 | | |
+| Krusty Krab cook | 9 | 0 / 0 / 2 | 62 / 42 / 97 | 96 / 93 / 100 | | |
+| Ice skater | 10 | 0 / 0 / 0 | 44 / 6 / 34 | 90 / 47 / 82 | 99 / 90 / 99 | |
+| Harbour-master | 12 | 0 / 0 / 0 | 0 / 0 / 0 | 6 / 2 / 2 | 26 / 12 / 10 | 68 / 58 / 50 |
+| Harbour-master | 14 | 0 / 0 / 0 | 20 / 2 / 6 | 59 / 20 / 32 | 84 / 56 / 60 | 100 / 96 / 92 |
+
+- Coast road wilds against a level 5 starter alone (2 seeds x 1500): 98 / 85 / 76. The starters beat each other in one order: Deku > Tanjiro about 69%, both beat Ayanokoji almost always.
+- One move takes a familiar from full to knocked out in 5.2% of level 5 v wild level 4 battles (18.1% at x1). Most of it is wild Yamcha's Wolf Fang Fist (5 hits, Beast, super effective on Deku): Deku loses to a level 4 Yamcha about 95% of the time, Ayanokoji always. `vol.oneHit` misses it, because it counts single hits.
+- Harbour-master with a lower team, you at level 12 + 3 catches (2 seeds x 250): 11/12/14 (now) 26 / 12 / 10; 10/11/13 41 / 28 / 39; 10/11/12 55 / 43 / 34.
