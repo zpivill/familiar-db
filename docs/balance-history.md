@@ -997,3 +997,17 @@ r asked to test characters with their Move Threads. `prepare(characters, moves, 
 - Checks: mechanics all passed; parity identical with and without Move Threads; the Roblox export is byte-identical.
 - They get used: in a 30k smart-moveset batch (comp, draft, Vitality x3, every form, no books, seed 1) Yuta carried Shadow Ball in 943 games, Arima Swords Dance in 578 (used 724 times), Shinji Iron Head in 958, Takemichi Trick Room in 420; Protect was used 94k times.
 - **Every baseline before this date is without Move Threads.** Batches with build books only use a Move Thread move once the books are re-fitted (`--optimize`), so re-fit before comparing.
+
+## Are wild familiars too strong? (2026-12-26, proposal only)
+
+City 1's Fray tables, singles, Vitality x3, the 4 newest level-up moves plus the signature, no items, potions or EVs, seeds 1 and 2 (both agree within 3 points). Run on main's data and sim of 2026-12-23, with throwaway scripts that are not in the repo. Win rates are for Tanjiro / Deku / Ayanokoji, weighted by the encounter odds.
+
+| Setup | Wilds play smart (now) | Wilds pick random moves |
+|---|---|---|
+| Coast road: Lv 5 starter alone, wild Lv 2-4 | 97 / 85 / 78% | 100 / 91 / 94% |
+| Northern Plateau: Lv 9 starter alone, wild Lv 8-11 | 25 / 9 / 15% | 46 / 31 / 52% |
+| Northern Plateau: Lv 9 starter + Lv 7 Murata and Koby | 57 / 52 / 58% | 84 / 86 / 94% |
+
+- Other fixes with the same team of 3: no signature 66 / 54 / 68%, IV 0 78 / 76 / 85% (but a caught familiar keeps its IVs), wild Lv 6-8 99 / 96 / 99%, random moves plus Lv 6-8 100% (too easy).
+- Lean: random moves for all wilds except legendaries and mythicals. Legendary fights and later cities were not tested.
+- The player levels are a guess, and the Roblox game may already pick wild moves in another way. Check that first.

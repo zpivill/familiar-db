@@ -950,6 +950,11 @@
               "t": "2026-12-12",
               "n": "The 16 Move Threads and who can learn each are now game data (r asked): data/moves.json threads and each character's threads list, with its reason from the anime. Shown on character pages and in the Roblox export.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Wild familiars play easier: a wild familiar picks a random move among those it can still use. Legendaries and mythicals are the exception and play smart. Trainers, rivals, Wardens and anything you have bound are not touched, and no stats, moves, abilities or levels change. Why: feedback says wilds are too strong. In the simulator a Lv 9 starter with two Lv 7 familiars wins 52-58% against one Northern Plateau wild now, and 83-94% with this rule. Not in the game yet; first check how wilds pick moves there. (Two readings: Strays row.)",
+              "s": "proposal"
             }
           ]
         }
