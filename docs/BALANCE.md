@@ -103,7 +103,7 @@ All tunable numbers live in `sim/rules.js` (`RULES`, `COMPETITIVE`, `TRAINING`, 
 This is the format balance is aimed at. Defined by `COMPETITIVE` in rules.js and `withFormat` in sim/batch.js (format id `comp`).
 
 - **Bring 8 (default) or 10, pick 6, doubles using all 6.** Open team sheets show characters only; builds are hidden and the AI has to guess them.
-- **Legendary / mythical caps:** at most 1 in the picked 6 (0 is fine). In the bring, at most `min(5, bring - 5)`: 3 when bringing 8, 5 when bringing 10. Mythicals share the legendary slot (r has not opted for a separate mythical slot).
+- **Legendary / mythical caps:** at most 1 in the picked 6 (0 is fine). In the bring, at most `min(5, bring - 5)`: 3 when bringing 8, 5 when bringing 10. Mythicals share the legendary slot (r ruled out a separate mythical slot, 2026-12-26).
 - **Level 50,** with any move learned up to Lv100 allowed. Moves, abilities and forms are not changed by the scaling.
 - **Builds:** 66 EV points, max 32 per stat, each point = +1 at Lv50. Natures +10% / -10% (never Vitality). IVs 0-31 per stat, default 31. One held item each, one of each item per team (a typed item of each type counts separately). One copy per character.
 - **Order:** the 6 are picked at once in order; the first two open.
@@ -315,7 +315,7 @@ Balance (bring these to r, don't fix alone):
 - **Trick Room is structurally weak:** its setters are fast (Shinra 150, Homura 140, Dio 120...), four of six are legendary/mythical, and there are few strong slow characters.
 - **Protect-ignoring signatures one-shot setters:** Devil Union Asta's Black Divider (140 power, ignores Protect) knocks setters out on turn 1.
 - **Fields are weak:** 1.3x on one type doesn't pay for the turn spent setting it. Tested 2026-11-07 (balance-history): 1.5x lifts Fire field but not Water field, whose limit is its attackers.
-- **Mythicals** (~600 stats) share the slot with 660 legendaries and almost never get picked. A separate mythical slot was offered; r hasn't chosen it.
+- **Mythicals** (~600 stats) share the slot with 660 legendaries and almost never get picked. r ruled out a separate mythical slot (2026-12-26): the rule stays 1 legendary or mythical per team, so don't test it again.
 - **Mid tier** (~505) loses the race to pseudos (~600) even with the new canon team tools.
 - **Long tail of legendaries:** two or three take most of the legendary slot.
 - **Open from singles balancing:** dropping Sailor Moon's Moon Healing Escalation power 120 to 100 was proposed (trial 59.1% one-by-one) and never answered.
