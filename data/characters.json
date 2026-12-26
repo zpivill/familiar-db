@@ -7415,11 +7415,11 @@
         ],
         "image": "images/blackbeard-mvno13td.png",
         "stats": {
-          "vit": 120,
+          "vit": 140,
           "pow": 140,
-          "grd": 90,
+          "grd": 100,
           "ene": 120,
-          "wil": 85,
+          "wil": 95,
           "spe": 85
         },
         "signature": "black-hole",

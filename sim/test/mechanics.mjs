@@ -376,6 +376,12 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(ts.quickDraw && ts.atk.some(w => w.priority && w.mult === 1.5), 'Time Stop Shield: first move goes first, quick moves do 1.5x');
   ok(data.moves.get('time-stop-barrage').pp === 4, 'Time Stop Barrage has 4 uses');
 }
+// Blackbeard S2 and Pucci's attacking signature (r, 2026-12-26).
+{
+  const b = ent('blackbeard').stats, m = data.moves.get('made-in-heaven');
+  ok(b.vit === 140 && b.grd === 100 && b.wil === 95, 'Blackbeard has Vitality 140, Guard 100, Will 95');
+  ok(m.cat === 'Physical' && m.power === 120 && m.pp === 3 && m.fx.clearField && m.fx.boosts[0].stats.spe === 1, 'Made in Heaven hits for 120, raises Speed by 1 and ends fields');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 { // A 'pass' choice spends the turn: the foe still acts, the passer does nothing.
