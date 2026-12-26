@@ -1063,3 +1063,5 @@ Darkness (first-route) won 57.3% picked, against 38.3 for her tier's middle and 
 Books use her new fit. Nobody else moved more than 2.
 
 **Decoy can't be used twice in a row (r, 2026-12-26, in the game).** On top of +1 Guard and 5 uses. Re-fitted the same way, 4 seeds of 300k: 52.6 → **49.7** picked, Decoy used 2.0 times per battle, 5.8 turns alive.
+
+**Darkness Vitality 80 → 70 (r, 2026-12-26, in the game).** Stat total 340 → 330. Re-fitted the same way, 4 seeds of 300k: 49.7 → **48.2** picked, 4.9 turns alive. 57.6 before all her changes.
