@@ -958,7 +958,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "Northern Plateau wilds fight with 80% of their normal stats, on top of the level 8-10 change. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers, Wardens and the coast road are not touched. In the simulator a Lv 12 starter alone there goes from 59-78% wins to 71-92%. Exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
+              "n": "Northern Plateau wilds fight with 90% of their normal stats, on top of the level 8-10 change. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers, Wardens and the coast road are not touched. In the simulator a Lv 12 starter alone there goes from 59-78% wins to 67-82%. Exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
               "s": "proposal"
             }
           ]
@@ -3866,7 +3866,7 @@
               "Common",
               "8-10",
               "10",
-              "80%",
+              "90%",
               "Decided"
             ],
             [
@@ -3876,7 +3876,7 @@
               "Common",
               "8-10",
               "10",
-              "80%",
+              "90%",
               "Decided"
             ],
             [
@@ -3886,7 +3886,7 @@
               "Common",
               "8-10",
               "10",
-              "80%",
+              "90%",
               "Decided"
             ],
             [
@@ -3896,7 +3896,7 @@
               "Common",
               "8-10",
               "10",
-              "80%",
+              "90%",
               "Decided"
             ],
             [
@@ -3906,7 +3906,7 @@
               "Common",
               "8-10",
               "10",
-              "80%",
+              "90%",
               "Decided"
             ],
             [
@@ -3916,7 +3916,7 @@
               "Rare find (the only one)",
               "8-10",
               "1",
-              "80%",
+              "90%",
               "Decided"
             ]
           ]
