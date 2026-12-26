@@ -2648,7 +2648,7 @@
       "accuracy": null,
       "pp": 5,
       "priority": 2,
-      "effect": "Goes first. This turn foes' moves must target her and her Guard rises by 1.",
+      "effect": "Goes first. This turn foes' moves must target her and her Guard rises by 1. Can't be used twice in a row.",
       "signature": true,
       "owner": "darkness",
       "form": 0,
