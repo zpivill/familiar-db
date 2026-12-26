@@ -953,12 +953,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "Northern Plateau wilds a little easier: level 8-10 (were 8-11). Coast road wilds stay level 2-4. Odds, moves and abilities stay the same. In the simulator a Lv 12 starter alone on the Plateau goes from 46-64% wins to 58-78%. Other cities have no wild levels yet. (Two readings: Strays row.)",
-              "s": "proposal"
-            },
-            {
-              "t": "2026-12-26",
-              "n": "Northern Plateau wilds fight with 90% of their normal stats, on top of the level 8-10 change. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers, Wardens and the coast road are not touched. In the simulator a Lv 12 starter alone there goes from 59-78% wins to 67-82%. Exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
+              "n": "Northern Plateau wilds a little easier: level 7-11 (were 8-11), with 90% of their normal stats. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers and Wardens are not touched; coast road wilds stay level 2-4. In the simulator a Lv 12 starter alone on the Plateau goes from 46-64% wins to 61-80%. The stats are exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
               "s": "proposal"
             }
           ]
@@ -3864,7 +3859,7 @@
               "Water",
               "First route",
               "Common",
-              "8-10",
+              "7-11",
               "10",
               "90%",
               "Decided"
@@ -3874,7 +3869,7 @@
               "Ice",
               "First route",
               "Common",
-              "8-10",
+              "7-11",
               "10",
               "90%",
               "Decided"
@@ -3884,7 +3879,7 @@
               "Neutral",
               "First route",
               "Common",
-              "8-10",
+              "7-11",
               "10",
               "90%",
               "Decided"
@@ -3894,7 +3889,7 @@
               "Beast, Neutral",
               "First route",
               "Common",
-              "8-10",
+              "7-11",
               "10",
               "90%",
               "Decided"
@@ -3904,7 +3899,7 @@
               "Beast, Neutral",
               "First route",
               "Common",
-              "8-10",
+              "7-11",
               "10",
               "90%",
               "Decided"
@@ -3914,7 +3909,7 @@
               "Water",
               "Pre-mid",
               "Rare find (the only one)",
-              "8-10",
+              "7-11",
               "1",
               "90%",
               "Decided"
