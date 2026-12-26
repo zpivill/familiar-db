@@ -1049,3 +1049,16 @@ r asked for an AI that predicts 2 turns ahead without seeing the player's moves 
 - 2 turns beats Hard on every seed. 3 turns is no better than 2 (margins about ±5-6).
 - 160 tries looks better than 48, but the margin at 130 battles is ±8, so that gain is likely, not proven.
 - Not used in balance runs. The mechanics check compares the AI's first turn with two different real builds on the player's side: it never changes when builds are hidden, and does when they are shown.
+
+### What knowing the foe's build is worth (2026-12-26)
+
+Hard that knows part of the foe's build against Hard that guesses all of it, competitive doubles mirror matches at Vitality x3, seeds 21-23:
+
+| knows | battles | won / lost % | net |
+|---|---|---|---|
+| nothing (guesses all) | 5,834 | 47.4 / 47.4 | 0 |
+| item | 8,906 | 48.5 / 46.6 | +1.8 |
+| item, ability, stats | 9,338 | 50.3 / 45.1 | +5.2 |
+| everything, moves too | 9,644 | 53.3 / 41.9 | +11.4 |
+
+**Decided by r (2026-12-26):** Easy, Normal and Hard keep predicting everything; Expert knows the player's item, ability and stats, and still predicts the moves. Expert's own gain from it isn't measured well (24 of 28 won knowing them, 13 of 20 guessing: too few).

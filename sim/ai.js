@@ -32,8 +32,11 @@ export const LEVELS = {
   normal: { name: 'Normal', slip: 0.2, noise: 0.4, joint: true, predict: false, switching: true },
   hard: { name: 'Hard', slip: 0, noise: W.noise, joint: true, predict: true, switching: true },
   // the full AI's best options, each played out over the next `turns` turns (mcts.js playSearch, which the caller runs)
-  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, joint: true, predict: true, switching: true, turns: 2, iters: 160 },
+  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, joint: true, predict: true, switching: true, turns: 2, iters: 160, knowsBuild: true },
 };
+// What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows builds (r,
+// 2026-12-26: Expert) their real item, ability and stats with the guessed moves. Both lists in team order.
+export const beliefsFor = (skill, real, guess) => LEVELS[skill]?.knowsBuild ? real.map((b, i) => ({ ...b, moves: guess[i].moves })) : guess;
 
 const avgHits = (fx, ab) => !fx.hits ? 1 : ab.skillLink ? fx.hits[1] : fx.hits[0] === 2 && fx.hits[1] === 5 ? 3.1 : (fx.hits[0] + fx.hits[1]) / 2;
 

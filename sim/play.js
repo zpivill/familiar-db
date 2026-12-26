@@ -8,7 +8,7 @@
 
 import { prepare, runBattle, rng } from './battle.js';
 import { makeBuild } from './batch.js';
-import { estDamage, usable, LEVELS } from './ai.js';
+import { estDamage, usable, LEVELS, beliefsFor } from './ai.js';
 import { RULES, COMPETITIVE, bringLegendCap, TRAINING, TYPES, STAT_KEYS, STAT_NAMES, NATURES, natureName, ITEMS, itemDef, itemName } from './rules.js';
 import { playSearch } from './mcts.js';
 import { compileAbility } from './compile.js';
@@ -200,7 +200,7 @@ function start() {
   const teams = fullTeams();
   if (isComp()) return startPreview(teams);
   const builds = teams.map(t => t.map(toBuild));
-  P.battle = { teams, builds, seed: Math.floor(Math.random() * 1e9), choices: [], format: P.opts.format, level: +P.opts.level, hpScale: +P.opts.hpScale, skill: P.opts.skill, known: guessYours(builds[0]) };
+  P.battle = { teams, builds, seed: Math.floor(Math.random() * 1e9), choices: [], format: P.opts.format, level: +P.opts.level, hpScale: +P.opts.hpScale, skill: P.opts.skill, known: beliefsFor(P.opts.skill, builds[0], guessYours(builds[0])) };
   P.target = null;
   step();
 }
@@ -232,7 +232,7 @@ function lockIn() {
     comp: true, teams: V.teams, builds: [V.picks.map(i => V.builds[0][i]), V.ai.order.map(i => V.builds[1][i])],
     seed: Math.floor(Math.random() * 1e9), choices: [], format: 'duos', level: COMPETITIVE.level, hpScale: V.hpScale,
     turnCap: COMPETITIVE.turnCap, plans: [null, V.plans[1]], skill: P.opts.skill,
-    known: V.picks.map(i => V.guess.find(g => g.e.key === V.builds[0][i].e.key)),
+    known: beliefsFor(P.opts.skill, V.picks.map(i => V.builds[0][i]), V.picks.map(i => V.guess.find(g => g.e.key === V.builds[0][i].e.key))),
   };
   P.target = null;
   step();
@@ -486,7 +486,7 @@ function setupView() {
         : `<label>Team size <select name="size">${(o.format === 'duos' ? [2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6]).map(n => opt(n, n, o.size)).join('')}</select></label>`}
       <label>Characters <select name="forms">${opt('final', 'Final forms', o.forms)}${opt('all', 'Every form', o.forms)}</select></label>
       ${comp ? '' : `<label>Level <select name="level">${[30, 50, 70, 100].map(n => opt(n, n, o.level)).join('')}</select></label>`}
-      <label title="The AI never sees your moves, item or ability until you use them. It predicts them from what the wiki shows for each character">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
+      <label title="The AI never sees your moves until you use them: it predicts them from what the wiki shows for each character. Easy, Normal and Hard predict your item, ability and stats too; Expert knows those">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
       <label>Vitality <select name="hpScale">${[1, 1.5, 2, 3].map(n => opt(n, '×' + n, o.hpScale)).join('')}</select></label>
     </form>
     ${P.msg ? `<p class="hint">${esc(P.msg)}</p>` : ''}

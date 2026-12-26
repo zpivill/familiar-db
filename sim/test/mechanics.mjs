@@ -1,7 +1,7 @@
 // Checks of single rules: node sim/test/mechanics.mjs  (exits non-zero on a failure)
 import fs from 'fs';
 import { prepare, runBattle, rng } from '../battle.js';
-import { options, chooseAction } from '../ai.js';
+import { options, chooseAction, beliefsFor } from '../ai.js';
 import { typeEff, RULES, battleStat, natureMult } from '../rules.js';
 import { trainTeam, cleanStat } from '../builds.js';
 import { makeBuild, runBatch, watchBattle, ladderTeams, teamKey, mergeStats, emptyStats } from '../batch.js';
@@ -383,10 +383,17 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
     } });
     return got;
   };
+  // Hard is told a guess; Expert the real item, ability and stats with guessed moves
+  {
+    const es = pool.slice(0, 4), real = side(es, rng(101)), guess = side(es, rng(7));
+    const x = beliefsFor('expert', real, guess);
+    ok(['easy', 'normal', 'hard'].every(l => beliefsFor(l, real, guess) === guess), 'Easy, Normal and Hard only get the guess');
+    ok(x.every((b, i) => b.item === real[i].item && b.ability === real[i].ability && b.evs === real[i].evs && b.nature === real[i].nature && b.moves === guess[i].moves), 'Expert knows the item, ability and stats but guesses the moves');
+  }
   for (const expert of [false, true]) {
     const N = expert ? 6 : 20, differs = seen => Array.from({ length: N }, (_, n) => first(n + 1, 101, expert, seen) !== first(n + 1, 202, expert, seen)).filter(Boolean).length;
     const hidden = differs(false), open = differs(true);
-    ok(hidden === 0 && open > 0, `The AI's first turn doesn't depend on your hidden moves and items (${expert ? 'Expert' : 'Hard'})`, `changed in ${hidden} of ${N}; seeing them, ${open} of ${N}`);
+    ok(hidden === 0 && open > 0, `The AI's first turn doesn't depend on your hidden moves and items (${expert ? '2-turn look-ahead' : 'Hard'}, builds guessed)`, `changed in ${hidden} of ${N}; seeing them, ${open} of ${N}`);
     if (process.env.V) console.log(hidden, open, N);
   }
 }
