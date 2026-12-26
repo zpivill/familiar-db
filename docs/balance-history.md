@@ -1086,3 +1086,22 @@ All ten changes together, re-fitted (2 fits, chains 161-166, `--per=2000`), doub
 - Only Whitebeard and Muzan clearly moved the right way. Pain, Aizen, Mahito and All Might re-fit around their nerfs (Pain and All Might drop the setup move). Nobody outside the list moved more than 1.0 in doubles.
 - Earlier changes, before → now (doubles / solo; 2 seeds of 150k for "before", same books): Pain 71.9 → 69.0 / 58.2 → 55.2, Aizen 71.1 → 72.0 / 62.4 → 62.4, Poseidon 66.5 → 57.6 / 56.5 → 49.3, Homura 38.0 → 47.6 / 40.6 → 50.7, Demon Emperor Lelouch 82.9 → 63.5 / 74.7 → 52.9, Pucci 39.6 → 44.4 / 40.6 → 45.7, Blackbeard 37.3 → 40.1 / 41.7 → 44.6, Darkness 56.6 → 48.2 / 48.0 → 45.6.
 - Toga's Blood Syringe at 120 power alone (Power 120): 38.9, against 37.6 for a re-fit with no change (2 seeds). Not adopted.
+
+### Second set of picks, doubles and solo (r's list, 2026-12-26; test copy only, not in the game)
+
+Same method as the ten picks above (new fits, doubles 4 x 300k, solo 2 x 150k with the doubles builds). The dropped picks from that list are not in this one.
+
+| | change | doubles | solo |
+|---|---|---|---|
+| Aizen | Vitality 110 → 100, Will 130 → 115 | 72.0 → 65.2 | 62.4 → 56.3 |
+| Whitebeard | Pops +1, Power 150 → 140 | 65.4 → 59.3 | 47.8 → 46.5 |
+| Pain | Preta Path: half damage from Energy, no heal (was immune, heals 1/4) | 69.0 → 72.3 | 55.2 → 59.5 |
+| Mahito | Power 120 → 105 | 56.5 → 57.6 | 58.2 → 61.4 |
+| All Might | Power 140 → 125 | 63.5 → 62.1 | 53.3 → 52.9 |
+| Muzan | Black Blood Whips 2 → 3 uses | 46.5 → 47.9 | 53.8 → 51.6 |
+| Megumin | Speed 75 → 90 | 46.4 → 47.5 | 42.3 → 44.5 |
+| Shinra | Vitality 80 → 100 | 53.0 → 54.6 | 49.3 → 52.9 |
+| Toga | Power 120 → 110, Vitality 85 → 90 | 35.2 → 36.3 | 40.1 → 38.9 |
+
+- Aizen and Whitebeard clearly move (Whitebeard twice now). Muzan's +4.3 from the first list did not repeat (+1.4). Pain is not held up by his Energy immunity.
+- Pain, Aizen and Mahito use Recover in every new fit.
