@@ -85,7 +85,11 @@ for (const s of page.sections.filter(s => s.rows && s.cols.includes('Character')
     const [min, max] = r[li].split('-').map(Number), weight = Number(r[wi]);
     if (!(min >= 1 && max >= min && max <= 100 && weight > 0)) throw new Error(`${s.title}: ${r[ci]} has bad levels "${r[li]}" or weight "${r[wi]}"`);
     if ((Familiars[key].evolvesAt || 1) > min) throw new Error(`${s.title}: ${key} is wild below its form's level`);
-    return { familiar: key, rate: r[ri], weight, min, max };
+    // "Wild stats" (e.g. "80%"): the wild one's stats are multiplied by statScale in battle; once bound it has its full stats.
+    const si = s.cols.indexOf('Wild stats'), statScale = si < 0 ? 1 : parseFloat(r[si]) / 100;
+    if (!(statScale > 0 && statScale <= 1)) throw new Error(`${s.title}: ${r[ci]} has bad wild stats "${r[si]}"`);
+    if (statScale < 1 && ['legendary', 'mythical'].includes(Familiars[key].rarity)) throw new Error(`${s.title}: ${r[ci]} is ${Familiars[key].rarity}, which keeps full wild stats`);
+    return { familiar: key, rate: r[ri], weight, min, max, ...(statScale < 1 && { statScale }) };
   });
 }
 // Trainers: team is [familiar key, level] in send-out order. The rival's "starter" slot is filled from

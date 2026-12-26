@@ -955,6 +955,11 @@
               "t": "2026-12-26",
               "n": "City 1 wilds a little easier: coast road wilds are level 2-3 (were 2-4), Northern Plateau wilds level 8-10 (were 8-11). Odds, stats, moves and abilities stay the same. In the simulator a Lv 5 starter alone on the coast road goes from 77-97% wins to 89-100%, and a Lv 12 starter alone on the Plateau from 46-64% to 58-78%. Other cities have no wild levels yet. (Two readings: Strays row.)",
               "s": "proposal"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Northern Plateau wilds fight with 80% of their normal stats, on top of the level 8-10 change. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers, Wardens and the coast road are not touched. In the simulator a Lv 12 starter alone there goes from 59-78% wins to 71-92%. Exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
+              "s": "proposal"
             }
           ]
         }
@@ -3850,6 +3855,7 @@
             "How often",
             "Levels",
             "Weight",
+            "Wild stats",
             "Tag"
           ],
           "rows": [
@@ -3860,6 +3866,7 @@
               "Common",
               "8-10",
               "10",
+              "80%",
               "Decided"
             ],
             [
@@ -3869,6 +3876,7 @@
               "Common",
               "8-10",
               "10",
+              "80%",
               "Decided"
             ],
             [
@@ -3878,6 +3886,7 @@
               "Common",
               "8-10",
               "10",
+              "80%",
               "Decided"
             ],
             [
@@ -3887,6 +3896,7 @@
               "Common",
               "8-10",
               "10",
+              "80%",
               "Decided"
             ],
             [
@@ -3896,6 +3906,7 @@
               "Common",
               "8-10",
               "10",
+              "80%",
               "Decided"
             ],
             [
@@ -3905,6 +3916,7 @@
               "Rare find (the only one)",
               "8-10",
               "1",
+              "80%",
               "Decided"
             ]
           ]
