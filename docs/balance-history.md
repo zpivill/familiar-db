@@ -1504,3 +1504,7 @@ Toga Power 120 → 110, Vitality 85 → 90. Megumin Speed 75 → 90. All Might P
 Largest move by anyone else: Vergil chair -0.8. Books and `picked-winrates-2026-12-26.json` match the game.
 
 Muzan's new fit was worse than his old one, so he keeps his old builds: **47.7** picked with 3 uses (2 x 150k; 47.2 before), and that is the number in the rates file. His row above is with the rejected fit. The other three keep the new fits (old fits: Toga 35.1, Megumin 47.3, All Might 61.9).
+
+### The AI levels on the balance pass data (2026-12-26, after #91)
+
+Same test with #91's characters and Move Threads on: Expert vs Hard 64.2 / 33.6 (seeds 81-91, 274 battles, ahead on 10 of 11 seeds), Hard vs Medium 55.6 / 42.1 (seed 81 only, 126 battles). The order Medium < Hard < Expert holds.
