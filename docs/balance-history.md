@@ -1137,3 +1137,5 @@ New fits, doubles 4 x 300k, solo 2 x 150k. In the game: Aizen (Vitality 100, Wil
 | Vitality -15, Guard -10, Will -15 | 69.2 |
 | Energy 115 + Preta half | 65.2 |
 | Energy 115 + the bulk cut | 65.9 |
+
+**Pain in the game (r, 2026-12-26):** Energy 135 → 115 and Preta Path halves Energy damage (was immune, heals 1/4). New fits, doubles 4 x 300k: 69.0 (74.3 with his best builds) → **61.8**; solo 55.2 → 49.7. Books and `picked-winrates-2026-12-26.json` are up to date with every change above.
