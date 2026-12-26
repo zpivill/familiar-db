@@ -99,7 +99,12 @@ for (const s of page.sections.filter(s => s.rows && s.cols.includes('Character')
     const si = s.cols.indexOf('Wild stats'), statScale = si < 0 ? 1 : parseFloat(r[si]) / 100;
     if (!(statScale > 0 && statScale <= 1)) throw new Error(`${s.title}: ${r[ci]} has bad wild stats "${r[si]}"`);
     if (statScale < 1 && ['legendary', 'mythical'].includes(Familiars[key].rarity)) throw new Error(`${s.title}: ${r[ci]} is ${Familiars[key].rarity}, which keeps full wild stats`);
-    return { familiar: key, rate: r[ri], weight, min, max, ...(statScale < 1 && { statScale }) };
+    // "Wild skills" = Random: the wild one picks a random usable move each turn instead of using the battle AI.
+    const ki = s.cols.indexOf('Wild skills'), skills = ki < 0 ? 'Smart' : r[ki];
+    if (!['Random', 'Smart'].includes(skills)) throw new Error(`${s.title}: ${r[ci]} has bad wild skills "${skills}"`);
+    const randomMoves = skills === 'Random';
+    if (randomMoves && ['legendary', 'mythical'].includes(Familiars[key].rarity)) throw new Error(`${s.title}: ${r[ci]} is ${Familiars[key].rarity}, which plays smart`);
+    return { familiar: key, rate: r[ri], weight, min, max, ...(statScale < 1 && { statScale }), ...(randomMoves && { randomMoves }) };
   });
 }
 // Trainers: team is [familiar key, level] in send-out order. The rival's "starter" slot is filled from
