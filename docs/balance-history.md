@@ -1045,3 +1045,5 @@ In the game: Blackbeard Vitality 120 → 140, Guard 90 → 100, Will 85 → 95 (
 - A re-fit alone gave Pucci about 4 of his 7 points, so the new signature itself is worth roughly 3.
 - Blackbeard lives a turn longer but still deals little damage: bulk alone is not his fix.
 - Nobody else moved 2 or more. Legendary median 54.5. Books use the new fits.
+
+**Tested, not adopted (r, 2026-12-26): Black Hole as a Physical move.** Uses Blackbeard's Power 140 instead of Energy 120 (it also becomes a contact move). Re-fitted (2 fits), 4 seeds of 300k: 39.8 → 44.2 picked, Black Hole used 0.87 → 1.77 times per battle, nobody else moved more than 1.1. r keeps Blackbeard (39.8) and Pucci (44.2) as they are.
