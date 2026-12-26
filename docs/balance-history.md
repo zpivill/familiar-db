@@ -1139,3 +1139,5 @@ New fits, doubles 4 x 300k, solo 2 x 150k. In the game: Aizen (Vitality 100, Wil
 | Energy 115 + the bulk cut | 65.9 |
 
 **Pain in the game (r, 2026-12-26):** Energy 135 → 115 and Preta Path halves Energy damage (was immune, heals 1/4). New fits, doubles 4 x 300k: 69.0 (74.3 with his best builds) → **61.8**; solo 55.2 → 49.7. Books and `picked-winrates-2026-12-26.json` are up to date with every change above.
+
+**Gojo, still no change (r, 2026-12-26).** Same builds for each row, 100k, 1 seed (picked win rate, one-shots per battle): now 61.5, 1.06; Nasty Plot +1 48.6, 0.47; Nasty Plot wears off after 3 turns 45.4, 0.65; Energy 135 61.6, 0.99; Hollow Purple 120 power 61.7, 0.99. He uses Nasty Plot about 3 times a battle, so only a change to it matters.
