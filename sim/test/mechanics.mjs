@@ -382,6 +382,11 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(b.vit === 140 && b.grd === 100 && b.wil === 95, 'Blackbeard has Vitality 140, Guard 100, Will 95');
   ok(m.cat === 'Physical' && m.power === 120 && m.pp === 5 && m.fx.clearField && m.fx.noRepeat && m.fx.boosts[0].stats.spe === 1, 'Made in Heaven hits for 120, raises Speed by 1, ends fields and can\'t repeat');
 }
+// Darkness's Decoy raises only Guard, 5 uses (r, 2026-12-26).
+{
+  const m = data.moves.get('decoy');
+  ok(m.fx.followMe && m.pp === 5 && JSON.stringify(m.fx.boosts.map(b => [b.who, b.stats])) === '[["self",{"grd":1}]]', 'Decoy draws every move and raises only Guard by 1');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 { // A 'pass' choice spends the turn: the foe still acts, the passer does nothing.
