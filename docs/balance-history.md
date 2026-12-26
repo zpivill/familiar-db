@@ -1120,3 +1120,20 @@ Their own copy of Recover, everyone else keeps 5 uses of 1/2. New fits, 4 x 300k
 
 - Fewer uses do nothing (they heal less than once a battle). Healing 1/4 works on Mahito, partly on Aizen, barely on Pain.
 - Pain's damage: Spacial Rend 38%, Shinra Tensei 32%, Psyshock 24%, all from Energy 135. Next idea: lower his Energy.
+
+### Aizen, Whitebeard, Mahito and Shinra in the game; Pain with Energy 115 (2026-12-26)
+
+New fits, doubles 4 x 300k, solo 2 x 150k. In the game: Aizen (Vitality 100, Will 115) 72.0 → 65.1 / solo 62.4 → 56.0, Whitebeard (Power 140, Pops +1) 65.4 → 61.9 / 47.8 → 46.4, Mahito (`recover-quarter`) 56.5 → 53.0 / 58.2 → 51.6, final Shinra (Vitality 100) 53.0 → 55.3 / 49.3 → 52.1. Nobody else moved more than 1.4. Pain with Energy 115 (test copy only): 71.1 / 61.8.
+
+**Pain, same builds for every row (120k, 1 seed), so the change alone shows.** With his best new builds the current Pain wins 74.3, not 69: his committed book entry is weaker than the new fits, which hid what the nerfs did.
+
+| Pain | picked |
+|---|---|
+| now | 74.3 |
+| Energy 115 | 70.3 |
+| Preta Path: half damage from Energy, no heal | 69.5 |
+| Shinra Tensei 120 power | 70.5 |
+| Shinra Tensei 1 use | 71.1 |
+| Vitality -15, Guard -10, Will -15 | 69.2 |
+| Energy 115 + Preta half | 65.2 |
+| Energy 115 + the bulk cut | 65.9 |
