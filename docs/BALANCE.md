@@ -143,6 +143,7 @@ batch.runBatch(opts) ─ for each battle:
 | `mcts.js` | The **search AI** (see section 6): slow but much stronger, for measuring and later teaching the fast AI, not for big batches. `playSearch` plays one battle, `replay` checks it. |
 | `bots/baselines.js` | The fixed opponents (random, greedy, frozen v1, mirror = current AI) shared by the bench, the tuner and the search AI. |
 | `bots/ai-v1.js` | Frozen copy of ai.js from 2026-10-29, a fixed opponent for the bench. Never edit it; freeze a new copy (ai-v2.js) when a version is worth keeping. ai-v2.js is the step-2 AI, ai-v3.js the AI after gaps #4-#6 (2026-10-31), before foe prediction. |
+| `tm-check.mjs` | Checks the TM/HM proposal in `docs/tm-hm-proposal.json` (see [TM-HM.md](TM-HM.md)): no pair may be a move the character already has, or a near-copy of one. `--patch=dir` writes a scratch `characters.json` with the Patterns added, for sim tests. Reads data, changes nothing. |
 | `test/mechanics.mjs` | 63 rule checks. Run after every engine, AI, draft or data change. |
 | `test/scenarios.mjs` | 12 hand-made doubles positions with a known right answer; prints how often the fast and search AI pick it. A measuring stick for AI changes, not a pass/fail check. |
 
@@ -351,6 +352,8 @@ r is skeptical of them. In r's testing, Pain and Kaido are almost always on top 
 **Re-check on the refreshed books 2026-12-09:** the roster scan's main claims hold on the new books (balance-history, "Roster scan re-checked"). Lelouch 84% (always on meta teams), Aizen 77%, Pain 73%; Kaido rose to 59% (rank 22) but is still almost never on a meta team. Options waiting on r: Zero Requiem L1 / L2 / L3 (Lelouch 56 / 61 / 64%), and Calm Mind off Pain (about 66%) and Aizen (about 67%), plus a charge turn on Kurohitsugi (Aizen 59%).
 
 **Roster scan on today's data 2026-12-12** (balance-history): Aizen 71% and Pain 67% are still the top two by picked rate; Lelouch, Poseidon and Homura moved as intended; the meta spreads over Jin-woo, Denji and Naruto; Kaido is now often on top teams (27 of 72); Gojo is the only character above 1 one-shot a battle (1.09). New flag: Darkness (first-route) wins 58.7%, rank 26. Still weak: Blackbeard, Pucci, Arima.
+
+**TM/HM proposal 2026-11-15:** [TM-HM.md](TM-HM.md) proposes 16 Move Threads (TMs) and 6 Field Skills (HMs), with who can learn what and sim tests. Proposal only, nothing changed in data; waits on r. `node sim/tm-check.mjs` checks the proposal against the learnsets, and with `--ranks=docs/tm-hm-ranks.json` against the tier ranking.
 
 **Possible next tooling:**
 - Opener rule test: openers by matchup, without preferring the legendary (see the roster scan).

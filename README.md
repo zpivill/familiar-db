@@ -1,6 +1,6 @@
 # Familiar DB
 
-Team wiki for Familiar. The home page links to the Roster (every character, their types, evolutions, villains, gags and encounter tier, with Types, Anime, Rarity and Stats tabs) and to text pages: Story, Gameplay, Lore, World, Glossary, Art & style and Roadmap.
+Team wiki for Familiar. The home page links to the Roster (every character, their types, evolutions, villains, gags and encounter tier, with Types, Anime, Rarity and Stats tabs) and to text pages: Story (the story board), Gameplay, World, Glossary, Art & style and Roadmap.
 
 Every form has its own dex number, Pokémon-style: a base form is #001 and its evolutions are #002, #003, and the next character carries on from there. Numbers go tier by tier (Starters first, Legendaries last, characters with no tier yet at the end), in roster order within a tier, so changing a tier or adding or removing a form shifts the numbers after it.
 
@@ -41,7 +41,7 @@ Abilities, roles, stats and moves show as placeholders until they are added to `
 
 ## Editing the text pages
 
-Story, Gameplay, Lore and the other text pages come from `data/wiki.json`. Each page has a title, a one-line blurb and sections of entries (`t` is the entry's name, `n` its text, `plan: true` marks it as a plan that may change). Only settled things go here; ideas still being discussed stay in the game map. Edit the file on GitHub (the pencil icon) and the site updates within about a minute.
+Story, Gameplay and the other text pages come from `data/wiki.json`. Each page has a title, a one-line blurb and sections of entries (`t` is the entry's name, `n` its text, `plan: true` marks it as a plan that may change). Only settled things go here, except Design and the Story board, which also track proposals and open plot holes. Edit the file on GitHub (the pencil icon) and the site updates within about a minute.
 
 ## Battle vs AI
 
