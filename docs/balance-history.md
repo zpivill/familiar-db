@@ -1105,3 +1105,18 @@ Same method as the ten picks above (new fits, doubles 4 x 300k, solo 2 x 150k wi
 
 - Aizen and Whitebeard clearly move (Whitebeard twice now). Muzan's +4.3 from the first list did not repeat (+1.4). Pain is not held up by his Energy immunity.
 - Pain, Aizen and Mahito use Recover in every new fit.
+
+### Recover on Pain, Aizen and Mahito (r's ideas, 2026-12-26; test copy only, not in the game)
+
+Their own copy of Recover, everyone else keeps 5 uses of 1/2. New fits, 4 x 300k doubles, 2 x 150k solo. Whitebeard (Pops +1, Power 140) and Shinra (Vitality 100) were in both copies.
+
+| | now (doubles / solo) | 3 uses | heals 1/4 |
+|---|---|---|---|
+| Pain | 69.0 / 55.2 | 72.6 / 64.0 | 70.5 / 59.4 |
+| Aizen | 72.0 / 62.4 | 70.2 / 65.6 | 68.0 / 58.9 |
+| Mahito | 56.5 / 58.2 | 59.3 / 61.1 | 54.3 / 53.7 |
+| Whitebeard | 65.4 / 47.8 | 61.5 / 46.6 | 57.2 / 45.9 |
+| Shinra | 53.0 / 49.3 | 54.0 / 52.0 | 55.7 / 53.7 |
+
+- Fewer uses do nothing (they heal less than once a battle). Healing 1/4 works on Mahito, partly on Aizen, barely on Pain.
+- Pain's damage: Spacial Rend 38%, Shinra Tensei 32%, Psyshock 24%, all from Energy 135. Next idea: lower his Energy.
