@@ -1032,3 +1032,16 @@ All decided changes in (Vitality x3, Lelouch L3, Pain, Aizen, Poseidon, Homura, 
 - Weakest legendaries: Pucci 36.9, Blackbeard 37.4, Muzan 47.5, Homura 48.3.
 - Tier medians: legendary 54.3, mythical 43.0, pseudo 46.7, post-mid 52.4, mid 47.6, pre-mid 43.2, starter 43.4, first-route 38.1.
 - `engine/books/best-builds-avg.md` is not regenerated yet.
+
+### Blackbeard S2 and Pucci's attacking signature (r, 2026-12-26)
+
+In the game: Blackbeard Vitality 120 → 140, Guard 90 → 100, Will 85 → 95 (total 680). Pucci's Made in Heaven is Physical 120, 5 uses, Speed +1, ends all fields, can't be used twice in a row (was a status move, Speed +3, 2 uses). Both re-fitted (2 fits, chains 161-166, `--per=2000`), 4 seeds of 300k.
+
+| | before | control re-fit, no change (1 seed) | now | turns alive | damage per battle | signature uses |
+|---|---|---|---|---|---|---|
+| Blackbeard | 37.4 | 37.0 | 39.8 | 3.05 → 4.18 | 0.82 → 0.91 | 0.87 |
+| Pucci | 36.9 | 41.0 | 44.2 | 3.63 → 3.92 | 0.99 → 1.36 | 0.33 → 1.75 |
+
+- A re-fit alone gave Pucci about 4 of his 7 points, so the new signature itself is worth roughly 3.
+- Blackbeard lives a turn longer but still deals little damage: bulk alone is not his fix.
+- Nobody else moved 2 or more. Legendary median 54.5. Books use the new fits.
