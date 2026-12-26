@@ -15,6 +15,10 @@
               "n": "Route 1 (the coast road) has its third pass in Studio (place version 214, not published). r walked the second one on 22 Dec: a massive improvement, the closest to publishable so far, with 13 fixes. All 13 are built: a richer start, the shore cave replaced by a fisher camp, own rocks at their real size, a new waterfall with a round pool, a deeper hut, a garden with warm baths by the steam lid, and sounds that belong to a place. r's verdict: about 80% done and shippable as a map. Small fixes and a trim for speed are in. Jumping stays off, as decided on 15 Dec. Next: the core loop (battle, bind, their screens and cameras, the arenas), r settles its scope first. Build files: familiar-game, maps/route1 (STAGE7.md). Open on Route 1: speed on a real phone, the looks of the shepherd and the hiker (borrowed bodies for now) and the bigger starter cutscene. City 1 scene 10 and the lines on the road are approved and up to date on the city page (23 Dec)."
             },
             {
+              "t": "2026-12-26",
+              "n": "Balance pass (r): Vitality is x3 for everyone; Lelouch, Pain, Aizen, Poseidon, Whitebeard, Mahito, Darkness and All Might are weaker; Homura, Pucci, Blackbeard, final Shinra, Megumin and Muzan are stronger; Toga has less Power and more Vitality. Every change and its numbers: docs/balance-history.md. The Roblox game does not have it yet: it needs a new export and the timed boost (boostTurns) in Engine.luau."
+            },
+            {
               "t": "2026-12-23",
               "n": "Current work: the core loop. The opening of a wild battle on the coast road is approved (r, 23 Dec: the first shippable version, only small fixes from here) and is the template for trainer battles. Code: familiar-game PR #48, which holds #44 and #47 too, docs/WILD-BATTLE.md there. Next: the other to-dos for VS1, the bind among them. Before any publishing the new clips need an upload, and that needs r's yes. Never tested: a real phone, a gamepad, touch. Open from before: where each Move Thread is found, Swords Dance and the Move Reminder (docs/TM-HM.md, section 7); the townsfolk lines in City 1 (drafts for r); the rule that a Fray's shape stays the same everywhere (a proposal); the lighting and colour pass; the ice rooms, which are broken and get fixed with the City 1 build."
             }
@@ -176,7 +180,7 @@
               "A Warden's reward: a technique their city is known for. 'It will make your familiar more itself'",
               "Every line is true. A Move Thread fills in more of the copy from its source data, and a more complete copy is a stronger anchor (see Evolution), so Wardens give one to every Keeper strong enough to matter",
               "Stitch a Move Thread into any familiar whose source already holds that move; reusable, one copy each; 16 proposed. Protect goes to every character except legendaries and mythicals",
-              "Proposal, except who gets Protect (decided 2026-12-09), the names and reusable, one copy each (decided 2026-12-12); rules, lists and sim tests in docs/TM-HM.md"
+              "Decided: who gets Protect (2026-12-09), the names, reusable (2026-12-12). The 16 Move Threads and who can learn them are in the game data (2026-12-12). Plan: docs/TM-HM.md"
             ],
             [
               "Field Skills (HMs)",
@@ -940,6 +944,11 @@
               "s": "decided"
             },
             {
+              "t": "2026-12-12",
+              "n": "The 16 Move Threads and who can learn each are now game data (r asked): data/moves.json threads and each character's threads list, with its reason from the anime. Shown on character pages and in the Roblox export.",
+              "s": "decided"
+            },
+            {
               "t": "2026-12-16",
               "n": "Device: a mini katana worn on the right hip (short navy sheath, round gold tsuba, no grip). The tsuba is the lid. Kintsugi finish: gold veins on a dark navy glaze by default; body and vein colours are cosmetics and can follow area, Thread, stray type or device upgrade. Replaces the fan idea (r).",
               "s": "decided"
@@ -1077,6 +1086,11 @@
             {
               "t": "2026-12-23",
               "n": "Summon, replaces the build and burst of 2026-12-16: the Thread draws the familiar out of thin air, outline first, then the fill, messy and overlapping, with no body under it, no eyes and no explosion. By 30% of the body all Thread has left the Device and the rest flies free around it. At the end a neon light fills the body from the inside, then it pops out, and no Thread is left over (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Balance: fights last longer (Vitality x3) and one-shots at the same level are rare, about 13% of first hits. The character changes are in docs/balance-history.md (r).",
               "s": "decided"
             },
             {

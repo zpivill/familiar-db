@@ -344,10 +344,70 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(seen[0] === 'None' && seen[1] === 'Fire Dragon Slayer', 'Hidden builds: an ability shows once it absorbs a hit', seen.join(' > '));
 }
 
+// Zero Requiem (r, 2026-12-09, option L3): only Demon Emperor Lelouch has it, and it boosts only the ally beside him.
+{
+  const ab = k => data.entrants.find(e => e.key === k).abilities.map(a => a.name);
+  ok(!ab('lelouch').includes('Zero Requiem') && !ab('lelouch/2').includes('Zero Requiem'), 'Lelouch and Zero have no Zero Requiem');
+  const zr = data.entrants.find(e => e.key === 'lelouch/3').abilities.find(a => a.name === 'Zero Requiem');
+  ok(zr && zr.ab.faint.some(o => o.op === 'requiemAlly') && !zr.ab.faint.some(o => o.op === 'requiem'), 'Demon Emperor Zero Requiem boosts the ally beside him');
+}
 // Sound moves are found by name: Zebra's Thunder Noise (Hurricane) is one, so Sound Knocking boosts it.
 {
   const zebra = data.entrants.find(e => e.key === 'zebra');
   ok(zebra.learn.find(l => l.id === 'hurricane').flags.sound, 'Thunder Noise counts as a sound move');
+}
+// Timed Calm Mind (r, 2026-12-12): Pain and Aizen's boost wears off at the end of the 3rd turn after use.
+{
+  for (const k of ['pain', 'aizen']) {
+    const l = ent(k).learn.find(l => l.id === 'calm-mind-t3');
+    ok(l && data.moves.get('calm-mind-t3').fx.boostTurns === 3 && !ent(k).learn.some(l => l.id === 'calm-mind'), `${k} has the 3-turn Calm Mind`);
+  }
+  const B = battle([build('pain', ['calm-mind-t3', 'psyshock'], 'Preta Path')], [build('tanjiro', ['headbutt'], 'None')], 3);
+  ok(logHas(B, /boost wears off/), 'the timed Calm Mind boost wears off');
+}
+// Poseidon's Swords Dance gives +1 Power (r, 2026-12-12); everyone else keeps +2.
+{
+  ok(ent('poseidon').learn.some(l => l.id === 'swords-dance-p1') && !ent('poseidon').learn.some(l => l.id === 'swords-dance'), 'Poseidon has the +1 Swords Dance');
+  ok(data.moves.get('swords-dance-p1').fx.boosts[0].stats.pow === 1 && data.moves.get('swords-dance').fx.boosts[0].stats.pow === 2, 'his gives +1, the normal one +2');
+}
+// Homura (r, 2026-12-12): Time Stop Shield also makes her quick moves do 1.5x; Time Stop Barrage has 4 uses.
+{
+  const ts = ent('homura').abilities.find(a => a.name === 'Time Stop Shield').ab;
+  ok(ts.quickDraw && ts.atk.some(w => w.priority && w.mult === 1.5), 'Time Stop Shield: first move goes first, quick moves do 1.5x');
+  ok(data.moves.get('time-stop-barrage').pp === 4, 'Time Stop Barrage has 4 uses');
+}
+// Blackbeard S2 and Pucci's attacking signature (r, 2026-12-26).
+{
+  const b = ent('blackbeard').stats, m = data.moves.get('made-in-heaven');
+  ok(b.vit === 140 && b.grd === 100 && b.wil === 95, 'Blackbeard has Vitality 140, Guard 100, Will 95');
+  ok(m.cat === 'Physical' && m.power === 120 && m.pp === 5 && m.fx.clearField && m.fx.noRepeat && m.fx.boosts[0].stats.spe === 1, 'Made in Heaven hits for 120, raises Speed by 1, ends fields and can\'t repeat');
+}
+// Darkness's Decoy raises only Guard, 5 uses (r, 2026-12-26).
+{
+  const m = data.moves.get('decoy');
+  ok(m.fx.followMe && m.fx.noRepeat && m.pp === 5 && JSON.stringify(m.fx.boosts.map(b => [b.who, b.stats])) === '[["self",{"grd":1}]]', 'Decoy draws every move, raises only Guard by 1 and can\'t repeat');
+  ok(ent('darkness').stats.vit === 70, 'Darkness has Vitality 70');
+}
+// Aizen, Whitebeard, Mahito and Shinra (r, 2026-12-26).
+{
+  const z = ent('aizen').stats, w = ent('whitebeard'), h = ent('mahito'), pops = w.abilities.find(a => a.name === 'Pops').ab;
+  ok(z.vit === 100 && z.wil === 115, 'Aizen has Vitality 100, Will 115');
+  ok(w.stats.pow === 140 && pops.allyFaint[0].stats.pow === 1, 'Whitebeard has Power 140 and Pops gives +1');
+  ok(h.learn.some(l => l.id === 'recover-quarter') && !h.learn.some(l => l.id === 'recover') && data.moves.get('recover-quarter').fx.heal === 0.25 && data.moves.get('recover').fx.heal === 0.5, 'only Mahito heals 1/4 with his Recover');
+  ok(ent('shinra/3').stats.vit === 100, 'final Shinra has Vitality 100');
+}
+// Pain (r, 2026-12-26).
+{
+  const p = ent('pain'), ab = p.abilities.find(a => a.name === 'Preta Path').ab;
+  ok(p.stats.ene === 115 && !ab.immune.length && ab.def.length === 1 && ab.def[0].mult === 0.5 && ab.def[0].cat === 'Energy', 'Pain has Energy 115 and Preta Path halves Energy damage');
+}
+// Toga, Megumin, All Might and Muzan (r, 2026-12-26).
+{
+  const t = ent('toga').stats;
+  ok(t.pow === 110 && t.vit === 90, 'Toga has Power 110, Vitality 90');
+  ok(ent('megumin').stats.spe === 90, 'Megumin has Speed 90');
+  ok(ent('all-might').stats.pow === 125, 'All Might has Power 125');
+  ok(data.moves.get('black-blood-whips').pp === 3, 'Black Blood Whips has 3 uses');
 }
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
