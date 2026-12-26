@@ -1,6 +1,7 @@
 // Checks of single rules: node sim/test/mechanics.mjs  (exits non-zero on a failure)
 import fs from 'fs';
 import { prepare, runBattle, rng } from '../battle.js';
+import { options, chooseAction } from '../ai.js';
 import { typeEff, RULES, battleStat, natureMult } from '../rules.js';
 import { trainTeam, cleanStat } from '../builds.js';
 import { makeBuild, runBatch, watchBattle, ladderTeams, teamKey, mergeStats, emptyStats } from '../batch.js';
@@ -342,6 +343,22 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
     return null;
   } });
   ok(seen[0] === 'None' && seen[1] === 'Fire Dragon Slayer', 'Hidden builds: an ability shows once it absorbs a hit', seen.join(' > '));
+}
+
+// Difficulty levels (ai.js LEVELS): Hard is the full AI, Easy sometimes misses its best move and never switches by choice.
+{
+  const team = ids => ids.map(id => { const e = data.entrants.find(x => x.cid === id && x.final); return build(e.key, e.learn.slice(-4).map(l => l.id)); });
+  const teams = () => [team(['natsu', 'zebra', 'kaido', 'todoroki']), team(['goku', 'giyu', 'levi', 'dio'])];
+  const play = (skill, seed) => runBattle(data, teams(), { rng: rng(seed), format: 'duos', log: true, turnCap: 50, skill }).log.join('|');
+  ok([1, 2, 3].every(s => play(undefined, s) === play(['hard', 'hard'], s)), 'Levels: Hard plays exactly like the full AI');
+  const act = skill => { let miss = 0, sw = 0; for (let s = 1; s <= 60; s++) runBattle(data, teams(), { rng: rng(s), turnCap: 3, skill: [skill, null], decide: (kind, B, m) => {
+    if (kind !== 'action' || m.side.i !== 0) return null;
+    const best = options(B, m, B.api, true)[0], got = chooseAction(B, m, B.api);
+    if (got.type === 'switch') sw++; else if (best.slot !== got.slot) miss++;
+    return got;
+  } }); return { miss, sw }; };
+  const easy = act('easy'), hard = act('hard');
+  ok(easy.miss > hard.miss * 2 && easy.sw === 0, 'Levels: Easy misses its best move more often than Hard and never switches by choice', JSON.stringify({ easy, hard }));
 }
 
 // Sound moves are found by name: Zebra's Thunder Noise (Hurricane) is one, so Sound Knocking boosts it.

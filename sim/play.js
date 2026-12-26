@@ -8,7 +8,7 @@
 
 import { prepare, runBattle, rng } from './battle.js';
 import { makeBuild } from './batch.js';
-import { estDamage, usable } from './ai.js';
+import { estDamage, usable, LEVELS } from './ai.js';
 import { RULES, COMPETITIVE, bringLegendCap, TRAINING, TYPES, STAT_KEYS, STAT_NAMES, NATURES, natureName, ITEMS, itemDef, itemName } from './rules.js';
 import { compileAbility } from './compile.js';
 import { PRESETS, kit, trainTeam } from './builds.js';
@@ -26,7 +26,7 @@ const P = {
   data: null, src: null, battle: null, preview: null, target: null, msg: '',
   // comp: the brought teams for Competitive doubles, kept apart from the singles/duos teams; arch: the
   // archetype each was built from (the AI plays its plan while the team still fits it)
-  opts: { format: 'singles', size: 3, forms: 'final', level: 100, hpScale: 2, teams: [[], []], bring: COMPETITIVE.bring, comp: [[], []], arch: [null, null] },
+  opts: { format: 'singles', size: 3, forms: 'final', level: 100, hpScale: 2, skill: 'hard', teams: [[], []], bring: COMPETITIVE.bring, comp: [[], []], arch: [null, null] },
 };
 try { Object.assign(P.opts, JSON.parse(localStorage.getItem(STORE)) || {}); } catch {}
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(P.opts)); } catch {} };
@@ -187,6 +187,10 @@ function fullTeams() {
   });
 }
 
+// The AI plays fair: it sees your characters, not their builds. What it takes them for until it has seen more
+// (battle.js opts.beliefs): a standard build of each, like the draft's guess in the competitive format.
+const guessYours = builds => builds.map(b => makeBuild(P.data, b.e, rng([...b.e.key].reduce((h, c) => h * 31 + c.charCodeAt(0) >>> 0, 7)), { level: +P.opts.level, format: P.opts.format }));
+
 function start() {
   if (isComp()) {
     const over = [0, 1].find(side => teamOf(side).filter(s => s && isLeg(P.byKey.get(s.key))).length > bringCap());
@@ -195,7 +199,7 @@ function start() {
   const teams = fullTeams();
   if (isComp()) return startPreview(teams);
   const builds = teams.map(t => t.map(toBuild));
-  P.battle = { teams, builds, seed: Math.floor(Math.random() * 1e9), choices: [], format: P.opts.format, level: +P.opts.level, hpScale: +P.opts.hpScale };
+  P.battle = { teams, builds, seed: Math.floor(Math.random() * 1e9), choices: [], format: P.opts.format, level: +P.opts.level, hpScale: +P.opts.hpScale, skill: P.opts.skill, known: guessYours(builds[0]) };
   P.target = null;
   step();
 }
@@ -209,7 +213,7 @@ function startPreview(teams) {
   const must = id => { if (!id) return null; const R = archRoster(P.data, archetypeById(id), P.data.entrants); const ix = f => builds[1].map((b, i) => f.has(b.e.key) ? i : -1).filter(i => i >= 0); return { setters: ix(R.setters), abusers: ix(R.abusers), need: PICK }; };
   const guess = guessBuilds(P.data, builds[0].map(b => b.e), makeBuild, COMP_OPTS);
   const ai = draftSide(P.data, builds[1], guess, { ...COMP_OPTS, must: must(plans[1]) }, rng(Math.floor(Math.random() * 1e9)));
-  P.preview = { teams, builds, plans, ai, picks: [], hint: null, hpScale: +P.opts.hpScale };
+  P.preview = { teams, builds, plans, ai, guess, picks: [], hint: null, hpScale: +P.opts.hpScale };
   P.battle = null;
   draw();
 }
@@ -226,7 +230,8 @@ function lockIn() {
   P.battle = {
     comp: true, teams: V.teams, builds: [V.picks.map(i => V.builds[0][i]), V.ai.order.map(i => V.builds[1][i])],
     seed: Math.floor(Math.random() * 1e9), choices: [], format: 'duos', level: COMPETITIVE.level, hpScale: V.hpScale,
-    turnCap: COMPETITIVE.turnCap, plans: [null, V.plans[1]],
+    turnCap: COMPETITIVE.turnCap, plans: [null, V.plans[1]], skill: P.opts.skill,
+    known: V.picks.map(i => V.guess.find(g => g.e.key === V.builds[0][i].e.key)),
   };
   P.target = null;
   step();
@@ -246,7 +251,7 @@ function step() {
     throw PAUSE;
   };
   try {
-    const B = runBattle(P.data, G.builds, { rng: rng(G.seed), format: G.format === 'duos' ? 'duos' : 'singles', level: G.level, log: true, decide, turnCap: G.turnCap, plans: G.plans });
+    const B = runBattle(P.data, G.builds, { rng: rng(G.seed), format: G.format === 'duos' ? 'duos' : 'singles', level: G.level, log: true, decide, turnCap: G.turnCap, plans: G.plans, skill: [null, G.skill], beliefs: [null, G.known] });
     G.B = B; G.pause = null;
   } catch (e) {
     if (e !== PAUSE) throw e;
@@ -477,6 +482,7 @@ function setupView() {
         : `<label>Team size <select name="size">${(o.format === 'duos' ? [2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6]).map(n => opt(n, n, o.size)).join('')}</select></label>`}
       <label>Characters <select name="forms">${opt('final', 'Final forms', o.forms)}${opt('all', 'Every form', o.forms)}</select></label>
       ${comp ? '' : `<label>Level <select name="level">${[30, 50, 70, 100].map(n => opt(n, n, o.level)).join('')}</select></label>`}
+      <label title="Every level plays fair: the AI only knows the moves, items and abilities you have shown">AI <select name="skill">${Object.entries(LEVELS).map(([id, l]) => opt(id, l.name, o.skill)).join('')}</select></label>
       <label>Vitality <select name="hpScale">${[1, 1.5, 2, 3].map(n => opt(n, '×' + n, o.hpScale)).join('')}</select></label>
     </form>
     ${P.msg ? `<p class="hint">${esc(P.msg)}</p>` : ''}

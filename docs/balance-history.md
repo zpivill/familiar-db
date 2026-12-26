@@ -1020,3 +1020,17 @@ Refreshed books. The 151 forms that can gain Protect re-fitted with it available
 ### Pattern lists on their strongest learners (2026-12-09)
 
 28 forms (the 3-5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the paired screen's gainers) re-fitted at `--per=2000`, 2 passes, 2 fits, with the Patterns available, against two independent control fits; refreshed books, plain 300k on seeds 1-2. The controls differ by 0.8 for the median form (max 4.3). Outside both controls: Arima +7.3 (Swords Dance; 43-45 to 52.5), Nanami +3.7 (Rest; to 50.8, just over the mid top quarter), Hisoka +2.6 (Taunt), Aqua +2.4 (since removed), Shinji +2.1; Adam Smasher +2.0 without taking any Pattern, so +2 is noise level. The strongest learners (Guts, Sanemi, Inuyasha, Yuta, Sanji, Yoruichi, David, Jiraiya, Minato, Makima) all stayed inside the controls; Demon Lord Rimuru +1.4 (Substitute). Takemichi -1.2 and Yhwach -2.4 with Trick Room, Giyu -2.4 with Flip Turn (fast AI; pivots are under-rated).
+
+## AI difficulty levels, playing fair (2026-12-26)
+
+Easy, Normal and Hard for trainers (`LEVELS` in sim/ai.js; what each does is in BALANCE.md section 6). Every level sees foe builds only as guessed until they show. `bench.mjs levels 600` on seeds 1-4, competitive doubles mirror matches at Vitality x3, on main's data. Average over the 4 seeds, won / lost %, 2,400 battles a cell (about ±2):
+
+| level | random | greedy ("always hit hardest") | full AI that sees every build | Easy | Normal |
+|---|---|---|---|---|---|
+| Easy | 86.7 / 11.0 | 42.8 / 53.6 | 24.4 / 70.8 | | |
+| Normal | 92.4 / 6.5 | 55.4 / 41.4 | 33.5 / 60.5 | 60.2 / 34.7 | |
+| Hard | 94.7 / 4.9 | 61.9 / 34.9 | 41.6 / 53.2 | 67.5 / 27.8 | 55.7 / 39.3 |
+
+- The order Easy < Normal < Hard holds on every seed against every opponent.
+- Hard with full information plays move for move like the AI before this change (checked in mechanics.mjs), and JS / Rust parity is still identical, so no balance result moves.
+- These are bots, not people. Whether Easy is easy enough for a new player needs r's own play.

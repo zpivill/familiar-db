@@ -22,6 +22,17 @@ export const W = {
   bind: 0.5, helpingHand: 1,                        // a bind's damage over its turns; Helping Hand's value
 };
 
+// Difficulty levels for a trainer (runBattle opts.skill = [side 0's, side 1's], each an id here or null). A side
+// with no level plays the full AI, so balance runs never use these. Measured by `bench.mjs levels`.
+// slip: the chance a turn that a character misses its best option and takes the next best that still does
+// something; noise: in place of W.noise; joint: plans both characters together; predict: expects Protect;
+// switching: switches out by choice.
+export const LEVELS = {
+  easy: { name: 'Easy', slip: 0.5, noise: 0.8, joint: false, predict: false, switching: false },
+  normal: { name: 'Normal', slip: 0.2, noise: 0.4, joint: true, predict: false, switching: true },
+  hard: { name: 'Hard', slip: 0, noise: W.noise, joint: true, predict: true, switching: true },
+};
+
 const avgHits = (fx, ab) => !fx.hits ? 1 : ab.skillLink ? fx.hits[1] : fx.hits[0] === 2 && fx.hits[1] === 5 ? 3.1 : (fx.hits[0] + fx.hits[1]) / 2;
 
 function immune(api, u, mv, t) {
@@ -377,10 +388,10 @@ export function options(B, m, api, quiet = false) {
     return [{ type: 'move', slot: Math.max(0, i), score: 0 }];
   }
   const foes = api.foesOf(m);
-  const list = [];
+  const list = [], L = LEVELS[m.side.skill], noise = L ? L.noise : W.noise;
   let tInfo = null;
-  const consider = (act, score) => { list.push(quiet ? { ...act, score } : { ...act, score: score * (1 - W.noise / 2 + r() * W.noise) + r() }); };
-  const pred = !quiet && B.duos && api.cache ? predict(B, m.side, api) : null;
+  const consider = (act, score) => { list.push(quiet ? { ...act, score } : { ...act, score: score * (1 - noise / 2 + r() * noise) + r() }); };
+  const pred = !quiet && B.duos && api.cache && (!L || L.predict) ? predict(B, m.side, api) : null;
   // an attack into a foe expected to Protect is mostly wasted
   const guard = (mv, f, v) => v > 0 && pred?.get(f)?.protect && !throughProtect(api, m, mv) ? v * (1 - W.predictProtect) : v;
   m.moves.forEach((mv, i) => {
@@ -406,7 +417,7 @@ export function options(B, m, api, quiet = false) {
   }
   // switching, scored on the moves' scale (gap #8): the bench character that does best here, and what it's worth
   const bench = api.bench(m.side);
-  if (!quiet && bench.length && foes.length && api.canSwitch(m) && m.t.turnsIn >= 1) {
+  if (!quiet && (!L || L.switching) && bench.length && foes.length && api.canSwitch(m) && m.t.turnsIn >= 1) {
     const stay = slotParts(api, m, foes, pred);
     let pick = null, pv = -Infinity;
     for (const b of bench) { const v = switchValue(stay, slotParts(api, b, foes, pred)); if (v > pv) { pv = v; pick = b; } }
@@ -414,6 +425,7 @@ export function options(B, m, api, quiet = false) {
     consider({ type: 'switch', to: pick }, pv - W.switchCost + (doomed ? 200 : 0));
   }
   list.sort((x, y) => y.score - x.score);
+  if (L?.slip && !quiet && list[1]?.score > 0 && r() < L.slip) list.shift();
   return list;
 }
 
@@ -484,7 +496,7 @@ export function chooseAction(B, m, api) {
   const P = m.side.jointPlan;
   if (P && P.turn === B.turn && P.acts.has(m)) return P.acts.get(m);
   const team = api.actives(m.side);
-  if (team.length < 2) return options(B, m, api)[0];
+  if (team.length < 2 || LEVELS[m.side.skill]?.joint === false) return options(B, m, api)[0];
   const [L1, L2] = team.map(x => options(B, x, api).slice(0, JOINT));
   let best = null, bv = -Infinity;
   for (const a1 of L1) for (const a2 of L2) {
