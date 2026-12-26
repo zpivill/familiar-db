@@ -13019,7 +13019,7 @@
         "image": "images/shinra-mvqsk485.png",
         "level": 55,
         "stats": {
-          "vit": 80,
+          "vit": 100,
           "pow": 120,
           "grd": 75,
           "ene": 95,
@@ -20752,11 +20752,11 @@
         ],
         "image": "",
         "stats": {
-          "vit": 110,
+          "vit": 100,
           "pow": 120,
           "grd": 110,
           "ene": 130,
-          "wil": 130,
+          "wil": 115,
           "spe": 80
         },
         "signature": "kurohitsugi",
@@ -21129,7 +21129,7 @@
         "image": "",
         "stats": {
           "vit": 150,
-          "pow": 150,
+          "pow": 140,
           "grd": 110,
           "ene": 90,
           "wil": 100,
@@ -21188,7 +21188,7 @@
       },
       {
         "name": "Pops",
-        "text": "When an ally is knocked out, his Power rises by 2.",
+        "text": "When an ally is knocked out, his Power rises by 1.",
         "like": "ally-faint boost"
       },
       {
@@ -21690,7 +21690,7 @@
           },
           {
             "lv": 35,
-            "move": "recover",
+            "move": "recover-quarter",
             "as": "Reshape Body"
           },
           {

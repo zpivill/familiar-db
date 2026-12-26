@@ -388,6 +388,14 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(m.fx.followMe && m.fx.noRepeat && m.pp === 5 && JSON.stringify(m.fx.boosts.map(b => [b.who, b.stats])) === '[["self",{"grd":1}]]', 'Decoy draws every move, raises only Guard by 1 and can\'t repeat');
   ok(ent('darkness').stats.vit === 70, 'Darkness has Vitality 70');
 }
+// Aizen, Whitebeard, Mahito and Shinra (r, 2026-12-26).
+{
+  const z = ent('aizen').stats, w = ent('whitebeard'), h = ent('mahito'), pops = w.abilities.find(a => a.name === 'Pops').ab;
+  ok(z.vit === 100 && z.wil === 115, 'Aizen has Vitality 100, Will 115');
+  ok(w.stats.pow === 140 && pops.allyFaint[0].stats.pow === 1, 'Whitebeard has Power 140 and Pops gives +1');
+  ok(h.learn.some(l => l.id === 'recover-quarter') && !h.learn.some(l => l.id === 'recover') && data.moves.get('recover-quarter').fx.heal === 0.25 && data.moves.get('recover').fx.heal === 0.5, 'only Mahito heals 1/4 with his Recover');
+  ok(ent('shinra/3').stats.vit === 100, 'final Shinra has Vitality 100');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 { // A 'pass' choice spends the turn: the foe still acts, the passer does nothing.
