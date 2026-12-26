@@ -386,6 +386,7 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
 {
   const m = data.moves.get('decoy');
   ok(m.fx.followMe && m.fx.noRepeat && m.pp === 5 && JSON.stringify(m.fx.boosts.map(b => [b.who, b.stats])) === '[["self",{"grd":1}]]', 'Decoy draws every move, raises only Guard by 1 and can\'t repeat');
+  ok(ent('darkness').stats.vit === 70, 'Darkness has Vitality 70');
 }
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
