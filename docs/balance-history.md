@@ -1062,3 +1062,16 @@ Hard that knows part of the foe's build against Hard that guesses all of it, com
 | everything, moves too | 9,644 | 53.3 / 41.9 | +11.4 |
 
 **Decided by r (2026-12-26):** Easy, Normal and Hard keep predicting everything; Expert knows the player's item, ability and stats, and still predicts the moves. Expert's own gain from it isn't measured well (24 of 28 won knowing them, 13 of 20 guessing: too few).
+
+### The four levels against the older AIs (2026-12-26)
+
+Competitive doubles mirror matches at Vitality x3, won / lost %. The levels know what they do on the Play page (Expert: item, ability and stats; the others guess); the older AIs see every build, as they always did. Easy to Hard: seeds 31-34, 1,682 battles a cell (±2.4). Expert: seeds 41-44, 102 battles a cell (±8-9).
+
+| level | v1 (29 Oct) | v2 (29 Oct, tuned) | v3 (31 Oct) | full AI before the levels |
+|---|---|---|---|---|
+| Easy | 35.3 / 60.0 | 26.9 / 67.5 | 29.4 / 65.5 | 24.4 / 71.0 |
+| Normal | 45.4 / 49.1 | 39.2 / 55.1 | 40.7 / 53.5 | 35.6 / 58.1 |
+| Hard | 52.1 / 42.4 | 49.0 / 46.3 | 48.3 / 46.3 | 40.2 / 54.3 |
+| Expert | 80.4 / 12.7 | 64.7 / 27.5 | 67.6 / 23.5 | 72.5 / 15.7 |
+
+Expert beats every older AI without seeing the moves. Hard is about level with v2 and v3 and loses to the full AI, because it guesses builds the others see.
