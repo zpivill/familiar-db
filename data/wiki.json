@@ -17,6 +17,10 @@
             {
               "t": "2026-12-23",
               "n": "Current work: the core loop. The opening of a wild battle on the coast road is approved (r, 23 Dec: the first shippable version, only small fixes from here) and is the template for trainer battles. Code: familiar-game PR #48, which holds #44 and #47 too, docs/WILD-BATTLE.md there. Next: the other to-dos for VS1, the bind among them. Before any publishing the new clips need an upload, and that needs r's yes. Never tested: a real phone, a gamepad, touch. Open from before: where each Move Thread is found, Swords Dance and the Move Reminder (docs/TM-HM.md, section 7); the townsfolk lines in City 1 (drafts for r); the rule that a Fray's shape stays the same everywhere (a proposal); the lighting and colour pass; the ice rooms, which are broken and get fixed with the City 1 build."
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Threads: the 16 kinds and their pictures are settled, only Plain is in the game. Open: the name clash of Lantern, odds and prices (Java), whether evolved familiars appear in the wild (Finale needs them) and a shared night the server knows (Lantern needs it)."
             }
           ]
         },
@@ -1083,6 +1087,21 @@
               "t": "2026-12-23",
               "n": "Battle pace: first who acts, then which move and a feeling for how good it is, then the hit, and the health drains. Texts stay long enough to read. The health plates stay in the corners, clearer than before (r: the slow battle is great).",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Threads: the full set of 16 and their looks, each a sword guard wound with Thread (r). Better odds: Plain, Silk, Royal, Red. Right moment: Quickdraw (your first turn), Long (every turn the battle lasts), Lantern (night and dark places), Plot Armor (the closer you are to losing). Right familiar: Echo (someone you already have), Dyed (shares a type with yours), Prologue (can still evolve), Finale (already evolved). Our own: Reunion (someone from the same anime is on your team), Kind (full health counts as hurt), Homing (flies back if it does not hold), Keepsake (saves a photo of the bind). They never change how good the caught copy is. (Two readings: Binding row.)",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "Red always holds and only comes after the main story, because until then everyone's Threads are weak. Odds, prices and where each Thread is found are Java's.",
+              "s": "proposal"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "The Lantern Thread needs another name or the Lantern Field Skill does: they are two different things.",
+              "s": "open"
             },
             {
               "t": "2026-12-23",
