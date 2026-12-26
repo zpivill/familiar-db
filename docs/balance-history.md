@@ -1012,3 +1012,23 @@ Blackbeard (legendary) was 38% picked. Same method as Homura (re-fit 2 fits on P
 
 - None helps. The fits mostly keep Yami Yami, so ability buffs to Darkness or Gura Gura barely get used. His limit is staying alive (Guard 85, Will 85, Speed 85).
 - Not adopted.
+
+### Roster baseline with Move Threads (2026-12-26)
+
+All decided changes in (Vitality x3, Lelouch L3, Pain, Aizen, Poseidon, Homura, Zebra) plus Move Threads. The 173 forms that can learn a Move Thread were re-fitted (2 fits, chains 161-163 / 164-166, `--per=2000`), then plain 300k on 4 seeds. No control re-fit was run, so a change under about 5 points can be re-fit noise. Homura, Yhwach and Light Yagami lost 4-9 points with their new builds and keep their old entries (plan step 1). Every form's picked win rate: `docs/picked-winrates-2026-12-26.json`.
+
+| | old books | final |
+|---|---|---|
+| Arima | 42.1 | 51.0 (Swords Dance in both fits, 0.70 one-shots) |
+| Black Frieza | 54.0 | 62.4 (no Move Thread used: Nasty Plot now in both fits, 0.91 one-shots) |
+| Six Paths Sage Naruto | 61.2 | 66.9 (no Move Thread used) |
+| Kurama Mode Naruto | 47.3 | 52.8 (no Move Thread used) |
+| Homura | 48.4 | 48.3 |
+| Hogyoku Aizen / Pain / Poseidon | 71.2 / 67.3 / 58.9 | 72.2 / 68.9 / 57.4 |
+
+- Nobody else moved 5 or more. First hit on a full-HP foe KOs it: 13.4%. 10.6 turns per battle.
+- Move Threads are used in 53 (fit A) and 39 (fit B) of the 173 fits' moves; Close Combat 11, Protect 7-8, Will-O-Wisp 4-6.
+- Arima is the only big move that comes from a Move Thread. Frieza's and Naruto's come from better-fitted builds of their own moves.
+- Weakest legendaries: Pucci 36.9, Blackbeard 37.4, Muzan 47.5, Homura 48.3.
+- Tier medians: legendary 54.3, mythical 43.0, pseudo 46.7, post-mid 52.4, mid 47.6, pre-mid 43.2, starter 43.4, first-route 38.1.
+- `engine/books/best-builds-avg.md` is not regenerated yet.
