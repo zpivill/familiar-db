@@ -1,6 +1,7 @@
 // Checks of single rules: node sim/test/mechanics.mjs  (exits non-zero on a failure)
 import fs from 'fs';
 import { prepare, runBattle, rng } from '../battle.js';
+import { options, chooseAction, beliefsFor } from '../ai.js';
 import { typeEff, RULES, battleStat, natureMult } from '../rules.js';
 import { trainTeam, cleanStat } from '../builds.js';
 import { makeBuild, runBatch, watchBattle, ladderTeams, teamKey, mergeStats, emptyStats } from '../batch.js';
@@ -343,6 +344,60 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   } });
   ok(seen[0] === 'None' && seen[1] === 'Fire Dragon Slayer', 'Hidden builds: an ability shows once it absorbs a hit', seen.join(' > '));
 }
+
+// Difficulty levels (ai.js LEVELS): Hard is the full AI, Medium sometimes misses its best move.
+{
+  const team = ids => ids.map(id => { const e = data.entrants.find(x => x.cid === id && x.final); return build(e.key, e.learn.slice(-4).map(l => l.id)); });
+  const teams = () => [team(['natsu', 'zebra', 'kaido', 'todoroki']), team(['goku', 'giyu', 'levi', 'dio'])];
+  const play = (skill, seed) => runBattle(data, teams(), { rng: rng(seed), format: 'duos', log: true, turnCap: 50, skill }).log.join('|');
+  ok([1, 2, 3].every(s => play(undefined, s) === play(['hard', 'hard'], s)), 'Levels: without its look-ahead, Hard plays exactly like the full AI');
+  const act = skill => { let miss = 0; for (let s = 1; s <= 60; s++) runBattle(data, teams(), { rng: rng(s), turnCap: 3, skill: [skill, null], decide: (kind, B, m) => {
+    if (kind !== 'action' || m.side.i !== 0) return null;
+    const best = options(B, m, B.api, true)[0], got = chooseAction(B, m, B.api);
+    if (got.type !== 'switch' && best.slot !== got.slot) miss++;
+    return got;
+  } }); return miss; };
+  const medium = act('medium'), hard = act('hard');
+  ok(medium > hard * 1.2, 'Levels: Medium misses its best move more often than Hard', JSON.stringify({ medium, hard }));
+}
+
+// The AI only knows what the wiki shows until it sees more: with the same characters but other moves and items on your
+// side, its first turn is the same, for Hard and for Expert (which plays the next turns out). Seeing them, it would differ.
+{
+  const opts = { level: 50, learnLevel: 100, format: 'comp', movesets: 'random' };
+  const pool = data.entrants.filter(e => e.final && e.sig && !['legendary', 'mythical'].includes(e.rarity));
+  const side = (es, r) => trainTeam(data, es.map(e => makeBuild(data, e, r, opts)), r, { training: 'ai', items: 'ai' });
+  const first = (n, luck, expert, seen) => {
+    const pick = rng(n), es = [];
+    while (es.length < 8) { const e = pick.pick(pool); if (!es.some(x => x.cid === e.cid)) es.push(e); }
+    const you = es.slice(0, 4), foes = side(es.slice(4), rng(n + 1)), ability = e => e.abilities[0];
+    // your real builds change with luck; the abilities stay, since entry effects show at once
+    const yours = side(you, rng(luck)).map(b => ({ ...b, ability: ability(b.e) })), known = side(you, rng(7)).map(b => ({ ...b, ability: ability(b.e) }));
+    let got = '';
+    const bo = { rng: rng(n + 2), format: 'duos', level: 50, turnCap: 1, ...(seen ? {} : { beliefs: [null, known] }) };
+    if (expert) playSearch(data, [yours, foes], bo, 1, BOTS.greedy, { turns: 2, iters: 32, onPlan: (B, s, acts) => { got += JSON.stringify([...acts]); } });
+    else runBattle(data, [yours, foes], { ...bo, decide: (kind, B, x) => {
+      if (kind !== 'action') return null;
+      if (x.side.i === 0) return { type: 'move', slot: 0, target: B.api.foesOf(x)[0] };
+      const a = chooseAction(B, x, B.api); got += `${a.type} ${a.slot} ${a.target?.name || a.to?.name}; `; return a;
+    } });
+    return got;
+  };
+  // Hard is told a guess; Expert the real item and ability with guessed moves and stats
+  {
+    const es = pool.slice(0, 4), real = side(es, rng(101)), guess = side(es, rng(7));
+    const x = beliefsFor('expert', real, guess);
+    ok(['medium', 'hard'].every(l => beliefsFor(l, real, guess) === guess), 'Medium and Hard only get the guess');
+    ok(x.every((b, i) => b.item === real[i].item && b.ability === real[i].ability && b.evs === guess[i].evs && b.nature === guess[i].nature && b.ivs === guess[i].ivs && b.moves === guess[i].moves), 'Expert knows the item and ability but guesses the moves and stats');
+  }
+  for (const expert of [false, true]) {
+    const N = expert ? 6 : 20, differs = seen => Array.from({ length: N }, (_, n) => first(n + 1, 101, expert, seen) !== first(n + 1, 202, expert, seen)).filter(Boolean).length;
+    const hidden = differs(false), open = differs(true);
+    ok(hidden === 0 && open > 0, `The AI's first turn doesn't depend on your hidden moves and items (${expert ? '2-turn look-ahead' : 'Hard'}, builds guessed)`, `changed in ${hidden} of ${N}; seeing them, ${open} of ${N}`);
+    if (process.env.V) console.log(hidden, open, N);
+  }
+}
+
 
 // Zero Requiem (r, 2026-12-09, option L3): only Demon Emperor Lelouch has it, and it boosts only the ally beside him.
 {

@@ -709,6 +709,281 @@ Same setup as above, on data with the Thunder Noise fix. Giyu was re-fitted for 
 - **G2 does little for Giyu:** only 1 of 2 fits picks Water Hashira (Demon Slayer Mark is about as good). The +9.5 under search is under the noise floor (one seed at 50, the others 25-35), the fast AI goes the other way, and Giyu was in only 1 of the 8 Water teams, so it isn't his doing.
 - **Together with the first pass:** 1.5x fields, a second setter and a better Water attacker all leave Water field where it was. The one member every Water team must bring and pick is Juvia (430 total, the only setter, forced to Rain Woman), so a stronger setter is the lever left untested.
 
+## Roster scan: strongest and weakest for tier (2026-11-15), nothing changed in data
+
+Rust sim, comp, bring 8, Vitality x3, every form, the 4 averaged books (`engine/books/book-fit1..4.json`, not the refreshed ones). Zebra, All Might, Giyu, Juvia, Rudeus and Water field were left out of the options (handled in the passes above).
+
+**Setup**
+
+- **Baseline:** plain 300k batches on seeds 1-2 and 12 meta chains (200k, archetype rounds, seeds 31-42). Repeated on fresh seeds (plain 3-4, chains 51-54): every picked rate below came back within 0.5 points.
+- **"Picked"** = win rate when the draft picked the character (`stats.bring`, pw / p), pooled over 2 plain seeds, about 20-36k picks each. **Meta teams** = the 6 non-archetype teams each chain ends with.
+- **Options** were applied to a scratch copy (data/, sim/, the built binary). The changed character was re-fitted (2 fits, seeds 101 / 102, chains 31-33 / 34-36, `--per=2000`; fit A goes into books 1-2, fit B into 3-4), then 2 plain batches. Each option is compared with a **control re-fit on unchanged data done the same way** (same seeds, same characters taken out of the books first). Several characters' options shared one plain run ("round"), one option per character; two given characters meet in under 1% of battles. The leading options then ran alone on 8 chains (seeds 35-42) with the round's fits.
+- Zero Requiem variants that the text patterns can't express used a throwaway engine switch (not in the repo), checked to give identical results to the repo binary when off. Homura's two options need `(?:his|her)` / `(?:he|she)` in two patterns of `sim/compile.js` (lines for "Once per battle, on his first turn" and "The first time he is knocked out"); done in the scratch copy only.
+
+**How steady the numbers are**
+
+- Picked rate across battle seeds: about ±0.5.
+- **Re-fitting alone can move a character far more than the 3 points noted before.** Three control re-fits of Pain gave 71.2, 83.6 and 82.6 (books: 78.3). The difference is whether a fit takes Calm Mind (both fits with it: 83; one without: 71). Frieza went 42.6 (books), 50.9, 42.3 and is 51.9 with no books at all; Arima 40.5 (books), 42.9, 46.2, and 46.8 with no books. So Frieza's and part of Arima's weakness comes from their book builds, not the characters.
+- **Meta-team counts are not steady, except Lelouch's.** With only other characters re-fitted, 8-chain counts moved Ayanokoji 20 to 2, Goku 28 to 14 to 11, All Might 9 to 23. On the same chain seeds as the 2026-11-07 pass All Might is on 7 of 72 teams here against 16 there (only the Thunder Noise fix differs). Read counts as always / often / rarely.
+
+**Baseline by tier** (final forms, gags left out of the medians; rank of 257)
+
+| tier | usual total | median picked | median rank |
+|---|---|---|---|
+| first-route | 320 | 38.6 | 235 |
+| pre-mid | 430 | 44.2 | 158 |
+| mid | 505 | 48.5 | 114 |
+| post-mid | 550 | 53.5 | 53 |
+| pseudo | 600 | 60.1 | 16 |
+| mythical | 600 | 44.7 | 154 |
+| legendary | 660 | 53.2 | 56 |
+
+Tiers are in order except mythicals (below mid) and legendaries (level with post-mid, spread from 39 to 78).
+
+**Strongest for tier**
+
+| character | tier | picked (rank) | vs tier median | meta teams of 72 |
+|---|---|---|---|---|
+| Demon Emperor Lelouch | pseudo | 86.1 (1) | +26 | 71 (always) |
+| Pain | legendary | 78.3 (2) | +25 | 40 (often) |
+| Aizen | legendary | 74.3 (3) | +21 | 2 (Pain holds the legendary slot) |
+| Ultra Instinct Goku | pseudo | 69.7 (4) | +10 | 41 (often) |
+| Zero (Lelouch form 2, 435 total) | pseudo | 69.5 (5) | | 0 |
+| Final Arc Gintoki | pseudo | 67.0 (6) | +7 | 0 |
+| Shadow Monarch Jin-woo | pseudo | 63.6 (10) | +3.5 | 28 (often) |
+| White Room Ayanokoji | starter | 57.9 (28) | +4 | 30 (often) |
+| Mahito | mythical | 57.9 (27) | +13 | 0 |
+
+- **Kaido: 53.6%, rank 56, exactly the legendary median, on 1 of 72 meta teams** (and 1 of 24 on fresh seeds). **Pain: rank 2, on 40 of 72.** So the sim agrees with r about Pain and disagrees about Kaido. Kaido wins 53.5% when he leads (95% of his games) and 63.5% when he doesn't, and the books give him Drunk or Thunder Bagua more than Strongest Creature, so the sim may simply not play him the way r does. Treat it as "sim and r disagree", not "Kaido is fine".
+- Lelouch lasts 2.2 turns per game and faints in 85% of them: being knocked out is the plan. The "when an ally faints" abilities ride on him (Ayanokoji's Pawns, Mikasa's The Scarf: 30 and 15 of 72 teams).
+- Cosmic characters sit +6.5 over their tier medians on average (n = 11), but only +2.0 once Pain, Aizen and Goku are left out, so this is not shown to be a type-chart effect. Time characters sit lowest (-2.7, n = 14).
+
+**Weakest for tier**
+
+| character | tier | picked (rank) | vs tier median | no books |
+|---|---|---|---|---|
+| Blackbeard | legendary | 38.9 (230) | -14 | 38.0 |
+| Pucci | legendary | 39.0 (228) | -14 | 40.8 |
+| Homura | legendary | 39.4 (226) | -14 | 37.6 |
+| Arima | legendary | 40.5 (215) | -13 | 46.8 |
+| Frieza | legendary | 42.6 (189) | -11 | 51.9 (book artifact) |
+| Shinra, Bansho Man | pseudo | 51.7 (78) | -8.5 | 54.1 |
+| Shinji | post-mid | 45.4 (150) | -8 | 46.6 |
+| Toga / Hanako-kun | mythical | 37.8 / 39.1 | -7 / -6 | 40.3 / 42.0 |
+| Takemichi / Nanami | mid | 40.8 / 42.5 | -8 / -6 | |
+
+- **A draft effect sits under the weak legendaries.** Legendaries open 87% of their games. Blackbeard wins 35.1% when he leads and 49.7% when he doesn't; Pucci 36.8 / 48.9, Homura 34.7 / 49.0, Arima 37.1 / 47.9. Attackers in general do 10-15 points worse leading (All Might 61.6 / 70.1, Kaido 53.5 / 63.5); setup walls do better (Pain 78.3 / 74.3, Aizen 74.5 / 66.2). They last about 3 turns (Kaido 6.5, Pain 10.5). Part of this may be selection (a legendary stays back when the team has stronger openers), so it needs a draft test before any buff: see "Next".
+
+**Options tested, strongest** (picked, 2 plain seeds; control = re-fit on unchanged data)
+
+| option | canon | picked (rank) | 8 chains, alone |
+|---|---|---|---|
+| **Lelouch** control | | 85.7 (1); Zero 70.1 | on 46 of 48 teams |
+| L1: Zero Requiem becomes "When he faints, the ally that replaces him gets +1 Power and +1 Energy." (Mumen Rider's existing text) | Suzaku takes up the mask of Zero | 58.4 (29); Zero 45.6 | 58.0, on 0 of 48. No character on more than 25 of 48 |
+| L2: only the ally on the field gets +1 Power and Energy, only foes on the field get -1 Power and Energy; forms 1-2 lose Zero Requiem | the plan is the Emperor's, at the parade, in front of those present | 61.7 (15); Zero 44.9 | 61.6, on 11 of 48. Top: Dio 26 |
+| ally on the field +1 all stats, no drop for foes | | 66.1 (7) | |
+| every ally +1 Power and Energy, foes -1 Power and Energy | | 70.4 (3) | |
+| ally on the field +1 all, foes on the field -1 all (as on 2026-10-30) | | 75.3 (1) | |
+| **Pain** control | | 82.6 (2) | on 33 of 48 |
+| no Human Path (Calm Mind) | Human Path reads and pulls out souls, it isn't a self-boost | 72.9 (2) | |
+| Shinra Tensei: "The user must rest on the next turn." | the technique's recharge interval (5 seconds; much longer after the village-sized one) | 79.4 | |
+| Shinra Tensei power 140 to 110 | | 80.1 | |
+| P1: no Calm Mind + Shinra Tensei rests | | 69.7 (2) | 67.8 (5), on 22 of 48 |
+| no Calm Mind + power 110 | | 71.3 | |
+| **Aizen** control | | 80.6 (3) | on 2 of 48 |
+| no Thinking Ahead (Calm Mind) | | 70.8 (4) | |
+| Kurohitsugi charges a turn | the full incantation | 74.3 | |
+| Kurohitsugi power 140 to 120 | | 79.5 | |
+| both of the first two | | 65.6 (8) | |
+| **Ultra Instinct Goku** control | | 69.9 (5) | on 11 of 48 |
+| Silver Dragon Flash without priority | | 68.8 | |
+| Silver Dragon Flash power 110 to 90 | | 70.9 | |
+| no Weighted Training (Bulk Up) on form 3 | | 66.2 | |
+| stats 620 to 600 (Power and Speed 125 to 115) | pseudos are 600 | 66.6 | |
+| G1: no priority + no Bulk Up | | 61.9 (14) | 61.3 (16), on 5 of 48 |
+| **Jin-woo** control | | 65.7 (7) | on 23 of 48 |
+| no Shadow Army (entry decoy) | | 59.5 (20) | 57.8 (27), on 4 of 48 |
+| decoy 1/4 to 1/8 of his Vitality | | 67.9 | |
+| Arise: Shadow Army power 140 to 120 | | 64.5 | |
+| no Level Up (Swords Dance) on form 3 | | 67.2 | |
+| **All together:** L2 + P1 + Aizen without Calm Mind + G1 + Jin-woo without the decoy | | Lelouch 62.1 (14), Pain 68.7 (3), Aizen 72.3 (1), Goku 62.8 (13), Jin-woo 59.3 (26) | most common: Goku 28, Tsuna 28, All Might 22, Asta 22, Pain 18, Eren 17, Denji 15; Aizen 11, Kaido 6, Lelouch 0 |
+
+**Options tested, weakest** (control re-fit: Blackbeard 38.0, Pucci 38.0, Homura 36.8, Arima 43.8, Shinra 51.6)
+
+| option | canon | picked |
+|---|---|---|
+| Homura H1: Time Stop Shield becomes "Once per battle, on her first turn, foes can't move." (Dio's The World) | she stops time with her shield | 47.6; 48.7 in the chain run (rank 113) |
+| Homura H2: Repeated Time becomes "The first time she is knocked out, she comes back with half her max Vitality." (Obito's Izanagi) | she rewinds the month every time she fails | 45.1 |
+| Homura with both abilities available | | 46.5 |
+| Pucci Pu1: Made in Heaven adds "His moves do 1.3x against a target that hasn't moved yet." | in accelerated time nobody else can react | 44.0 (forced; the fits didn't pick it over Whitesnake) |
+| Pucci Pu2: the same at 1.5x | | 52.7; 52.4 in the chain run (rank 66) |
+| Shinra S1: Speed 150 to 130, Vitality 80 to 90, Guard 75 to 85 | the Bansho Man is a god, not a glass sprinter | 53.0 |
+| Shinra, Speed 150 to 120, Vitality 95, Guard 85, Will 85 | | 51.9 |
+| Shinra S2: Universe Creation is Physical (he has Power 120, Energy 95) | | 56.5; 56.1 in the chain run (rank 37) |
+| Arima: Undefeated also "His stats can't be lowered by others." | never put on the back foot | 44.8 (forced) |
+| Arima: IXA Shield also "His physical moves do 1.2x and have a 10% chance to Stun." (Kaido's Thunder Bagua text) | Narukami | 47.8 (forced) |
+| Blackbeard: Guard 90 to 105, Will 85 to 100 | "his body is atypical" | 38.9 |
+| Blackbeard: Yami Yami also "His Earth moves hit all foes." | two Devil Fruits at once | 37.2 |
+| Blackbeard: both / Speed 85 to 110 / no Kurouzu (Super Fang) | | 41.0 / 39.9 / 40.5 |
+
+**What it shows**
+
+- **Lelouch is the one clear outlier, and Zero Requiem is all of it.** The lever is who gets the boost: every living teammate including the bench, in all five stats. Any version that reaches only one ally lands him between rank 7 and 29. L1 takes him out of the meta and spreads it (the most common character drops from 46 of 48 teams to 25); L2 keeps him a top-15 pseudo. Either also fixes Zero (a 435-total form at rank 5). Ayanokoji and Mikasa keep the same picked rate either way (58-59, 53), so their meta share was Lelouch's, not their own.
+- **Pain is a Calm Mind + Recover wall with one weakness.** Without Calm Mind he is about 70-73 in five separate runs (72.9, 69.7, 71.3, 67.8, 68.7; 64.5 on 2026-10-30) against 83 with it, which is also why control fits swing between 71 and 84. Nothing on Shinra Tensei moves him by itself. Even at 68 he keeps about half the legendary slots.
+- **Aizen is the same shell** and waits behind Pain: when Pain is cut and Aizen isn't (the all-together run kept Aizen's Kurohitsugi), Aizen becomes rank 1 and takes 11 of 48 teams. Decide them together.
+- **Goku's edge is priority on a 110-power signature plus Bulk Up, and needs both removed to move** (8 points; each alone 1-4).
+- **Jin-woo's edge is the free decoy on entry**, whatever its size. He is only 3.5-5 points over the pseudo median.
+- **After all five, nobody is on more than 28 of 48 teams** and Kaido appears on 6.
+- **Homura and Pucci respond to one canon ability each** (+11 and +15, to about mid-pack for a legendary). Shinra gains about 5 from a physical signature.
+- **Blackbeard doesn't respond to anything tried** (+30 bulk, +25 Speed, spread Earth moves, no Super Fang: all within 3 points), and **Arima** gains 1-4. With the lead split above, their problem looks like how the draft and AI use them rather than their sheets.
+
+**What is noise**
+
+- Any meta-team count difference under about 2x, and every single-run count for Ayanokoji, Mikasa, All Might, Goku and Jin-woo.
+- Differences under about 3 points between options (Blackbeard's and Arima's whole tables; Shinra S1; Goku's and Jin-woo's single changes).
+- Pain's and Aizen's single options were each run once against one control; what repeats is the Calm Mind split, not the exact size of each row.
+- Options sharing a round were not isolated from each other; the strong rows with a chain column were (Homura H1, Pucci Pu2 and Shinra S2 shared one chain run), and agree within 1 point for Lelouch, Pucci, Shinra and Homura, 2 for Pain and Jin-woo.
+
+**What Pokémon doubles balance suggests for Familiar** (from memory of VGC, not checked against current usage data; hypotheses only)
+
+- **Restricted legendaries are strong through stats and one defining ability, not through setup + recovery + a near-unresisted spread nuke at once.** Calm Mind + Recover on a 660-total single-weakness body (Pain, Aizen) is the pattern VGC keeps in check with Taunt, Encore, Haze, phazing and critical hits, and by battles that end in about 8 turns. Familiar's Vitality x3 makes battles 11 turns, which pays setup and healing more than Pokémon does.
+- **No Pokémon ability boosts a whole team on fainting.** The nearest are one-ally or copy effects (Receiver, Costar, a +1 to the partner). L1 and L2 are that size.
+- **Priority is capped by power:** Extreme Speed is 80 at +2, most +1 moves are 40, Sucker Punch 70 with a condition. A 110-power +1 signature (Goku) or 120 that also goes through Protect (Homura) is far outside that; Homura only stays weak because the rest of her sheet is.
+- **A free Substitute on entry** has no Pokémon equal either; Substitute costs a turn and 25% Vitality.
+- **Weather teams work because the setter has real stats, the boost is 1.5x and it weakens the opposing type, and abusers double their Speed.** Familiar's fields are 1.3x, 5 turns, with no Speed ability that fires (Loch Dweller has no rain) and a 430-total Water setter. This matches the 2026-11-07 Water field finding.
+- **Trick Room setters are slow and bulky** (Porygon2, Dusclops, Hatterene); Familiar's are fast (Shinra 150, Homura 140, Dio 120), as section 12 of BALANCE.md already notes.
+- **Healthy usage:** in VGC the most used Pokémon sits on roughly 40-60% of teams and 2-3 restricteds share the slot. Lelouch on 71 of 72 is beyond anything a format keeps; Pain on about half the legendary slots is the top of the normal range.
+
+**Next (tooling, no character change)**
+
+- Test the opener rule: let the draft choose openers by matchup without preferring the legendary, and see whether Blackbeard, Pucci, Homura and Arima recover toward 45-49% with no data change. Needs the same change in `sim/draft.js` and `engine/src/draft.rs`, and parity.
+- Re-check Lelouch, Pain and the weak legendaries once on the refreshed books.
+- Not done here: search-AI checks of any option, and the other session's requests to re-test All Might's ally boost, fields at 1.5x and the Juvia options on fresh seeds.
+
+## Roster scan re-checked on the refreshed books; Lelouch and Pain/Aizen options (2026-12-09), nothing changed in data
+
+Same setup as the roster scan above, but on the **refreshed build books** (branch `claude/brave-hopper-8k4ufi`, commit 75edf16, "Build book refresh (2026-11-16)"), on the same data and sim code. New baseline: plain 300k on seeds 1-4, 12 meta chains (seeds 31-42). The re-fits for options used these new chains (31-33 for fit A, 34-36 for fit B). Each option: 2 fits of the changed characters, 2 plain batches (seeds 1-2) and 8 chains (35-42), compared with a control re-fit done the same way on unchanged data.
+
+**1. Main claims on the new books** (picked; seeds 1-2 vs seeds 3-4, so each number is repeated)
+
+| character | old books | new books, seeds 1-2 | seeds 3-4 | meta teams of 72 | claim |
+|---|---|---|---|---|---|
+| Demon Emperor Lelouch | 86.1 (1) | 83.8 (1) | 83.6 (1) | 72 (always) | **holds**: the one clear outlier |
+| Aizen | 74.3 (3) | 77.5 (2) | 77.1 (2) | 1 (rarely) | holds; now rank 2 |
+| Pain | 78.3 (2) | 73.0 (3) | 72.9 (3) | 36 (often) | holds, smaller; all 4 books now take Calm Mind |
+| Ultra Instinct Goku | 69.7 (4) | 65.8 (7) | 66.1 (6) | 21 (often) | smaller lead (+6 over pseudo median 59.9) |
+| Shadow Monarch Jin-woo | 63.6 (10) | 65.3 (8) | 65.5 (8) | 39 (often) | holds (+5.5) |
+| Kaido | 53.6 (56) | 59.5 (22) | 59.3 (22) | 1 (rarely) | **changed**: now +5.4 over the legendary median (54.0), 8th of 28 legendaries, but still almost never on a meta team. Every book now takes Thunder Bagua. Sim and r still disagree on how often top teams use him |
+| Black Frieza | 42.6 (189) | 53.2 (63) | 53.2 (61) | | was a book artifact, now at the median |
+| Blackbeard / Pucci / Homura / Arima | 38.9 / 39.0 / 39.4 / 40.5 | 38.0 / 39.1 / 37.3 / 42.0 | 38.5 / 39.5 / 36.9 / 42.3 | 0 | still the 4 weakest legendaries (the opener-rule test is in the other session) |
+
+Goku's and Jin-woo's options were not re-run on the new books.
+
+**2. Lelouch: options for Zero Requiem** (canon: he plans his own death so the world unites behind Zero, and Suzaku takes up the mask)
+
+| option | text | Demon Emperor picked (rank), seed 1 / seed 2 | Zero (form 2) | meta teams of 48 |
+|---|---|---|---|---|
+| control re-fit | "When he is knocked out, all allies' stats rise by 1 and all foes' stats drop by 1." | 84.6 (1): 84.4 / 84.9 | 69.0 (4) | 47 |
+| **L1** | "When he faints, the ally that replaces him gets +1 Power and +1 Energy." (Mumen Rider's existing text; Suzaku steps in as Zero) | 56.0 (37): 56.1 / 55.8 | 44.9 | 0 |
+| **L2** | only the ally on the field gets +1 Power and Energy and only foes on the field get -1 Power and Energy; forms 1 and 2 lose Zero Requiem (the plan is the Emperor's, at the parade, in front of those present) | 60.6 (19): 60.4 / 60.7 | 43.8 | 9 |
+| **L3** | only the ally on the field gets +1 to all stats, no drop for foes; forms 1 and 2 lose it | 64.0 (10): 64.1 / 64.0 | 43.4 | 15 |
+
+- All three end Lelouch's lock on the meta. With L1 the most common character is on 28 of 48 teams (Denji), with L2 31, with L3 39 (Jin-woo), against 47 for Lelouch now.
+- Pseudo median is 59.9. **L2 lands him at the median, L3 a bit above, L1 a bit below.**
+- Zero (435 total) drops to about 44% under every option; it was rank 4 only because of Zero Requiem.
+- Ayanokoji keeps 60% picked under every option, Mikasa 54%. Their meta share moves (Ayanokoji 21 to 3-10 of 48) but that is inside chain noise.
+- L2 and L3 need a new ability rule (only the field ally / field foes): today the text patterns can't express them. L1 works with existing text.
+
+**3. Pain and Aizen: Calm Mind** (canon: Pain's Human Path reads and rips out souls, and Aizen's Thinking Ahead is a stand-in; neither is shown as a self-boost)
+
+| option | Pain picked | Aizen picked | notes |
+|---|---|---|---|
+| control re-fit, fits 101/102 (all 4 fits take Calm Mind) | 74.9 (3): 75.0 / 74.8 | 78.3 (2): 78.1 / 78.5 | |
+| control re-fit, fits 103/104 (one Pain fit drops Calm Mind) | 71.1 (3) | 77.3 (2) | the re-fit swing is the Calm Mind choice again |
+| **P1**: Pain loses Human Path (Calm Mind) | 65.5 (8): 65.8 / 65.1 | 75.7 | |
+| **P2**: Aizen loses Thinking Ahead (Calm Mind) | 74.6 | 70.1 (3): 70.2 / 69.9 | |
+| **P3**: both lose Calm Mind | 65.4 (7) | 69.9 (2) | Aizen becomes the top legendary |
+| P3 again, fits 103/104 | 67.5 (3) | 64.1 (10) | |
+| **P4**: both lose Calm Mind, Kurohitsugi needs a charge turn (the full incantation) | 65.8 (6) | 59.1 (26) | |
+
+- **Without Calm Mind Pain is 65-68% in 3 fits** (control 71-75): about 7-9 points, the same size as on the old books. He stays on 13-21 of 48 meta teams, the top legendary on meta teams.
+- **Aizen loses 8-14 points without Calm Mind** (64-70%), but stays the highest-rated legendary by picked rate unless his signature is slowed too (P4: 59%, about Kaido's level).
+- Cutting Pain alone hands nothing to Aizen (75.7 vs 78.3, inside the re-fit swing).
+- Whitebeard, Poseidon and Kaido don't move under any of these (within 1 point).
+
+**What is noise:** meta-team counts under about 2x; the 2-3 point differences between Pain rows P1, P3, P3b and P4; Aizen's 75.7 in P1.
+
+## One-shot KOs: Poseidon and Gojo options (2026-12-09), nothing changed in data
+
+Run on the other balance session's branch (`claude/brave-hopper-8k4ufi`, commit ff52492: Lelouch L3 in, the refreshed books with Lelouch's entries out). A scratch build of the Rust sim counts **one-shots**: a hit on a foe at full Vitality that knocks it out, credited to the attacker and its move (the same rule as "One-shot KOs and Vitality x3" there). Target from r: one-shots about 15% of first hits overall, no character above about 1 per battle. Each option: Poseidon and Gojo re-fitted (2 fits against chains 31-33 / 34-36 on this data), 2 plain 300k batches (seeds 1-2). Two controls re-fitted on unchanged data with different fit seeds. One Poseidon option and one Gojo option shared each run (they can't be on the same team, but they compete for the legendary slot).
+
+**What drives the one-shots:** their +2 setup, not the signatures or stats. Every book build carries Silent Rage (Swords Dance) for Poseidon and Limitless Focus (Nasty Plot) for Gojo. Taking setup away cuts one-shots by 70-80%; a 15-20 point cut to the signature or the attack stat cuts them by 5-15%.
+
+| option | Poseidon picked (seed 1 / 2) | Poseidon one-shots / battle | Gojo picked (seed 1 / 2) | Gojo one-shots / battle |
+|---|---|---|---|---|
+| control re-fit A | 71.1 (71.1 / 71.1) | 1.23 | 68.4 (68.6 / 68.3) | 1.36 |
+| control re-fit B | 71.0 (70.8 / 71.2) | 1.16 | 63.8 (63.8 / 63.8) | 1.18 |
+| **no setup** (Poseidon loses Swords Dance, Gojo loses Nasty Plot) | **55.8** (56.1 / 55.5) | **0.31** | 44.8 (44.4 / 45.2) | 0.22 |
+| **setup +1 instead of +2** (both become Work Up, kept names) | 54.5 (54.8 / 54.2) | 0.61 | **49.3** (49.2 / 49.4) | **0.37** |
+| Amphitrite: no high crit / Purple 140 to 120 | 71.2 | 1.27 | 67.3 | 1.27 |
+| Amphitrite 140 to 120 / Gojo Energy 150 to 135 | 70.2 | 1.18 | 63.5 | 1.15 |
+| Poseidon Power 140 to 125 / Purple needs a charge turn | 69.7 | 1.17 | 65.4 | 1.22 |
+| both stat and signature cuts together | 67.1 | 1.11 | 63.7 | 1.10 |
+
+Legendary median picked: 54.0%. Overall share of first hits that KO stays 14-15% in every run (the target is already met overall; only these two are above 1 per battle).
+
+- **Poseidon:** without Swords Dance he drops to 0.31 one-shots and 55.8%, still just above the legendary median. With Work Up the books mostly don't take it, so it plays like no setup. Canon: Record of Ragnarok says Poseidon never trained or prepared, because a god is already perfect; a power-up move doesn't fit him anyway.
+- **Gojo:** without Nasty Plot he falls to 44.8%, well under the median. The +1 version keeps him at 49.3% with 0.37 one-shots. Smaller cuts (Energy 135, Purple 120 or a charge turn) leave him at 1.1-1.3 one-shots.
+- **Noise:** the two controls differ by 4.6 points for Gojo (68.4 vs 63.8: different fits), so Gojo's smaller options are inside that swing.
+- Aizen was not re-checked: the other session is testing a Calm Mind nerf for all learners instead.
+
+## Roster scan on today's data (2026-12-12), nothing changed in data
+
+Data, sim and books from `claude/brave-hopper-8k4ufi` at 5d88e21 (Lelouch L3, Pain and Aizen's Calm Mind wearing off after 3 turns, Poseidon's +1 Swords Dance, Homura's buff, Move Threads and Field Skills merged; mechanics check passes there). Rust sim, comp, bring 8, Vitality x3, every form, the 4 books from that commit. Plain 300k on seeds 1-4, 12 meta chains (seeds 31-42). One-shots counted with the same scratch counter as the 2026-12-09 Poseidon/Gojo entry. Seeds 1-2 and 3-4 agree within 1.2 points for every character below.
+
+**Tier medians (final forms, no gags):** first-route 38.5, pre-mid 45.0, mid 49.4, post-mid 53.9, pseudo 61.2, mythical 44.1, legendary 54.6. One-shots: 13.9% of first hits on a full-Vitality foe KO it (target about 15%).
+
+**Strongest** (picked, rank of 257, over tier median, meta teams of 72)
+
+| character | tier | 9 Dec | today | over tier | meta teams | one-shots / battle |
+|---|---|---|---|---|---|---|
+| Aizen | legendary | 77.3 (2) | 71.2 (1) | +16.6 | 12 | 0.31 |
+| Pain | legendary | 72.9 (3) | 67.3 (2) | +12.7 | 20 | 0.22 |
+| Ultra Instinct Goku | pseudo | 65.9 (6) | 67.1 (3) | +5.9 | 17 | |
+| Shadow Monarch Jin-woo | pseudo | 65.4 (8) | 66.9 (4) | +5.7 | **48** (most) | |
+| Chainsaw Man Denji | pseudo | 65.7 (7) | 66.7 (5) | +5.5 | 40 | 0.50 |
+| Whitebeard | legendary | 64.6 (10) | 66.0 (6) | +11.4 | 3 | 0.70 |
+| Escanor, The One | post-mid | 62.8 (11) | 63.8 (8) | +9.9 | 7 | |
+| Demon Emperor Lelouch | pseudo | 83.7 (1) | 63.6 (9) | +2.4 | 14 | |
+| Gojo | legendary | 61.8 (14) | 63.0 (12) | +8.4 | 2 | **1.09** (only one above 1) |
+| Kaido | legendary | 59.4 (22) | 60.1 (20) | +5.5 | **27** (was 1) | 0.95 |
+| Poseidon | legendary | 68.0 (5) | 58.9 (25) | +4.3 | 1 (was 26) | 0.69 (was 1.21) |
+| Darkness | **first-route** | 58.2 (28) | 58.7 (26) | **+20.3** | 1 | 0 |
+| Mahito | mythical | 58.4 (27) | 58.4 (28) | +14.3 | 0 | |
+
+**Weakest for tier**
+
+| character | tier | 9 Dec | today | under tier |
+|---|---|---|---|---|
+| Blackbeard | legendary | 38.2 | 37.9 (240) | -16.7 |
+| Pucci | legendary | 39.3 | 38.5 (232) | -16.1 |
+| Arima | legendary | 42.1 | 42.1 (195) | -12.5 |
+| Shinra, Bansho Man | pseudo | 51.0 | 51.3 (82) | -9.9 |
+| Takemichi | mid | | 40.0 (216) | -9.4 |
+| Megumin | post-mid | | 44.6 (166) | -9.3 |
+| Toga | mythical | 36.3 | 36.0 (254) | -8.0 |
+| Homura | legendary | 37.1 | 48.4 (121) | -6.2 (buff worked: +11) |
+
+**What it shows**
+
+- **Today's decisions did what they were meant to.** Lelouch is no longer on every top team (72 to 14 of 72; 63.6%, near the pseudo median). Poseidon's one-shots fell from 1.21 to 0.69 a battle and he is now at the legendary median. Pain and Aizen lost 5-6 points and their one-shots fell to 0.2-0.3. Homura rose 11 points.
+- **Aizen and Pain are still the top two by picked rate** (+17 and +13 over the legendary median), but no longer dominate meta teams (12 and 20 of 72).
+- **The meta now spreads across pseudos:** Jin-woo (48), Denji (40), Naruto (38). Meta counts swing a lot between runs, but these three repeat on both seed halves (Jin-woo 24 and 24 of 36, Denji 22 and 18, Naruto 20 and 18).
+- **Kaido is now often on top teams (27 of 72), which matches r's play.** He was on 1 of 72 before today's changes, so the shift comes from the meta around him (Lelouch and Poseidon nerfed), not from his own data.
+- **Gojo is the only character above 1 one-shot per battle** (1.09), just over the line, as r decided to leave him.
+- **Darkness (first-route, 340 total) wins 58.7% when picked, rank 26.** She was the same on 9 Dec (58.2), so not new, but the earlier scans missed her. She does almost no damage (0.04 of a foe's Vitality a turn); her book build is a Masochist wall with Decoy (redirection, priority 2) and Shore Up, so her partners do the winning. The rules say first-routers can't be overpowered; worth a look.
+- **Still weak:** Blackbeard, Pucci, Arima (legendary, 38-42%) and Shinra's last form. Toga is the weakest mythical.
+
 ### Juvia options for Water field (2026-11-15), nothing changed in data
 
 Same setup, on data with the Thunder Noise fix: per option 8 fast chains (seeds 35-42, final round robin replayed by the fast AI), 2 plain batches and 4 search-checked chains (seeds 31-34), on the 4 averaged books with no re-fit. Juvia is id `cmvnn1tin`, the only Water field setter, so she is in every Water field team.
@@ -990,6 +1265,79 @@ Refreshed books. The 151 forms that can gain Protect re-fitted with it available
 
 28 forms (the 3-5 strongest learners of Swords Dance, Substitute, Rest, Close Combat and Trick Room, plus the paired screen's gainers) re-fitted at `--per=2000`, 2 passes, 2 fits, with the Patterns available, against two independent control fits; refreshed books, plain 300k on seeds 1-2. The controls differ by 0.8 for the median form (max 4.3). Outside both controls: Arima +7.3 (Swords Dance; 43-45 to 52.5), Nanami +3.7 (Rest; to 50.8, just over the mid top quarter), Hisoka +2.6 (Taunt), Aqua +2.4 (since removed), Shinji +2.1; Adam Smasher +2.0 without taking any Pattern, so +2 is noise level. The strongest learners (Guts, Sanemi, Inuyasha, Yuta, Sanji, Yoruichi, David, Jiraiya, Minato, Makima) all stayed inside the controls; Demon Lord Rimuru +1.4 (Substitute). Takemichi -1.2 and Yhwach -2.4 with Trick Room, Giyu -2.4 with Flip Turn (fast AI; pivots are under-rated).
 
+## AI difficulty levels, playing fair (2026-12-26)
+
+Easy, Normal and Hard for trainers (`LEVELS` in sim/ai.js; what each does is in BALANCE.md section 6). Every level sees foe builds only as guessed until they show. `bench.mjs levels 600` on seeds 1-4, competitive doubles mirror matches at Vitality x3, on main's data. Average over the 4 seeds, won / lost %, 2,400 battles a cell (about ±2):
+
+| level | random | greedy ("always hit hardest") | full AI that sees every build | Easy | Normal |
+|---|---|---|---|---|---|
+| Easy | 86.7 / 11.0 | 42.8 / 53.6 | 24.4 / 70.8 | | |
+| Normal | 92.4 / 6.5 | 55.4 / 41.4 | 33.5 / 60.5 | 60.2 / 34.7 | |
+| Hard | 94.7 / 4.9 | 61.9 / 34.9 | 41.6 / 53.2 | 67.5 / 27.8 | 55.7 / 39.3 |
+
+- The order Easy < Normal < Hard holds on every seed against every opponent.
+- Hard with full information plays move for move like the AI before this change (checked in mechanics.mjs), and JS / Rust parity is still identical, so no balance result moves.
+- These are bots, not people. Whether Easy is easy enough for a new player needs r's own play.
+
+### Looking 2 turns ahead: Expert (2026-12-26)
+
+r asked for an AI that predicts 2 turns ahead without seeing the player's moves or items. Each good pair of options is played out for a few turns with the same luck for every pair, and judged by characters standing and Vitality left (sim/mcts.js, `turns`). Against Hard, both sides guessing builds, competitive doubles mirror matches at Vitality x3, win / loss %:
+
+| looks ahead | tries a turn | seeds | battles | won / lost | ms a turn |
+|---|---|---|---|---|---|
+| 1 turn | 48 | 1 | 52 | 50 / 46 | 85 |
+| 2 turns | 48 | 11, 12 | 396 | 57.6 / 40.4 | 100 |
+| 3 turns | 48 | 11, 12 | 282 | 58.2 / 37.9 | 130 |
+| **2 turns (used)** | **160** | 11-14 | 130 | **63.8 / 34.6** | 250 |
+
+- 2 turns beats Hard on every seed. 3 turns is no better than 2 (margins about ±5-6).
+- 160 tries looks better than 48, but the margin at 130 battles is ±8, so that gain is likely, not proven.
+- Not used in balance runs. The mechanics check compares the AI's first turn with two different real builds on the player's side: it never changes when builds are hidden, and does when they are shown.
+
+### What knowing the foe's build is worth (2026-12-26)
+
+Hard that knows part of the foe's build against Hard that guesses all of it, competitive doubles mirror matches at Vitality x3, seeds 21-23:
+
+| knows | battles | won / lost % | net |
+|---|---|---|---|
+| nothing (guesses all) | 5,834 | 47.4 / 47.4 | 0 |
+| item | 8,906 | 48.5 / 46.6 | +1.8 |
+| item, ability, stats | 9,338 | 50.3 / 45.1 | +5.2 |
+| everything, moves too | 9,644 | 53.3 / 41.9 | +11.4 |
+
+**Decided by r (2026-12-26):** Easy, Normal and Hard keep predicting everything; Expert knows the player's item, ability and stats, and still predicts the moves. Expert's own gain from it isn't measured well (24 of 28 won knowing them, 13 of 20 guessing: too few).
+
+### The four levels against the older AIs (2026-12-26)
+
+Competitive doubles mirror matches at Vitality x3, won / lost %. The levels know what they do on the Play page (Expert: item, ability and stats; the others guess); the older AIs see every build, as they always did. Easy to Hard: seeds 31-34, 1,682 battles a cell (±2.4). Expert: seeds 41-44, 102 battles a cell (±8-9).
+
+| level | v1 (29 Oct) | v2 (29 Oct, tuned) | v3 (31 Oct) | full AI before the levels |
+|---|---|---|---|---|
+| Easy | 35.3 / 60.0 | 26.9 / 67.5 | 29.4 / 65.5 | 24.4 / 71.0 |
+| Normal | 45.4 / 49.1 | 39.2 / 55.1 | 40.7 / 53.5 | 35.6 / 58.1 |
+| Hard | 52.1 / 42.4 | 49.0 / 46.3 | 48.3 / 46.3 | 40.2 / 54.3 |
+| Expert | 80.4 / 12.7 | 64.7 / 27.5 | 67.6 / 23.5 | 72.5 / 15.7 |
+
+Expert beats every older AI without seeing the moves. Hard is about level with v2 and v3 and loses to the full AI, because it guesses builds the others see.
+
+**Decided by r (2026-12-26):** Easy is removed and the levels start at Medium (the "Normal" in the tables above, renamed, same play): Medium, Hard, Expert.
+
+### Hard looks 1 turn ahead (2026-12-26)
+
+r asked for Hard to predict one turn. It now plays its best options out over the current turn, as Expert does over two. Competitive doubles mirror matches at Vitality x3, builds as the Play page gives them:
+
+| test | seeds | battles | won / lost % |
+|---|---|---|---|
+| 1 turn, 48 tries, vs the old Hard (used) | 51, 52 | 288 | 52.1 / 44.4 |
+| 1 turn, 160 tries, vs the old Hard | 51, 52 | 118 | 53.4 / 40.7 |
+| new Hard vs Medium | 61-63 | 120 | 58.3 / 40.8 |
+| new Hard vs greedy | 61-63 | 120 | 61.7 / 35.8 |
+| new Hard vs the full AI seeing every build | 61-63 | 120 | 47.5 / 50.8 |
+| Expert vs the new Hard | 71-74 | 102 | 60.8 / 35.3 |
+
+- A small gain over the old Hard: within the margin (about ±6 at 288 battles), though ahead on both seeds. Medium < Hard < Expert still holds on every seed.
+- The "Hard" rows in the tables above are the old Hard.
+
 ## Move Threads in the simulator (2026-12-12)
 
 r asked to test characters with their Move Threads. `prepare(characters, moves, { threads: true })` now adds each form's Move Thread moves (its `threads` list in data/characters.json, Protect on every character except legendaries and mythicals) to its move pool, learnable from level 1. On by default in `sim/cli.mjs`, the Simulator page, Battle vs AI and `sim/export.mjs` (the Rust sim); `--no-threads` turns them off in the CLI, the export and `engine/tests/parity.mjs`. The game's own learnsets (Roblox export) and the rule tests are unchanged.
@@ -1156,3 +1504,29 @@ Toga Power 120 → 110, Vitality 85 → 90. Megumin Speed 75 → 90. All Might P
 Largest move by anyone else: Vergil chair -0.8. Books and `picked-winrates-2026-12-26.json` match the game.
 
 Muzan's new fit was worse than his old one, so he keeps his old builds: **47.7** picked with 3 uses (2 x 150k; 47.2 before), and that is the number in the rates file. His row above is with the rejected fit. The other three keep the new fits (old fits: Toga 35.1, Megumin 47.3, All Might 61.9).
+
+### The AI levels on the balance pass data (2026-12-26, after #91)
+
+Same test with #91's characters and Move Threads on: Expert vs Hard 64.2 / 33.6 (seeds 81-91, 274 battles, ahead on 10 of 11 seeds), Hard vs Medium 55.6 / 42.1 (seed 81 only, 126 battles). The order Medium < Hard < Expert holds.
+
+### Hard was weak in singles, fixed (2026-12-26)
+
+All earlier level tests were doubles. In singles, Hard's 1-turn look-ahead made it no better than Medium. It judged only Vitality and knockouts after the turn, so it missed what a boost pays back later. Hard now also counts each option's score by the fast AI's own rules (`trust` 1/300 in `LEVELS`). 6 v 6, Vitality x3, #91's data with Move Threads, won / lost %:
+
+| test | battles | before | with the fix |
+|---|---|---|---|
+| singles, Hard vs Medium | 350, 218 | 46.6 / 42.3 | 59.6 / 30.3 |
+| singles, Hard without look-ahead vs Medium | 2,114 | 54.1 / 34.3 | |
+| doubles, Hard vs the old Hard (no look-ahead) | 288, 350 | 52.1 / 44.4 | 55.7 / 39.4 |
+| singles, Expert vs Hard | 28, 78 | 60.7 / 17.9 | 55.1 / 33.3 |
+| doubles, Expert vs Hard | 274, 108 | 64.2 / 33.6 | 61.1 / 37.0 |
+
+Expert doesn't use it: no gain there in either format. Expert's lead over Hard is smaller now because Hard is better.
+
+### Would Expert miss the player's stats? (2026-12-26)
+
+Knowing the item and ability but working the stats out from base stats, level and a usual training spread, against knowing nothing, with the fast AI (doubles, seed 111): 48.8 / 46.8 (3,180 battles), and with the stats known too 49.1 / 45.7 (3,786). So the real stats are worth about 1-2 points. Expert predicting stats against Expert knowing them: 15 won, 10 lost of 26, too few to separate. **Decided by r (2026-12-26):** Expert predicts the stats; it still knows the item and ability.
+
+Expert vs Hard with Expert predicting stats, won / lost: doubles 29 / 9 of 40 (seeds 151-152), singles 80 / 63 of 178 (seeds 151-160, ahead on 7 of 10). In singles its lead is small and not certain; in doubles it is clear.
+
+Hard vs the old Hard in doubles, re-run on new seeds (171-174, #91's data, main at 5d7e733): 56.1 / 40.6 of 460 battles, ahead on all 4. Matches the 55.7 / 39.4 above. `bench.mjs` had no Move Threads until now (the results from the #91 re-check on had them switched on by hand), so its older strength numbers were without them.

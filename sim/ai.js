@@ -22,6 +22,21 @@ export const W = {
   bind: 0.5, helpingHand: 1,                        // a bind's damage over its turns; Helping Hand's value
 };
 
+// Difficulty levels for a trainer (runBattle opts.skill = [side 0's, side 1's], each an id here or null). A side
+// with no level plays the full AI, so balance runs never use these. Measured by `bench.mjs levels`.
+// slip: the chance a turn that a character misses its best option and takes the next best that still does
+// something; noise: in place of W.noise; predict: expects Protect.
+export const LEVELS = {
+  medium: { name: 'Medium', slip: 0.2, noise: 0.4, predict: false },
+  // turns: the full AI's best options, each played out over that many turns, `iters` playouts in all (mcts.js playSearch,
+  // which the caller runs; without it these play the full AI)
+  hard: { name: 'Hard (looks 1 turn ahead)', slip: 0, noise: W.noise, predict: true, turns: 1, iters: 48, trust: 1 / 300 },
+  expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, predict: true, turns: 2, iters: 160, knowsItem: true },
+};
+// What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows items (r,
+// 2026-12-26: Expert) the guess with their real item and ability. Both lists in team order.
+export const beliefsFor = (skill, real, guess) => LEVELS[skill]?.knowsItem ? real.map((b, i) => ({ ...guess[i], item: b.item, ability: b.ability })) : guess;
+
 const avgHits = (fx, ab) => !fx.hits ? 1 : ab.skillLink ? fx.hits[1] : fx.hits[0] === 2 && fx.hits[1] === 5 ? 3.1 : (fx.hits[0] + fx.hits[1]) / 2;
 
 function immune(api, u, mv, t) {
@@ -377,10 +392,10 @@ export function options(B, m, api, quiet = false) {
     return [{ type: 'move', slot: Math.max(0, i), score: 0 }];
   }
   const foes = api.foesOf(m);
-  const list = [];
+  const list = [], L = LEVELS[m.side.skill], noise = L ? L.noise : W.noise;
   let tInfo = null;
-  const consider = (act, score) => { list.push(quiet ? { ...act, score } : { ...act, score: score * (1 - W.noise / 2 + r() * W.noise) + r() }); };
-  const pred = !quiet && B.duos && api.cache ? predict(B, m.side, api) : null;
+  const consider = (act, score) => { list.push(quiet ? { ...act, score } : { ...act, score: score * (1 - noise / 2 + r() * noise) + r() }); };
+  const pred = !quiet && B.duos && api.cache && (!L || L.predict) ? predict(B, m.side, api) : null;
   // an attack into a foe expected to Protect is mostly wasted
   const guard = (mv, f, v) => v > 0 && pred?.get(f)?.protect && !throughProtect(api, m, mv) ? v * (1 - W.predictProtect) : v;
   m.moves.forEach((mv, i) => {
@@ -414,6 +429,7 @@ export function options(B, m, api, quiet = false) {
     consider({ type: 'switch', to: pick }, pv - W.switchCost + (doomed ? 200 : 0));
   }
   list.sort((x, y) => y.score - x.score);
+  if (L?.slip && !quiet && list[1]?.score > 0 && r() < L.slip) list.shift();
   return list;
 }
 
