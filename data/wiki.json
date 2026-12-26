@@ -1105,12 +1105,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "Northern Plateau wilds a little easier: level 7-11 (were 8-11), with 90% of their normal stats. Only while wild: once bound, a familiar has its full stats. Legendaries, mythicals, trainers and Wardens are not touched; coast road wilds stay level 2-4. In the simulator a Lv 12 starter alone on the Plateau goes from 46-64% wins to 61-80%. The stats are exported as statScale on each Plateau wild; the game still needs code that uses it. (Two readings: Strays row.)",
-              "s": "proposal"
-            },
-            {
-              "t": "2026-12-26",
-              "n": "City 1 wilds use random skills: each turn a wild familiar picks a random move among those it can still use, instead of the best one. It keeps all its moves and its signature. Legendaries, mythicals, trainers, rivals, Wardens and anything you have bound play as before. In the simulator, on top of the Plateau's level and stat change, a Lv 5 starter alone on the coast road goes from 78-97% wins to 90-100%, and a Lv 12 starter alone on the Plateau from 60-82% to 80-94%. Exported as randomMoves on each City 1 wild; the game still needs code that uses it. (Two readings: Strays row.)",
+              "n": "City 1 wilds are easier. They use random skills: each turn a wild familiar picks a random move among those it can still use, instead of the best one. It keeps its stats, all its moves and its signature. Northern Plateau wilds are level 7-11 (were 8-11); coast road wilds stay level 2-4. Legendaries, mythicals, trainers, rivals, Wardens and anything you have bound play as before. In the simulator a Lv 5 starter alone on the coast road goes from 78-97% wins to 90-100%, and a Lv 12 starter alone on the Plateau from 46-64% to 76-91%. Exported as randomMoves on each City 1 wild; the game still needs code that uses it. (Two readings: Strays row.)",
               "s": "proposal"
             }
           ]
@@ -4336,7 +4331,6 @@
             "How often",
             "Levels",
             "Weight",
-            "Wild stats",
             "Wild skills",
             "Tag"
           ],
@@ -4348,7 +4342,6 @@
               "Common",
               "7-11",
               "10",
-              "90%",
               "Random",
               "Decided"
             ],
@@ -4359,7 +4352,6 @@
               "Common",
               "7-11",
               "10",
-              "90%",
               "Random",
               "Decided"
             ],
@@ -4370,7 +4362,6 @@
               "Common",
               "7-11",
               "10",
-              "90%",
               "Random",
               "Decided"
             ],
@@ -4381,7 +4372,6 @@
               "Common",
               "7-11",
               "10",
-              "90%",
               "Random",
               "Decided"
             ],
@@ -4392,7 +4382,6 @@
               "Common",
               "7-11",
               "10",
-              "90%",
               "Random",
               "Decided"
             ],
@@ -4403,7 +4392,6 @@
               "Rare find (the only one)",
               "7-11",
               "1",
-              "90%",
               "Random",
               "Decided"
             ]
