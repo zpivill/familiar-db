@@ -396,6 +396,11 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
   ok(h.learn.some(l => l.id === 'recover-quarter') && !h.learn.some(l => l.id === 'recover') && data.moves.get('recover-quarter').fx.heal === 0.25 && data.moves.get('recover').fx.heal === 0.5, 'only Mahito heals 1/4 with his Recover');
   ok(ent('shinra/3').stats.vit === 100, 'final Shinra has Vitality 100');
 }
+// Pain (r, 2026-12-26).
+{
+  const p = ent('pain'), ab = p.abilities.find(a => a.name === 'Preta Path').ab;
+  ok(p.stats.ene === 115 && !ab.immune.length && ab.def.length === 1 && ab.def[0].mult === 0.5 && ab.def[0].cat === 'Energy', 'Pain has Energy 115 and Preta Path halves Energy damage');
+}
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
 { // A 'pass' choice spends the turn: the foe still acts, the passer does nothing.

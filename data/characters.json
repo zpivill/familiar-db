@@ -8260,7 +8260,7 @@
           "vit": 105,
           "pow": 110,
           "grd": 100,
-          "ene": 135,
+          "ene": 115,
           "wil": 120,
           "spe": 90
         },
@@ -8313,7 +8313,7 @@
     "abilities": [
       {
         "name": "Preta Path",
-        "text": "Energy moves heal him 1/4 instead of doing damage.",
+        "text": "Energy moves do half damage to him.",
         "like": "Energy absorb"
       },
       {
@@ -8332,7 +8332,7 @@
       "Attack",
       "Setter"
     ],
-    "roleNote": "Energy-absorbing nuke. Preta Path heals from Energy attacks, Naraka heals on switch, Shinra Tensei clears the foe's screens and hazards."
+    "roleNote": "Energy-resisting nuke. Preta Path halves Energy damage, Naraka heals on switch, Shinra Tensei clears the foe's screens and hazards."
   },
   {
     "id": "sung-jinwoo",
