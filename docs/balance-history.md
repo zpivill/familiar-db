@@ -1065,3 +1065,24 @@ Books use her new fit. Nobody else moved more than 2.
 **Decoy can't be used twice in a row (r, 2026-12-26, in the game).** On top of +1 Guard and 5 uses. Re-fitted the same way, 4 seeds of 300k: 52.6 → **49.7** picked, Decoy used 2.0 times per battle, 5.8 turns alive.
 
 **Darkness Vitality 80 → 70 (r, 2026-12-26, in the game).** Stat total 340 → 330. Re-fitted the same way, 4 seeds of 300k: 49.7 → **48.2** picked, 4.9 turns alive. 57.6 before all her changes.
+
+### Ten picks at once, in doubles and solo (r's list, 2026-12-26; test copy only, not in the game)
+
+All ten changes together, re-fitted (2 fits, chains 161-166, `--per=2000`), doubles 4 seeds of 300k. Solo = the same format (bring 8, pick 6, one legendary or mythical, x3) with one on the field, 2 seeds of 150k, with the doubles builds, so solo is a guide only. "Before" uses the current books, "after" the new fits, so part of any rise is the re-fit (±2-4).
+
+| | change | doubles | solo |
+|---|---|---|---|
+| Toga | Power 120 → 100, Blood Syringe unchanged | 35.2 → 36.4 | 40.1 → 40.0 |
+| Takemichi | Time Leap 1 → 3 uses, Vitality 80 → 100 | 39.6 → 37.9 | 40.5 → 42.4 |
+| Muzan | Black Blood Whips 2 → 3 uses | 46.5 → 50.8 | 53.8 → 55.3 |
+| Megumin | Vitality 70 → 85 | 46.4 → 47.1 | 42.3 → 43.7 |
+| Shinra | kicks 1.3x → 1.5x | 53.0 → 52.8 | 49.3 → 51.1 |
+| Aizen | Kurohitsugi 140 → 120 | 72.0 → 71.7 | 62.4 → 65.7 |
+| Pain | Shinra Tensei 140 → 120, Preta Path heals 1/8 | 69.0 → 70.6 | 55.2 → 64.1 |
+| Whitebeard | Pops +1, Power 150 → 140 | 65.4 → 60.4 | 47.8 → 47.1 |
+| Mahito | Idle Transfiguration 110 → 95 | 56.5 → 60.2 | 58.2 → 60.8 |
+| All Might | Swords Dance +1 | 63.5 → 63.5 | 53.3 → 54.2 |
+
+- Only Whitebeard and Muzan clearly moved the right way. Pain, Aizen, Mahito and All Might re-fit around their nerfs (Pain and All Might drop the setup move). Nobody outside the list moved more than 1.0 in doubles.
+- Earlier changes, before → now (doubles / solo; 2 seeds of 150k for "before", same books): Pain 71.9 → 69.0 / 58.2 → 55.2, Aizen 71.1 → 72.0 / 62.4 → 62.4, Poseidon 66.5 → 57.6 / 56.5 → 49.3, Homura 38.0 → 47.6 / 40.6 → 50.7, Demon Emperor Lelouch 82.9 → 63.5 / 74.7 → 52.9, Pucci 39.6 → 44.4 / 40.6 → 45.7, Blackbeard 37.3 → 40.1 / 41.7 → 44.6, Darkness 56.6 → 48.2 / 48.0 → 45.6.
+- Toga's Blood Syringe at 120 power alone (Power 120): 38.9, against 37.6 for a re-fit with no change (2 seeds). Not adopted.
