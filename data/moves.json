@@ -6001,7 +6001,7 @@
       "power": 120,
       "accuracy": 100,
       "pp": 5,
-      "effect": "Raises the user's Speed by 1. All field effects end.",
+      "effect": "Raises the user's Speed by 1. All field effects end. Can't be used twice in a row.",
       "signature": true,
       "owner": "pucci",
       "form": 0,

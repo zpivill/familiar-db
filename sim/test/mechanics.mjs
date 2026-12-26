@@ -380,7 +380,7 @@ const target = () => data.entrants.find(e => e.final && !e.types.includes('Spiri
 {
   const b = ent('blackbeard').stats, m = data.moves.get('made-in-heaven');
   ok(b.vit === 140 && b.grd === 100 && b.wil === 95, 'Blackbeard has Vitality 140, Guard 100, Will 95');
-  ok(m.cat === 'Physical' && m.power === 120 && m.pp === 5 && m.fx.clearField && m.fx.boosts[0].stats.spe === 1, 'Made in Heaven hits for 120, raises Speed by 1 and ends fields');
+  ok(m.cat === 'Physical' && m.power === 120 && m.pp === 5 && m.fx.clearField && m.fx.noRepeat && m.fx.boosts[0].stats.spe === 1, 'Made in Heaven hits for 120, raises Speed by 1, ends fields and can\'t repeat');
 }
 
 if (fails) { console.log(fails, 'failed'); process.exit(1); }
