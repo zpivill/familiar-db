@@ -44,9 +44,11 @@ const withRng = (B, r, f) => { const keep = B.r; B.r = r; try { return f(); } fi
 // onPlan(B, side, plan) sees each turn's chosen pair (slot -> choice) as soon as it is made (the scenario tests).
 // memo: a Map that keeps each turn's plan by the choices before it, so a caller that replays the battle over and over
 // (the Battle vs AI page) only thinks once a turn.
-// iters and turns can be [side 0's, side 1's] when both sides search.
+// trust: how much each pair's score by the fast AI's own rules counts beside the position it reaches (a short look
+// can't see what a boost or a field pays back later).
+// iters, turns and trust can be [side 0's, side 1's] when both sides search.
 // With record set, B.replay.positions keeps every turn's options and how each scored, for teaching the fast AI.
-export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, record = false, onPlan, turns: ahead = 0, memo } = {}) {
+export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, record = false, onPlan, turns: ahead = 0, trust = 0, memo } = {}) {
   const seed = Math.floor(bo.rng() * 1e9);              // every replay starts from this luck
   const mine = srng(seed + 1), theirs = srng(seed + 2), search = srng(seed + 3);
   const own = (v, s) => Array.isArray(v) ? v[s] : v;
@@ -78,8 +80,9 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
 
   // Which of n pairs does best over short playouts: every pair left plays the same luck and foe style each round, so
   // they differ only by the choice, and the worse half drops out until the playouts (iters) are spent.
-  function lookahead(n, iters, play) {
-    let left = Array.from({ length: n }, (_, j) => ({ j, s: 0 }));
+  function lookahead(prior, weight, iters, play) {
+    const n = prior.length;
+    let left = prior.map((p, j) => ({ j, s: 0, p: p * weight })), played = 0;
     const cuts = Math.max(1, Math.ceil(Math.log2(n)));
     while (left.length > 1) {
       const rounds = Math.max(1, Math.floor(iters / cuts / left.length));
@@ -87,7 +90,8 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
         const style = STYLES[Math.floor(search() * STYLES.length)], luck = Math.floor(search() * 1e9);
         for (const x of left) x.s += play(x.j, style, luck);
       }
-      left.sort((a, b) => b.s - a.s);
+      played += rounds;
+      left.sort((a, b) => b.s / played + b.p - a.s / played - a.p);
       left = left.slice(0, Math.ceil(left.length / 2));
     }
     return left[0].j;
@@ -100,16 +104,20 @@ export function playSearch(data, teams, bo, me, foe, { iters = 128, k = 4, recor
       const opts = withRng(B, search, () => options(B, m, api)).slice(0, k);
       const bench = api.bench(m.side);
       if (!opts.some(o => o.type === 'switch') && bench.length && api.canSwitch(m) && m.t.turnsIn >= 1) opts.push({ type: 'switch', to: withRng(B, search, () => chooseReplacement(B, m.side, bench, api)) });
-      return opts.map(enc);
+      const low = Math.min(...opts.map(o => o.score ?? Infinity));
+      return opts.map(o => ({ ...enc(o), prior: o.score ?? low }));
     });
     let pairs = lists[0].map(a => [a]);
     if (lists[1]) pairs = pairs.flatMap(p => lists[1].filter(b => !(b.type === 'switch' && p[0].type === 'switch' && b.to === p[0].to)).map(b => [...p, b]));
     if (!pairs.length) pairs = [[lists[0][0]]];          // both can only switch to the same one: the partner falls back to the fast AI
+    // each pair's score by the fast AI's own rules, for lookahead(); the choices themselves stay plain
+    const prior = pairs.map(p => p.reduce((n, a) => n + a.prior, 0));
+    pairs = pairs.map(p => p.map(({ prior, ...a }) => a));
     const slots = team.map(m => m.side.mons.indexOf(m));
     const asMap = p => new Map(p.map((a, j) => [slots[j], a]));
     if (pairs.length === 1) return asMap(pairs[0]);
     const tries = own(iters, me);
-    if (own(ahead, me)) return asMap(pairs[lookahead(pairs.length, tries, (j, style, luck) => playout(turnStart[T], T, me, asMap(pairs[j]), style, luck))]);
+    if (own(ahead, me)) return asMap(pairs[lookahead(prior, own(trust, me), tries, (j, style, luck) => playout(turnStart[T], T, me, asMap(pairs[j]), style, luck))]);
     const N = pairs.map(() => 0), S = pairs.map(() => 0);
     for (let it = 0; it < Math.max(tries, pairs.length); it++) {
       let j = N.indexOf(0);

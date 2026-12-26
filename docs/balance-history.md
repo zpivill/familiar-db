@@ -1508,3 +1508,21 @@ Muzan's new fit was worse than his old one, so he keeps his old builds: **47.7**
 ### The AI levels on the balance pass data (2026-12-26, after #91)
 
 Same test with #91's characters and Move Threads on: Expert vs Hard 64.2 / 33.6 (seeds 81-91, 274 battles, ahead on 10 of 11 seeds), Hard vs Medium 55.6 / 42.1 (seed 81 only, 126 battles). The order Medium < Hard < Expert holds.
+
+### Hard was weak in singles, fixed (2026-12-26)
+
+All earlier level tests were doubles. In singles, Hard's 1-turn look-ahead made it no better than Medium. It judged only Vitality and knockouts after the turn, so it missed what a boost pays back later. Hard now also counts each option's score by the fast AI's own rules (`trust` 1/300 in `LEVELS`). 6 v 6, Vitality x3, #91's data with Move Threads, won / lost %:
+
+| test | battles | before | with the fix |
+|---|---|---|---|
+| singles, Hard vs Medium | 350, 218 | 46.6 / 42.3 | 59.6 / 30.3 |
+| singles, Hard without look-ahead vs Medium | 2,114 | 54.1 / 34.3 | |
+| doubles, Hard vs the old Hard (no look-ahead) | 288, 350 | 52.1 / 44.4 | 55.7 / 39.4 |
+| singles, Expert vs Hard | 28, 78 | 60.7 / 17.9 | 55.1 / 33.3 |
+| doubles, Expert vs Hard | 274, 108 | 64.2 / 33.6 | 61.1 / 37.0 |
+
+Expert doesn't use it: no gain there in either format. Expert's lead over Hard is smaller now because Hard is better.
+
+### Would Expert miss the player's stats? (2026-12-26)
+
+Knowing the item and ability but working the stats out from base stats, level and a usual training spread, against knowing nothing, with the fast AI (doubles, seed 111): 48.8 / 46.8 (3,180 battles), and with the stats known too 49.1 / 45.7 (3,786). So the real stats are worth about 1-2 points. Expert predicting stats against Expert knowing them: 15 won, 10 lost of 26, too few to separate. Nothing changed; waits on r.

@@ -88,7 +88,7 @@ function levels(battles = 1000, seed = 1, only = 'medium') {
         const g = play(BOTS[foe] ? foe : 'mirror', seed, n, (data, teams, bo, me, bot) => {
           const pair = (mine, theirs) => me === 0 ? [mine, theirs] : [theirs, mine], G = guess(data, teams[0]), A = LEVELS[id], F = LEVELS[foe];
           const o = { ...bo, skill: pair(id, F ? foe : null), beliefs: pair(beliefsFor(id, teams[0], G), F ? beliefsFor(foe, teams[0], G) : null) };
-          if (A.turns) return playSearch(data, teams, o, F?.turns ? [0, 1] : me, bot, { turns: pair(A.turns, F?.turns), iters: pair(A.iters, F?.iters) });
+          if (A.turns) return playSearch(data, teams, o, F?.turns ? [0, 1] : me, bot, { turns: pair(A.turns, F?.turns), iters: pair(A.iters, F?.iters), trust: pair(A.trust || 0, F?.trust || 0) });
           return runBattle(data, teams, { ...o, decide: (kind, B, x, options) => kind === 'action' ? (x.side.i !== me ? bot.action(B, x) : null) : (x.i !== me && bot.replace ? bot.replace(B, x, options) : null) });
         });
         if (g.res === 'w') w++; else if (g.res === 'l') l++;

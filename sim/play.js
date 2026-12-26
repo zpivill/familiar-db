@@ -260,7 +260,7 @@ function step() {
   try {
     const L = LEVELS[G.skill], bo = { rng: rng(G.seed), format: G.format === 'duos' ? 'duos' : 'singles', level: G.level, log: true, turnCap: G.turnCap, plans: G.plans, beliefs: [null, G.known] };
     const B = L?.turns
-      ? playSearch(P.data, G.builds, bo, 1, { action: (B, x, extra) => decide('action', B, x, null, extra), replace: (B, s, options) => decide('replace', B, s, options) }, { iters: L.iters, turns: L.turns, memo: G.memo || (G.memo = new Map()) })
+      ? playSearch(P.data, G.builds, bo, 1, { action: (B, x, extra) => decide('action', B, x, null, extra), replace: (B, s, options) => decide('replace', B, s, options) }, { iters: L.iters, turns: L.turns, trust: L.trust, memo: G.memo || (G.memo = new Map()) })
       : runBattle(P.data, G.builds, { ...bo, decide, skill: [null, G.skill] });
     G.B = B; G.pause = null;
   } catch (e) {

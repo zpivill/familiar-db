@@ -30,7 +30,7 @@ export const LEVELS = {
   medium: { name: 'Medium', slip: 0.2, noise: 0.4, predict: false },
   // turns: the full AI's best options, each played out over that many turns, `iters` playouts in all (mcts.js playSearch,
   // which the caller runs; without it these play the full AI)
-  hard: { name: 'Hard (looks 1 turn ahead)', slip: 0, noise: W.noise, predict: true, turns: 1, iters: 48 },
+  hard: { name: 'Hard (looks 1 turn ahead)', slip: 0, noise: W.noise, predict: true, turns: 1, iters: 48, trust: 1 / 300 },
   expert: { name: 'Expert (looks 2 turns ahead)', slip: 0, noise: W.noise, predict: true, turns: 2, iters: 160, knowsBuild: true },
 };
 // What a level believes the foes' builds are (runBattle opts.beliefs): the guess, or for a level that knows builds (r,
