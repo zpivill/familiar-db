@@ -58,7 +58,8 @@ export const RULES = {
 // With the draft on, each side brings `bring` characters (8 by default, or 10) with up to bringLegendCap
 // legendaries or mythicals, and picks 6 with at most legendCap of them. A bring must leave enough others to
 // fill the 6, so bring 8 allows at most 3 (8 - (6 - 1)); bring 10 allows 5.
-export const COMPETITIVE = { teamSize: 6, level: 50, turnCap: 50, drawScore: 0, legendCap: 1, bring: 8, bringLegendCap: 5 };
+// hpScale: the game's Vitality multiplier, x3 (r, 2026-12-09): about 1 in 7 first hits on a full-Vitality character KO it.
+export const COMPETITIVE = { teamSize: 6, level: 50, turnCap: 50, drawScore: 0, legendCap: 1, bring: 8, bringLegendCap: 5, hpScale: 3 };
 export const bringLegendCap = bring => Math.min(COMPETITIVE.bringLegendCap, bring - (COMPETITIVE.teamSize - COMPETITIVE.legendCap));
 
 // Training for the competitive format (and any run with "AI-trained" builds).

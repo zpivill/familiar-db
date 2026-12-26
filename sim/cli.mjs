@@ -27,9 +27,11 @@ const extra = { ...(flag('trained') ? { training: 'ai', items: 'ai' } : {}), ...
   ...(flag('draft') ? { draft: true, bring: +flag('bring') || 8 } : {}), ...(flag('forms') ? { forms: flag('forms') } : {}), ...(flag('hidden') ? { hidden: true } : {}),
   ...(flag('recheck') ? { ai: 'search', ...(flag('iters') ? { iters: +flag('iters') } : {}) } : {}) };
 const rules = flag('hp') ? { hpScale: +flag('hp') } : {};
+// Move Threads (the game's TMs) are in every character's move pool unless --no-threads
+const threads = !flag('no-threads');
 Object.assign(RULES, rules);
 if (watch) {
-  const data = prepare(chars, moves);
+  const data = prepare(chars, moves, { threads });
   const w = watchBattle(data, { format, seed: +seed, ...extra });
   if (w.drafts) w.drafts.forEach((d, s) => console.log(`--- side ${s ? 'B' : 'A'} draft ---\n` + d.log.join('\n')));
   else console.log(JSON.stringify(w.teams, null, 1));
@@ -50,7 +52,7 @@ const send1 = (w, msg, onProgress) => new Promise((res, rej) => {
   w.on('message', on);
   w.postMessage(msg);
 });
-const ready = await Promise.all(workers.map(w => send1(w, { cmd: 'init', characters: chars, moves }, () => {})));
+const ready = await Promise.all(workers.map(w => send1(w, { cmd: 'init', characters: chars, moves, threads }, () => {})));
 // every counter in the stats is a number inside nested objects, so one deep add merges any of them
 const add = (T, S) => { for (const [k, v] of Object.entries(S || {})) { if (v && typeof v === 'object') add(T[k] || (T[k] = {}), v); else T[k] = (T[k] || 0) + v; } return T; };
 
