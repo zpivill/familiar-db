@@ -11,6 +11,10 @@
           "title": "Where we paused",
           "items": [
             {
+              "t": "2026-12-27",
+              "n": "r's notes on the opening and Route 1 are in the game's data: r's own lines in the scenes that exist, the Keeper name at the booth, the sofa plan, Mom's call and Sól's and Kári's guide boxes. Lines tagged proposal are Claude's drafts, r plays them next. The bigger opening (the photo wall comic) is not in the game: it waits for r's yes to the film. City 1's story follows, and Kettlecove's map after that."
+            },
+            {
               "t": "2026-12-23",
               "n": "Route 1 (the coast road) has its third pass in Studio (place version 214, not published). r walked the second one on 22 Dec: a massive improvement, the closest to publishable so far, with 13 fixes. All 13 are built: a richer start, the shore cave replaced by a fisher camp, own rocks at their real size, a new waterfall with a round pool, a deeper hut, a garden with warm baths by the steam lid, and sounds that belong to a place. r's verdict: about 80% done and shippable as a map. Small fixes and a trim for speed are in. Jumping stays off, as decided on 15 Dec. Next: the core loop (battle, bind, their screens and cameras, the arenas), r settles its scope first. Build files: familiar-game, maps/route1 (STAGE7.md). Open on Route 1: speed on a real phone, the looks of the shepherd and the hiker (borrowed bodies for now) and the bigger starter cutscene. City 1 scene 10 and the lines on the road are approved and up to date on the city page (23 Dec). The opening from 18 Dec (scenes 1 to 9, name card, day cycle, title screen with three save files, Device menu) is joined to the current game in code and waits for r's check in Studio."
             },
@@ -309,7 +313,7 @@
             },
             {
               "t": "Prologue",
-              "n": "Character creation as the class photo; you design your two friends. The trend you can't see: classmates battle empty air. The promise is shown: the parent, an ex-Kith engineer, tears a device out of their kid's hands in fear. 'It isn't finished.' Patch day on the lighthouse hill: the reveal (everyone can suddenly see the characters) and Reykjavík tears. A tutorial battle played as the parent with the prototype. Truth: patch day is the night the founders opened the vents, and the parent knew where to run.",
+              "n": "The class photo with Sól and Kári; no name yet, Kári calls you 'fam'. The trend you can't see: classmates battle empty air. The promise is shown: the parent, an ex-Kith engineer, tears a device out of their kid's hands in fear. 'It isn't finished.' Patch day on the lighthouse hill: the reveal (everyone can suddenly see the characters) and Reykjavík tears. A tutorial battle played as the parent with the prototype. Truth: patch day is the night the founders opened the vents, and the parent knew where to run.",
               "s": "decided"
             },
             {
@@ -1136,6 +1140,26 @@
               "t": "2026-12-23",
               "n": "The 18 Dec opening is back on top of the current game (thread 'Bring back the lost opening work'): camera work for scenes 1 to 9, the name card, the day cycle with a first morning, the flashback, the bind lesson, three save files and the Device menu. Where versions differed the newer decision won: the starter is picked in the world, and wild battles come only from Frays.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "No name in the opening: you type your Keeper name at the Ward booth when you get your device, for the registration. Until then Kári calls you 'fam' (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "From the camp on, Sól and Kári do not walk with you. They go ahead and guide you in dialog boxes, so that a player who skipped the opening still knows how to play. No big moment on Route 1, and nobody there talks about Lóa (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-26",
+              "n": "The goal is said out loud: win the League, because the winner stands next to Sól's mom. Kári also says that she could be one of them (r). The parent is called Sól's mom.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-27",
+              "n": "r's new lines from the comment page of 26 Dec are in the scenes the game already has. The sofa plan, Mom's call and the guide boxes use Claude's drafts so r can play them and change them (r, 27 Dec).",
+              "s": "decided"
             }
           ]
         }
@@ -1295,8 +1319,8 @@
           {
             "c": "prologue",
             "l": "you",
-            "t": "Design yourself and two friends",
-            "n": "Character creation as the class photo. Tutorial battle played as the mentor.",
+            "t": "The class photo with two friends",
+            "n": "The class photo, with no name yet. Tutorial battle played as the mentor.",
             "link": "city-reykjavik"
           },
           {
@@ -2565,7 +2589,7 @@
             {
               "id": "class-photo",
               "t": "1. Last day of school",
-              "n": "Character creation as the class photo. You design yourself, then your two friends: Sól (your best friend) and Kári (a younger neighbour whose default look copies yours).",
+              "n": "The class photo on the last day of school, with Sól (your best friend) and Kári (a younger neighbour who copies you). You type no name yet: until you get your device, Kári calls you 'fam'.",
               "s": "decided",
               "when": "Game start",
               "where": "Hometown school",
@@ -2578,19 +2602,19 @@
                 ],
                 [
                   "Teacher",
-                  "You at the front. Name for the yearbook?"
+                  "You at the front!"
                 ],
                 [
                   "{kari}",
-                  "I'm next to {you}! Same pose. Same everything."
+                  "I'm next to fam! Same pose. Same everything."
                 ],
                 [
                   "{sol}",
-                  "{kari}, you copied {you} again."
+                  "{kari}, you're always copying fam."
                 ],
                 [
                   "{kari}",
-                  "It's called style. {you} just had it first."
+                  "It's called style. Fam just had it first."
                 ],
                 [
                   "Teacher",
@@ -2623,7 +2647,7 @@
                     "kari"
                   ],
                   "close": true,
-                  "cap": "You design yourself, then your two friends."
+                  "cap": "Kári copies your pose. He calls you 'fam'."
                 }
               ],
               "cut": [
@@ -2777,43 +2801,8 @@
                 },
                 {
                   "at": 2,
-                  "ask": "name",
-                  "wait": true
-                },
-                {
-                  "at": 2,
                   "cam": "photo-friends",
                   "time": 1.56
-                },
-                {
-                  "at": 5,
-                  "cam": "photo-front",
-                  "time": 1.56,
-                  "wait": true
-                },
-                {
-                  "at": 6,
-                  "sound": "shutter"
-                },
-                {
-                  "at": 6,
-                  "fx": "flash",
-                  "wait": true
-                },
-                {
-                  "at": 6,
-                  "cam": "photo-after",
-                  "time": 6.5
-                },
-                {
-                  "at": 7,
-                  "wait": 1.2
-                },
-                {
-                  "at": 7,
-                  "fx": "fadeout",
-                  "time": 1.5,
-                  "wait": true
                 },
                 {
                   "at": 2,
@@ -2838,10 +2827,40 @@
                 },
                 {
                   "at": 5,
+                  "cam": "photo-front",
+                  "time": 1.56,
+                  "wait": true
+                },
+                {
+                  "at": 5,
                   "anim": [
                     "Teacher",
                     "wave"
                   ]
+                },
+                {
+                  "at": 6,
+                  "sound": "shutter"
+                },
+                {
+                  "at": 6,
+                  "fx": "flash",
+                  "wait": true
+                },
+                {
+                  "at": 6,
+                  "cam": "photo-after",
+                  "time": 6.5
+                },
+                {
+                  "at": 7,
+                  "wait": 1.2
+                },
+                {
+                  "at": 7,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -2851,7 +2870,7 @@
                 "class-photo"
               ],
               "t": "2. The trend you can't see",
-              "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; Kári begs for one.",
+              "n": "Classmates battle in the yard, cheering at empty air. You only see move names in speech bubbles and scorch marks. A classmate taunts you for not having a device; Kári says nothing and looks at Sól.",
               "s": "decided",
               "where": "School yard",
               "who": "You, both friends, a classmate",
@@ -2867,11 +2886,11 @@
                 ],
                 [
                   "Classmate",
-                  "{you}, you're cheering at a scorch mark. Get a device already."
+                  "You're cheering at a scorch mark. Get a device already."
                 ],
                 [
                   "{kari}",
-                  "I want one so bad..."
+                  "...."
                 ],
                 [
                   "{sol}",
@@ -2879,7 +2898,7 @@
                 ],
                 [
                   "{kari}",
-                  "You promised. {you} promised. I just stood next to you."
+                  "You promised. Fam promised. I just stood next to you."
                 ],
                 [
                   "{sol}",
@@ -2914,7 +2933,7 @@
                   "say": [
                     [
                       "kari",
-                      "I want one so bad..."
+                      "...."
                     ],
                     [
                       "sol",
@@ -3000,6 +3019,13 @@
                   "wait": 1.95
                 },
                 {
+                  "at": 0,
+                  "anim": [
+                    "Classmate",
+                    "cheer"
+                  ]
+                },
+                {
                   "at": 2,
                   "face": [
                     "Classmate",
@@ -3010,6 +3036,35 @@
                   "at": 2,
                   "cam": "trend-you",
                   "time": 1.04
+                },
+                {
+                  "at": 3,
+                  "anim": [
+                    "Kari",
+                    "worry"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Sol",
+                    "nod"
+                  ]
+                },
+                {
+                  "at": 4,
+                  "face": [
+                    "Kari",
+                    "Sol"
+                  ],
+                  "wait": 1.4
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Kari",
+                    "shrug"
+                  ]
                 },
                 {
                   "at": 6,
@@ -3052,34 +3107,6 @@
                   "fx": "fadeout",
                   "time": 1.4,
                   "wait": true
-                },
-                {
-                  "at": 0,
-                  "anim": [
-                    "Classmate",
-                    "cheer"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "anim": [
-                    "Kari",
-                    "worry"
-                  ]
-                },
-                {
-                  "at": 4,
-                  "anim": [
-                    "Sol",
-                    "nod"
-                  ]
-                },
-                {
-                  "at": 5,
-                  "anim": [
-                    "Kari",
-                    "shrug"
-                  ]
                 }
               ]
             },
@@ -3093,11 +3120,11 @@
               "s": "decided",
               "where": "School gate",
               "who": "Parent, Sól, a classmate",
-              "recap": "{sol}'s parent tears a classmate's device away: none of you touch a Kith device.",
+              "recap": "{sol}'s mom tears a classmate's device away: none of you touch a Kith device.",
               "lines": [
                 [
                   "Classmate",
-                  "Go on, try it! Just hold it."
+                  "You can try mine if you'd like!"
                 ],
                 [
                   "{sol}",
@@ -3109,7 +3136,7 @@
                 ],
                 [
                   "Classmate",
-                  "Hey, that's mine! I was letting them hold it!"
+                  "Hey, that's mine!"
                 ],
                 [
                   "Parent",
@@ -3121,7 +3148,23 @@
                 ],
                 [
                   "Parent",
-                  "Home. All three of you. Now."
+                  "Gosh, why do I have to TELL YOU ALL THE TIME?"
+                ],
+                [
+                  "{sol}",
+                  "But you never expl-"
+                ],
+                [
+                  "Parent",
+                  "Home."
+                ],
+                [
+                  "Parent",
+                  "All three of you."
+                ],
+                [
+                  "Parent",
+                  "Home."
                 ]
               ],
               "shots": [
@@ -3135,7 +3178,7 @@
                   "say": [
                     [
                       "classmate",
-                      "Go on, try it!"
+                      "You can try mine if you'd like!"
                     ]
                   ]
                 },
@@ -3259,8 +3302,22 @@
                   "fx": "shake"
                 },
                 {
+                  "at": 2,
+                  "anim": [
+                    "Parent",
+                    "reach"
+                  ]
+                },
+                {
                   "at": 3,
                   "wait": 1.2
+                },
+                {
+                  "at": 4,
+                  "anim": [
+                    "Parent",
+                    "point"
+                  ]
                 },
                 {
                   "at": 5,
@@ -3274,12 +3331,35 @@
                   ]
                 },
                 {
+                  "at": 5,
+                  "anim": [
+                    "Sol",
+                    "shrug"
+                  ]
+                },
+                {
                   "at": 6,
                   "cam": "gate-wide",
                   "time": 1.3
                 },
                 {
-                  "at": 7,
+                  "at": 6,
+                  "anim": [
+                    "Parent",
+                    "point"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "cam": "parent-close",
+                  "time": 0.4
+                },
+                {
+                  "at": 10,
+                  "wait": 0.6
+                },
+                {
+                  "at": 11,
                   "move": [
                     "Parent",
                     "parent-exit"
@@ -3287,7 +3367,7 @@
                   "wait": 1.17
                 },
                 {
-                  "at": 7,
+                  "at": 11,
                   "move": [
                     "Sol",
                     "sol-exit"
@@ -3295,51 +3375,30 @@
                   "wait": 0.78
                 },
                 {
-                  "at": 7,
+                  "at": 11,
                   "move": [
                     "Kari",
                     "kari-exit"
                   ]
                 },
                 {
-                  "at": 7,
+                  "at": 11,
                   "move": [
                     "you",
                     "you-exit"
                   ]
                 },
                 {
-                  "at": 7,
+                  "at": 11,
                   "cam": "gate-down",
                   "time": 3.9,
                   "wait": 2.34
                 },
                 {
-                  "at": 7,
+                  "at": 11,
                   "fx": "fadeout",
                   "time": 1.6,
                   "wait": true
-                },
-                {
-                  "at": 2,
-                  "anim": [
-                    "Parent",
-                    "reach"
-                  ]
-                },
-                {
-                  "at": 4,
-                  "anim": [
-                    "Parent",
-                    "point"
-                  ]
-                },
-                {
-                  "at": 5,
-                  "anim": [
-                    "Sol",
-                    "shrug"
-                  ]
                 }
               ]
             },
@@ -3354,7 +3413,7 @@
               "when": "That evening",
               "where": "Parent's house",
               "who": "Parent, you, Sól",
-              "recap": "{sol}'s parent sits with an unfinished prototype, waiting for something tonight.",
+              "recap": "{sol}'s mom sits with an unfinished prototype. Stay off the square tonight, she says.",
               "lines": [
                 [
                   "{sol}",
@@ -3370,7 +3429,7 @@
                 ],
                 [
                   "Parent",
-                  "It isn't finished."
+                  "It isn't finished. It's also none of your business."
                 ],
                 [
                   "{sol}",
@@ -3379,6 +3438,10 @@
                 [
                   "Parent",
                   "Wherever you go tonight, stay off the square."
+                ],
+                [
+                  "{sol}",
+                  "But everyone will be there. Lóa will be there! What's the deal?"
                 ],
                 [
                   "{kari}",
@@ -3411,7 +3474,7 @@
                   "say": [
                     [
                       "mentor",
-                      "It isn't finished."
+                      "It isn't finished. It's also none of your business."
                     ]
                   ]
                 }
@@ -3465,9 +3528,23 @@
                   "wait": 3.25
                 },
                 {
+                  "at": 0,
+                  "anim": [
+                    "Sol",
+                    "shrug"
+                  ]
+                },
+                {
                   "at": 1,
                   "cam": "home-parent",
                   "time": 1.95
+                },
+                {
+                  "at": 1,
+                  "anim": [
+                    "Parent",
+                    "shake"
+                  ]
                 },
                 {
                   "at": 2,
@@ -3479,6 +3556,13 @@
                   "face": [
                     "Kari",
                     "proto"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Kari",
+                    "point"
                   ]
                 },
                 {
@@ -3497,6 +3581,13 @@
                   "time": 0.78
                 },
                 {
+                  "at": 5,
+                  "anim": [
+                    "Parent",
+                    "shake"
+                  ]
+                },
+                {
                   "at": 6,
                   "wait": 1.2
                 },
@@ -3507,44 +3598,27 @@
                 },
                 {
                   "at": 7,
-                  "fx": "fadeout",
-                  "time": 1.5,
-                  "wait": true
-                },
-                {
-                  "at": 0,
-                  "anim": [
-                    "Sol",
-                    "shrug"
-                  ]
-                },
-                {
-                  "at": 1,
-                  "anim": [
-                    "Parent",
-                    "shake"
-                  ]
-                },
-                {
-                  "at": 2,
-                  "anim": [
-                    "Kari",
-                    "point"
-                  ]
-                },
-                {
-                  "at": 5,
-                  "anim": [
-                    "Parent",
-                    "shake"
-                  ]
-                },
-                {
-                  "at": 6,
                   "anim": [
                     "Kari",
                     "cheer"
                   ]
+                },
+                {
+                  "at": 7,
+                  "cam": "home-parent",
+                  "time": 0.8,
+                  "wait": 2.6
+                },
+                {
+                  "at": 7,
+                  "cam": "home-kids",
+                  "time": 0.8
+                },
+                {
+                  "at": 8,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -3574,6 +3648,26 @@
                 ],
                 [
                   "{sol}",
+                  "Everything's trembling, not the time to get excited."
+                ],
+                [
+                  "{sol}",
+                  "Are they attacking people?"
+                ],
+                [
+                  "{kari}",
+                  "Wait, what's happening to the square, space thingies?"
+                ],
+                [
+                  "{sol}",
+                  "This is not normal, there's more of them."
+                ],
+                [
+                  "{kari}",
+                  "Are we even safe here?"
+                ],
+                [
+                  "{sol}",
                   "Look at the bay. The sky over Reykjavík is tearing open."
                 ],
                 [
@@ -3582,7 +3676,11 @@
                 ],
                 [
                   "{kari}",
-                  "{you}! The ground! Grab my hand!"
+                  "What's going on?!"
+                ],
+                [
+                  "{kari}",
+                  "Fam! The ground! Grab my hand!"
                 ],
                 [
                   "{kari}",
@@ -3590,7 +3688,7 @@
                 ],
                 [
                   "{sol}",
-                  "{you}? Can you hear me? Nod. Anything."
+                  "Can you hear me? Nod. Anything."
                 ]
               ],
               "shots": [
@@ -3773,6 +3871,13 @@
                   "wait": 1.5
                 },
                 {
+                  "at": 1,
+                  "anim": [
+                    "Sol",
+                    "worry"
+                  ]
+                },
+                {
                   "at": 2,
                   "music": "stop"
                 },
@@ -3864,145 +3969,6 @@
                   "wait": 0.6
                 },
                 {
-                  "at": 3,
-                  "face": [
-                    "Sol",
-                    "sky-seam"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "face": [
-                    "Kari",
-                    "sky-seam"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "face": [
-                    "you",
-                    "sky-seam"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "cam": "hill-bay",
-                  "time": 1.4,
-                  "wait": true
-                },
-                {
-                  "at": 3,
-                  "show": "SkylineTear"
-                },
-                {
-                  "at": 3,
-                  "vfx": [
-                    "seam-grow",
-                    "sky-seam"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "cam": "hill-bay-close",
-                  "time": 10
-                },
-                {
-                  "at": 4,
-                  "cam": "hill-bay",
-                  "time": 1.2
-                },
-                {
-                  "at": 4,
-                  "vfx": [
-                    "city-fall",
-                    "city-drop"
-                  ],
-                  "wait": 3
-                },
-                {
-                  "at": 5,
-                  "sound": "rumble"
-                },
-                {
-                  "at": 5,
-                  "cam": "hill-front",
-                  "time": 0.3
-                },
-                {
-                  "at": 5,
-                  "fx": "shake",
-                  "wait": 0.8
-                },
-                {
-                  "at": 5,
-                  "cam": "hill-ground",
-                  "time": 0.3
-                },
-                {
-                  "at": 5,
-                  "vfx": [
-                    "ground-break",
-                    "break"
-                  ],
-                  "wait": true
-                },
-                {
-                  "at": 5,
-                  "fx": "shake"
-                },
-                {
-                  "at": 5,
-                  "cam": "hands",
-                  "time": 0.4,
-                  "wait": 0.4
-                },
-                {
-                  "at": 6,
-                  "fx": "whiteout",
-                  "time": 0.3,
-                  "wait": true
-                },
-                {
-                  "at": 6,
-                  "light": "night",
-                  "time": 0
-                },
-                {
-                  "at": 6,
-                  "vfx": [
-                    "beam",
-                    "lamp"
-                  ]
-                },
-                {
-                  "at": 6,
-                  "cam": "hill-wake",
-                  "time": 0
-                },
-                {
-                  "at": 6,
-                  "fx": "whitein",
-                  "time": 2.5,
-                  "wait": 1.5
-                },
-                {
-                  "at": 7,
-                  "wait": 2.0
-                },
-                {
-                  "at": 8,
-                  "fx": "fadeout",
-                  "time": 2,
-                  "wait": true
-                },
-                {
-                  "at": 1,
-                  "anim": [
-                    "Sol",
-                    "worry"
-                  ]
-                },
-                {
                   "at": 2,
                   "anim": [
                     "Kari",
@@ -4011,17 +3977,173 @@
                 },
                 {
                   "at": 3,
+                  "cam": "hill-plaza-wide",
+                  "time": 0.8
+                },
+                {
+                  "at": 5,
+                  "cam": "hill-plaza",
+                  "time": 0.8
+                },
+                {
+                  "at": 6,
+                  "cam": "hill-path",
+                  "time": 0.6
+                },
+                {
+                  "at": 6,
+                  "fx": "shake"
+                },
+                {
+                  "at": 7,
+                  "cam": "hill-front",
+                  "time": 0.6
+                },
+                {
+                  "at": 8,
+                  "face": [
+                    "Sol",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "face": [
+                    "Kari",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "face": [
+                    "you",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "cam": "hill-bay",
+                  "time": 1.4,
+                  "wait": true
+                },
+                {
+                  "at": 8,
+                  "show": "SkylineTear"
+                },
+                {
+                  "at": 8,
+                  "vfx": [
+                    "seam-grow",
+                    "sky-seam"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "cam": "hill-bay-close",
+                  "time": 10
+                },
+                {
+                  "at": 8,
                   "anim": [
                     "Sol",
                     "point"
                   ]
                 },
                 {
-                  "at": 4,
+                  "at": 9,
+                  "cam": "hill-bay",
+                  "time": 1.2
+                },
+                {
+                  "at": 9,
+                  "vfx": [
+                    "city-fall",
+                    "city-drop"
+                  ],
+                  "wait": 3
+                },
+                {
+                  "at": 9,
                   "anim": [
                     "Kari",
                     "surprise"
                   ]
+                },
+                {
+                  "at": 11,
+                  "sound": "rumble"
+                },
+                {
+                  "at": 11,
+                  "cam": "hill-front",
+                  "time": 0.3
+                },
+                {
+                  "at": 11,
+                  "fx": "shake",
+                  "wait": 0.8
+                },
+                {
+                  "at": 11,
+                  "cam": "hill-ground",
+                  "time": 0.3
+                },
+                {
+                  "at": 11,
+                  "vfx": [
+                    "ground-break",
+                    "break"
+                  ],
+                  "wait": true
+                },
+                {
+                  "at": 11,
+                  "fx": "shake"
+                },
+                {
+                  "at": 11,
+                  "cam": "hands",
+                  "time": 0.4,
+                  "wait": 0.4
+                },
+                {
+                  "at": 12,
+                  "fx": "whiteout",
+                  "time": 0.3,
+                  "wait": true
+                },
+                {
+                  "at": 12,
+                  "light": "night",
+                  "time": 0
+                },
+                {
+                  "at": 12,
+                  "vfx": [
+                    "beam",
+                    "lamp"
+                  ]
+                },
+                {
+                  "at": 12,
+                  "cam": "hill-wake",
+                  "time": 0
+                },
+                {
+                  "at": 12,
+                  "fx": "whitein",
+                  "time": 2.5,
+                  "wait": 1.5
+                },
+                {
+                  "at": 13,
+                  "wait": 2.0
+                },
+                {
+                  "at": 14,
+                  "fx": "fadeout",
+                  "time": 2,
+                  "wait": true
                 }
               ]
             },
@@ -4069,7 +4191,7 @@
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "Parent, Senku, a nameless stray",
-              "recap": "{sol}'s parent binds Senku and a nameless stray, then leaves town that night.",
+              "recap": "{sol}'s mom binds Senku and a nameless stray, then leaves town that night.",
               "lines": [
                 [
                   "Parent",
@@ -4085,7 +4207,7 @@
                 ],
                 [
                   "{kari}",
-                  "There's another one. It's crawling toward {you}."
+                  "There's another one. It's crawling toward fam."
                 ],
                 [
                   "Parent",
@@ -4354,7 +4476,7 @@
               "n": "Montage: Frays spread, cities tear and merge, code red on the news. The parent calls twice in three months and never says where they are.",
               "s": "decided",
               "when": "3 months later",
-              "recap": "Three months of Frays and code red. {sol}'s parent calls twice and never says where.",
+              "recap": "Three months of Frays and code red. {sol}'s mom calls twice and never says where she is.",
               "lines": [
                 [
                   "{sol}",
@@ -4382,7 +4504,11 @@
                 ],
                 [
                   "{sol}",
-                  "Second call in three months. Still won't say where they are."
+                  "Second call in three months. Still won't say where she is."
+                ],
+                [
+                  "{kari}",
+                  "Last week's call, getting played for the sixth time."
                 ],
                 [
                   "{kari}",
@@ -4517,6 +4643,13 @@
                   "time": 6.5
                 },
                 {
+                  "at": 4,
+                  "anim": [
+                    "Sol",
+                    "worry"
+                  ]
+                },
+                {
                   "at": 5,
                   "cam": "living-wide",
                   "time": 1.04
@@ -4532,27 +4665,20 @@
                 },
                 {
                   "at": 8,
-                  "wait": 1.0
-                },
-                {
-                  "at": 8,
-                  "fx": "fadeout",
-                  "time": 1.5,
-                  "wait": true
-                },
-                {
-                  "at": 7,
                   "anim": [
                     "Kari",
                     "shrug"
                   ]
                 },
                 {
-                  "at": 4,
-                  "anim": [
-                    "Sol",
-                    "worry"
-                  ]
+                  "at": 9,
+                  "wait": 1.0
+                },
+                {
+                  "at": 9,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -4562,15 +4688,19 @@
                 "the-havoc"
               ],
               "t": "8. The broadcast",
-              "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; the parent stands among the unnamed founders.",
+              "n": "The Ward goes public live from the new Reykjavík arena and takes over Kith's League. The Champion, the trend-era League's star, fronts it; Sól's mom stands among the unnamed founders. On the sofa the three make a plan: win the League, because the winner stands next to her.",
               "s": "decided",
               "where": "TV, hometown",
               "who": "Champion, parent (on screen)",
-              "recap": "The Ward goes public, takes over the League and offers free devices.",
+              "recap": "The Ward gives everyone a free device. {sol}'s mom is on TV with them. Win the League to reach her.",
               "lines": [
                 [
                   "Champion",
                   "The League is back, and now it matters."
+                ],
+                [
+                  "{kari}",
+                  "Is that the Champion? This fast?"
                 ],
                 [
                   "Ward broadcast",
@@ -4589,12 +4719,104 @@
                   "FREE! Did you hear that? Free!"
                 ],
                 [
-                  "{sol}",
-                  "Wait. Go back a bit. That's... my parent?"
+                  "Champion",
+                  "Win the League, and stand here with us."
                 ],
                 [
                   "{sol}",
-                  "Three months of 'I can't say.' And they're on TV."
+                  "Wait. Go back a bit. That's... my mom?"
+                ],
+                [
+                  "{sol}",
+                  "Three months of 'I can't say.' And she's on TV."
+                ],
+                [
+                  "{sol}",
+                  "We go tomorrow. Early."
+                ],
+                [
+                  "{kari}",
+                  "Tomorrow?! Go WHERE?"
+                ],
+                [
+                  "{sol}",
+                  "Reykjavík. My mom is there."
+                ],
+                [
+                  "You",
+                  "Yo, calm down, {sol}."
+                ],
+                [
+                  "{kari}",
+                  "A whole city fell out of the sky there! Everybody runs AWAY from it!"
+                ],
+                [
+                  "{kari}",
+                  "On that cliff my hand was slipping, {sol}. I nearly lost fam."
+                ],
+                [
+                  "{sol}",
+                  "I did also lose my mom."
+                ],
+                [
+                  "{kari}",
+                  "And you PROMISED her. No Devices!"
+                ],
+                [
+                  "{sol}",
+                  "She promised to explain."
+                ],
+                [
+                  "{sol}",
+                  "Everyone, listen. We split the jobs."
+                ],
+                [
+                  "{sol}",
+                  "The Ward won't just let us in. So you become the strongest."
+                ],
+                [
+                  "{sol}",
+                  "Win the League, and you stand right next to my mom."
+                ],
+                [
+                  "{sol}",
+                  "{kari}, you two train together. Every day."
+                ],
+                [
+                  "{kari}",
+                  "So I'm the rival! I'll beat you!"
+                ],
+                [
+                  "{sol}",
+                  "And I ask the questions nobody likes."
+                ],
+                [
+                  "{kari}",
+                  "{sol}... what if your mom is one of them?"
+                ],
+                [
+                  "{sol}",
+                  "Then she can tell me that herself."
+                ],
+                [
+                  "You",
+                  "..."
+                ],
+                [
+                  "{kari}",
+                  "And fam? Look at that face."
+                ],
+                [
+                  "{sol}",
+                  "I'm going. But I never asked you. Are you coming?"
+                ],
+                [
+                  "{kari}",
+                  "If fam goes, I go."
+                ],
+                [
+                  "You",
+                  "I'm down."
                 ]
               ],
               "shots": [
@@ -4623,7 +4845,22 @@
                   "say": [
                     [
                       "sol",
-                      "That's... my parent?"
+                      "That's... my mom?"
+                    ]
+                  ]
+                },
+                {
+                  "set": "house",
+                  "who": [
+                    "sol",
+                    "kari",
+                    "you"
+                  ],
+                  "cap": "The plan.",
+                  "say": [
+                    [
+                      "sol",
+                      "Win the League, and you stand right next to my mom."
                     ]
                   ]
                 }
@@ -4668,98 +4905,207 @@
                   "wait": true
                 },
                 {
-                  "at": 3,
+                  "at": 1,
+                  "cam": "sofa-front",
+                  "time": 0.5
+                },
+                {
+                  "at": 2,
+                  "cam": "tv-close",
+                  "time": 0.5
+                },
+                {
+                  "at": 4,
                   "cam": "tv-zoom",
                   "time": 3.75
                 },
                 {
-                  "at": 4,
+                  "at": 5,
                   "cam": "sofa-front",
                   "time": 0.5
                 },
                 {
                   "at": 5,
-                  "screen": "static",
-                  "wait": 0.62
-                },
-                {
-                  "at": 5,
-                  "screen": "ward-founders"
-                },
-                {
-                  "at": 5,
-                  "cam": "tv-zoom",
-                  "time": 1.5
-                },
-                {
-                  "at": 6,
-                  "cam": "sofa-front",
-                  "time": 1.0
-                },
-                {
-                  "at": 7,
-                  "wait": 1.5
-                },
-                {
-                  "at": 7,
-                  "fx": "fadeout",
-                  "time": 1.5,
-                  "wait": true
-                },
-                {
-                  "at": 7,
-                  "screen": "off"
-                },
-                {
-                  "at": 7,
-                  "tp": "home-out"
-                },
-                {
-                  "at": 7,
-                  "light": "morning",
-                  "time": 0
-                },
-                {
-                  "at": 7,
-                  "cam": "player",
-                  "time": 0
-                },
-                {
-                  "at": 7,
-                  "caption": "The next morning",
-                  "time": 3
-                },
-                {
-                  "at": 7,
-                  "bars": false,
-                  "time": 0.6
-                },
-                {
-                  "at": 7,
-                  "fx": "fadein",
-                  "time": 1.5,
-                  "wait": true
-                },
-                {
-                  "at": 4,
                   "anim": [
                     "Kari",
                     "cheer"
                   ]
                 },
                 {
-                  "at": 5,
+                  "at": 6,
+                  "cam": "tv-close",
+                  "time": 0.5
+                },
+                {
+                  "at": 7,
+                  "screen": "static",
+                  "wait": 0.62
+                },
+                {
+                  "at": 7,
+                  "screen": "ward-founders"
+                },
+                {
+                  "at": 7,
+                  "cam": "tv-zoom",
+                  "time": 1.5
+                },
+                {
+                  "at": 7,
                   "anim": [
                     "Sol",
                     "point"
                   ]
                 },
                 {
-                  "at": 6,
+                  "at": 8,
+                  "cam": "sofa-front",
+                  "time": 1.0
+                },
+                {
+                  "at": 8,
                   "anim": [
                     "Sol",
                     "cross"
                   ]
+                },
+                {
+                  "at": 9,
+                  "wait": 1.4
+                },
+                {
+                  "at": 9,
+                  "screen": "off"
+                },
+                {
+                  "at": 9,
+                  "cam": "living-wide",
+                  "time": 1.2
+                },
+                {
+                  "at": 10,
+                  "anim": [
+                    "Kari",
+                    "surprise"
+                  ]
+                },
+                {
+                  "at": 13,
+                  "cam": "sofa-front",
+                  "time": 1
+                },
+                {
+                  "at": 13,
+                  "anim": [
+                    "Kari",
+                    "worry"
+                  ]
+                },
+                {
+                  "at": 16,
+                  "anim": [
+                    "Kari",
+                    "cross"
+                  ]
+                },
+                {
+                  "at": 18,
+                  "wait": 0.8
+                },
+                {
+                  "at": 18,
+                  "cam": "living-wide",
+                  "time": 1.2
+                },
+                {
+                  "at": 22,
+                  "anim": [
+                    "Kari",
+                    "cheer"
+                  ]
+                },
+                {
+                  "at": 24,
+                  "wait": 1
+                },
+                {
+                  "at": 24,
+                  "face": [
+                    "Kari",
+                    "Sol"
+                  ]
+                },
+                {
+                  "at": 24,
+                  "cam": "sofa-front",
+                  "time": 1.4
+                },
+                {
+                  "at": 26,
+                  "wait": 0.8
+                },
+                {
+                  "at": 27,
+                  "anim": [
+                    "Kari",
+                    "think"
+                  ]
+                },
+                {
+                  "at": 28,
+                  "face": [
+                    "Sol",
+                    "you"
+                  ]
+                },
+                {
+                  "at": 30,
+                  "cam": "living-wide",
+                  "time": 1.4
+                },
+                {
+                  "at": 31,
+                  "wait": 1.5
+                },
+                {
+                  "at": 31,
+                  "fx": "fadeout",
+                  "time": 1.5,
+                  "wait": true
+                },
+                {
+                  "at": 31,
+                  "screen": "off"
+                },
+                {
+                  "at": 31,
+                  "tp": "home-out"
+                },
+                {
+                  "at": 31,
+                  "light": "morning",
+                  "time": 0
+                },
+                {
+                  "at": 31,
+                  "cam": "player",
+                  "time": 0
+                },
+                {
+                  "at": 31,
+                  "caption": "The next morning",
+                  "time": 3
+                },
+                {
+                  "at": 31,
+                  "bars": false,
+                  "time": 0.6
+                },
+                {
+                  "at": 31,
+                  "fx": "fadein",
+                  "time": 1.5,
+                  "wait": true
                 }
               ]
             },
@@ -4777,7 +5123,7 @@
                 "plain-thread": 5
               },
               "t": "9. Breaking the promise",
-              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\".",
+              "n": "A Ward booth gives free devices to everyone. The three of you take them on purpose. Sól takes one only to get into the Ward's network; Kári takes one because you did. On first boot your device shows one odd line: \"Seen: 1\". The booth staff ask for your Keeper name, for the registration: here you type it.",
               "s": "decided",
               "where": "Hometown booth",
               "who": "You, both friends, booth staff",
@@ -4797,11 +5143,23 @@
                 ],
                 [
                   "{kari}",
-                  "{you} took one? Then me too. Obviously."
+                  "Fam took one? Then me too. Obviously."
                 ],
                 [
                   "Booth staff",
                   "Five Plain Threads each, on the house. Your device explains the rest."
+                ],
+                [
+                  "{kari}",
+                  "It's a SWORD! Like mine! I KNEW it!"
+                ],
+                [
+                  "{sol}",
+                  "No. It's like my mom's."
+                ],
+                [
+                  "Booth staff",
+                  "Keeper name, please. It is for the registration."
                 ],
                 [
                   "Device",
@@ -4810,6 +5168,22 @@
                 [
                   "{sol}",
                   "Seen: 1? Mine says 0. Launch bug, probably."
+                ],
+                [
+                  "{sol}",
+                  "Who made the holes?"
+                ],
+                [
+                  "Booth staff",
+                  "...Next, please!"
+                ],
+                [
+                  "{kari}",
+                  "He didn't like that question."
+                ],
+                [
+                  "{kari}",
+                  "Okay. Ask more. We're with you. And ask about Lóa."
                 ]
               ],
               "shots": [
@@ -4839,6 +5213,14 @@
                   ],
                   "close": true,
                   "cap": "First boot. One odd line: Seen: 1."
+                },
+                {
+                  "set": "booth",
+                  "who": [
+                    "staff",
+                    "you"
+                  ],
+                  "cap": "Your Keeper name, for the registration."
                 }
               ],
               "cut": [
@@ -4872,6 +5254,13 @@
                   "wait": true
                 },
                 {
+                  "at": 0,
+                  "anim": [
+                    "BoothStaff",
+                    "wave"
+                  ]
+                },
+                {
                   "at": 1,
                   "cam": "booth-sol",
                   "time": 0.96
@@ -4881,6 +5270,13 @@
                   "face": [
                     "Sol",
                     "you"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "anim": [
+                    "Sol",
+                    "think"
                   ]
                 },
                 {
@@ -4896,80 +5292,16 @@
                   ]
                 },
                 {
-                  "at": 4,
-                  "cam": "booth-staff",
-                  "time": 0.96
-                },
-                {
-                  "at": 5,
-                  "sound": "device-boot"
-                },
-                {
-                  "at": 5,
-                  "cam": "booth-you",
-                  "time": 0.96
-                },
-                {
-                  "at": 6,
-                  "cam": "booth-sol",
-                  "time": 0.72
-                },
-                {
-                  "at": 7,
-                  "fx": "fadeout",
-                  "time": 0.5,
-                  "wait": true
-                },
-                {
-                  "at": 7,
-                  "put": [
-                    "Sol",
-                    "sol-leave"
-                  ]
-                },
-                {
-                  "at": 7,
-                  "put": [
-                    "Kari",
-                    "kari-leave"
-                  ]
-                },
-                {
-                  "at": 7,
-                  "cam": "player",
-                  "time": 0
-                },
-                {
-                  "at": 7,
-                  "bars": false,
-                  "time": 0
-                },
-                {
-                  "at": 7,
-                  "fx": "fadein",
-                  "time": 0.6,
-                  "wait": true
-                },
-                {
-                  "at": 0,
-                  "anim": [
-                    "BoothStaff",
-                    "wave"
-                  ]
-                },
-                {
-                  "at": 2,
-                  "anim": [
-                    "Sol",
-                    "think"
-                  ]
-                },
-                {
                   "at": 3,
                   "anim": [
                     "Kari",
                     "shrug"
                   ]
+                },
+                {
+                  "at": 4,
+                  "cam": "booth-staff",
+                  "time": 0.96
                 },
                 {
                   "at": 4,
@@ -4979,11 +5311,113 @@
                   ]
                 },
                 {
+                  "at": 5,
+                  "cam": "booth-kari",
+                  "time": 0.7
+                },
+                {
+                  "at": 5,
+                  "anim": [
+                    "Kari",
+                    "cheer"
+                  ]
+                },
+                {
                   "at": 6,
+                  "cam": "booth-sol",
+                  "time": 0.7
+                },
+                {
+                  "at": 7,
+                  "cam": "booth-staff",
+                  "time": 0.7
+                },
+                {
+                  "at": 8,
+                  "ask": "name",
+                  "wait": true
+                },
+                {
+                  "at": 8,
+                  "sound": "device-boot"
+                },
+                {
+                  "at": 8,
+                  "cam": "booth-you",
+                  "time": 0.96
+                },
+                {
+                  "at": 9,
+                  "cam": "booth-sol",
+                  "time": 0.72
+                },
+                {
+                  "at": 9,
                   "anim": [
                     "Sol",
                     "think"
                   ]
+                },
+                {
+                  "at": 10,
+                  "face": [
+                    "Sol",
+                    "BoothStaff"
+                  ]
+                },
+                {
+                  "at": 11,
+                  "cam": "booth-staff",
+                  "time": 0.7,
+                  "wait": 1.1
+                },
+                {
+                  "at": 12,
+                  "cam": "booth-kari",
+                  "time": 0.7
+                },
+                {
+                  "at": 12,
+                  "face": [
+                    "Kari",
+                    "Sol"
+                  ]
+                },
+                {
+                  "at": 14,
+                  "fx": "fadeout",
+                  "time": 0.5,
+                  "wait": true
+                },
+                {
+                  "at": 14,
+                  "put": [
+                    "Sol",
+                    "sol-leave"
+                  ]
+                },
+                {
+                  "at": 14,
+                  "put": [
+                    "Kari",
+                    "kari-leave"
+                  ]
+                },
+                {
+                  "at": 14,
+                  "cam": "player",
+                  "time": 0
+                },
+                {
+                  "at": 14,
+                  "bars": false,
+                  "time": 0
+                },
+                {
+                  "at": 14,
+                  "fx": "fadein",
+                  "time": 0.6,
+                  "wait": true
                 }
               ]
             },
@@ -4999,16 +5433,16 @@
                 "has-starter"
               ],
               "pick": {
-                "at": 6,
+                "at": 7,
                 "level": 5,
                 "recap": "Three half-made strays climb out of a new Fray patch. Choose the one you bind."
               },
               "t": "10. The coast road and your starter",
-              "n": "On the first Fray patch beside the coast road three strays climb out, flickering and half-made. The young Ward guard can't hold three. Everything stands still while you choose a stray; your Thread stitches its seams shut in gold and it is your starter, no battle. Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes back into the patch. Your device crackles near it, the first sign something is off. The guard runs ahead to report it.",
+              "n": "On the first Fray patch beside the coast road three strays climb out, flickering and half-made. The young Ward guard can't hold three. Everything stands still while you choose a stray; your Thread stitches its seams shut in gold and it is your starter, no battle. Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes back into the patch. Your device crackles near it, the first sign something is off. The guard runs ahead to report it. Then Sól's mom calls: don't come to Reykjavík. Sól: 'We'll go meet her.' From here Sól and Kári go ahead and talk to you in guide boxes.",
               "s": "decided",
               "where": "Coast road, first Fray patch",
               "who": "You, both friends, a Ward guard, three starter strays",
-              "recap": "At the first Fray on the coast road you bind your starter; {kari} binds another; the third runs.",
+              "recap": "You bind your starter, {kari} binds another. {sol}'s mom calls: don't come. You go meet her anyway.",
               "lines": [
                 [
                   "Guard",
@@ -5024,15 +5458,19 @@
                 ],
                 [
                   "Guard",
-                  "I can't hold three! You've got devices? Use them!"
+                  "I can't hold three! You've got devices? Bind them!"
+                ],
+                [
+                  "{sol}",
+                  "It doesn't need a fight, it's already weak. Threads out!"
                 ],
                 [
                   "{sol}",
                   "Same as the prototype. Stitch it shut in gold."
                 ],
                 [
-                  "{sol}",
-                  "Which one, {you}?"
+                  "{kari}",
+                  "You're good at this, {sol}."
                 ],
                 [
                   "{kari}",
@@ -5051,12 +5489,20 @@
                   "Thanks, you three. I have to report this. Stay on the path!"
                 ],
                 [
-                  "{sol}",
-                  "Your device is crackling. Mine too, near the patch. Launch bugs."
+                  "Parent",
+                  "{sol}. Don't come to Reykjavík. Promise me."
+                ],
+                [
+                  "{kari}",
+                  "How does she know we're coming?"
                 ],
                 [
                   "{sol}",
-                  "Wild ones live in these patches now. Check the type icons before you fight."
+                  "I never told her."
+                ],
+                [
+                  "{sol}",
+                  "We'll go meet her."
                 ]
               ],
               "shots": [
@@ -5081,7 +5527,7 @@
                   "say": [
                     [
                       "sol",
-                      "Which one?"
+                      "It doesn't need a fight, it's already weak. Threads out!"
                     ]
                   ],
                   "cap": "Everything stands still until you choose."
@@ -5109,6 +5555,21 @@
                     "static"
                   ],
                   "cap": "Kári binds the next. The third runs back into the patch."
+                },
+                {
+                  "set": "coast",
+                  "who": [
+                    "sol",
+                    "kari",
+                    "you"
+                  ],
+                  "cap": "Sól's mom calls: don't come to Reykjavík.",
+                  "say": [
+                    [
+                      "sol",
+                      "We'll go meet her."
+                    ]
+                  ]
                 }
               ],
               "cut": [
@@ -5174,7 +5635,7 @@
                   "time": 0.7
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "resume": true,
                   "put": [
                     "you",
@@ -5182,7 +5643,7 @@
                   ]
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "resume": true,
                   "put": [
                     "Sol",
@@ -5190,7 +5651,7 @@
                   ]
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "resume": true,
                   "put": [
                     "Kari",
@@ -5198,13 +5659,13 @@
                   ]
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "resume": true,
                   "cam": "fray-kari-cam",
                   "time": 0
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "resume": true,
                   "vfx": [
                     "kari-bind",
@@ -5213,12 +5674,12 @@
                   "wait": true
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "cam": "fray-strays",
                   "time": 0
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "vfx": [
                     "run-back",
                     "fray-core"
@@ -5226,47 +5687,85 @@
                   "wait": true
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "cam": "fray-friends",
                   "time": 0.7
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "cam": "fray-guard-close",
                   "time": 0.6
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "cam": "fray-after",
                   "time": 1.4
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "move": [
                     "Guard",
                     "guard-leave-1"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "face": [
                     "you",
                     "guard-leave-1"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "face": [
                     "Sol",
                     "guard-leave-1"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "face": [
                     "Kari",
                     "guard-leave-1"
                   ]
+                },
+                {
+                  "at": 11,
+                  "wait": 2.2
+                },
+                {
+                  "at": 11,
+                  "sound": "device-boot"
+                },
+                {
+                  "at": 11,
+                  "cam": "fray-friends",
+                  "time": 0.8,
+                  "wait": 1.4
+                },
+                {
+                  "at": 12,
+                  "wait": 0.8
+                },
+                {
+                  "at": 12,
+                  "face": [
+                    "Kari",
+                    "Sol"
+                  ]
+                },
+                {
+                  "at": 14,
+                  "face": [
+                    "Sol",
+                    "you"
+                  ]
+                },
+                {
+                  "at": 15,
+                  "caption": "Win the League. Reach Sól's mom.",
+                  "time": 3.5,
+                  "wait": true
                 }
               ]
             },
@@ -5275,7 +5774,7 @@
               "needs": [
                 "starter"
               ],
-              "goal": "Find the parent backstage at the arena",
+              "goal": "Find Sól's mom backstage at the arena",
               "target": "arena-backstage",
               "sets": [
                 "registered"
@@ -6221,6 +6720,136 @@
               "t": "The Champion",
               "n": "Seen on the broadcast as the face of the Ward's campaign.",
               "s": "decided"
+            }
+          ]
+        },
+        {
+          "title": "Guide boxes on Route 1",
+          "items": [
+            {
+              "id": "short-version",
+              "t": "If you skipped the opening",
+              "needs": [
+                "starter"
+              ],
+              "skipped": true,
+              "s": "proposal",
+              "lines": [
+                [
+                  "{sol}",
+                  "Short version: the sky broke, and my mom is in Reykjavík with the Ward."
+                ],
+                [
+                  "{sol}",
+                  "We're going to meet her."
+                ],
+                [
+                  "{kari}",
+                  "And whoever wins the League gets to stand next to her. So you get strong. Easy!"
+                ]
+              ],
+              "where": "Coast road"
+            },
+            {
+              "id": "camp",
+              "t": "At the camp",
+              "needs": [
+                "starter"
+              ],
+              "s": "proposal",
+              "lines": [
+                [
+                  "{sol}",
+                  "Your device is crackling. Mine too, near the patch. Launch bugs."
+                ],
+                [
+                  "{sol}",
+                  "Wild ones live in these patches now. Check the type icons before you fight."
+                ],
+                [
+                  "{sol}",
+                  "Make it tired first. Then Thread out, around it, and hold on until it's calm."
+                ],
+                [
+                  "{sol}",
+                  "Hurt? Sit at the fire. It heals your whole team."
+                ]
+              ],
+              "where": "Coast road"
+            },
+            {
+              "id": "first-catch",
+              "t": "After your first own catch",
+              "needs": [
+                "starter"
+              ],
+              "caught": true,
+              "s": "proposal",
+              "lines": [
+                [
+                  "{kari}",
+                  "You caught one? Me too! Look! It's an ICE one!"
+                ],
+                [
+                  "{kari}",
+                  "{sol} said don't hug it. I hugged it."
+                ],
+                [
+                  "{sol}",
+                  "His hand is blue."
+                ]
+              ],
+              "where": "Coast road"
+            },
+            {
+              "id": "kid",
+              "t": "Before the kid at the barn",
+              "needs": [
+                "starter"
+              ],
+              "near": "kid",
+              "trainer": "satan-kid",
+              "s": "proposal",
+              "lines": [
+                [
+                  "{kari}",
+                  "That kid wants a battle! You can walk past him. But why would you?"
+                ]
+              ],
+              "where": "Coast road"
+            },
+            {
+              "id": "shepherd",
+              "t": "Before the shepherd",
+              "needs": [
+                "starter"
+              ],
+              "near": "shepherd",
+              "trainer": "shepherd",
+              "s": "proposal",
+              "lines": [
+                [
+                  "{sol}",
+                  "Nobody gets past that shepherd. After the battle there's a tea hut. Heal there."
+                ]
+              ],
+              "where": "Coast road"
+            },
+            {
+              "id": "checkpoint",
+              "t": "At the checkpoint",
+              "needs": [
+                "beat-fisherman"
+              ],
+              "near": "checkpoint",
+              "s": "proposal",
+              "lines": [
+                [
+                  "{kari}",
+                  "I'm already on the bridge! Hurry up! And heal first. You'll need it!"
+                ]
+              ],
+              "where": "Coast road"
             }
           ]
         },
