@@ -49,6 +49,13 @@ ok(typeEff('Fire', ['Water']) === 0.5, 'Water resists Fire');
   ok(logHas(B, /hangs on/), `Sturdy (${a}) leaves its holder at 1`, B.log.slice(0, 8).join(' / '));
 }
 
+// Exactly 50 Points (Super Fang) rounds up, so odd Vitality never keeps more than half.
+{
+  const B = battle([{ ...build('ayanokoji', ['super-fang']), level: 5 }], [{ ...build('mumen-rider', ['splash']), level: 2 }], 1);
+  const max = B.sides[1].mons[0].maxhp;
+  ok(max % 2 === 1 && logHas(B, new RegExp(`takes ${(max + 1) / 2} `)), 'Super Fang takes the bigger half of an odd Vitality', `${max}: ${B.log.slice(0, 8).join(' / ')}`);
+}
+
 // Protect blocks a hit.
 {
   const u = data.entrants.find(e => e.final && e.learn.some(l => l.id === 'protect'));
