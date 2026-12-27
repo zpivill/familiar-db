@@ -1118,6 +1118,16 @@
               "s": "proposal"
             },
             {
+              "t": "2026-12-25",
+              "n": "Small exploring rewards come from yarn animals, a lamb first and a different one per area (r's pick out of three designs, after a first round of three was turned down). Lore, accepted by r: Thread left lying winds itself up into a small animal.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-25",
+              "n": "Yarn animals: you draw in the loose end, the animal leaps for joy and unwinds into your Device. It is not a familiar, so it cannot be battled or bound. (Two readings: Binding row. Here you take up a loose thread in the open, and nothing is hidden from you.)",
+              "s": "proposal"
+            },
+            {
               "t": "2026-12-23",
               "n": "The outside playtest waits until VS1 is finished, with no fixed date (r). Replaces 9 Jan 2027.",
               "s": "decided"
@@ -2279,6 +2289,11 @@
             "t": "Name the lost seventh city, and maybe enter it",
             "n": "Hole #10 settled that the lost city is seen, never entered. Its name, and whether the post-game lets you walk in, wait until VS1 is playable.",
             "at": "2026-12-09"
+          },
+          {
+            "t": "Yarn animals",
+            "n": "Lore line accepted by r: Thread left lying winds itself up into a small animal. It gives the exploring rewards in the game. No scene or character uses it yet, the story stays frozen.",
+            "at": "2026-12-25"
           }
         ]
       },
