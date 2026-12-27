@@ -10,7 +10,7 @@ let data = null;
 self.onmessage = ({ data: msg }) => {
   try {
     if (msg.cmd === 'init') {
-      data = prepare(msg.characters, msg.moves);
+      data = prepare(msg.characters, msg.moves, { threads: !!msg.threads });
       const unsupported = [];
       for (const m of data.moves.values()) for (const s of m.fx.unsupported) unsupported.push({ kind: 'move', name: m.name, id: m.id, text: s });
       for (const e of data.entrants) for (const a of e.abilities) for (const s of a.ab.unsupported) unsupported.push({ kind: 'ability', name: a.name, id: e.key, text: s });

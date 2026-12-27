@@ -1,9 +1,9 @@
 # TMs and HMs (Move Threads and Field Skills)
 
-The TM/HM system for Familiar. **Proposal**, with the parts r has decided marked. Nothing is in the game data yet.
+The TM/HM system for Familiar, with the parts r has decided marked. **The Move Threads are in the game data** (2026-12-12): `data/moves.json` `threads` and each character's `threads` list in `data/characters.json`; the Roblox export writes them (`MoveThreads.json`, and `threads` on each familiar). **The simulator uses them:** every character can pick its Move Thread moves as one of its four moves in test battles (turn off with `--no-threads` to compare). The game code that uses them (the item, the teach menu, Field Skills, the Move Reminder) is not built yet.
 
 - Every detail (how Pokémon does it, each character's canon reason, all test numbers): [TM-HM-details.md](TM-HM-details.md)
-- The lists as data: [tm-hm-proposal.json](tm-hm-proposal.json), checked by `node sim/tm-check.mjs`
+- Who can learn what: the game data (see above), checked by `node sim/tm-check.mjs`. Notes on who can't and why: [tm-hm-proposal.json](tm-hm-proposal.json)
 
 ## 1. In short
 
@@ -108,7 +108,6 @@ All tests ran in the battle simulator (competitive doubles), on a copy of the da
 
 ## 7. Still open
 
-- **Swords Dance:** results are on hold. The balance session is testing Swords Dance at +1 instead of +2.
 - **Where each Move Thread is found:** a first idea is in the table above. It gets decided on each city's page when that city is built.
 - **The Move Reminder:** who it is and the price, when the city pages and the money system are designed.
 - **After every balance change:** rerun `node sim/tm-check.mjs --ranks=docs/tm-hm-ranks.json` with a new rank snapshot. Characters near the top-quarter line may move on or off the lists.
