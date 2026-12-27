@@ -472,7 +472,7 @@ export function runBattle(data, teams, opts = {}) {
   function calc(u, t, mv, o = {}) {
     const fx = mv.m.fx;
     if (fx.fixed === 'level') return u.level;
-    if (fx.fixed === 'halfhp') return Math.max(1, Math.floor(t.hp / 2));
+    if (fx.fixed === 'halfhp') return Math.ceil(t.hp / 2); // rounded up, so it never leaves more than half
     const type = moveType(u, mv, t);
     const eff = o.eff ?? effectiveness(u, mv, t, type, !o.est);
     if (eff === 0) return 0;

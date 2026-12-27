@@ -561,7 +561,7 @@ impl<'a> Battle<'a> {
     // Damage of one hit. With est set, returns the average roll with no crit, for the AI.
     pub fn calc(&mut self, u: MonId, t: MonId, mv: &MoveSlot, crit: bool, spread: bool, est: bool, eff_in: Option<f64>, power_in: Option<f64>) -> f64 {
         let m = self.mv(mv); let fx = &m.fx;
-        match fx.fixed.as_deref() { Some("level") => return self.mons[u].level, Some("halfhp") => return (self.mons[t].hp / 2.0).floor().max(1.0), _ => {} }
+        match fx.fixed.as_deref() { Some("level") => return self.mons[u].level, Some("halfhp") => return (self.mons[t].hp / 2.0).ceil(), _ => {} }
         let ty = self.move_type(u, mv, Some(t));
         let eff = eff_in.unwrap_or_else(|| self.effectiveness(u, mv, t, ty, !est));
         if eff == 0.0 { return 0.0; }
