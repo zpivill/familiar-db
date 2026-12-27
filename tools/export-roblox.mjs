@@ -4,12 +4,13 @@
 // Hidden dev roles and balance notes are left out, and the script fails if any reach the output.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { prepare } from '../sim/battle.js';
 import { TYPES, CHART, RULES, COMPETITIVE, TRAINING, STAT_KEYS, STAT_NAMES, ITEMS, ITEM_NUM } from '../sim/rules.js';
 import { moveFlags } from '../sim/compile.js';
 import { threadLearners } from '../sim/threads.js';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url)); // a real path on Windows too
 const read = f => JSON.parse(readFileSync(join(root, 'data', f), 'utf8'));
 const characters = read('characters.json');
 const movesFile = read('moves.json');
