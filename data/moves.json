@@ -1,5 +1,5 @@
 {
-  "note": "Generic moves are listed once under a plain name; characters learn them under their own anime names. Signature moves belong to one character form.",
+  "note": "Generic moves are listed once under a plain name; characters learn them under their own anime names. Signature moves belong to one character form. Move Threads (the game's TMs) are listed under threads: each teaches its move to the characters whose threads list names it. Protect goes to every character except legendaries and mythicals (r, 2026-12-09), listed on each character like the others.",
   "moves": [
     {
       "id": "tackle",
@@ -196,6 +196,17 @@
       "accuracy": null,
       "pp": 5,
       "effect": "Heals half the user's max Vitality."
+    },
+    {
+      "id": "recover-quarter",
+      "name": "Recover",
+      "type": "Neutral",
+      "category": "Status",
+      "size": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "effect": "Heals 1/4 of the user's max Vitality."
     },
     {
       "id": "helping-hand",
@@ -2648,7 +2659,7 @@
       "accuracy": null,
       "pp": 5,
       "priority": 2,
-      "effect": "Goes first. This turn foes' moves must target her and her Guard and Will rise by 1.",
+      "effect": "Goes first. This turn foes' moves must target her and her Guard rises by 1. Can't be used twice in a row.",
       "signature": true,
       "owner": "darkness",
       "form": 0,
@@ -5996,12 +6007,12 @@
       "id": "made-in-heaven",
       "name": "Made in Heaven",
       "type": "Time",
-      "category": "Status",
+      "category": "Physical",
       "size": "signature",
-      "power": null,
-      "accuracy": null,
-      "pp": 2,
-      "effect": "Raises the user's Speed by 3. All field effects end.",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 5,
+      "effect": "Raises the user's Speed by 1. All field effects end. Can't be used twice in a row.",
       "signature": true,
       "owner": "pucci",
       "form": 0,
@@ -6015,7 +6026,7 @@
       "size": "signature",
       "power": 120,
       "accuracy": 100,
-      "pp": 3,
+      "pp": 4,
       "priority": 1,
       "effect": "Goes first. Can't be stopped by Protect.",
       "signature": true,
@@ -6136,7 +6147,7 @@
       "size": "signature",
       "power": 130,
       "accuracy": 100,
-      "pp": 2,
+      "pp": 3,
       "effect": "Hits all foes. 30% chance to Bleed.",
       "signature": true,
       "owner": "muzan",
@@ -6203,6 +6214,126 @@
       "owner": "shigaraki",
       "form": 0,
       "source": "Touching the ground and decaying a whole city."
+    },
+    {
+      "id": "calm-mind-t3",
+      "name": "Calm Mind",
+      "type": "Time",
+      "category": "Status",
+      "size": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "Raises the user's Energy and Will by 1. The boost wears off after 3 turns."
+    },
+    {
+      "id": "swords-dance-p1",
+      "name": "Swords Dance",
+      "type": "Neutral",
+      "category": "Status",
+      "size": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "Raises the user's Power by 1."
+    }
+  ],
+  "threads": [
+    {
+      "no": 1,
+      "move": "protect",
+      "band": 1,
+      "found": "Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle"
+    },
+    {
+      "no": 2,
+      "move": "flip-turn",
+      "band": 1,
+      "found": "Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.'"
+    },
+    {
+      "no": 3,
+      "move": "work-up",
+      "band": 1,
+      "found": "Reykjavík: sold at the Krusty Krab counter (gag)"
+    },
+    {
+      "no": 4,
+      "move": "will-o-wisp",
+      "band": 1,
+      "found": "Hawaii: the forge master's reward. 'A blade is tested by the fire, not by the hammer.'"
+    },
+    {
+      "no": 5,
+      "move": "rock-tomb",
+      "band": 1,
+      "found": "Hawaii: found in Megumin's craters on the route"
+    },
+    {
+      "no": 6,
+      "move": "helping-hand",
+      "band": 2,
+      "found": "Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.'"
+    },
+    {
+      "no": 7,
+      "move": "substitute",
+      "band": 2,
+      "found": "Akihabara: Kith's old terminals. A decoy render: a copy of a copy"
+    },
+    {
+      "no": 8,
+      "move": "iron-head",
+      "band": 2,
+      "found": "Akihabara: the streamer Warden's reward, handed over live on stream"
+    },
+    {
+      "no": 9,
+      "move": "ice-beam",
+      "band": 2,
+      "found": "Reykjavík: the far side of the Northern Plateau, reached once you can cross water"
+    },
+    {
+      "no": 10,
+      "move": "light-screen",
+      "band": 3,
+      "found": "Kyoto: the shrine priestess's reward. A ward, in the old sense of the word"
+    },
+    {
+      "no": 11,
+      "move": "shadow-ball",
+      "band": 3,
+      "found": "Kyoto: a job reward at Spirits and Such on the route"
+    },
+    {
+      "no": 12,
+      "move": "swords-dance",
+      "band": 3,
+      "found": "Kyoto: taught on the Seireitei training grounds"
+    },
+    {
+      "no": 13,
+      "move": "taunt",
+      "band": 3,
+      "found": "Prague: the aristocrat Warden's reward. 'Every Warden before you was a guard.'"
+    },
+    {
+      "no": 14,
+      "move": "rest",
+      "band": 3,
+      "found": "Prague: with a coffee at Anteiku"
+    },
+    {
+      "no": 15,
+      "move": "trick-room",
+      "band": 4,
+      "found": "The summit road, near the core"
+    },
+    {
+      "no": 16,
+      "move": "close-combat",
+      "band": 4,
+      "found": "The summit road: a prize from the Circle's sparring hall"
     }
   ]
 }

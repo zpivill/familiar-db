@@ -4,7 +4,7 @@
 const SIM = {
   workers: [], ready: false, meta: null, stats: null, running: false, done: 0, target: 0, t0: 0, ms: 0, runId: 0,
   tab: 'overview', sort: {}, q: '', vsKey: '', watch: null, error: '', drawPending: false, lastOpts: null,
-  opts: { format: 'duel', teamSize: 3, count: 5000, forms: 'final', tiers: [], sameTier: false, gags: true, movesets: 'smart', level: 100, hpScale: 1, focus: '', teamSearch: '', ban: 0, arch: '', training: 'base', items: 'none', draft: '8' },
+  opts: { format: 'duel', teamSize: 3, count: 5000, forms: 'final', tiers: [], sameTier: false, gags: true, movesets: 'smart', level: 100, hpScale: 3, focus: '', teamSearch: '', ban: 0, arch: '', training: 'base', items: 'none', draft: '8' },
   overrides: {},
 };
 const SIM_TABS = [['overview', 'Overview'], ['chars', 'Characters'], ['abilities', 'Abilities'], ['moves', 'Moves'], ['types', 'Types'],
@@ -23,7 +23,7 @@ function simWorkers() {
     const w = new Worker('sim/worker.js', { type: 'module' });
     w.onmessage = ({ data: msg }) => simMessage(msg, i, () => { if (++ready === n) { SIM.ready = true; simDraw(); } });
     w.onerror = e => { SIM.error = 'The simulator could not start in this browser: ' + (e.message || 'worker error'); simDraw(); };
-    w.postMessage({ cmd: 'init', characters: roster, moves });
+    w.postMessage({ cmd: 'init', characters: roster, moves, threads: true });
     SIM.workers.push(w);
   }
 }
