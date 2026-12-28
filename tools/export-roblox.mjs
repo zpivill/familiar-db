@@ -99,10 +99,10 @@ for (const s of page.sections.filter(s => s.rows && s.cols.includes('Character')
     return { familiar: key, rate: r[ri], weight, min, max };
   });
 }
-// Trainers: team is [familiar key, level] in send-out order. The rival's "starter" slot is filled from
+// Trainers: team is [familiar key, level, ability name (optional: always that one)] in send-out order. The rival's "starter" slot is filled from
 // cycle (player's starter -> rival's starter).
 const trainerItems = page.sections.find(s => s.title === 'Trainers and battles').items;
-const trainers = trainerItems.flatMap(i => i.trainers || []).map(({ team, ...t }) => ({ ...t, team: team.map(([familiar, level]) => ({ familiar, level })) }));
+const trainers = trainerItems.flatMap(i => i.trainers || []).map(({ team, ...t }) => ({ ...t, team: team.map(([familiar, level, ability]) => ({ familiar, level, ...(ability && { ability }) })) }));
 const rivalStarter = trainerItems.find(i => i.cycle).cycle;
 for (const e of events) if (e.battle) {
   const { trainer, at } = e.battle;
@@ -133,11 +133,12 @@ for (const e of events) {
     e.tutorial = { at, party: party.map(([familiar, level]) => ({ familiar, level })), foe: f, level: foe.level };
   }
 }
-for (const t of trainers) for (const { familiar, level } of t.team) {
+for (const t of trainers) for (const { familiar, level, ability } of t.team) {
   if (familiar === 'starter') continue;
   const f = Familiars[familiar];
   if (!f) throw new Error(`trainer ${t.id}: no familiar "${familiar}"`);
   if (!(level >= 1 && level <= 100) || (f.evolvesAt || 1) > level) throw new Error(`trainer ${t.id}: ${familiar} at level ${level}`);
+  if (ability && !f.abilities.some(a => a.name === ability)) throw new Error(`trainer ${t.id}: ${familiar} has no ability "${ability}"`);
 }
 const starters = Object.keys(rivalStarter);
 if (starters.some(k => !Familiars[k]) || [...new Set(Object.values(rivalStarter))].sort().join() !== starters.sort().join()) throw new Error('rival starter cycle must map the starters onto each other');

@@ -1173,3 +1173,14 @@ Singles at Vitality x3, wild and trainer levels from the City 1 page, each famil
 - Coast road wilds against a level 5 starter alone (2 seeds x 1500): 98 / 85 / 76. The starters beat each other in one order: Deku > Tanjiro about 69%, both beat Ayanokoji almost always.
 - One move takes a familiar from full to knocked out in 5.2% of level 5 v wild level 4 battles (18.1% at x1). Most of it is wild Yamcha's Wolf Fang Fist (5 hits, Beast, super effective on Deku): Deku loses to a level 4 Yamcha about 95% of the time, Ayanokoji always. `vol.oneHit` misses it, because it counts single hits.
 - Harbour-master with a lower team, you at level 12 + 3 catches (2 seeds x 250): 11/12/14 (now) 26 / 12 / 10; 10/11/13 41 / 28 / 39; 10/11/12 55 / 43 / 34.
+
+### City 1 boss made easier (r, 2026-12-28)
+
+A friend lost to the harbour-master with a team of 6. Now Rudeus 10, Brook 11, Fern 12 (were 11 / 12 / 14), and that Fern always has Mana Suppression (trainer teams take an optional third value, the ability). Her Rapid Casting (60 power or less does 1.5x) covers nearly every move at these levels: a team of 6 at level 12 won 41% against it and 71% against Mana Suppression. Same setup as above, 2 seeds x 300, Tanjiro / Deku / Ayanokoji:
+
+| your team | level 10 | level 11 | level 12 |
+|---|---|---|---|
+| 4 | | 36 / 20 / 13 | 58 / 49 / 27 |
+| 6 | 62 / 46 / 44 | 83 / 67 / 61 | 96 / 91 / 74 |
+
+Every other City 1 ability was checked too: all are read as written. Weeder on wild Usagi has the same 1.5x effect (a level 12 starter alone wins about 30% against 82% when it has Ura!). At Vitality x1 (a game without the x3) the old boss beat a team of 6 two times in three.

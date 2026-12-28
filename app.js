@@ -555,8 +555,8 @@ function renderPage(p) {
   const say = ls => ls.map(([who, l]) => `<li><b>${esc(named(who) || 'Narration')}:</b> ${esc(named(l))}</li>`).join('');
   const lines = i => i.lines ? `<ul class="lines">${say(i.lines)}</ul>` : '';
   // City pages: trainers carry a team of [familiar key, level]; "starter" is the rival's cycled starter.
-  const famLink = ([key, lv]) => { const [id, f = 1] = key.split('/'), ch = roster.find(x => x.id === id);
-    return (ch ? `<a href="${charLink(ch, f - 1)}">${esc(ch.stages[f - 1]?.name || ch.name)}</a>` : esc(key === 'starter' ? 'Starter (cycle)' : key)) + ` Lv ${lv}`; };
+  const famLink = ([key, lv, ab]) => { const [id, f = 1] = key.split('/'), ch = roster.find(x => x.id === id);
+    return (ch ? `<a href="${charLink(ch, f - 1)}">${esc(ch.stages[f - 1]?.name || ch.name)}</a>` : esc(key === 'starter' ? 'Starter (cycle)' : key)) + ` Lv ${lv}${ab ? ` (${esc(ab)})` : ''}`; };
   const trainers = i => i.trainers ? `<ul class="lines">${i.trainers.map(t => `<li><b>${esc(t.name)}</b> (${esc(t.where)}): ${t.team.map(famLink).join(', ')}${t.before ? `<ul>${say([...t.before, ...t.after || []])}</ul>` : ''}</li>`).join('')}</ul>` : '';
   // City pages: a shop lists [item id, name, price in coins].
   const shop = i => i.shop ? `<ul class="lines">${i.shop.map(([, name, price]) => `<li><b>${esc(name)}</b>: ${price} coins</li>`).join('')}</ul>` : '';

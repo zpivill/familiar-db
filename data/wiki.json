@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "pages": [
     {
       "id": "design",
@@ -16,7 +16,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "Balance pass (r): Vitality is x3 for everyone; Lelouch, Pain, Aizen, Poseidon, Whitebeard, Mahito, Darkness and All Might are weaker; Homura, Pucci, Blackbeard, final Shinra, Megumin and Muzan are stronger; Toga has less Power and more Vitality. Every change and its numbers: docs/balance-history.md. The Roblox game does not have it yet: it needs a new export and the timed boost (boostTurns) in Engine.luau."
+              "n": "Balance pass (r): Vitality is x3 for everyone; Lelouch, Pain, Aizen, Poseidon, Whitebeard, Mahito, Darkness and All Might are weaker; Homura, Pucci, Blackbeard, final Shinra, Megumin and Muzan are stronger; Toga has less Power and more Vitality. Every change and its numbers: docs/balance-history.md. The Roblox game does not have it yet: it needs a new export and the timed boost (boostTurns) in Engine.luau. The City 1 boss was made easier on 28 Dec; the new export also carries that, and the game must read the set ability on a trainer's familiar (`ability`)."
             },
             {
               "t": "2026-12-23",
@@ -1100,6 +1100,11 @@
             {
               "t": "2026-12-26",
               "n": "Balance: fights last longer (Vitality x3) and one-shots at the same level are rare, about 13% of first hits. The character changes are in docs/balance-history.md (r).",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-28",
+              "n": "The City 1 boss (the harbour-master) is easier (r, after a friend lost with a team of 6): Rudeus 10, Brook 11, Fern 12 (were 11, 12, 14), and that Fern always has Mana Suppression, never Rapid Casting. A team of 6 at level 12 wins about 86% in the sim (was 58%).",
               "s": "decided"
             },
             {
@@ -6026,7 +6031,7 @@
             },
             {
               "t": "Harbour-master (Warden 1)",
-              "n": "Water + Ice team of three: Rudeus (opener), Brook, Fern (ace). Totals about 1.2x a coast road team, like a first gym. Nothing catchable before the Warden is super-effective on Water (needs Lightning or Blood), so levels do most of the tuning; levels Rudeus 11, Brook 12, Fern 14 (just past her level 13 move).",
+              "n": "Water + Ice team of three: Rudeus (opener), Brook, Fern (ace). Totals about 1.2x a coast road team, like a first gym. Nothing catchable before the Warden is super-effective on Water (needs Lightning or Blood), so levels do most of the tuning; levels Rudeus 10, Brook 11, Fern 12. This Fern always has Mana Suppression; the ones players catch still roll any of her three abilities. Eased by r on 28 Dec 2026 after a friend's team of 6 lost.",
               "s": "decided",
               "trainers": [
                 {
@@ -6037,15 +6042,16 @@
                   "team": [
                     [
                       "rudeus",
-                      11
+                      10
                     ],
                     [
                       "brook",
-                      12
+                      11
                     ],
                     [
                       "fern",
-                      14
+                      12,
+                      "Mana Suppression"
                     ]
                   ]
                 }
