@@ -1530,3 +1530,36 @@ Knowing the item and ability but working the stats out from base stats, level an
 Expert vs Hard with Expert predicting stats, won / lost: doubles 29 / 9 of 40 (seeds 151-152), singles 80 / 63 of 178 (seeds 151-160, ahead on 7 of 10). In singles its lead is small and not certain; in doubles it is clear.
 
 Hard vs the old Hard in doubles, re-run on new seeds (171-174, #91's data, main at 5d7e733): 56.1 / 40.6 of 460 battles, ahead on all 4. Matches the 55.7 / 39.4 above. `bench.mjs` had no Move Threads until now (the results from the #91 re-check on had them switched on by hand), so its older strength numbers were without them.
+
+## The AI levels on City 1's real trainers (2026-12-28)
+
+`node sim/city.mjs` plays the trainers in data/wiki.json against a likely player team (singles, Vitality x3, no items, no stat training, starter plus coast road catches one level lower). Data: main at 352d43f (#91 in, not #96). The levels and team sizes the player arrives with are guesses: the game's XP curve isn't in this repo. Player's win %, average of the three starters, a good player (the full AI); a beginner (always the hardest hit) is within about 10 points.
+
+**By AI level, at a guessed player level** (medium 200 battles per starter, hard 100, expert 50)
+
+| trainer | player | Medium | Hard | Expert |
+|---|---|---|---|---|
+| Mr. Satan kid, L4 | L5, alone | 92 | 88 | 89 |
+| Shepherd, Mumen Rider L4 | L6, alone | 100 | 100 | 100 |
+| Hiker, Koby L5 | L6, alone | 44 | 40 | 38 |
+| Fisherman, Murata L6 | L7, alone | 99 | 98 | 97 |
+| Kári, starter L7 + Shawn Frost L5 | L8, team of 2 | 64 | 57 | 41 |
+| Krusty Krab cook, SpongeBob L9 | L9, team of 3 | 88 | 89 | 28 |
+| Ice skater, Shawn Frost + Murata L10 | L10, team of 3 | 40 | 37 | 39 |
+| Warden, Rudeus 11, Brook 12, Fern 14 | L12, team of 3 | 2 | 0 | 0 |
+
+**By player level, against Medium** (100 battles per starter)
+
+| trainer | win % |
+|---|---|
+| Hiker (alone) | L5 22, L6 49, L7 84, L8 100 |
+| Kári (team of 2) | L7 56, L8 78, L9 97 |
+| Ice skater (team of 3) | L9 12, L10 43, L11 78, L12 90 |
+| Warden (team of 3) | L13 9, L14 24, L15 39, L16 74 (starters evolve), L18 81 |
+| Warden (team of 6) | L13 75, L14 94, L15 98, L16 100 |
+
+- **Level and team size decide these fights, not the AI.** Medium to Hard moves most of them by 0-7 points; one player level moves the close ones by 20-40. Against the Warden, Hard is about the same as Medium (team of 3 at L16: 75 vs 74; team of 6 at L14: 92 vs 94).
+- **Medium is fair for the first fights.** The kid, the shepherd and the fisherman are close to sure wins, for a beginner too.
+- **The hiker is the first wall:** Koby's Honesty Impact has 100 power at level 5. Ayanokoji, whose signature does no damage, wins 10% at L6 against 55-68% for the other two, and is also behind against the kid (75%).
+- **Expert doesn't belong in City 1.** With SpongeBob it uses Bubble Beam more and times its heals better, and one familiar becomes a wall (88 to 28).
+- Not covered: bag items, catching mid-route, Thread moves, the arena's slides, duo battles.

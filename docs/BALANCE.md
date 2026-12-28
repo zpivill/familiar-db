@@ -141,6 +141,7 @@ batch.runBatch(opts) ─ for each battle:
 | `page.js` | The Simulator page `#sim` (classic script using app.js globals): settings, splitting runs across workers, all the report tabs. Loads search.js for team searches. |
 | `play.js` | The Battle vs AI page `#play`: a human plays one side, including Competitive doubles with team preview. It replays the battle from its seed up to each player choice, using `runBattle`'s `opts.decide` hook. |
 | `cli.mjs` | Terminal runner (see section 10): plain batches, team searches and meta chains, split across every core with `node-worker.mjs` (runs worker.js in a Node worker thread). |
+| `city.mjs` | Plays City 1's real trainers (read from data/wiki.json) against a likely player team at a chosen level, team size and AI level. Re-run it after changing a trainer's team or an early character. |
 | `bench.mjs` | AI test bench (see section 10): strength against fixed opponents, and how far saved meta chains agree. |
 | `tune.mjs` | Searches for better AI weights (`W` in ai.js) on every core (see section 10). |
 | `mcts.js` | The **search AI** (see section 6): slow but much stronger, for measuring and later teaching the fast AI, not for big batches. `playSearch` plays one battle, `replay` checks it. |
