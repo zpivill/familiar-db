@@ -1104,7 +1104,7 @@
             },
             {
               "t": "2026-12-28",
-              "n": "The City 1 boss (the harbour-master) is easier (r, after a friend lost with a team of 6): Rudeus 10, Brook 11, Fern 12 (were 11, 12, 14), and that Fern always has Mana Suppression, never Rapid Casting. A team of 6 at level 12 wins about 86% in the sim (was 58%).",
+              "n": "The City 1 boss (the harbour-master) is easier (r, after a friend lost with a team of 6): that Fern always has Mana Suppression, never Rapid Casting. The levels stay 11, 12 and 14 (r). A team of 6 at level 12 wins about 71% in the sim (was 58%).",
               "s": "decided"
             },
             {
@@ -6031,7 +6031,7 @@
             },
             {
               "t": "Harbour-master (Warden 1)",
-              "n": "Water + Ice team of three: Rudeus (opener), Brook, Fern (ace). Totals about 1.2x a coast road team, like a first gym. Nothing catchable before the Warden is super-effective on Water (needs Lightning or Blood), so levels do most of the tuning; levels Rudeus 10, Brook 11, Fern 12. This Fern always has Mana Suppression; the ones players catch still roll any of her three abilities. Eased by r on 28 Dec 2026 after a friend's team of 6 lost.",
+              "n": "Water + Ice team of three: Rudeus (opener), Brook, Fern (ace). Totals about 1.2x a coast road team, like a first gym. Nothing catchable before the Warden is super-effective on Water (needs Lightning or Blood), so levels do most of the tuning; levels Rudeus 11, Brook 12, Fern 14 (just past her level 13 move). This Fern always has Mana Suppression; the ones players catch still roll any of her three abilities. Set by r on 28 Dec 2026 after a friend's team of 6 lost; the levels stay.",
               "s": "decided",
               "trainers": [
                 {
@@ -6042,15 +6042,15 @@
                   "team": [
                     [
                       "rudeus",
-                      10
-                    ],
-                    [
-                      "brook",
                       11
                     ],
                     [
+                      "brook",
+                      12
+                    ],
+                    [
                       "fern",
-                      12,
+                      14,
                       "Mana Suppression"
                     ]
                   ]
