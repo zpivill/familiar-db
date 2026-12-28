@@ -41,9 +41,10 @@ for (const d of movesFile.threads || []) MoveThreads[d.no] = { no: d.no, move: d
 const threads = threadLearners(characters, movesFile);
 
 // A prepared entrant as the game's Familiars.json stores it.
+const series = [...new Set(entrants.map(e => e.anime))]; // the game's Reunion Thread asks who belongs together; a number, because the anime's name never reaches the game
 const familiarOf = (e, c) => ({
   key: e.key, id: e.cid, form: e.j + 1, final: e.final, evolvesAt: c.stages[e.j].level,
-  name: e.name, charName: e.charName, anime: e.anime, rarity: e.rarity, villain: e.villain, gag: e.gag, early: !!c.early,
+  name: e.name, charName: e.charName, anime: e.anime, series: series.indexOf(e.anime), rarity: e.rarity, villain: e.villain, gag: e.gag, early: !!c.early,
   types: e.types, stats: e.stats, signature: e.sig, learn: e.learn, abilities: e.abilities,
   threads: (threads.get(e.key) || []).map(t => t.no),
 });

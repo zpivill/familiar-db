@@ -24,7 +24,7 @@
             },
             {
               "t": "2026-12-26",
-              "n": "Threads: the 16 kinds and their pictures are settled, only Plain is in the game. Open: odds and prices (Java), whether evolved familiars appear in the wild (Finale needs them) and a shared night the server knows (Midnight needs it)."
+              "n": "Threads: the 16 kinds and their pictures are settled, all 16 are built and wait for the Studio test. Odds and prices have first values that still need real balancing. Open: coins run out (City 1 pays 699 once and wild battles pay nothing; a bound stray now leaves a Plain Thread one time in three, a guess), where each Thread is found, and whether evolved familiars appear in the wild (Finale needs them, City 1 has none)."
             }
           ]
         },
@@ -1113,8 +1113,13 @@
               "s": "decided"
             },
             {
+              "t": "2026-12-27",
+              "n": "Thread odds and prices, first values (r: ok for now, they need real balancing later). Each number multiplies the Plain odds, x1 when its condition is not met. Plain x1, 10 coins. Silk x1.5, 30. Royal x2, 60. Red always holds, one after the main story, not sold. Quickdraw x3 on your first turn, 40. Long +0.25 a turn up to x3, 50. Midnight, Echo, Dyed and Finale x2.5, 50 each. Plot Armor x2.5 with your familiar at half health, x4 at a quarter, 50. Prologue x2, 40. Reunion x3, 50. Kind counts the wild one's health as half at most, 60. Homing x1, used up only when it holds, 80. Keepsake x1, 20. (Two readings: Binding row.)",
+              "s": "decided"
+            },
+            {
               "t": "2026-12-26",
-              "n": "Red always holds and only comes after the main story, because until then everyone's Threads are weak. Odds, prices and where each Thread is found are Java's.",
+              "n": "Red always holds and only comes after the main story, because until then everyone's Threads are weak. Where each Thread is found is still open.",
               "s": "proposal"
             },
             {
