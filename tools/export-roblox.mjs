@@ -154,7 +154,18 @@ for (const p of folk) {
 const shopItem = page.sections.find(s => s.title === 'Threads in City 1').items.find(i => i.shop);
 const shop = { id: shopItem.id, name: shopItem.where, greet: shopItem.lines || [], stock: shopItem.shop.map(([item, name, price]) => ({ item, name, price })) };
 for (const s of shop.stock) if (!/^[a-z0-9-]+$/.test(s.item) || !s.name || !(Number.isInteger(s.price) && s.price > 0)) throw new Error(`shop: bad stock row ${JSON.stringify(s)}`);
-const City1 = { id: 'city-reykjavik', name: page.title, events, frays, trainers, rivalStarter, folk, shop };
+// Guide boxes: Sól and Kári talk to you from afar on Route 1, each once. near = one of the road's JumpMarks (none: as soon as
+// the rest fits), trainer = not once that trainer is beaten, caught = after your first own catch, skipped = only for a player
+// who skipped a scene of the opening.
+for (const t of trainers) allFlags.add('beat-' + t.id);
+const guides = page.sections.find(s => s.title === 'Guide boxes on Route 1').items.map(({ id, needs, near, trainer, caught, skipped, lines }) => ({ id, needs: needs || [], near, trainer, caught, skipped, lines }));
+for (const g of guides) {
+  if (!/^[a-z0-9-]+$/.test(g.id || '') || guides.filter(q => q.id === g.id).length > 1) throw new Error(`guide box "${g.id}" needs a kebab-case id of its own`);
+  if (!g.lines?.length) throw new Error(`guide box ${g.id} has no lines`);
+  for (const f of g.needs) if (!allFlags.has(f)) throw new Error(`guide box ${g.id} needs unknown flag "${f}"`);
+  if (g.trainer && !trainers.some(t => t.id === g.trainer)) throw new Error(`guide box ${g.id}: unknown trainer "${g.trainer}"`);
+}
+const City1 = { id: 'city-reykjavik', name: page.title, events, frays, trainers, rivalStarter, folk, guides, shop };
 
 // Checks: every learned move and signature exists, no dev keys reach the game.
 for (const f of Object.values(Familiars)) {
