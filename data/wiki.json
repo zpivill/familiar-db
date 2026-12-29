@@ -6058,6 +6058,10 @@
                 },
                 {
                   "at": 18,
+                  "show": "NotesRules"
+                },
+                {
+                  "at": 18,
                   "put": [
                     "Sol",
                     "sol-rules"
@@ -6331,6 +6335,10 @@
                     "slump"
                   ],
                   "time": 0
+                },
+                {
+                  "at": 0,
+                  "show": "NotesRules"
                 },
                 {
                   "at": 0,
@@ -7454,6 +7462,10 @@
                     "slump"
                   ],
                   "time": 0
+                },
+                {
+                  "at": 0,
+                  "show": "NotesRules"
                 },
                 {
                   "at": 0,
