@@ -3329,6 +3329,13 @@
                 },
                 {
                   "at": 11,
+                  "put": [
+                    "Sol",
+                    "sol-aside"
+                  ]
+                },
+                {
+                  "at": 11,
                   "cam": "cam-you-walk",
                   "time": 0
                 },
@@ -10036,7 +10043,10 @@
                 },
                 {
                   "at": 3,
-                  "show": "BoothTaken"
+                  "vfx": [
+                    "device-on",
+                    "you-booth"
+                  ]
                 },
                 {
                   "at": 3,
