@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "pages": [
     {
       "id": "design",
@@ -11,8 +11,8 @@
           "title": "Where we paused",
           "items": [
             {
-              "t": "2026-12-29",
-              "n": "The opening now follows the photo wall comic that r wrote notes on: twelve scenes, from the hand on the cliff to the booth. Lines, cuts and held poses are in the city's events here and in the game (familiar-game, maps/opening), set in the painted Kettlecove. Nobody has seen it in Studio yet: that round is on 30 Dec, and r then judges the story and its speed. It uses the moves the game has, because new animation and effects are paused. A rendered film still needs r's yes. Lines tagged proposal are Claude's drafts. City 1's story follows after r's own judgement."
+              "t": "2026-12-30",
+              "n": "r played the opening in the new town (place version 411): far better than last time, about 30% of what the finished one will be, with a long list of fixes. Built since then, not yet seen in Studio: calmer people, slower pace, still camera at every cut, Sól's mom is introduced before you look for her, the real white Kith Device, the television visibly wakes up, the queue at the booth is shown, watch only from the moment the lights go out. Next: the worst night gets its own map section and a much more dramatic look; r sees target pictures first. New animation and effects are still paused, a rendered film still needs r's yes. Lines, cuts and held poses are in the city's events here and in the game (familiar-game, maps/opening). Lines tagged proposal are Claude's drafts. City 1's story follows after r's own judgement."
             },
             {
               "t": "2026-12-23",
@@ -222,7 +222,7 @@
           "rows": [
             [
               "City 1 (vertical slice)",
-              "Reykjavík",
+              "Selvedge",
               "Water + Ice",
               "Water 7 canals (One Piece), the Great Naruto Bridge (Naruto), Emilia's frozen forest (Re:Zero), the Krusty Krab (SpongeBob, gag), the Northern Plateau (Frieren), Loch Ness on the route (sealed until the post-game; Nessie)",
               "The harbour-master: knew the old harbour before Water 7 merged in; warm and proud",
@@ -308,17 +308,17 @@
             },
             {
               "t": "Hometown",
-              "n": "A small harbour town outside Reykjavík with a small school, a few houses and a lighthouse. You see the city, its arena and the League in person only once you set out.",
+              "n": "A small harbour town outside Selvedge with a small school, a few houses and a lighthouse. You see the city, its arena and the League in person only once you set out.",
               "s": "decided"
             },
             {
               "t": "Prologue",
-              "n": "The class photo with Sól and Kári; no name yet, Kári calls you 'fam'. The trend you can't see: classmates battle empty air. The promise is shown: the parent, an ex-Kith engineer, tears a device out of their kid's hands in fear. 'It isn't finished.' Patch day on the lighthouse hill: the reveal (everyone can suddenly see the characters) and Reykjavík tears. A tutorial battle played as the parent with the prototype. Truth: patch day is the night the founders opened the vents, and the parent knew where to run.",
+              "n": "The class photo with Sól and Kári; no name yet, Kári calls you 'fam'. The trend you can't see: classmates battle empty air. The promise is shown: the parent, an ex-Kith engineer, tears a device out of their kid's hands in fear. 'It isn't finished.' Patch day on the lighthouse hill: the reveal (everyone can suddenly see the characters) and Selvedge tears. A tutorial battle played as the parent with the prototype. Truth: patch day is the night the founders opened the vents, and the parent knew where to run.",
               "s": "decided"
             },
             {
               "t": "Three months later",
-              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Reykjavík arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road three half-made strays climb out of a new Fray patch. You choose one and stitch it with your Thread, no battle; Kári binds the next, and the third runs back in.",
+              "n": "Havoc montage; the parent barely calls (guilt). The Ward's debut broadcast is the re-release, live from the new Selvedge arena, built in weeks over the worst tear. The parent is on stage among the unnamed founders. The kids take free devices from the town booth and break the promise on purpose. On the coast road three half-made strays climb out of a new Fray patch. You choose one and stitch it with your Thread, no battle; Kári binds the next, and the third runs back in.",
               "s": "decided"
             },
             {
@@ -438,7 +438,7 @@
             },
             {
               "t": "2026-11-04",
-              "n": "Opening approved for now (version 2): one prologue day ending with patch day, a 3-month skip, the promise broken on purpose, the parent cornered at the Reykjavík launch, and your starter as your first bind on the coast road. The hometown is a small harbour town with a small school, houses and a lighthouse. No ages. Knock-ons: the Champion was recruited in the trend era, and City 1's mentor beat now has the parent cornered instead of handing over the starter.",
+              "n": "Opening approved for now (version 2): one prologue day ending with patch day, a 3-month skip, the promise broken on purpose, the parent cornered at the Selvedge launch, and your starter as your first bind on the coast road. The hometown is a small harbour town with a small school, houses and a lighthouse. No ages. Knock-ons: the Champion was recruited in the trend era, and City 1's mentor beat now has the parent cornered instead of handing over the starter.",
               "s": "decided"
             },
             {
@@ -518,7 +518,7 @@
             },
             {
               "t": "2026-10-31",
-              "n": "Reykjavík's Warden is the harbour-master, who knew the harbour before the merge; clue: the lagoon has run colder since the arena was built.",
+              "n": "Selvedge's Warden is the harbour-master, who knew the harbour before the merge; clue: the lagoon has run colder since the arena was built.",
               "s": "decided"
             },
             {
@@ -528,12 +528,12 @@
             },
             {
               "t": "2026-10-31",
-              "n": "Reykjavík merges Water 7, the Great Naruto Bridge, Emilia's frozen forest, the Krusty Krab, the Northern Plateau and Loch Ness; Loch Ness is sealed until the post-game, when Nessie can be caught.",
+              "n": "Selvedge merges Water 7, the Great Naruto Bridge, Emilia's frozen forest, the Krusty Krab, the Northern Plateau and Loch Ness; Loch Ness is sealed until the post-game, when Nessie can be caught.",
               "s": "decided"
             },
             {
               "t": "2026-10-31",
-              "n": "Cities in order: Reykjavík (Water + Ice), Hawaii (Fire + Earth), Cape Town (Wind + Beast), Akihabara (Lightning + Tech), Kyoto (Light + Spirit), Prague (Dark + Blood).",
+              "n": "Cities in order: Selvedge (Water + Ice), Hawaii (Fire + Earth), Cape Town (Wind + Beast), Akihabara (Lightning + Tech), Kyoto (Light + Spirit), Prague (Dark + Blood).",
               "s": "decided"
             },
             {
@@ -628,7 +628,7 @@
             },
             {
               "t": "2026-11-05",
-              "n": "Each city's scenes, dialogue, encounters and trainers are tracked on its own page on the site (a city page), built from data like the Design page. City 1: Reykjavík is the first.",
+              "n": "Each city's scenes, dialogue, encounters and trainers are tracked on its own page on the site (a city page), built from data like the Design page. City 1: Selvedge is the first.",
               "s": "decided"
             },
             {
@@ -698,7 +698,7 @@
             },
             {
               "t": "2026-11-05",
-              "n": "City 1 is one streamed section from the hometown to Reykjavík with no loaders; the first gatehouse is at the Northern Plateau exit. The map sketch is a baseline with open plots for later additions.",
+              "n": "City 1 is one streamed section from the hometown to Selvedge with no loaders; the first gatehouse is at the Northern Plateau exit. The map sketch is a baseline with open plots for later additions.",
               "s": "decided"
             },
             {
@@ -833,7 +833,7 @@
             },
             {
               "t": "2026-12-11",
-              "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Reykjavík's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
+              "n": "Frays are safe to walk into: a node calms every Fray inside an invisible circle around it, and Warden cities' circles cover their routes. Ordinary Frays never take people; only deep places (Knots, the dead seventh city, the core) do, plus every vent in the first minute of patch day, before any node existed. The hometown sits just outside Selvedge's circle (no arena, no node), so its end of the Fray has a Ward fence and guard. Knots stay fenced everywhere until the post-game.",
               "s": "decided"
             },
             {
@@ -998,7 +998,7 @@
             },
             {
               "t": "2026-12-17",
-              "n": "Fray colours follow the area (coast road sea-glass green, Reykjavík harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
+              "n": "Fray colours follow the area (coast road sea-glass green, Selvedge harbour blue and lamp amber, the Knot ice blue and violet), replacing the style board's magenta and cyan everywhere. Proposal: the constant that makes a Fray recognisable is the shape (starry hole, white-hot rim, glitched tips).",
               "s": "proposal"
             },
             {
@@ -1033,7 +1033,7 @@
             },
             {
               "t": "2026-12-18",
-              "n": "Coast road (Route 1) layout follows the grid (https://claude.ai/artifact/SjSqhZyF39ftz83Zpivt8G), styled after the look target. The starter's tracker reads 'Follow the coast road to Reykjavík' and its marker sits on the road end, never on a Fray. The rookie Ward guard runs over from the Ward tent: 'Stay back! Oh, devices? Fine. Stay on the path.' Sól and Kári wait at the milestone and walk with you to the surprise. Reykjavík across the bay is somewhat repaired (scaffolding, patched roofs). The headland grass loop stays. (The layout was replaced by the Route 1 redesign on 2026-12-22.)",
+              "n": "Coast road (Route 1) layout follows the grid (https://claude.ai/artifact/SjSqhZyF39ftz83Zpivt8G), styled after the look target. The starter's tracker reads 'Follow the coast road to Selvedge' and its marker sits on the road end, never on a Fray. The rookie Ward guard runs over from the Ward tent: 'Stay back! Oh, devices? Fine. Stay on the path.' Sól and Kári wait at the milestone and walk with you to the surprise. Selvedge across the bay is somewhat repaired (scaffolding, patched roofs). The headland grass loop stays. (The layout was replaced by the Route 1 redesign on 2026-12-22.)",
               "s": "decided"
             },
             {
@@ -1175,6 +1175,21 @@
               "t": "2026-12-29",
               "n": "The opening's shots get built in the game, in the new painted town, with cameras, staging, light and the existing moves (r's pick on 29 Dec: 'Town alive + opening cameras'). The town gets its people and story spots first.",
               "s": "decided"
+            },
+            {
+              "t": "2026-12-30",
+              "n": "City 1 is called Selvedge (r's pick, 30 Dec). A selvedge is the woven edge of a cloth that keeps it from fraying. Only this city changes its name for now. The page address (city-reykjavik) and the names inside the game's files stay as they are, because saves and maps point to them.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-30",
+              "n": "From the moment the lights go out, the opening is watch only: no clicking through lines, they run as subtitles with the pictures (r after playing place version 411). Only the hand on the cliff keeps its button.",
+              "s": "decided"
+            },
+            {
+              "t": "2026-12-30",
+              "n": "The worst night gets its own map section and is rebuilt far more dramatic (r, 30 Dec): a night copy of Kettlecove that nobody can walk to, with the broken hill, the holes and the torn sky. The story in it stays the same.",
+              "s": "decided"
             }
           ]
         }
@@ -1204,7 +1219,7 @@
           },
           {
             "id": "c1",
-            "t": "1 Reykjavík",
+            "t": "1 Selvedge",
             "sub": "Water + Ice"
           },
           {
@@ -1324,7 +1339,7 @@
             "c": "prologue",
             "l": "main",
             "t": "Patch day: everyone sees them",
-            "n": "Class photo, then the trend you can't see. At sunset a Fray opens below the lighthouse, everyone can suddenly see the characters, and Reykjavík tears.",
+            "n": "Class photo, then the trend you can't see. At sunset a Fray opens below the lighthouse, everyone can suddenly see the characters, and Selvedge tears.",
             "tr": "Patch day is the night the founders opened the vents on purpose. The overflow turns every projection into matter.",
             "holes": [
               6
@@ -1362,7 +1377,7 @@
             "c": "skip",
             "l": "main",
             "t": "The Ward's live debut",
-            "n": "Havoc montage. The Ward goes public from a new Reykjavík arena built in weeks and re-releases the device to everyone and takes over Kith's League: own a familiar, help hold the world.",
+            "n": "Havoc montage. The Ward goes public from a new Selvedge arena built in weeks and re-releases the device to everyone and takes over Kith's League: own a familiar, help hold the world.",
             "tr": "Every word is true. Each binding is one more anchor. The \"new\" League is Kith's old one with nodes under the arenas.",
             "holes": [
               5
@@ -1960,7 +1975,7 @@
           {
             "id": "w1",
             "name": "The harbour-master",
-            "role": "Warden 1, Reykjavík (Water + Ice)",
+            "role": "Warden 1, Selvedge (Water + Ice)",
             "seems": "Warm and proud of the old harbour.",
             "true": "Sits on the vent; notices the lagoon running colder.",
             "face": {
@@ -2522,7 +2537,7 @@
     },
     {
       "id": "city-reykjavik",
-      "title": "City 1: Reykjavík",
+      "title": "City 1: Selvedge",
       "blurb": "Everything that happens from the class photo to the first badge: places, the event script (scenes and dialogue), Fray encounter tables, trainers and people. Water + Ice.",
       "note": "Draft built from what is decided on the Design page and the opening doc. Tags work like the Design page: Decided = r decided, Proposal = Claude's fill-in, Open = needs an answer. Character names in tables link to their pages.",
       "sections": [
@@ -2538,7 +2553,7 @@
             },
             {
               "t": "One section, no loaders",
-              "n": "The hometown, coast road, bridge and Reykjavík are one section with no gatehouse between them, so on patch day you can watch the city tear from the lighthouse hill across the bay. The first gatehouse is at the Northern Plateau exit. Keep the city fairly low-detail so it streams.",
+              "n": "The hometown, coast road, bridge and Selvedge are one section with no gatehouse between them, so on patch day you can watch the city tear from the lighthouse hill across the bay. The first gatehouse is at the Northern Plateau exit. Keep the city fairly low-detail so it streams.",
               "s": "decided"
             },
             {
@@ -2553,16 +2568,16 @@
           "items": [
             {
               "t": "Hometown",
-              "n": "A small harbour town on the coast outside Reykjavík: a small school, a few houses and a lighthouse on a hill. The first Fray opens in the square on patch day.",
+              "n": "A small harbour town on the coast outside Selvedge: a small school, a few houses and a lighthouse on a hill. The first Fray opens in the square on patch day.",
               "s": "decided"
             },
             {
               "t": "Coast road",
-              "n": "The road from the hometown to Reykjavík. Runs past a new Fray patch where you bind your starter. Early Water/Ice and mostly Neutral strays.",
+              "n": "The road from the hometown to Selvedge. Runs past a new Fray patch where you bind your starter. Early Water/Ice and mostly Neutral strays.",
               "s": "decided"
             },
             {
-              "t": "Reykjavík: the harbour and Water 7 canals",
+              "t": "Selvedge: the harbour and Water 7 canals",
               "n": "Where you arrive. The harbour-master knew this harbour before Water 7 merged into it.",
               "s": "decided"
             },
@@ -2654,6 +2669,10 @@
                 ]
               ],
               "cut": [
+                {
+                  "at": 0,
+                  "watch": true
+                },
                 {
                   "at": 0,
                   "light": "night",
@@ -2773,7 +2792,7 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 1.0,
+                  "time": 1.6,
                   "wait": true
                 },
                 {
@@ -2793,21 +2812,24 @@
                   "move": [
                     "Classmate",
                     "c1-run-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 0,
                   "move": [
                     "Classmate2",
                     "c2-run-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 0,
                   "move": [
                     "Teacher",
                     "t-run-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 0,
@@ -2847,8 +2869,20 @@
                 },
                 {
                   "at": 1,
+                  "after": true
+                },
+                {
+                  "at": 1,
                   "cam": "cam-face",
                   "time": 0
+                },
+                {
+                  "at": 1,
+                  "wait": 0.8
+                },
+                {
+                  "at": 2,
+                  "after": true
                 },
                 {
                   "at": 2,
@@ -2868,6 +2902,14 @@
                 {
                   "at": 2,
                   "fx": "shake"
+                },
+                {
+                  "at": 2,
+                  "wait": 0.8
+                },
+                {
+                  "at": 3,
+                  "after": true
                 },
                 {
                   "at": 3,
@@ -2899,6 +2941,14 @@
                   "at": 3,
                   "cam": "cam-climb",
                   "time": 0
+                },
+                {
+                  "at": 3,
+                  "wait": 0.8
+                },
+                {
+                  "at": 4,
+                  "after": true
                 },
                 {
                   "at": 4,
@@ -2973,6 +3023,10 @@
                 [
                   "{sol}",
                   "That night the sky broke, and my mom left!"
+                ],
+                [
+                  "{sol}",
+                  "Yellow scarf. Goggles on her head. Always."
                 ],
                 [
                   "{kari}",
@@ -3071,27 +3125,23 @@
                 {
                   "at": 0,
                   "caption": "Three months later",
-                  "time": 3
+                  "time": 4
                 },
                 {
                   "at": 0,
                   "fx": "whitein",
-                  "time": 1.0,
-                  "wait": 2.4
+                  "time": 1.6,
+                  "wait": 3.4
                 },
                 {
                   "at": 0,
                   "cam": "cam-window-b",
-                  "time": 2.6,
-                  "wait": 2.2
+                  "time": 4.2,
+                  "wait": 3.8
                 },
                 {
                   "at": 1,
                   "sound": "landHeavy"
-                },
-                {
-                  "at": 1,
-                  "fx": "shake"
                 },
                 {
                   "at": 1,
@@ -3100,11 +3150,18 @@
                 },
                 {
                   "at": 1,
-                  "wait": 1.4
+                  "wait": 2.2
                 },
                 {
                   "at": 2,
                   "wait": 1.0
+                },
+                {
+                  "at": 2,
+                  "put": [
+                    "Sol",
+                    "sol-window-in"
+                  ]
                 },
                 {
                   "at": 2,
@@ -3116,62 +3173,31 @@
                 },
                 {
                   "at": 2,
-                  "put": [
-                    "Sol",
-                    "sol-window-in"
-                  ]
-                },
-                {
-                  "at": 2,
                   "cam": "cam-sol-in",
                   "time": 0
                 },
                 {
-                  "at": 4,
-                  "put": [
-                    "Sol",
-                    "sol-turn"
-                  ]
+                  "at": 2,
+                  "wait": 0.8
                 },
                 {
-                  "at": 4,
+                  "at": 5,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 4,
-                  "pose": [
-                    "Sol",
-                    "turn_away"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 4,
-                  "cam": "cam-sol-turned",
-                  "time": 0
-                },
-                {
-                  "at": 5,
-                  "put": [
-                    "Sol",
-                    "sol-near"
-                  ]
-                },
-                {
                   "at": 5,
                   "pose": [
                     "Sol",
-                    "near"
+                    "look_away"
                   ],
                   "time": 0
                 },
                 {
                   "at": 5,
-                  "cam": "cam-sol-near",
-                  "time": 0
+                  "wait": 1.2
                 },
                 {
                   "at": 6,
@@ -3180,7 +3206,7 @@
                 },
                 {
                   "at": 6,
-                  "wait": 1.6
+                  "wait": 2.4
                 },
                 {
                   "at": 6,
@@ -3203,17 +3229,21 @@
                   "time": 0
                 },
                 {
+                  "at": 6,
+                  "wait": 0.8
+                },
+                {
                   "at": 7,
                   "put": [
                     "Sol",
-                    "sol-pace"
+                    "sol-wall-in"
                   ]
                 },
                 {
                   "at": 7,
                   "pose": [
                     "Sol",
-                    "pace"
+                    "turned_in"
                   ],
                   "time": 0
                 },
@@ -3226,31 +3256,88 @@
                 },
                 {
                   "at": 7,
-                  "cam": "cam-pace",
+                  "cam": "cam-sol-turns",
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "wait": 0.8
+                },
+                {
+                  "at": 8,
+                  "hide": "Storm"
+                },
+                {
+                  "at": 8,
+                  "light": "evening",
                   "time": 0
                 },
                 {
                   "at": 8,
+                  "put": [
+                    "Parent",
+                    "mom-memory"
+                  ]
+                },
+                {
+                  "at": 8,
                   "pose": [
-                    "Kari",
-                    "throw_hands"
+                    "Parent",
+                    "stool"
                   ],
                   "time": 0
                 },
                 {
                   "at": 8,
                   "mood": [
+                    "Parent",
+                    "smile"
+                  ]
+                },
+                {
+                  "at": 8,
+                  "cam": "cam-memory",
+                  "time": 0
+                },
+                {
+                  "at": 8,
+                  "wait": 1.6
+                },
+                {
+                  "at": 9,
+                  "light": "night",
+                  "time": 0
+                },
+                {
+                  "at": 9,
+                  "show": "Storm"
+                },
+                {
+                  "at": 9,
+                  "pose": [
+                    "Kari",
+                    "tense"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 9,
+                  "mood": [
                     "Kari",
                     "strain"
                   ]
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "cam": "cam-we-know",
                   "time": 0
                 },
                 {
                   "at": 9,
+                  "wait": 0.8
+                },
+                {
+                  "at": 10,
                   "pose": [
                     "Kari",
                     "slump"
@@ -3258,69 +3345,50 @@
                   "time": 0
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "mood": [
                     "Kari",
                     "calm"
                   ]
                 },
                 {
-                  "at": 9,
-                  "put": [
-                    "Sol",
-                    "sol-ask"
-                  ]
-                },
-                {
-                  "at": 9,
-                  "pose": [
-                    "Sol",
-                    "ask"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 9,
+                  "at": 10,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "cam": "cam-sol-ask",
                   "time": 0
                 },
                 {
-                  "at": 11,
+                  "at": 10,
+                  "wait": 0.8
+                },
+                {
+                  "at": 12,
                   "put": [
                     "Sol",
                     "sol-lamp"
                   ]
                 },
                 {
-                  "at": 11,
-                  "pose": [
-                    "Sol",
-                    "lamp"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 11,
+                  "at": 12,
                   "cam": "cam-you-dark",
                   "time": 0
                 },
                 {
-                  "at": 11,
-                  "wait": 2.2
+                  "at": 12,
+                  "wait": 2.8
                 },
                 {
-                  "at": 11,
+                  "at": 12,
                   "tp": "you-stand"
                 },
                 {
-                  "at": 11,
+                  "at": 12,
                   "pose": [
                     "you",
                     "rest"
@@ -3328,30 +3396,28 @@
                   "time": 0
                 },
                 {
-                  "at": 11,
-                  "put": [
-                    "Sol",
-                    "sol-aside"
-                  ]
-                },
-                {
-                  "at": 11,
+                  "at": 12,
                   "cam": "cam-you-walk",
                   "time": 0
                 },
                 {
-                  "at": 11,
+                  "at": 12,
                   "move": [
                     "you",
                     "you-wall"
                   ],
-                  "wait": 1.5
+                  "pace": 6,
+                  "wait": 1.4
                 },
                 {
-                  "at": 11,
+                  "at": 12,
                   "fx": "fadeout",
-                  "time": 0.35,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 12,
+                  "wait": 0.5
                 }
               ]
             },
@@ -3395,7 +3461,7 @@
               "lines": [
                 [
                   "{sol}",
-                  "Number one. The morning."
+                  "Number one. The morning. Find my mom."
                 ],
                 [
                   "{kari}",
@@ -3513,8 +3579,15 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.45,
+                  "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "cam-photo-near",
+                  "time": 1.9,
+                  "wait": 1.8,
+                  "ease": "sine"
                 },
                 {
                   "at": 1,
@@ -3522,21 +3595,18 @@
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-near",
-                  "time": 0.55,
-                  "wait": 0.5,
+                  "cam": "cam-photo-in",
+                  "time": 1.7,
                   "ease": "quad"
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-in",
-                  "time": 0.5,
-                  "ease": "quad"
+                  "wait": 0.5
                 },
                 {
                   "at": 1,
                   "fx": "whiteout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
@@ -3618,17 +3688,17 @@
                 {
                   "at": 1,
                   "fx": "whitein",
-                  "time": 0.5
+                  "time": 1.3
                 },
                 {
                   "at": 1,
                   "fx": "colour",
-                  "time": 1.4
+                  "time": 2.4
                 },
                 {
                   "at": 1,
                   "caption": "The last normal day, 7:41",
-                  "time": 2.6
+                  "time": 4
                 },
                 {
                   "at": 1,
@@ -3704,6 +3774,10 @@
                   "time": 0
                 },
                 {
+                  "at": 2,
+                  "wait": 0.8
+                },
+                {
                   "at": 3,
                   "tp": "you-tv"
                 },
@@ -3769,9 +3843,17 @@
                   "time": 0
                 },
                 {
+                  "at": 3,
+                  "wait": 0.8
+                },
+                {
                   "at": 4,
                   "cam": "cam-tv-b",
                   "time": 0
+                },
+                {
+                  "at": 4,
+                  "wait": 0.8
                 },
                 {
                   "at": 5,
@@ -3816,6 +3898,10 @@
                   "at": 7,
                   "cam": "cam-sword",
                   "time": 0
+                },
+                {
+                  "at": 7,
+                  "wait": 0.8
                 },
                 {
                   "at": 10,
@@ -3888,7 +3974,7 @@
                 {
                   "at": 10,
                   "fx": "grey",
-                  "time": 0.5
+                  "time": 1
                 },
                 {
                   "at": 10,
@@ -3899,8 +3985,12 @@
                 {
                   "at": 13,
                   "fx": "fadeout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 13,
+                  "wait": 0.5
                 },
                 {
                   "at": 13,
@@ -4056,8 +4146,15 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.45,
+                  "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "cam-photo-near",
+                  "time": 1.9,
+                  "wait": 1.8,
+                  "ease": "sine"
                 },
                 {
                   "at": 1,
@@ -4065,21 +4162,18 @@
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-near",
-                  "time": 0.55,
-                  "wait": 0.5,
+                  "cam": "cam-photo-in",
+                  "time": 1.7,
                   "ease": "quad"
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-in",
-                  "time": 0.5,
-                  "ease": "quad"
+                  "wait": 0.5
                 },
                 {
                   "at": 1,
                   "fx": "whiteout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
@@ -4279,17 +4373,17 @@
                 {
                   "at": 1,
                   "fx": "whitein",
-                  "time": 0.5
+                  "time": 1.3
                 },
                 {
                   "at": 1,
                   "fx": "colour",
-                  "time": 1.4
+                  "time": 2.4
                 },
                 {
                   "at": 1,
                   "caption": "School, 15:30",
-                  "time": 2.6
+                  "time": 4
                 },
                 {
                   "at": 1,
@@ -4301,9 +4395,17 @@
                   "time": 0
                 },
                 {
+                  "at": 2,
+                  "wait": 0.8
+                },
+                {
                   "at": 3,
                   "cam": "cam-photo-friends",
                   "time": 0
+                },
+                {
+                  "at": 3,
+                  "wait": 0.8
                 },
                 {
                   "at": 4,
@@ -4355,6 +4457,10 @@
                   "time": 0
                 },
                 {
+                  "at": 6,
+                  "wait": 0.8
+                },
+                {
                   "at": 7,
                   "sound": "shutter"
                 },
@@ -4366,7 +4472,7 @@
                 {
                   "at": 7,
                   "fx": "grey",
-                  "time": 0.5
+                  "time": 1
                 },
                 {
                   "at": 7,
@@ -4383,8 +4489,12 @@
                 {
                   "at": 10,
                   "fx": "fadeout",
-                  "time": 0.4,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 10,
+                  "wait": 0.5
                 },
                 {
                   "at": 10,
@@ -4593,7 +4703,7 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.5,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
@@ -4601,13 +4711,13 @@
                   "wait": 1.2
                 },
                 {
-                  "at": 1,
-                  "fx": "shake"
-                },
-                {
                   "at": 2,
                   "cam": "cam-trend-you",
                   "time": 0
+                },
+                {
+                  "at": 2,
+                  "wait": 0.8
                 },
                 {
                   "at": 3,
@@ -4652,6 +4762,10 @@
                   "time": 0
                 },
                 {
+                  "at": 3,
+                  "wait": 0.8
+                },
+                {
                   "at": 4,
                   "mood": [
                     "Kari",
@@ -4677,6 +4791,10 @@
                   "at": 4,
                   "cam": "cam-kari-stops",
                   "time": 0
+                },
+                {
+                  "at": 4,
+                  "wait": 0.8
                 },
                 {
                   "at": 5,
@@ -4710,6 +4828,10 @@
                   "time": 0
                 },
                 {
+                  "at": 5,
+                  "wait": 0.8
+                },
+                {
                   "at": 6,
                   "mood": [
                     "Kari",
@@ -4727,8 +4849,12 @@
                 {
                   "at": 7,
                   "fx": "fadeout",
-                  "time": 0.25,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 7,
+                  "wait": 0.5
                 }
               ]
             },
@@ -4964,7 +5090,7 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.25,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
@@ -4994,6 +5120,10 @@
                   "at": 1,
                   "cam": "cam-half",
                   "time": 0
+                },
+                {
+                  "at": 1,
+                  "wait": 0.8
                 },
                 {
                   "at": 2,
@@ -5050,6 +5180,14 @@
                 },
                 {
                   "at": 2,
+                  "hide": "DeviceSol"
+                },
+                {
+                  "at": 2,
+                  "show": "DeviceView"
+                },
+                {
+                  "at": 2,
                   "show": "YardHeroes"
                 },
                 {
@@ -5059,7 +5197,7 @@
                 },
                 {
                   "at": 2,
-                  "wait": 0.6
+                  "wait": 1.8
                 },
                 {
                   "at": 3,
@@ -5067,15 +5205,11 @@
                 },
                 {
                   "at": 3,
-                  "hide": "DeviceSol"
+                  "hide": "DeviceView"
                 },
                 {
                   "at": 3,
                   "show": "DeviceMom"
-                },
-                {
-                  "at": 3,
-                  "fx": "shake"
                 },
                 {
                   "at": 3,
@@ -5127,9 +5261,17 @@
                   "time": 0
                 },
                 {
+                  "at": 3,
+                  "wait": 0.8
+                },
+                {
                   "at": 5,
                   "cam": "cam-mom-close",
                   "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.8
                 },
                 {
                   "at": 6,
@@ -5157,6 +5299,18 @@
                   "at": 6,
                   "cam": "cam-sol-why",
                   "time": 0
+                },
+                {
+                  "at": 6,
+                  "wait": 0.8
+                },
+                {
+                  "at": 7,
+                  "hide": "DeviceMom"
+                },
+                {
+                  "at": 7,
+                  "show": "DeviceMomUp"
                 },
                 {
                   "at": 7,
@@ -5231,6 +5385,10 @@
                   "fx": "shake"
                 },
                 {
+                  "at": 7,
+                  "wait": 0.8
+                },
+                {
                   "at": 9,
                   "pose": [
                     "Parent",
@@ -5251,13 +5409,17 @@
                   "time": 0
                 },
                 {
+                  "at": 9,
+                  "wait": 0.8
+                },
+                {
                   "at": 10,
                   "wait": 0.5
                 },
                 {
                   "at": 12,
                   "fx": "grey",
-                  "time": 0.5
+                  "time": 1
                 },
                 {
                   "at": 12,
@@ -5294,8 +5456,12 @@
                 {
                   "at": 14,
                   "fx": "fadeout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 14,
+                  "wait": 0.5
                 },
                 {
                   "at": 14,
@@ -5304,7 +5470,7 @@
                 },
                 {
                   "at": 14,
-                  "hide": "DeviceMom"
+                  "hide": "DeviceMomUp"
                 }
               ]
             },
@@ -5496,8 +5662,15 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.45,
+                  "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "cam-photo-near",
+                  "time": 1.9,
+                  "wait": 1.8,
+                  "ease": "sine"
                 },
                 {
                   "at": 1,
@@ -5505,21 +5678,18 @@
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-near",
-                  "time": 0.55,
-                  "wait": 0.5,
+                  "cam": "cam-photo-in",
+                  "time": 1.7,
                   "ease": "quad"
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-in",
-                  "time": 0.5,
-                  "ease": "quad"
+                  "wait": 0.5
                 },
                 {
                   "at": 1,
                   "fx": "whiteout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
@@ -5626,36 +5796,21 @@
                 {
                   "at": 1,
                   "fx": "whitein",
-                  "time": 0.5
+                  "time": 1.3
                 },
                 {
                   "at": 1,
                   "fx": "colour",
-                  "time": 1.4
+                  "time": 2.4
                 },
                 {
                   "at": 1,
                   "caption": "Dinner, 19:00",
-                  "time": 2.6
+                  "time": 4
                 },
                 {
                   "at": 1,
                   "wait": 1.5
-                },
-                {
-                  "at": 3,
-                  "put": [
-                    "Sol",
-                    "sol-up"
-                  ]
-                },
-                {
-                  "at": 3,
-                  "pose": [
-                    "Sol",
-                    "stand_up"
-                  ],
-                  "time": 0
                 },
                 {
                   "at": 3,
@@ -5696,13 +5851,21 @@
                 },
                 {
                   "at": 3,
-                  "cam": "cam-sol-up",
+                  "cam": "cam-sol-asks",
                   "time": 0
+                },
+                {
+                  "at": 3,
+                  "wait": 0.8
                 },
                 {
                   "at": 5,
                   "cam": "cam-mom-sits",
                   "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.8
                 },
                 {
                   "at": 6,
@@ -5757,24 +5920,17 @@
                   "time": 0
                 },
                 {
+                  "at": 7,
+                  "wait": 0.8
+                },
+                {
                   "at": 8,
-                  "cam": "cam-sol-up",
+                  "cam": "cam-sol-asks",
                   "time": 0
                 },
                 {
-                  "at": 9,
-                  "put": [
-                    "Sol",
-                    "sol-stool"
-                  ]
-                },
-                {
-                  "at": 9,
-                  "pose": [
-                    "Sol",
-                    "stool"
-                  ],
-                  "time": 0
+                  "at": 8,
+                  "wait": 0.8
                 },
                 {
                   "at": 9,
@@ -5804,7 +5960,7 @@
                 },
                 {
                   "at": 9,
-                  "wait": 2.0
+                  "wait": 2.8
                 },
                 {
                   "at": 9,
@@ -5832,6 +5988,10 @@
                   "at": 9,
                   "cam": "cam-kari-hill",
                   "time": 0
+                },
+                {
+                  "at": 9,
+                  "wait": 0.8
                 },
                 {
                   "at": 10,
@@ -5902,6 +6062,10 @@
                   "time": 0
                 },
                 {
+                  "at": 10,
+                  "wait": 0.8
+                },
+                {
                   "at": 13,
                   "hide": "LampHand"
                 },
@@ -5931,6 +6095,10 @@
                   "at": 13,
                   "cam": "cam-kneel",
                   "time": 0
+                },
+                {
+                  "at": 13,
+                  "wait": 0.8
                 },
                 {
                   "at": 16,
@@ -5976,6 +6144,10 @@
                   "time": 0
                 },
                 {
+                  "at": 16,
+                  "wait": 0.8
+                },
+                {
                   "at": 17,
                   "put": [
                     "Parent",
@@ -5999,18 +6171,29 @@
                 },
                 {
                   "at": 17,
+                  "put": [
+                    "Loa",
+                    "loa-gone"
+                  ]
+                },
+                {
+                  "at": 17,
                   "cam": "cam-almost",
                   "time": 0
                 },
                 {
                   "at": 17,
-                  "wait": 1.4
+                  "wait": 2.2
                 },
                 {
                   "at": 18,
                   "fx": "fadeout",
-                  "time": 0.4,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 18,
+                  "wait": 0.5
                 },
                 {
                   "at": 18,
@@ -6090,14 +6273,18 @@
                 {
                   "at": 18,
                   "fx": "fadein",
-                  "time": 0.4,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
                   "at": 19,
                   "fx": "fadeout",
-                  "time": 0.3,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 19,
+                  "wait": 0.5
                 }
               ]
             },
@@ -6107,7 +6294,7 @@
                 "parents-house"
               ],
               "t": "5. Patch day",
-              "n": "Photo 4, the hill, midnight. The square goes dark, a Fray tears open in it and normal sized familiars crawl out, then more Frays open all over the town. Across the bay the sky over Reykjavík tears and a city falls out of it. The sound comes late and breaks the hill: you hang over the edge, Kári holds your hand, you hold the button. Lightning cuts it off; you wake on the grass.",
+              "n": "Photo 4, the hill, midnight. The square goes dark, a Fray tears open in it and normal sized familiars crawl out, then more Frays open all over the town. Across the bay the sky over Selvedge tears and a city falls out of it. The sound comes late and breaks the hill: you hang over the edge, Kári holds your hand, you hold the button. Lightning cuts it off; you wake on the grass.",
               "s": "decided",
               "where": "Lighthouse hill",
               "who": "You, both friends",
@@ -6167,7 +6354,7 @@
                 ],
                 [
                   "{sol}",
-                  "Look at the bay. The sky over Reykjavík is tearing open."
+                  "Look at the bay. The sky over Selvedge is tearing open."
                 ],
                 [
                   "{kari}",
@@ -6254,7 +6441,7 @@
                     "tear"
                   ],
                   "close": true,
-                  "cap": "Across the bay, the sky over Reykjavík tears.",
+                  "cap": "Across the bay, the sky over Selvedge tears.",
                   "say": [
                     [
                       "kari",
@@ -6370,8 +6557,15 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.45,
+                  "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "cam-photo-near",
+                  "time": 1.9,
+                  "wait": 1.8,
+                  "ease": "sine"
                 },
                 {
                   "at": 1,
@@ -6379,21 +6573,18 @@
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-near",
-                  "time": 0.55,
-                  "wait": 0.5,
+                  "cam": "cam-photo-in",
+                  "time": 1.7,
                   "ease": "quad"
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-in",
-                  "time": 0.5,
-                  "ease": "quad"
+                  "wait": 0.5
                 },
                 {
                   "at": 1,
                   "fx": "whiteout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
@@ -6475,7 +6666,7 @@
                   "at": 1,
                   "pose": [
                     "Sol",
-                    "run"
+                    "rest"
                   ],
                   "time": 0
                 },
@@ -6490,22 +6681,7 @@
                   "at": 1,
                   "put": [
                     "Parent",
-                    "mom-hillfar"
-                  ]
-                },
-                {
-                  "at": 1,
-                  "pose": [
-                    "Parent",
-                    "run"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 1,
-                  "mood": [
-                    "Parent",
-                    "fear"
+                    "mom-notyet"
                   ]
                 },
                 {
@@ -6516,28 +6692,30 @@
                 {
                   "at": 1,
                   "fx": "whitein",
-                  "time": 0.5
+                  "time": 1.3
                 },
                 {
                   "at": 1,
                   "fx": "colour",
-                  "time": 1.0
+                  "time": 2.4
                 },
                 {
                   "at": 1,
                   "caption": "Lighthouse hill, 23:58",
-                  "time": 2.6
+                  "time": 4
                 },
                 {
                   "at": 1,
-                  "wait": 0.6
+                  "wait": 1.2
                 },
                 {
                   "at": 2,
-                  "put": [
+                  "move": [
                     "Sol",
                     "sol-hill"
-                  ]
+                  ],
+                  "pace": 13,
+                  "wait": true
                 },
                 {
                   "at": 2,
@@ -6555,8 +6733,34 @@
                   ]
                 },
                 {
+                  "at": 2,
+                  "wait": 0.6
+                },
+                {
                   "at": 3,
                   "sound": "shutter"
+                },
+                {
+                  "at": 3,
+                  "put": [
+                    "Parent",
+                    "mom-hillfar"
+                  ]
+                },
+                {
+                  "at": 3,
+                  "pose": [
+                    "Parent",
+                    "run"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 3,
+                  "mood": [
+                    "Parent",
+                    "fear"
+                  ]
                 },
                 {
                   "at": 3,
@@ -6566,13 +6770,23 @@
                 {
                   "at": 3,
                   "fx": "grey",
-                  "time": 0.5
+                  "time": 1
+                },
+                {
+                  "at": 3,
+                  "wait": 1.4
+                },
+                {
+                  "at": 3,
+                  "ask": "find",
+                  "ring": "Parent",
+                  "wait": true
                 },
                 {
                   "at": 3,
                   "cam": "cam-fence-print",
-                  "time": 1.2,
-                  "wait": 1.0
+                  "time": 2.2,
+                  "wait": 2.0
                 },
                 {
                   "at": 3,
@@ -6583,8 +6797,16 @@
                 {
                   "at": 4,
                   "fx": "fadeout",
-                  "time": 0.3,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 4,
+                  "wait": 0.5
+                },
+                {
+                  "at": 4,
+                  "watch": true
                 },
                 {
                   "at": 4,
@@ -6660,12 +6882,12 @@
                 {
                   "at": 4,
                   "caption": "Midnight",
-                  "time": 2.6
+                  "time": 4
                 },
                 {
                   "at": 4,
                   "fx": "fadein",
-                  "time": 0.5,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
@@ -6688,6 +6910,10 @@
                     "plaza"
                   ],
                   "wait": 1.2
+                },
+                {
+                  "at": 5,
+                  "after": true
                 },
                 {
                   "at": 5,
@@ -6795,6 +7021,10 @@
                 },
                 {
                   "at": 8,
+                  "after": true
+                },
+                {
+                  "at": 8,
                   "show": "MidnightFrays"
                 },
                 {
@@ -6816,6 +7046,10 @@
                 },
                 {
                   "at": 9,
+                  "after": true
+                },
+                {
+                  "at": 9,
                   "cam": "cam-plaza-above",
                   "time": 0
                 },
@@ -6826,6 +7060,10 @@
                     "plaza"
                   ],
                   "wait": 0.4
+                },
+                {
+                  "at": 11,
+                  "after": true
                 },
                 {
                   "at": 11,
@@ -6891,21 +7129,24 @@
                   "move": [
                     "Classmate",
                     "c1-flee-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 11,
                   "move": [
                     "Classmate3",
                     "c3-flee-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 11,
                   "move": [
                     "Classmate2",
                     "c2-flee-to"
-                  ]
+                  ],
+                  "pace": 13
                 },
                 {
                   "at": 11,
@@ -6915,6 +7156,10 @@
                 {
                   "at": 11,
                   "wait": 0.5
+                },
+                {
+                  "at": 12,
+                  "after": true
                 },
                 {
                   "at": 12,
@@ -6928,6 +7173,10 @@
                 {
                   "at": 12,
                   "wait": 1.0
+                },
+                {
+                  "at": 13,
+                  "after": true
                 },
                 {
                   "at": 13,
@@ -7001,6 +7250,10 @@
                 },
                 {
                   "at": 14,
+                  "after": true
+                },
+                {
+                  "at": 14,
                   "cam": "cam-bay-near",
                   "time": 0
                 },
@@ -7011,6 +7264,10 @@
                     "city-drop"
                   ],
                   "wait": 1.8
+                },
+                {
+                  "at": 15,
+                  "after": true
                 },
                 {
                   "at": 15,
@@ -7029,6 +7286,10 @@
                 },
                 {
                   "at": 16,
+                  "after": true
+                },
+                {
+                  "at": 16,
                   "tp": "you-front"
                 },
                 {
@@ -7042,6 +7303,14 @@
                   "at": 16,
                   "cam": "cam-three-front",
                   "time": 0
+                },
+                {
+                  "at": 16,
+                  "wait": 0.8
+                },
+                {
+                  "at": 19,
+                  "after": true
                 },
                 {
                   "at": 19,
@@ -7149,14 +7418,21 @@
                   "time": 0
                 },
                 {
+                  "at": 19,
+                  "wait": 0.8
+                },
+                {
+                  "at": 20,
+                  "after": true
+                },
+                {
                   "at": 20,
                   "cam": "cam-face",
                   "time": 0
                 },
                 {
                   "at": 20,
-                  "ask": "hold",
-                  "wait": true
+                  "wait": 2.6
                 },
                 {
                   "at": 20,
@@ -7169,6 +7445,14 @@
                   "at": 20,
                   "cam": "cam-three",
                   "time": 0
+                },
+                {
+                  "at": 20,
+                  "wait": 0.8
+                },
+                {
+                  "at": 21,
+                  "after": true
                 },
                 {
                   "at": 21,
@@ -7249,13 +7533,21 @@
                 },
                 {
                   "at": 22,
+                  "after": true
+                },
+                {
+                  "at": 22,
                   "wait": 1.0
                 },
                 {
                   "at": 22,
                   "fx": "fadeout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 22,
+                  "wait": 0.5
                 }
               ],
               "when": "Midnight"
@@ -7497,8 +7789,15 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.45,
+                  "time": 1.4,
                   "wait": true
+                },
+                {
+                  "at": 1,
+                  "cam": "cam-photo-near",
+                  "time": 1.9,
+                  "wait": 1.8,
+                  "ease": "sine"
                 },
                 {
                   "at": 1,
@@ -7506,21 +7805,18 @@
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-near",
-                  "time": 0.55,
-                  "wait": 0.5,
+                  "cam": "cam-photo-in",
+                  "time": 1.7,
                   "ease": "quad"
                 },
                 {
                   "at": 1,
-                  "cam": "cam-photo-in",
-                  "time": 0.5,
-                  "ease": "quad"
+                  "wait": 0.5
                 },
                 {
                   "at": 1,
                   "fx": "whiteout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
@@ -7568,6 +7864,10 @@
                 {
                   "at": 1,
                   "show": "TornPlot"
+                },
+                {
+                  "at": 1,
+                  "watch": true
                 },
                 {
                   "at": 1,
@@ -7643,7 +7943,7 @@
                 {
                   "at": 1,
                   "fx": "whitein",
-                  "time": 0.5
+                  "time": 1.3
                 },
                 {
                   "at": 1,
@@ -7665,6 +7965,10 @@
                     "stay"
                   ],
                   "time": 0
+                },
+                {
+                  "at": 3,
+                  "after": true
                 },
                 {
                   "at": 3,
@@ -7704,6 +8008,10 @@
                 },
                 {
                   "at": 4,
+                  "after": true
+                },
+                {
+                  "at": 4,
                   "fx": "flash",
                   "wait": true
                 },
@@ -7735,9 +8043,25 @@
                   "time": 0
                 },
                 {
+                  "at": 4,
+                  "wait": 0.8
+                },
+                {
+                  "at": 5,
+                  "after": true
+                },
+                {
                   "at": 5,
                   "cam": "cam-easy",
                   "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.8
+                },
+                {
+                  "at": 6,
+                  "after": true
                 },
                 {
                   "at": 6,
@@ -7780,6 +8104,10 @@
                 },
                 {
                   "at": 7,
+                  "after": true
+                },
+                {
+                  "at": 7,
                   "pose": [
                     "Parent",
                     "run"
@@ -7806,6 +8134,15 @@
                     "guard"
                   ],
                   "time": 0
+                },
+                {
+                  "at": 9,
+                  "after": true
+                },
+                {
+                  "at": 9,
+                  "resume": true,
+                  "watch": true
                 },
                 {
                   "at": 9,
@@ -7896,6 +8233,10 @@
                 },
                 {
                   "at": 10,
+                  "after": true
+                },
+                {
+                  "at": 10,
                   "thread": [
                     "Parent",
                     "CrawlStray"
@@ -7981,6 +8322,14 @@
                   "time": 0
                 },
                 {
+                  "at": 10,
+                  "wait": 0.8
+                },
+                {
+                  "at": 12,
+                  "after": true
+                },
+                {
                   "at": 12,
                   "mood": [
                     "Kari",
@@ -7991,6 +8340,14 @@
                   "at": 12,
                   "cam": "cam-and-loa",
                   "time": 0
+                },
+                {
+                  "at": 12,
+                  "wait": 0.8
+                },
+                {
+                  "at": 13,
+                  "after": true
                 },
                 {
                   "at": 13,
@@ -8044,7 +8401,15 @@
                 },
                 {
                   "at": 14,
+                  "after": true
+                },
+                {
+                  "at": 14,
                   "hide": "PhoneMom"
+                },
+                {
+                  "at": 15,
+                  "after": true
                 },
                 {
                   "at": 15,
@@ -8087,8 +8452,12 @@
                 {
                   "at": 15,
                   "fx": "fadeout",
-                  "time": 0.6,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 15,
+                  "wait": 0.5
                 },
                 {
                   "at": 15,
@@ -8283,7 +8652,7 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.5,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
@@ -8326,6 +8695,10 @@
                   "time": 0
                 },
                 {
+                  "at": 1,
+                  "wait": 0.8
+                },
+                {
                   "at": 3,
                   "put": [
                     "Kari",
@@ -8353,6 +8726,10 @@
                   "time": 0
                 },
                 {
+                  "at": 3,
+                  "wait": 0.8
+                },
+                {
                   "at": 6,
                   "show": "Papers"
                 },
@@ -8366,6 +8743,10 @@
                   "cam": "cam-papers-b",
                   "time": 8,
                   "ease": "linear"
+                },
+                {
+                  "at": 6,
+                  "wait": 0.8
                 },
                 {
                   "at": 9,
@@ -8450,8 +8831,12 @@
                 {
                   "at": 13,
                   "fx": "fadeout",
-                  "time": 0.25,
+                  "time": 1.1,
                   "wait": true
+                },
+                {
+                  "at": 13,
+                  "wait": 0.5
                 }
               ]
             },
@@ -8461,12 +8846,16 @@
                 "the-havoc"
               ],
               "t": "8. The broadcast",
-              "n": "The old television turns on by itself, in every house of the town. The Ward goes public live from the new Reykjavík arena and takes over Kith's League. It explains Frays, strays and binding. Sól's mom stands next to the Champion. The three argue, split the jobs and decide: Reykjavík, tomorrow.",
+              "n": "The old television turns on by itself, in every house of the town. The Ward goes public live from the new Selvedge arena and takes over Kith's League. It explains Frays, strays and binding. Sól's mom stands next to the Champion. The three argue, split the jobs and decide: Selvedge, tomorrow.",
               "s": "decided",
               "where": "TV, hometown",
               "who": "Champion, parent (on screen)",
               "recap": "The Ward gives everyone a free device. {sol}'s mom is on TV with them. Win the League to reach her.",
               "lines": [
+                [
+                  "{sol}",
+                  "{kari}. Turn that off."
+                ],
                 [
                   "{kari}",
                   "That wasn't me!"
@@ -8553,7 +8942,7 @@
                 ],
                 [
                   "{sol}",
-                  "Reykjavík. My mom is there."
+                  "Selvedge. My mom is there."
                 ],
                 [
                   "You",
@@ -8794,19 +9183,43 @@
                   "at": 0,
                   "mood": [
                     "Sol",
-                    "awe"
+                    "sad"
                   ]
                 },
                 {
                   "at": 0,
                   "mood": [
                     "Kari",
-                    "awe"
+                    "sad"
                   ]
                 },
                 {
                   "at": 0,
-                  "screen": "static"
+                  "screen": "off"
+                },
+                {
+                  "at": 0,
+                  "pose": [
+                    "Kari",
+                    "floor_down"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "pose": [
+                    "Sol",
+                    "floor_down"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "pose": [
+                    "you",
+                    "floor_down"
+                  ],
+                  "time": 0
                 },
                 {
                   "at": 0,
@@ -8816,8 +9229,12 @@
                 {
                   "at": 0,
                   "fx": "fadein",
-                  "time": 0.2,
+                  "time": 1.6,
                   "wait": true
+                },
+                {
+                  "at": 0,
+                  "wait": 2.0
                 },
                 {
                   "at": 0,
@@ -8825,47 +9242,110 @@
                 },
                 {
                   "at": 0,
+                  "screen": "static"
+                },
+                {
+                  "at": 0,
+                  "wait": 2.2
+                },
+                {
+                  "at": 0,
+                  "cam": "cam-tv-light",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "wait": 1.0
+                },
+                {
+                  "at": 0,
+                  "pose": [
+                    "Sol",
+                    "floor_tv"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "mood": [
+                    "Sol",
+                    "awe"
+                  ]
+                },
+                {
+                  "at": 0,
                   "wait": 0.9
                 },
                 {
-                  "at": 1,
-                  "screen": "ward"
+                  "at": 0,
+                  "pose": [
+                    "Kari",
+                    "floor_tv"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "pose": [
+                    "you",
+                    "floor_tv"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "mood": [
+                    "Kari",
+                    "awe"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "wait": 1.6
                 },
                 {
                   "at": 1,
+                  "wait": 0.8
+                },
+                {
+                  "at": 2,
+                  "screen": "ward"
+                },
+                {
+                  "at": 2,
                   "light": "night",
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "put": [
                     "Neighbour",
                     "neighbour-sq"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "put": [
                     "Classmate2",
                     "c2-sq"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "put": [
                     "Teacher",
                     "teacher-sq"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "put": [
                     "Classmate4",
                     "c4-sq"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "pose": [
                     "Neighbour",
                     "look_up"
@@ -8873,7 +9353,7 @@
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "pose": [
                     "Classmate2",
                     "look_up"
@@ -8881,7 +9361,7 @@
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "pose": [
                     "Teacher",
                     "look_up"
@@ -8889,7 +9369,7 @@
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "pose": [
                     "Classmate4",
                     "look_up"
@@ -8897,60 +9377,84 @@
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 2,
                   "cam": "cam-everywhere",
                   "time": 0
                 },
                 {
                   "at": 2,
+                  "wait": 0.8
+                },
+                {
+                  "at": 3,
                   "screen": "ward-champion"
                 },
                 {
-                  "at": 2,
+                  "at": 3,
                   "cam": "cam-tv",
                   "time": 0
                 },
                 {
                   "at": 3,
+                  "wait": 0.8
+                },
+                {
+                  "at": 4,
                   "cam": "cam-faces",
                   "time": 0
                 },
                 {
                   "at": 4,
+                  "wait": 0.8
+                },
+                {
+                  "at": 5,
                   "screen": "ward-fray"
                 },
                 {
-                  "at": 4,
+                  "at": 5,
                   "cam": "cam-tv",
                   "time": 0
                 },
                 {
-                  "at": 6,
-                  "screen": "ward-bind"
+                  "at": 5,
+                  "wait": 0.8
                 },
                 {
                   "at": 7,
+                  "screen": "ward-bind"
+                },
+                {
+                  "at": 8,
                   "cam": "cam-neighbours",
                   "time": 0
                 },
                 {
-                  "at": 9,
+                  "at": 8,
+                  "wait": 0.8
+                },
+                {
+                  "at": 10,
                   "screen": "ward-champion"
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "cam": "cam-tv",
                   "time": 0
                 },
                 {
                   "at": 10,
+                  "wait": 0.8
+                },
+                {
+                  "at": 11,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "pose": [
                     "Kari",
                     "arms_floor"
@@ -8958,25 +9462,33 @@
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "cam": "cam-faces",
                   "time": 0
                 },
                 {
                   "at": 11,
+                  "wait": 0.8
+                },
+                {
+                  "at": 12,
                   "screen": "ward-founders"
                 },
                 {
-                  "at": 11,
+                  "at": 12,
                   "cam": "cam-tv-far",
                   "time": 0
                 },
                 {
                   "at": 12,
+                  "wait": 0.8
+                },
+                {
+                  "at": 13,
                   "wait": 0.6
                 },
                 {
-                  "at": 12,
+                  "at": 13,
                   "pose": [
                     "Kari",
                     "floor_tv"
@@ -8984,21 +9496,21 @@
                   "time": 0
                 },
                 {
-                  "at": 12,
+                  "at": 13,
                   "mood": [
                     "Sol",
                     "awe"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 13,
                   "mood": [
                     "Kari",
                     "awe"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 13,
                   "pose": [
                     "Sol",
                     "to_tv"
@@ -9006,55 +9518,67 @@
                   "time": 0
                 },
                 {
-                  "at": 12,
+                  "at": 13,
                   "cam": "cam-sol-sees",
                   "time": 0
                 },
                 {
                   "at": 13,
+                  "wait": 0.8
+                },
+                {
+                  "at": 14,
                   "cam": "cam-tv-near",
                   "time": 0
                 },
                 {
                   "at": 14,
+                  "wait": 0.8
+                },
+                {
+                  "at": 15,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 14,
+                  "at": 15,
                   "cam": "cam-sol-sees",
                   "time": 0
                 },
                 {
                   "at": 15,
+                  "wait": 0.8
+                },
+                {
+                  "at": 16,
                   "sound": "uiBack"
                 },
                 {
-                  "at": 15,
+                  "at": 16,
                   "screen": "off"
                 },
                 {
-                  "at": 15,
+                  "at": 16,
                   "wait": 1.2
                 },
                 {
-                  "at": 15,
+                  "at": 16,
                   "mood": [
                     "Kari",
                     "sad"
                   ]
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "put": [
                     "Kari",
-                    "kari-tv17"
+                    "kari-tv18"
                   ]
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "pose": [
                     "Kari",
                     "floor_tv"
@@ -9062,14 +9586,14 @@
                   "time": 0
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "put": [
                     "Sol",
-                    "sol-tv18"
+                    "sol-tv19"
                   ]
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "pose": [
                     "Sol",
                     "floor_tv"
@@ -9077,11 +9601,11 @@
                   "time": 0
                 },
                 {
-                  "at": 16,
-                  "tp": "you-tv19"
+                  "at": 17,
+                  "tp": "you-tv20"
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "pose": [
                     "you",
                     "floor_tv"
@@ -9089,7 +9613,7 @@
                   "time": 0
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "pose": [
                     "Kari",
                     "floor_tv"
@@ -9097,12 +9621,12 @@
                   "time": 0
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "cam": "cam-so-good",
                   "time": 0
                 },
                 {
-                  "at": 16,
+                  "at": 17,
                   "mood": [
                     "Kari",
                     "smile"
@@ -9110,35 +9634,39 @@
                 },
                 {
                   "at": 17,
+                  "wait": 0.8
+                },
+                {
+                  "at": 18,
                   "mood": [
                     "Sol",
                     "stern"
                   ]
                 },
                 {
-                  "at": 18,
+                  "at": 19,
                   "mood": [
                     "Kari",
                     "sad"
                   ]
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "wait": 0.8
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "show": "Map"
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "put": [
                     "Sol",
                     "sol-map"
                   ]
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "pose": [
                     "Sol",
                     "wall_reach"
@@ -9146,14 +9674,14 @@
                   "time": 0
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "put": [
                     "Kari",
                     "kari-map"
                   ]
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "pose": [
                     "Kari",
                     "rest"
@@ -9161,11 +9689,11 @@
                   "time": 0
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "tp": "you-map"
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "pose": [
                     "you",
                     "rest"
@@ -9173,26 +9701,30 @@
                   "time": 0
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "mood": [
                     "Sol",
                     "stern"
                   ]
                 },
                 {
-                  "at": 19,
+                  "at": 20,
                   "cam": "cam-map",
                   "time": 0
                 },
                 {
                   "at": 20,
+                  "wait": 0.8
+                },
+                {
+                  "at": 21,
                   "put": [
                     "Kari",
                     "kari-where"
                   ]
                 },
                 {
-                  "at": 20,
+                  "at": 21,
                   "pose": [
                     "Kari",
                     "throw_up"
@@ -9200,21 +9732,21 @@
                   "time": 0
                 },
                 {
-                  "at": 20,
+                  "at": 21,
                   "mood": [
                     "Kari",
                     "awe"
                   ]
                 },
                 {
-                  "at": 20,
+                  "at": 21,
                   "put": [
                     "Sol",
                     "sol-where"
                   ]
                 },
                 {
-                  "at": 20,
+                  "at": 21,
                   "pose": [
                     "Sol",
                     "rest"
@@ -9222,12 +9754,16 @@
                   "time": 0
                 },
                 {
-                  "at": 20,
+                  "at": 21,
                   "cam": "cam-go-where",
                   "time": 0
                 },
                 {
-                  "at": 23,
+                  "at": 21,
+                  "wait": 0.8
+                },
+                {
+                  "at": 24,
                   "pose": [
                     "Kari",
                     "arms_k"
@@ -9235,19 +9771,23 @@
                   "time": 0
                 },
                 {
-                  "at": 23,
+                  "at": 24,
                   "mood": [
                     "Kari",
                     "strain"
                   ]
                 },
                 {
-                  "at": 23,
+                  "at": 24,
                   "cam": "cam-kari-city",
                   "time": 0
                 },
                 {
                   "at": 24,
+                  "wait": 0.8
+                },
+                {
+                  "at": 25,
                   "pose": [
                     "Kari",
                     "own_hand"
@@ -9255,48 +9795,30 @@
                   "time": 0
                 },
                 {
-                  "at": 24,
+                  "at": 25,
                   "mood": [
                     "Kari",
                     "sad"
                   ]
                 },
                 {
-                  "at": 25,
-                  "put": [
-                    "Sol",
-                    "sol-lost"
-                  ]
-                },
-                {
-                  "at": 25,
-                  "pose": [
-                    "Sol",
-                    "rest"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 25,
+                  "at": 26,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 25,
+                  "at": 26,
                   "cam": "cam-sol-lost",
                   "time": 0
                 },
                 {
                   "at": 26,
-                  "put": [
-                    "Kari",
-                    "kari-face"
-                  ]
+                  "wait": 0.8
                 },
                 {
-                  "at": 26,
+                  "at": 27,
                   "pose": [
                     "Kari",
                     "rest"
@@ -9304,52 +9826,41 @@
                   "time": 0
                 },
                 {
-                  "at": 26,
+                  "at": 27,
                   "mood": [
                     "Kari",
                     "strain"
                   ]
                 },
                 {
-                  "at": 26,
+                  "at": 27,
                   "mood": [
                     "Sol",
                     "stern"
                   ]
                 },
                 {
-                  "at": 26,
-                  "put": [
-                    "Sol",
-                    "sol-face"
-                  ]
-                },
-                {
-                  "at": 26,
-                  "pose": [
-                    "Sol",
-                    "rest"
-                  ],
+                  "at": 27,
+                  "cam": "cam-go-where",
                   "time": 0
                 },
                 {
-                  "at": 26,
-                  "cam": "cam-face-off",
-                  "time": 0
+                  "at": 27,
+                  "wait": 0.8
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "wait": 0.5
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "put": [
                     "Kari",
                     "kari-stray"
                   ]
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "pose": [
                     "Kari",
                     "stray_play"
@@ -9357,21 +9868,21 @@
                   "time": 0
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "mood": [
                     "Kari",
                     "grin"
                   ]
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "put": [
                     "Sol",
                     "sol-thread"
                   ]
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "pose": [
                     "Sol",
                     "bind"
@@ -9379,14 +9890,14 @@
                   "time": 0
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "mood": [
                     "Sol",
                     "calm"
                   ]
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "thread": [
                     "Sol",
                     "Kari"
@@ -9394,27 +9905,31 @@
                   "time": 0.6
                 },
                 {
-                  "at": 28,
+                  "at": 29,
                   "cam": "cam-practice",
                   "time": 0
                 },
                 {
-                  "at": 32,
+                  "at": 29,
+                  "wait": 0.8
+                },
+                {
+                  "at": 33,
                   "thread": "off"
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "show": "Roles"
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "put": [
                     "Sol",
                     "sol-plan"
                   ]
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "pose": [
                     "Sol",
                     "listen"
@@ -9422,21 +9937,21 @@
                   "time": 0
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "mood": [
                     "Sol",
                     "stern"
                   ]
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "put": [
                     "Kari",
                     "kari-plan"
                   ]
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "pose": [
                     "Kari",
                     "rest"
@@ -9444,30 +9959,34 @@
                   "time": 0
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "mood": [
                     "Kari",
                     "awe"
                   ]
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "tp": "you-plan"
                 },
                 {
-                  "at": 32,
+                  "at": 33,
                   "cam": "cam-plan",
                   "time": 0
                 },
                 {
-                  "at": 35,
+                  "at": 33,
+                  "wait": 0.8
+                },
+                {
+                  "at": 36,
                   "put": [
                     "Kari",
                     "kari-rival"
                   ]
                 },
                 {
-                  "at": 35,
+                  "at": 36,
                   "pose": [
                     "Kari",
                     "joy"
@@ -9475,24 +9994,32 @@
                   "time": 0
                 },
                 {
-                  "at": 35,
+                  "at": 36,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 35,
+                  "at": 36,
                   "cam": "cam-rival",
                   "time": 0
                 },
                 {
                   "at": 36,
+                  "wait": 0.8
+                },
+                {
+                  "at": 37,
                   "cam": "cam-plan",
                   "time": 0
                 },
                 {
                   "at": 37,
+                  "wait": 0.8
+                },
+                {
+                  "at": 38,
                   "pose": [
                     "Kari",
                     "rest"
@@ -9500,28 +10027,28 @@
                   "time": 0
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "mood": [
                     "Kari",
                     "sad"
                   ]
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "put": [
                     "Kari",
                     "kari-if"
                   ]
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "put": [
                     "Sol",
                     "sol-if"
                   ]
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "pose": [
                     "Sol",
                     "rest"
@@ -9529,27 +10056,27 @@
                   "time": 0
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "cam": "cam-what-if",
                   "time": 0
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "wait": 0.5
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "tp": "you-face"
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "pose": [
                     "you",
                     "rest"
@@ -9557,19 +10084,23 @@
                   "time": 0
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "cam": "cam-your-face",
                   "time": 0
                 },
                 {
-                  "at": 41,
+                  "at": 40,
+                  "wait": 0.8
+                },
+                {
+                  "at": 42,
                   "put": [
                     "Sol",
                     "sol-coming"
                   ]
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "pose": [
                     "Sol",
                     "open_hand"
@@ -9577,25 +10108,25 @@
                   "time": 0
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "mood": [
                     "Sol",
                     "calm"
                   ]
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "put": [
                     "Kari",
                     "kari-coming"
                   ]
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "tp": "you-asked"
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "pose": [
                     "you",
                     "floor_tv"
@@ -9603,27 +10134,31 @@
                   "time": 0
                 },
                 {
-                  "at": 41,
+                  "at": 42,
                   "cam": "cam-coming",
                   "time": 0
                 },
                 {
                   "at": 42,
+                  "wait": 0.8
+                },
+                {
+                  "at": 43,
                   "mood": [
                     "Kari",
                     "smile"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "wait": 0.5
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "tp": "you-up"
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "pose": [
                     "you",
                     "fist"
@@ -9631,14 +10166,14 @@
                   "time": 0
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "put": [
                     "Sol",
                     "sol-up"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "pose": [
                     "Sol",
                     "rest"
@@ -9646,14 +10181,14 @@
                   "time": 0
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "put": [
                     "Kari",
                     "kari-up"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "pose": [
                     "Kari",
                     "joy"
@@ -9661,72 +10196,80 @@
                   "time": 0
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "mood": [
                     "Sol",
                     "smile"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "cam": "cam-im-down",
                   "time": 0
                 },
                 {
                   "at": 44,
+                  "wait": 0.8
+                },
+                {
+                  "at": 45,
                   "wait": 1.4
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "fx": "fadeout",
                   "time": 0.8,
                   "wait": true
                 },
                 {
-                  "at": 44,
+                  "at": 45,
+                  "wait": 0.5
+                },
+                {
+                  "at": 45,
                   "hide": "NotesRules"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "NotesRings"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "Papers"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "Map"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "Roles"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "screen": "off"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "PlazaFray"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "show": "TornPlot"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "hide": "IntactHouse"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "you",
                     "off"
@@ -9734,25 +10277,25 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "tp": "home-out"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "put": [
                     "Sol",
                     "sol-home"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "put": [
                     "Kari",
                     "kari-home"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "Sol",
                     "rest"
@@ -9760,7 +10303,7 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "Kari",
                     "wave_big"
@@ -9768,29 +10311,29 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "light": "morning",
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "cam": "player",
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "caption": "The next morning",
                   "time": 3
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "bars": false,
                   "time": 0.6
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "fx": "fadein",
-                  "time": 1.2,
+                  "time": 1.4,
                   "wait": true
                 }
               ]
@@ -9815,6 +10358,14 @@
               "who": "You, both friends, booth staff",
               "recap": "You three break the promise on purpose and take free devices.",
               "lines": [
+                [
+                  "{kari}",
+                  "How long IS this line?!"
+                ],
+                [
+                  "{sol}",
+                  "An hour. And no, we are not cutting in."
+                ],
                 [
                   "Booth staff",
                   "Free devices! Help save the world!"
@@ -9918,14 +10469,29 @@
                 {
                   "at": 0,
                   "fx": "fadeout",
-                  "time": 0.4,
+                  "time": 0.6,
                   "wait": true
                 },
                 {
                   "at": 0,
+                  "wait": 0.5
+                },
+                {
+                  "at": 0,
+                  "tp": "you-line"
+                },
+                {
+                  "at": 0,
                   "put": [
-                    "you",
-                    "you-booth"
+                    "Kari",
+                    "kari-line"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "put": [
+                    "Sol",
+                    "sol-line"
                   ]
                 },
                 {
@@ -9937,48 +10503,34 @@
                 },
                 {
                   "at": 0,
-                  "put": [
+                  "pose": [
                     "Sol",
-                    "sol-booth"
-                  ]
+                    "rest"
+                  ],
+                  "time": 0
                 },
                 {
                   "at": 0,
-                  "put": [
+                  "pose": [
                     "Kari",
-                    "kari-booth"
-                  ]
+                    "rest"
+                  ],
+                  "time": 0
                 },
                 {
                   "at": 0,
                   "pose": [
                     "BoothStaff",
-                    "wave_big"
+                    "rest"
                   ],
                   "time": 0
                 },
                 {
                   "at": 0,
                   "mood": [
-                    "BoothStaff",
+                    "Kari",
                     "joy"
                   ]
-                },
-                {
-                  "at": 0,
-                  "pose": [
-                    "Sol",
-                    "rest"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 0,
-                  "pose": [
-                    "Kari",
-                    "rest"
-                  ],
-                  "time": 0
                 },
                 {
                   "at": 0,
@@ -9989,31 +10541,124 @@
                 },
                 {
                   "at": 0,
+                  "cam": "cam-queue",
+                  "time": 0
+                },
+                {
+                  "at": 0,
+                  "fx": "fadein",
+                  "time": 1.4,
+                  "wait": true
+                },
+                {
+                  "at": 0,
+                  "wait": 1.0
+                },
+                {
+                  "at": 2,
+                  "fx": "fadeout",
+                  "time": 1.2,
+                  "wait": true
+                },
+                {
+                  "at": 2,
+                  "wait": 0.5
+                },
+                {
+                  "at": 2,
+                  "caption": "One hour later",
+                  "time": 3.4
+                },
+                {
+                  "at": 2,
+                  "wait": 1.0
+                },
+                {
+                  "at": 2,
+                  "put": [
+                    "you",
+                    "you-booth"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "put": [
+                    "Sol",
+                    "sol-booth"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "put": [
+                    "Kari",
+                    "kari-booth"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "pose": [
+                    "BoothStaff",
+                    "wave_big"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "mood": [
+                    "BoothStaff",
+                    "joy"
+                  ]
+                },
+                {
+                  "at": 2,
+                  "pose": [
+                    "Sol",
+                    "rest"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "pose": [
+                    "Kari",
+                    "rest"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "mood": [
+                    "Sol",
+                    "calm"
+                  ]
+                },
+                {
+                  "at": 2,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 0,
+                  "at": 2,
                   "cam": "cam-booth-wide",
                   "time": 0
                 },
                 {
-                  "at": 0,
+                  "at": 2,
                   "fx": "fadein",
-                  "time": 0.5,
+                  "time": 1.4,
                   "wait": true
                 },
                 {
-                  "at": 1,
+                  "at": 3,
                   "put": [
                     "Sol",
                     "sol-booth-turn"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 3,
                   "pose": [
                     "Sol",
                     "quiet"
@@ -10021,28 +10666,15 @@
                   "time": 0
                 },
                 {
-                  "at": 1,
+                  "at": 3,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 1,
+                  "at": 3,
                   "cam": "cam-booth-sol",
-                  "time": 0
-                },
-                {
-                  "at": 3,
-                  "pose": [
-                    "BoothStaff",
-                    "give"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 3,
-                  "cam": "cam-booth-staff",
                   "time": 0
                 },
                 {
@@ -10050,25 +10682,42 @@
                   "wait": 0.8
                 },
                 {
-                  "at": 3,
+                  "at": 5,
+                  "pose": [
+                    "BoothStaff",
+                    "give"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "cam": "cam-booth-staff",
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.8
+                },
+                {
+                  "at": 5,
                   "sound": "device-boot"
                 },
                 {
-                  "at": 3,
+                  "at": 5,
                   "vfx": [
                     "device-on",
                     "you-booth"
                   ]
                 },
                 {
-                  "at": 3,
+                  "at": 5,
                   "put": [
                     "Kari",
                     "kari-booth-turn"
                   ]
                 },
                 {
-                  "at": 3,
+                  "at": 5,
                   "pose": [
                     "Kari",
                     "joy"
@@ -10076,18 +10725,8 @@
                   "time": 0
                 },
                 {
-                  "at": 3,
-                  "cam": "cam-booth-kari",
-                  "time": 0
-                },
-                {
-                  "at": 4,
-                  "cam": "cam-booth-staff",
-                  "time": 0
-                },
-                {
                   "at": 5,
-                  "cam": "cam-booth-hip",
+                  "cam": "cam-booth-kari",
                   "time": 0
                 },
                 {
@@ -10096,11 +10735,33 @@
                 },
                 {
                   "at": 6,
-                  "cam": "cam-booth-sol",
+                  "cam": "cam-booth-staff",
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "wait": 0.8
+                },
+                {
+                  "at": 7,
+                  "cam": "cam-booth-hip",
                   "time": 0
                 },
                 {
                   "at": 7,
+                  "wait": 0.8
+                },
+                {
+                  "at": 8,
+                  "cam": "cam-booth-sol",
+                  "time": 0
+                },
+                {
+                  "at": 8,
+                  "wait": 0.8
+                },
+                {
+                  "at": 9,
                   "pose": [
                     "BoothStaff",
                     "rest"
@@ -10108,38 +10769,50 @@
                   "time": 0
                 },
                 {
-                  "at": 7,
+                  "at": 9,
                   "cam": "cam-booth-staff",
                   "time": 0
                 },
                 {
-                  "at": 8,
+                  "at": 9,
+                  "wait": 0.8
+                },
+                {
+                  "at": 10,
                   "ask": "name",
                   "wait": true
                 },
                 {
-                  "at": 8,
+                  "at": 10,
                   "sound": "device-boot"
                 },
                 {
-                  "at": 8,
+                  "at": 10,
                   "cam": "cam-booth-hip",
                   "time": 0
                 },
                 {
-                  "at": 9,
+                  "at": 10,
+                  "wait": 0.8
+                },
+                {
+                  "at": 11,
                   "cam": "cam-booth-sol",
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
+                  "wait": 0.8
+                },
+                {
+                  "at": 12,
                   "put": [
                     "Sol",
                     "sol-booth-ask"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 12,
                   "pose": [
                     "Sol",
                     "give"
@@ -10147,23 +10820,27 @@
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 12,
                   "mood": [
                     "Sol",
                     "stern"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 12,
                   "cam": "cam-booth-ask",
                   "time": 0
                 },
                 {
-                  "at": 11,
+                  "at": 12,
+                  "wait": 0.8
+                },
+                {
+                  "at": 13,
                   "wait": 0.9
                 },
                 {
-                  "at": 11,
+                  "at": 13,
                   "pose": [
                     "BoothStaff",
                     "next"
@@ -10171,28 +10848,28 @@
                   "time": 0
                 },
                 {
-                  "at": 11,
+                  "at": 13,
                   "mood": [
                     "BoothStaff",
                     "grin"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "put": [
                     "Kari",
                     "kari-booth-end"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "put": [
                     "Sol",
                     "sol-booth-end"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "pose": [
                     "Kari",
                     "shrug_k"
@@ -10200,7 +10877,7 @@
                   "time": 0
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "pose": [
                     "Sol",
                     "rest"
@@ -10208,50 +10885,58 @@
                   "time": 0
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "mood": [
                     "Kari",
                     "smile"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "mood": [
                     "Sol",
                     "calm"
                   ]
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "tp": "you-booth-end"
                 },
                 {
-                  "at": 12,
+                  "at": 14,
                   "cam": "cam-booth-end",
                   "time": 0
                 },
                 {
                   "at": 14,
+                  "wait": 0.8
+                },
+                {
+                  "at": 16,
                   "fx": "fadeout",
-                  "time": 0.5,
+                  "time": 1.1,
                   "wait": true
                 },
                 {
-                  "at": 14,
+                  "at": 16,
+                  "wait": 0.5
+                },
+                {
+                  "at": 16,
                   "put": [
                     "Sol",
                     "sol-leave"
                   ]
                 },
                 {
-                  "at": 14,
+                  "at": 16,
                   "put": [
                     "Kari",
                     "kari-leave"
                   ]
                 },
                 {
-                  "at": 14,
+                  "at": 16,
                   "pose": [
                     "you",
                     "off"
@@ -10259,17 +10944,17 @@
                   "time": 0
                 },
                 {
-                  "at": 14,
+                  "at": 16,
                   "cam": "player",
                   "time": 0
                 },
                 {
-                  "at": 14,
+                  "at": 16,
                   "bars": false,
                   "time": 0
                 },
                 {
-                  "at": 14,
+                  "at": 16,
                   "fx": "fadein",
                   "time": 0.6,
                   "wait": true
@@ -10281,7 +10966,7 @@
               "needs": [
                 "the-booth"
               ],
-              "goal": "Follow the coast road to Reykjavík",
+              "goal": "Follow the coast road to Selvedge",
               "target": "coast-fray",
               "mark": "coast-road-end",
               "sets": [
@@ -10293,7 +10978,7 @@
                 "recap": "Three half-made strays climb out of a new Fray patch. Choose the one you bind."
               },
               "t": "10. The coast road and your starter",
-              "n": "On the first Fray patch beside the coast road three strays climb out, flickering and half-made. The young Ward guard can't hold three. Everything stands still while you choose a stray; your Thread stitches its seams shut in gold and it is your starter, no battle. Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes back into the patch. Your device crackles near it, the first sign something is off. The guard runs ahead to report it. Then Sól's mom calls: don't come to Reykjavík. Sól: 'We'll go meet her.' From here Sól and Kári go ahead and talk to you in guide boxes.",
+              "n": "On the first Fray patch beside the coast road three strays climb out, flickering and half-made. The young Ward guard can't hold three. Everything stands still while you choose a stray; your Thread stitches its seams shut in gold and it is your starter, no battle. Kári binds the next one on the cycle (Tanjiro → Deku → Ayanokoji → Tanjiro); the third escapes back into the patch. Your device crackles near it, the first sign something is off. The guard runs ahead to report it. Then Sól's mom calls: don't come to Selvedge. Sól: 'We'll go meet her.' From here Sól and Kári go ahead and talk to you in guide boxes.",
               "s": "decided",
               "where": "Coast road, first Fray patch",
               "who": "You, both friends, a Ward guard, three starter strays",
@@ -10345,7 +11030,7 @@
                 ],
                 [
                   "Parent",
-                  "{sol}. Don't come to Reykjavík. Promise me."
+                  "{sol}. Don't come to Selvedge. Promise me."
                 ],
                 [
                   "{kari}",
@@ -10418,7 +11103,7 @@
                     "kari",
                     "you"
                   ],
-                  "cap": "Sól's mom calls: don't come to Reykjavík.",
+                  "cap": "Sól's mom calls: don't come to Selvedge.",
                   "say": [
                     [
                       "sol",
@@ -10637,7 +11322,7 @@
               "t": "11. Cornering the parent",
               "n": "Backstage after the launch. Every answer is a true half. Guilt and the Ward's need for Keepers win: they register the three of you and point you at the six Wardens, then leave again.",
               "s": "decided",
-              "where": "Reykjavík arena, backstage",
+              "where": "Selvedge arena, backstage",
               "who": "Parent, you, both friends",
               "recap": "Backstage, {sol}'s parent gives true halves, registers you three and points you at the Wardens.",
               "lines": [
@@ -10834,11 +11519,11 @@
               "s": "decided",
               "where": "Water 7 canals, Krusty Krab, Ward shelter, arena door",
               "who": "Harbour-master, SpongeBob, Sól",
-              "recap": "Reykjavík: the harbour-master, the Krusty Krab, the shelter, and static at the arena.",
+              "recap": "Selvedge: the harbour-master, the Krusty Krab, the shelter, and static at the arena.",
               "lines": [
                 [
                   "Harbour-master",
-                  "Welcome to Reykjavík! Mind the canals, they are new."
+                  "Welcome to Selvedge! Mind the canals, they are new."
                 ],
                 [
                   "Harbour-master",
@@ -11568,7 +12253,7 @@
             },
             {
               "t": "The harbour-master",
-              "n": "Reykjavík's Warden; knew the old harbour before Water 7 merged in. Warm and proud.",
+              "n": "Selvedge's Warden; knew the old harbour before Water 7 merged in. Warm and proud.",
               "s": "decided"
             },
             {
@@ -11592,7 +12277,7 @@
               "lines": [
                 [
                   "{sol}",
-                  "Short version: the sky broke, and my mom is in Reykjavík with the Ward."
+                  "Short version: the sky broke, and my mom is in Selvedge with the Ward."
                 ],
                 [
                   "{sol}",

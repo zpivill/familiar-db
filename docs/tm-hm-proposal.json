@@ -20,7 +20,7 @@
       "move": "flip-turn",
       "band": 1,
       "kind": "type",
-      "source": "Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.'",
+      "source": "Selvedge: the harbour-master's reward. 'Hit, then go out with the tide.'",
       "why": "Water, 60 power, the user switches out. No character has it yet. Teaches switching in City 1.",
       "cannot": {
         "poseidon": "Canon: never takes a step back from Sasaki. Balance: already a top legendary.",
@@ -33,7 +33,7 @@
       "move": "work-up",
       "band": 1,
       "kind": "utility",
-      "source": "Reykjavík: sold at the Krusty Krab counter (gag).",
+      "source": "Selvedge: sold at the Krusty Krab counter (gag).",
       "why": "Neutral, raises Power and Energy by 1. The classic first setup move.",
       "cannot": {
         "megumin": "Canon: every skill point goes into Explosion. She learns no Move Thread except Protect.",
@@ -133,7 +133,7 @@
       "move": "ice-beam",
       "band": 2,
       "kind": "type",
-      "source": "Reykjavík: the far side of the Northern Plateau, reached once you can cross water.",
+      "source": "Selvedge: the far side of the Northern Plateau, reached once you can cross water.",
       "why": "Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so the list is short.",
       "cannot": {
         "tsuna": "Balance: top pseudo, and he has Freeze-Dry.",
@@ -376,7 +376,7 @@
     {
       "name": "Crossing",
       "like": "Surf",
-      "badge": "Reykjavík",
+      "badge": "Selvedge",
       "who": "Water or Ice",
       "does": "A Water familiar carries you over water; an Ice one freezes a path.",
       "opens": "The canals of Water 7, the lagoon, the far side of the Northern Plateau.",

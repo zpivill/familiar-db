@@ -114,7 +114,7 @@ function renderBoard(p) {
 
 // Six arenas on a ring, routes (with Frays) between neighbours, seam lines to the summit core in the middle.
 function storyMap(b, pins) {
-  const cities = [['Reykjavík', 'Water', 'Ice'], ['Hawaii', 'Fire', 'Earth'], ['Cape Town', 'Wind', 'Beast'],
+  const cities = [['Selvedge', 'Water', 'Ice'], ['Hawaii', 'Fire', 'Earth'], ['Cape Town', 'Wind', 'Beast'],
     ['Akihabara', 'Lightning', 'Tech'], ['Kyoto', 'Light', 'Spirit'], ['Prague', 'Dark', 'Blood']];
   const cx = 300, cy = 215, r = 160;
   const pt = (i, rad = r, turn = 0) => { const a = -Math.PI * 5 / 6 + i * Math.PI / 3 + turn; return [cx + rad * Math.cos(a), cy + rad * Math.sin(a)]; };

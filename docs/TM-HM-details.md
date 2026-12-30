@@ -143,7 +143,7 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 3. **Relearning level-up moves costs in-game money, at a person in town** (a Move Reminder), like older Pokémon (decided by r, 2026-12-12). The money is earned in the game only, never bought with real money. Move Thread moves need no relearning: the Move Thread is reusable.
 4. **A Move Thread is one more option for the four open slots.** The signature stays fixed.
 5. **Compatibility is by character and form,** hand-made, and passes the three tests in section 4. A later form keeps what an earlier form could learn.
-6. **Four bands** pace power: band 1 (Reykjavík, Hawaii) has nothing over 60 power; band 2 (Cape Town, Akihabara) up to 90; band 3 (Kyoto, Prague) tools and setup; band 4 (the summit road) Time moves and the 120-power move.
+6. **Four bands** pace power: band 1 (Selvedge, Hawaii) has nothing over 60 power; band 2 (Cape Town, Akihabara) up to 90; band 3 (Kyoto, Prague) tools and setup; band 4 (the summit road) Time moves and the 120-power move.
 7. **Never sold for money.** Rewards, pickups and in-game shops only.
 8. **Field Skills use no move slot** (decided by r, 2026-12-12). Badges unlock them; each familiar learns **one** Field Skill its type allows, shown on its status screen, and can swap it for free from the device. Each city's Frays hold that city's types, so the player can always find one.
 
@@ -160,14 +160,14 @@ Clue planted (pillar 2): the Warden's line "it will make your familiar more itse
 | # | Move Thread | Type | What it is | Band | Where it comes from | Learners |
 |---|---|---|---|---|---|---|
 | P01 | Protect (basic) | Neutral | Blocks every move aimed at the user this turn. Likely to fail if used twice in a row. | 1 | Hawaii: handed over by the Swordsmith Village Keeper before your first duo battle. | everyone |
-| P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.' | 5 |
-| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Reykjavík: sold at the Krusty Krab counter (gag). | 5 |
+| P02 | Flip Turn | Water | Physical 60. The user switches out after hitting. | 1 | Selvedge: the harbour-master's reward. 'Hit, then go out with the tide.' | 5 |
+| P03 | Work Up | Neutral | Raises the user's Power and Energy by 1. | 1 | Selvedge: sold at the Krusty Krab counter (gag). | 5 |
 | P04 | Will-O-Wisp | Fire | Burns the target. | 1 | Hawaii: the forge master's reward. 'A blade is tested by the fire, not by the hammer.' | 6 |
 | P05 | Rock Tomb | Earth | Physical 60. Lowers the target's Speed by 1. | 1 | Hawaii: found in Megumin's craters on the route. | 5 |
 | P06 | Helping Hand (basic) | Neutral | Duos: the ally's move this turn does 1.5x damage. | 2 | Cape Town: the Biotope head keeper's reward. 'Nothing in here hunts alone.' | 10 |
 | P07 | Substitute | Neutral | Spends 1/4 of max Vitality on a decoy that takes hits for the user. | 2 | Akihabara: Kith's old terminals. A decoy render: a copy of a copy. | 7 |
 | P08 | Iron Head | Tech | Physical 80. 30% chance to make the target flinch. | 2 | Akihabara: the streamer Warden's reward, handed over live on stream. | 4 |
-| P09 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | 2 | Reykjavík: the far side of the Northern Plateau, reached once you can cross water. | 2 |
+| P09 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | 2 | Selvedge: the far side of the Northern Plateau, reached once you can cross water. | 2 |
 | P10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | 3 | Kyoto: the shrine priestess's reward. A ward, in the old sense of the word. | 4 |
 | P11 | Shadow Ball | Spirit | Energy 80. 20% chance to lower the target's Will by 1. | 3 | Kyoto: a job reward at Spirits and Such on the route. | 4 |
 | P12 | Swords Dance (basic) | Neutral | Raises the user's Power by 2. | 3 | Kyoto: taught on the Seireitei training grounds. | 8 |
@@ -219,7 +219,7 @@ Basic move (no rename needed). Doubles is built around it, and only 40 of 175 ch
 
 #### P02 Flip Turn (Water, physical 60), band 1
 
-Water, 60 power, the user switches out. No character has it yet. Teaches switching in City 1. *Source:* Reykjavík: the harbour-master's reward. 'Hit, then go out with the tide.'
+Water, 60 power, the user switches out. No character has it yet. Teaches switching in City 1. *Source:* Selvedge: the harbour-master's reward. 'Hit, then go out with the tide.'
 
 | Can | Why |
 |---|---|
@@ -237,7 +237,7 @@ Water, 60 power, the user switches out. No character has it yet. Teaches switchi
 
 #### P03 Work Up (Neutral, status), band 1
 
-Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* Reykjavík: sold at the Krusty Krab counter (gag).
+Neutral, raises Power and Energy by 1. The classic first setup move. *Source:* Selvedge: sold at the Krusty Krab counter (gag).
 
 | Can | Why |
 |---|---|
@@ -374,7 +374,7 @@ Tech, physical, 80 power, 30% flinch. A plain physical Tech hit for Tech charact
 
 #### P09 Ice Beam (Ice, energy 90), band 2
 
-Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so the list is short. *Source:* Reykjavík: the far side of the Northern Plateau, reached once you can cross water.
+Ice, energy, 90 power. Ice coverage is the classic way counters disappear, so the list is short. *Source:* Selvedge: the far side of the Northern Plateau, reached once you can cross water.
 
 | Can | Why |
 |---|---|
@@ -551,7 +551,7 @@ Basic move: Neutral, 120 power, lowers the user's Guard and Will. For martial ar
 
 | # | Field Skill | Like | Unlocked by | Who can do it | What it does | What it opens |
 |---|---|---|---|---|---|---|
-| 1 | Crossing | Surf | Reykjavík badge | Water or Ice | A Water familiar carries you over water; an Ice one freezes a path | The canals of Water 7, the lagoon, the far side of the Northern Plateau |
+| 1 | Crossing | Surf | Selvedge badge | Water or Ice | A Water familiar carries you over water; an Ice one freezes a path | The canals of Water 7, the lagoon, the far side of the Northern Plateau |
 | 2 | Smelt | Rock Smash / Cut | Hawaii badge | Fire or Earth | Fire melts cooled lava crust; Earth breaks or moves boulders | Fire Mountain's upper paths, the sealed forges, shortcuts on the crater route |
 | 3 | Updraft | Fly | Cape Town badge | Wind familiars that fly in canon, or Beast familiars big enough to ride | Fast travel between arenas you have beaten; rides the updrafts on Table Mountain | Skypiea, fast travel |
 | 4 | Jack-in | Flash, as a key | Akihabara badge | Lightning or Tech | Powers dead terminals, doors and lifts | Kith's old server floors, the GeoFront, powered doors in earlier cities |
