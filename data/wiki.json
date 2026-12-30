@@ -2624,7 +2624,7 @@
             {
               "id": "the-hand",
               "t": "0. The hand",
-              "n": "It opens in the middle of the worst night. The town lies under you, holes of light in every street. The hill has broken away, you hang over the edge and Kári holds your hand. You hold a button to pull yourself up. Then lightning.",
+              "n": "It opens in the middle of the worst night. The town lies under you, holes of light in every street, and a city hangs upside down in the burning sky behind it. The hill has broken away, you hang over the edge and Kári holds your hand. You hold a button to pull yourself up. Then lightning.",
               "s": "decided",
               "when": "Midnight",
               "where": "Lighthouse hill",
@@ -2675,7 +2675,7 @@
                 },
                 {
                   "at": 0,
-                  "light": "night",
+                  "light": "burning",
                   "time": 0
                 },
                 {
@@ -2694,6 +2694,10 @@
                 {
                   "at": 0,
                   "show": "Strays"
+                },
+                {
+                  "at": 0,
+                  "show": "SkylineTear"
                 },
                 {
                   "at": 0,
@@ -2786,6 +2790,27 @@
                 },
                 {
                   "at": 0,
+                  "mood": [
+                    "Classmate",
+                    "fear"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "mood": [
+                    "Classmate2",
+                    "fear"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "mood": [
+                    "Teacher",
+                    "fear"
+                  ]
+                },
+                {
+                  "at": 0,
                   "cam": "cam-sky-a",
                   "time": 0
                 },
@@ -2798,8 +2823,8 @@
                 {
                   "at": 0,
                   "cam": "cam-sky-b",
-                  "time": 5.2,
-                  "wait": 4.8,
+                  "time": 6.4,
+                  "wait": 5.8,
                   "ease": "linear"
                 },
                 {
@@ -2854,8 +2879,8 @@
                 {
                   "at": 0,
                   "cam": "cam-cliff-far-b",
-                  "time": 3.2,
-                  "wait": 3.0
+                  "time": 3.4,
+                  "wait": 3.2
                 },
                 {
                   "at": 0,
@@ -3265,6 +3290,12 @@
                 },
                 {
                   "at": 8,
+                  "fx": "whiteout",
+                  "time": 0.25,
+                  "wait": true
+                },
+                {
+                  "at": 8,
                   "hide": "Storm"
                 },
                 {
@@ -3301,7 +3332,18 @@
                 },
                 {
                   "at": 8,
+                  "fx": "whitein",
+                  "time": 0.7
+                },
+                {
+                  "at": 8,
                   "wait": 1.6
+                },
+                {
+                  "at": 9,
+                  "fx": "whiteout",
+                  "time": 0.25,
+                  "wait": true
                 },
                 {
                   "at": 9,
@@ -3331,6 +3373,11 @@
                   "at": 9,
                   "cam": "cam-we-know",
                   "time": 0
+                },
+                {
+                  "at": 9,
+                  "fx": "whitein",
+                  "time": 0.7
                 },
                 {
                   "at": 9,
@@ -6900,7 +6947,7 @@
                 },
                 {
                   "at": 4,
-                  "light": "night",
+                  "light": "doom",
                   "time": 2.4
                 },
                 {
@@ -7177,6 +7224,11 @@
                 {
                   "at": 13,
                   "after": true
+                },
+                {
+                  "at": 13,
+                  "light": "burning",
+                  "time": 0
                 },
                 {
                   "at": 13,
@@ -7826,7 +7878,7 @@
                 },
                 {
                   "at": 1,
-                  "light": "night",
+                  "light": "burning",
                   "time": 0
                 },
                 {
@@ -8147,7 +8199,7 @@
                 {
                   "at": 9,
                   "resume": true,
-                  "light": "night",
+                  "light": "burning",
                   "time": 0
                 },
                 {
@@ -8315,6 +8367,14 @@
                     "Kari",
                     "kari-ask"
                   ]
+                },
+                {
+                  "at": 10,
+                  "pose": [
+                    "Kari",
+                    "rest"
+                  ],
+                  "time": 0
                 },
                 {
                   "at": 10,
