@@ -39,14 +39,14 @@ Moves get stronger as the story goes on: nothing above 60 power before City 3, a
 | # | Move Thread | Type | What it does | Found in | Who can learn |
 |---|---|---|---|---|---|
 | 1 | Protect | Neutral | Blocks every move aimed at the user this turn. Likely to fail if used twice in a row. | Hawaii | Everyone except legendaries and mythicals |
-| 2 | Flip Turn | Water | Physical 60. The user switches out after hitting. | Reykjavík | Giyu, Murata, Catch the rainbow, SpongeBob, Nessie |
-| 3 | Work Up | Neutral | Raises the user's Power and Energy by 1. | Reykjavík | Natsu, Bakugo, Konohamaru, Axel Blaze, Mark Evans |
+| 2 | Flip Turn | Water | Physical 60. The user switches out after hitting. | Selvedge | Giyu, Murata, Catch the rainbow, SpongeBob, Nessie |
+| 3 | Work Up | Neutral | Raises the user's Power and Energy by 1. | Selvedge | Natsu, Bakugo, Konohamaru, Axel Blaze, Mark Evans |
 | 4 | Will-O-Wisp | Fire | Burns the target. | Hawaii | Natsu, Todoroki, Akainu, Hanako-kun, Jiraiya, Soma |
 | 5 | Rock Tomb | Earth | Physical 60. Lowers the target's Speed by 1. | Hawaii | Hashirama, Patrick, Onoki, Gilgamesh, Rudo |
 | 6 | Helping Hand | Neutral | Duos: the ally's move this turn does 1.5x damage. | Cape Town | Deku, Senku, Mark Evans, Axel Blaze, Shawn Frost, Cole Palmer, Emilia, Kazuma, Nanami, Jiraiya |
 | 7 | Substitute | Neutral | Spends 1/4 of max Vitality on a decoy that takes hits for the user. | Akihabara | Minato, Jiraiya, Light Yagami, Johan, Conan, Doraemon, Rimuru |
 | 8 | Iron Head | Tech | Physical 80. 30% chance to make the target flinch. | Akihabara | Homura, Shinji, Doraemon, Guts |
-| 9 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | Reykjavík | Brook, Kazuma |
+| 9 | Ice Beam | Ice | Energy 90. 10% chance to Freeze. | Selvedge | Brook, Kazuma |
 | 10 | Light Screen | Light | Halves Energy damage to the user's team for 5 turns. | Kyoto | Fern, Shinji, Doraemon, Homura |
 | 11 | Shadow Ball | Spirit | Energy 80. 20% chance to lower the target's Will by 1. | Kyoto | Yuta, Shinji, Brook, Emilia |
 | 12 | Swords Dance | Neutral | Raises the user's Power by 2. | Kyoto | Murata, Inosuke, Brook, Sunraku, Guts, Toga, Sanemi, Arima |
@@ -84,7 +84,7 @@ Moves get stronger as the story goes on: nothing above 60 power before City 3, a
 
 | Field Skill | Badge | Who can learn it | What it does | What it opens | Who can't |
 |---|---|---|---|---|---|
-| Crossing | Reykjavík | Water or Ice | Carries you over water, or freezes a path | Water 7's canals, the lagoon, the far side of the Northern Plateau | Hanako-kun, Patrick, Catch the Rainbow |
+| Crossing | Selvedge | Water or Ice | Carries you over water, or freezes a path | Water 7's canals, the lagoon, the far side of the Northern Plateau | Hanako-kun, Patrick, Catch the Rainbow |
 | Smelt | Hawaii | Fire or Earth | Melts cooled lava, or breaks big rocks | Fire Mountain's upper paths, the sealed forges, crater shortcuts | Megumin, Sun Breathing Tanjiro, Rengoku, Darkness |
 | Updraft | Cape Town | Wind familiars that fly in their anime, or Beasts big enough to ride | Flies you between cities you've beaten | Skypiea, fast travel | Recruit Deku (Dark Deku can), Kita, Sunthorn Phu, Konohamaru, Nami (Zeus Nami can), Levi, Mikasa, Usagi, Kon |
 | Jack-in | Akihabara | Lightning or Tech | Powers dead doors, lifts and computers | Kith's old server floors, the GeoFront, powered doors in earlier cities | Zenitsu, Melting Bocchi |
