@@ -5173,6 +5173,13 @@
                 },
                 {
                   "at": 3,
+                  "put": [
+                    "Teacher",
+                    "teacher-lens"
+                  ]
+                },
+                {
+                  "at": 3,
                   "cam": "cam-photo-friends",
                   "time": 0
                 },
@@ -5258,13 +5265,6 @@
                     "photo_wide"
                   ],
                   "time": 0
-                },
-                {
-                  "at": 6,
-                  "put": [
-                    "Teacher",
-                    "teacher-lens"
-                  ]
                 },
                 {
                   "at": 6,
