@@ -10258,7 +10258,8 @@
                 },
                 {
                   "at": 4,
-                  "fx": "flash",
+                  "fx": "whiteout",
+                  "time": 0.06,
                   "wait": true
                 },
                 {
@@ -10290,7 +10291,13 @@
                 },
                 {
                   "at": 4,
-                  "wait": 0.8
+                  "wait": 0.5
+                },
+                {
+                  "at": 4,
+                  "fx": "whitein",
+                  "time": 0.5,
+                  "wait": true
                 },
                 {
                   "at": 4,
