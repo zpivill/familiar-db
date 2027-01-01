@@ -3573,6 +3573,22 @@
                   ]
                 },
                 {
+                  "at": 4,
+                  "cam": "cam-floor",
+                  "time": 0
+                },
+                {
+                  "at": 4,
+                  "wait": 0.8
+                },
+                {
+                  "at": 4,
+                  "act": [
+                    "Kari",
+                    "shrug"
+                  ]
+                },
+                {
                   "at": 5,
                   "mood": [
                     "Sol",
@@ -3585,6 +3601,15 @@
                     "Sol",
                     "off"
                   ]
+                },
+                {
+                  "at": 5,
+                  "cam": "cam-sol-sad",
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.3
                 },
                 {
                   "at": 5,
@@ -4026,7 +4051,11 @@
                 ],
                 [
                   "Kith advert",
-                  "Our best month yet, in both sales and popularity. On this occasion, we have a special announcement for all Kith players tonight, midnight."
+                  "Our best month yet, in both sales and popularity."
+                ],
+                [
+                  "Kith advert",
+                  "On this occasion, we have a special announcement for all Kith players tonight, midnight."
                 ],
                 [
                   "{sol}",
@@ -4507,24 +4536,49 @@
                 },
                 {
                   "at": 5,
-                  "wait": 0.8
+                  "wait": 0.3
                 },
                 {
                   "at": 5,
+                  "act": [
+                    "Kari",
+                    "fist-pump"
+                  ]
+                },
+                {
+                  "at": 5,
+                  "look": [
+                    "Sol",
+                    "Kari"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "look": [
+                    "Sol",
+                    "off"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "wait": 0.3
+                },
+                {
+                  "at": 6,
                   "act": [
                     "Sol",
                     "one-hand"
                   ]
                 },
                 {
-                  "at": 6,
+                  "at": 7,
                   "act": [
                     "Kari",
                     "fists"
                   ]
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "pose": [
                     "Kari",
                     "hero"
@@ -4532,21 +4586,21 @@
                   "time": 0
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "mood": [
                     "Kari",
                     "grin"
                   ]
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "put": [
                     "Sol",
                     "sol-tv2"
                   ]
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "pose": [
                     "Sol",
                     "aside"
@@ -4554,23 +4608,23 @@
                   "time": 0
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "cam": "cam-sword",
                   "time": 0
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "wait": 0.8
                 },
                 {
-                  "at": 7,
+                  "at": 8,
                   "act": [
                     "Kari",
                     "sword"
                   ]
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "pose": [
                     "Kari",
                     "present"
@@ -4578,23 +4632,23 @@
                   "time": 0
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "act": [
                     "Kari",
                     "hip-show"
                   ]
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "cam": "cam-cardboard",
                   "time": 0
                 },
                 {
-                  "at": 8,
+                  "at": 9,
                   "wait": 0.8
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "pose": [
                     "Kari",
                     "hero"
@@ -4602,30 +4656,30 @@
                   "time": 0
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "cam": "cam-sword",
                   "time": 0
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "wait": 0.8
                 },
                 {
-                  "at": 9,
+                  "at": 10,
                   "act": [
                     "Kari",
                     "brush-off"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "put": [
                     "Parent",
                     "mom-stairs"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "pose": [
                     "Parent",
                     "still"
@@ -4633,28 +4687,28 @@
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "mood": [
                     "Parent",
                     "sad"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "put": [
                     "Sol",
                     "sol-eyes"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "put": [
                     "Kari",
                     "kari-eyes"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "pose": [
                     "Kari",
                     "look_up"
@@ -4662,7 +4716,7 @@
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "pose": [
                     "Sol",
                     "look_up"
@@ -4670,44 +4724,43 @@
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "cam": "cam-your-eyes",
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "act": [
                     "Kari",
                     "weight"
                   ]
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "ask": "find",
                   "ring": "Parent",
                   "wait": true
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "cam": "cam-mom-found",
                   "time": 0
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "fx": "grey",
                   "time": 1
                 },
                 {
-                  "at": 10,
+                  "at": 11,
                   "ask": "circle",
                   "ring": "Parent",
                   "wait": true
                 },
                 {
                   "at": 13,
-                  "fx": "fadeout",
-                  "time": 1.1,
-                  "wait": true
+                  "cam": "cam-mom-eyes",
+                  "time": 0
                 },
                 {
                   "at": 13,
@@ -4715,11 +4768,29 @@
                 },
                 {
                   "at": 13,
+                  "pose": [
+                    "Parent",
+                    "still_far"
+                  ],
+                  "time": 0.8
+                },
+                {
+                  "at": 14,
+                  "fx": "fadeout",
+                  "time": 1.1,
+                  "wait": true
+                },
+                {
+                  "at": 14,
+                  "wait": 0.5
+                },
+                {
+                  "at": 14,
                   "fx": "colour",
                   "time": 0
                 },
                 {
-                  "at": 13,
+                  "at": 14,
                   "screen": "off"
                 }
               ]
@@ -5271,6 +5342,15 @@
                 },
                 {
                   "at": 5,
+                  "cam": "cam-style",
+                  "time": 0
+                },
+                {
+                  "at": 5,
+                  "wait": 0.8
+                },
+                {
+                  "at": 5,
                   "act": [
                     "Kari",
                     "shrug"
@@ -5368,6 +5448,15 @@
                   "ask": "circle",
                   "ring": "Parent",
                   "wait": true
+                },
+                {
+                  "at": 9,
+                  "cam": "cam-mates",
+                  "time": 0
+                },
+                {
+                  "at": 9,
+                  "wait": 0.8
                 },
                 {
                   "at": 10,
@@ -6203,6 +6292,12 @@
                 },
                 {
                   "at": 2,
+                  "fx": "whiteout",
+                  "time": 0.06,
+                  "wait": true
+                },
+                {
+                  "at": 2,
                   "put": [
                     "Kari",
                     "kari-peek"
@@ -6242,7 +6337,16 @@
                 },
                 {
                   "at": 2,
-                  "wait": 1.8
+                  "wait": 0.35
+                },
+                {
+                  "at": 2,
+                  "fx": "whitein",
+                  "time": 0.4
+                },
+                {
+                  "at": 2,
+                  "wait": 1.9
                 },
                 {
                   "at": 3,
@@ -6635,6 +6739,15 @@
                   "ask": "circle",
                   "ring": "Parent",
                   "wait": true
+                },
+                {
+                  "at": 13,
+                  "cam": "cam-round-c",
+                  "time": 0
+                },
+                {
+                  "at": 13,
+                  "wait": 0.5
                 },
                 {
                   "at": 14,
@@ -7052,7 +7165,16 @@
                     "Parent",
                     "cover"
                   ],
-                  "time": 0.8
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "cam": "cam-cover-b",
+                  "time": 0
+                },
+                {
+                  "at": 2,
+                  "wait": 0.8
                 },
                 {
                   "at": 2,
@@ -7413,6 +7535,15 @@
                     "Sol",
                     "brush-off"
                   ]
+                },
+                {
+                  "at": 12,
+                  "cam": "cam-lamp-b",
+                  "time": 0
+                },
+                {
+                  "at": 12,
+                  "wait": 0.8
                 },
                 {
                   "at": 12,
@@ -8584,6 +8715,48 @@
                   "wait": 0.5
                 },
                 {
+                  "at": 6,
+                  "after": true
+                },
+                {
+                  "at": 6,
+                  "put": [
+                    "Sol",
+                    "sol-rim2"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "pose": [
+                    "Sol",
+                    "look_down"
+                  ],
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "cam": "cam-rim",
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "wait": 0.3
+                },
+                {
+                  "at": 6,
+                  "act": [
+                    "Kari",
+                    "point-at"
+                  ]
+                },
+                {
+                  "at": 6,
+                  "act": [
+                    "Sol",
+                    "hands-open"
+                  ]
+                },
+                {
                   "at": 8,
                   "after": true
                 },
@@ -9344,6 +9517,19 @@
                     "Kari",
                     "hands-open"
                   ]
+                },
+                {
+                  "at": 17,
+                  "after": true
+                },
+                {
+                  "at": 17,
+                  "cam": "cam-count",
+                  "time": 0
+                },
+                {
+                  "at": 17,
+                  "wait": 0.8
                 },
                 {
                   "at": 17,
@@ -11370,10 +11556,28 @@
                 },
                 {
                   "at": 10,
+                  "cam": "cam-call-sol",
+                  "time": 0
+                },
+                {
+                  "at": 10,
+                  "wait": 0.8
+                },
+                {
+                  "at": 10,
                   "act": [
                     "Sol",
                     "hug-self"
                   ]
+                },
+                {
+                  "at": 11,
+                  "cam": "cam-call",
+                  "time": 0
+                },
+                {
+                  "at": 11,
+                  "wait": 0.8
                 },
                 {
                   "at": 11,
@@ -11579,7 +11783,11 @@
                 ],
                 [
                   "{sol}",
-                  "The Ward won't just let us in. So you become the strongest. Win the League, and you stand right next to my mom."
+                  "The Ward won't just let us in. So you become the strongest."
+                ],
+                [
+                  "{sol}",
+                  "Win the League, and you stand right next to my mom."
                 ],
                 [
                   "{sol}",
@@ -12077,8 +12285,26 @@
                   "wait": 0.8
                 },
                 {
+                  "at": 6,
+                  "cam": "cam-sol-hears",
+                  "time": 0
+                },
+                {
+                  "at": 6,
+                  "wait": 0.8
+                },
+                {
                   "at": 7,
                   "screen": "ward-bind"
+                },
+                {
+                  "at": 7,
+                  "cam": "cam-tv",
+                  "time": 0
+                },
+                {
+                  "at": 7,
+                  "wait": 0.8
                 },
                 {
                   "at": 8,
@@ -12293,7 +12519,7 @@
                   "at": 17,
                   "put": [
                     "Kari",
-                    "kari-tv19"
+                    "kari-tv20"
                   ]
                 },
                 {
@@ -12308,7 +12534,7 @@
                   "at": 17,
                   "put": [
                     "Sol",
-                    "sol-tv20"
+                    "sol-tv21"
                   ]
                 },
                 {
@@ -12321,7 +12547,7 @@
                 },
                 {
                   "at": 17,
-                  "tp": "you-tv21"
+                  "tp": "you-tv22"
                 },
                 {
                   "at": 17,
@@ -12371,6 +12597,15 @@
                 },
                 {
                   "at": 18,
+                  "cam": "cam-sol-counts",
+                  "time": 0
+                },
+                {
+                  "at": 18,
+                  "wait": 0.8
+                },
+                {
+                  "at": 18,
                   "act": [
                     "Sol",
                     "count"
@@ -12382,6 +12617,15 @@
                     "Kari",
                     "sad"
                   ]
+                },
+                {
+                  "at": 19,
+                  "cam": "cam-so-good",
+                  "time": 0
+                },
+                {
+                  "at": 19,
+                  "wait": 0.8
                 },
                 {
                   "at": 19,
@@ -12397,11 +12641,8 @@
                 {
                   "at": 20,
                   "cam": "cam-get-up",
-                  "time": 0
-                },
-                {
-                  "at": 20,
-                  "wait": 0.3
+                  "time": 1.5,
+                  "ease": "sine"
                 },
                 {
                   "at": 20,
@@ -12526,7 +12767,7 @@
                 },
                 {
                   "at": 21,
-                  "cam": "cam-go-where",
+                  "cam": "cam-kari-where",
                   "time": 0
                 },
                 {
@@ -12559,6 +12800,15 @@
                     "Kari",
                     "throw-up"
                   ]
+                },
+                {
+                  "at": 22,
+                  "cam": "cam-go-where",
+                  "time": 0
+                },
+                {
+                  "at": 22,
+                  "wait": 0.8
                 },
                 {
                   "at": 22,
@@ -12682,7 +12932,7 @@
                 },
                 {
                   "at": 27,
-                  "cam": "cam-go-where",
+                  "cam": "cam-promised",
                   "time": 0
                 },
                 {
@@ -12762,10 +13012,28 @@
                 },
                 {
                   "at": 31,
+                  "cam": "cam-bite",
+                  "time": 0
+                },
+                {
+                  "at": 31,
+                  "wait": 0.8
+                },
+                {
+                  "at": 31,
                   "act": [
                     "Kari",
                     "bite"
                   ]
+                },
+                {
+                  "at": 32,
+                  "cam": "cam-pull-tight",
+                  "time": 0
+                },
+                {
+                  "at": 32,
+                  "wait": 0.8
                 },
                 {
                   "at": 32,
@@ -12851,20 +13119,38 @@
                 },
                 {
                   "at": 35,
+                  "cam": "cam-to-you",
+                  "time": 0
+                },
+                {
+                  "at": 35,
+                  "wait": 0.8
+                },
+                {
+                  "at": 36,
+                  "cam": "cam-plan",
+                  "time": 0
+                },
+                {
+                  "at": 36,
+                  "wait": 0.8
+                },
+                {
+                  "at": 36,
                   "act": [
                     "Sol",
                     "point-side"
                   ]
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "put": [
                     "Kari",
                     "kari-rival"
                   ]
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "pose": [
                     "Kari",
                     "hero"
@@ -12872,46 +13158,46 @@
                   "time": 0
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "cam": "cam-rival",
                   "time": 0
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "wait": 0.8
                 },
                 {
-                  "at": 36,
+                  "at": 37,
                   "act": [
                     "Kari",
                     "sword"
                   ]
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "cam": "cam-plan",
                   "time": 0
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "wait": 0.8
                 },
                 {
-                  "at": 37,
+                  "at": 38,
                   "act": [
                     "Sol",
                     "own-chest"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "pose": [
                     "Kari",
                     "rest"
@@ -12919,28 +13205,28 @@
                   "time": 0
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "mood": [
                     "Kari",
                     "sad"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "put": [
                     "Kari",
                     "kari-if"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "put": [
                     "Sol",
                     "sol-if"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "pose": [
                     "Sol",
                     "rest"
@@ -12948,37 +13234,37 @@
                   "time": 0
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "mood": [
                     "Sol",
                     "sad"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "cam": "cam-what-if",
                   "time": 0
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "act": [
                     "Kari",
                     "rub-neck"
                   ]
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "wait": 0.7
                 },
                 {
-                  "at": 38,
+                  "at": 39,
                   "act": [
                     "Kari",
                     "one-hand"
                   ]
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "turn": [
                     "Sol",
                     "sol-if-in"
@@ -12986,22 +13272,22 @@
                   "time": 0.7
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "wait": 0.5
                 },
                 {
-                  "at": 39,
+                  "at": 40,
                   "act": [
                     "Sol",
                     "chop"
                   ]
                 },
                 {
-                  "at": 40,
+                  "at": 41,
                   "tp": "you-face"
                 },
                 {
-                  "at": 40,
+                  "at": 41,
                   "pose": [
                     "you",
                     "rest"
@@ -13009,30 +13295,30 @@
                   "time": 0
                 },
                 {
-                  "at": 40,
+                  "at": 41,
                   "cam": "cam-your-face",
                   "time": 0
                 },
                 {
-                  "at": 40,
+                  "at": 41,
                   "act": [
                     "you",
                     "rub-neck"
                   ]
                 },
                 {
-                  "at": 40,
+                  "at": 41,
                   "wait": 0.8
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "put": [
                     "Sol",
                     "sol-coming"
                   ]
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "pose": [
                     "Sol",
                     "open_hand"
@@ -13040,25 +13326,25 @@
                   "time": 0
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "mood": [
                     "Sol",
                     "calm"
                   ]
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "put": [
                     "Kari",
                     "kari-coming"
                   ]
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "tp": "you-asked"
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "pose": [
                     "you",
                     "floor_tv"
@@ -13066,56 +13352,56 @@
                   "time": 0
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "cam": "cam-coming",
                   "time": 0
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "wait": 0.8
                 },
                 {
-                  "at": 42,
+                  "at": 43,
                   "act": [
                     "Sol",
                     "hand-out"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "mood": [
                     "Kari",
                     "smile"
                   ]
                 },
                 {
-                  "at": 43,
+                  "at": 44,
                   "act": [
                     "Kari",
                     "own-chest"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "wait": 0.4
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "act": [
                     "you",
                     "rise"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "wait": 2.3
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "tp": "you-up"
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "you",
                     "fist"
@@ -13123,14 +13409,14 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "put": [
                     "Sol",
                     "sol-up"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "Sol",
                     "rest"
@@ -13138,14 +13424,14 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "put": [
                     "Kari",
                     "kari-up"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "pose": [
                     "Kari",
                     "joy"
@@ -13153,101 +13439,101 @@
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "mood": [
                     "Sol",
                     "smile"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "mood": [
                     "Kari",
                     "joy"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "cam": "cam-im-down",
                   "time": 0
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "act": [
                     "you",
                     "fist-pump"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "wait": 0.45
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "act": [
                     "Kari",
                     "fists"
                   ]
                 },
                 {
-                  "at": 44,
+                  "at": 45,
                   "act": [
                     "Sol",
                     "hands-open"
                   ]
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "wait": 1.6
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "fx": "fadeout",
                   "time": 0.8,
                   "wait": true
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "wait": 0.5
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "NotesRules"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "NotesRings"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "Papers"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "Map"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "Roles"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "screen": "off"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "PlazaFray"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "show": "TornPlot"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "hide": "IntactHouse"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "pose": [
                     "you",
                     "off"
@@ -13255,25 +13541,25 @@
                   "time": 0
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "tp": "home-out"
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "put": [
                     "Sol",
                     "sol-home"
                   ]
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "put": [
                     "Kari",
                     "kari-home"
                   ]
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "pose": [
                     "Sol",
                     "rest"
@@ -13281,7 +13567,7 @@
                   "time": 0
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "pose": [
                     "Kari",
                     "rest"
@@ -13289,34 +13575,34 @@
                   "time": 0
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "light": "morning",
                   "time": 0
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "cam": "player",
                   "time": 0
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "caption": "The next morning",
                   "time": 3
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "bars": false,
                   "time": 0.6
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "act": [
                     "Kari",
                     "wave+beckon"
                   ]
                 },
                 {
-                  "at": 45,
+                  "at": 46,
                   "fx": "fadein",
                   "time": 1.4,
                   "wait": true
@@ -13598,10 +13884,24 @@
                 },
                 {
                   "at": 1,
+                  "cam": "cam-queue-two",
+                  "time": 0
+                },
+                {
+                  "at": 1,
+                  "wait": 0.8
+                },
+                {
+                  "at": 1,
                   "act": [
                     "Sol",
                     "point-at"
                   ]
+                },
+                {
+                  "at": 2,
+                  "cam": "cam-queue",
+                  "time": 0
                 },
                 {
                   "at": 2,
