@@ -7322,7 +7322,7 @@
                   "at": 10,
                   "pose": [
                     "Parent",
-                    "give"
+                    "give_lamp"
                   ],
                   "time": 0
                 },
