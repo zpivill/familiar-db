@@ -2783,6 +2783,13 @@
                 },
                 {
                   "at": 0,
+                  "vfx": [
+                    "city-no-drop",
+                    "city"
+                  ]
+                },
+                {
+                  "at": 0,
                   "put": [
                     "Classmate",
                     "classmate-run"
@@ -2906,8 +2913,20 @@
                   "at": 0,
                   "cam": "cam-sky-b",
                   "time": 6.4,
-                  "wait": 5.8,
+                  "wait": 1.4,
                   "ease": "linear"
+                },
+                {
+                  "at": 0,
+                  "vfx": [
+                    "city-slip",
+                    "city"
+                  ]
+                },
+                {
+                  "at": 0,
+                  "sound": "landHeavy",
+                  "wait": 4.4
                 },
                 {
                   "at": 0,
@@ -3139,6 +3158,13 @@
                 {
                   "at": 0,
                   "wait": 0.8
+                },
+                {
+                  "at": 0,
+                  "vfx": [
+                    "city-topple",
+                    "city"
+                  ]
                 },
                 {
                   "at": 0,
@@ -3519,7 +3545,7 @@
                     "Sol",
                     "window_in"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 2,
@@ -3566,7 +3592,7 @@
                     "Sol",
                     "look_away"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 5,
@@ -3657,7 +3683,7 @@
                     "Sol",
                     "turned_in"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 7,
@@ -4111,7 +4137,7 @@
                     "Sol",
                     "show_l"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -4850,7 +4876,7 @@
                     "Sol",
                     "show_l"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -5208,7 +5234,7 @@
                     "Kari",
                     "photo_wide"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 3,
@@ -5227,7 +5253,7 @@
                     "Sol",
                     "aside_k"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 4,
@@ -5745,7 +5771,7 @@
                     "Kari",
                     "look_sol"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 5,
@@ -5802,7 +5828,7 @@
                     "Kari",
                     "rest"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 6,
@@ -6326,7 +6352,7 @@
                     "Sol",
                     "empty"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 3,
@@ -6828,7 +6854,7 @@
                     "Sol",
                     "show_r"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -7026,7 +7052,7 @@
                     "Parent",
                     "cover"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 2,
@@ -7401,7 +7427,7 @@
                     "Sol",
                     "take"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 13,
@@ -7976,7 +8002,7 @@
                     "Sol",
                     "show_r"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -8157,7 +8183,7 @@
                     "Sol",
                     "rest"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 2,
@@ -8174,7 +8200,7 @@
                     "Sol",
                     "photo_wide"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 2,
@@ -8189,7 +8215,7 @@
                     "you",
                     "photo_wide"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 2,
@@ -8215,7 +8241,7 @@
                     "Parent",
                     "call_out"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 3,
@@ -8467,7 +8493,7 @@
                     "Sol",
                     "touch_lamp"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 5,
@@ -9206,7 +9232,7 @@
                     "you",
                     "look_up"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 13,
@@ -9214,7 +9240,7 @@
                     "Kari",
                     "look_up"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 13,
@@ -9222,7 +9248,14 @@
                     "Sol",
                     "look_up"
                   ],
-                  "time": 0
+                  "time": 0.8
+                },
+                {
+                  "at": 13,
+                  "vfx": [
+                    "city-slip",
+                    "city"
+                  ]
                 },
                 {
                   "at": 13,
@@ -9491,6 +9524,13 @@
                   "act": [
                     "Sol",
                     "pull-hard"
+                  ]
+                },
+                {
+                  "at": 19,
+                  "vfx": [
+                    "city-topple",
+                    "city"
                   ]
                 },
                 {
@@ -9903,7 +9943,7 @@
                     "Sol",
                     "show_r"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -9984,6 +10024,20 @@
                 {
                   "at": 1,
                   "show": "TornPlot"
+                },
+                {
+                  "at": 1,
+                  "vfx": [
+                    "city-no-drop",
+                    "city"
+                  ]
+                },
+                {
+                  "at": 1,
+                  "vfx": [
+                    "city-no-tower",
+                    "city"
+                  ]
                 },
                 {
                   "at": 1,
@@ -10116,7 +10170,7 @@
                     "Parent",
                     "stay"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 1,
@@ -10362,7 +10416,7 @@
                     "Parent",
                     "guard"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 7,
@@ -10673,7 +10727,7 @@
                     "Parent",
                     "rest"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 13,
@@ -10968,7 +11022,7 @@
                     "Sol",
                     "wall_reach"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -11802,7 +11856,7 @@
                     "Sol",
                     "floor_tv"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -11821,7 +11875,7 @@
                     "Kari",
                     "floor_tv"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -11829,7 +11883,7 @@
                     "you",
                     "floor_tv"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 0,
@@ -12212,7 +12266,7 @@
                     "Sol",
                     "floor_tv"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 16,
@@ -12550,7 +12604,7 @@
                     "Kari",
                     "own_hand"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 25,
@@ -14124,7 +14178,7 @@
                     "BoothStaff",
                     "next"
                   ],
-                  "time": 0
+                  "time": 0.8
                 },
                 {
                   "at": 13,
