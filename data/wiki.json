@@ -5703,6 +5703,13 @@
                 },
                 {
                   "at": 4,
+                  "put": [
+                    "Classmate",
+                    "c1-battle"
+                  ]
+                },
+                {
+                  "at": 4,
                   "cam": "cam-kari-stops",
                   "time": 0
                 },
