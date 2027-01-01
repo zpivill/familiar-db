@@ -4248,14 +4248,6 @@
                 },
                 {
                   "at": 1,
-                  "pose": [
-                    "Kari",
-                    "hero"
-                  ],
-                  "time": 0
-                },
-                {
-                  "at": 1,
                   "act": [
                     "Kari",
                     "pull-friend"
