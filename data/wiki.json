@@ -4175,6 +4175,13 @@
                 },
                 {
                   "at": 1,
+                  "act": [
+                    "you",
+                    "held"
+                  ]
+                },
+                {
+                  "at": 1,
                   "put": [
                     "Kari",
                     "kari-pull"
@@ -4225,7 +4232,12 @@
                 },
                 {
                   "at": 1,
-                  "wait": 0.45
+                  "caption": "The last normal day, 7:41",
+                  "time": 2.6
+                },
+                {
+                  "at": 1,
+                  "wait": 1.7
                 },
                 {
                   "at": 1,
@@ -4239,12 +4251,7 @@
                 },
                 {
                   "at": 1,
-                  "caption": "The last normal day, 7:41",
-                  "time": 4
-                },
-                {
-                  "at": 1,
-                  "wait": 1.5
+                  "wait": 2.0
                 },
                 {
                   "at": 1,
@@ -5075,7 +5082,12 @@
                 },
                 {
                   "at": 1,
-                  "wait": 0.45
+                  "caption": "School, 15:30",
+                  "time": 2.6
+                },
+                {
+                  "at": 1,
+                  "wait": 1.7
                 },
                 {
                   "at": 1,
@@ -5086,11 +5098,6 @@
                   "at": 1,
                   "fx": "colour",
                   "time": 2.4
-                },
-                {
-                  "at": 1,
-                  "caption": "School, 15:30",
-                  "time": 4
                 },
                 {
                   "at": 1,
@@ -6967,7 +6974,12 @@
                 },
                 {
                   "at": 1,
-                  "wait": 0.45
+                  "caption": "Dinner, 19:00",
+                  "time": 2.6
+                },
+                {
+                  "at": 1,
+                  "wait": 1.7
                 },
                 {
                   "at": 1,
@@ -6978,11 +6990,6 @@
                   "at": 1,
                   "fx": "colour",
                   "time": 2.4
-                },
-                {
-                  "at": 1,
-                  "caption": "Dinner, 19:00",
-                  "time": 4
                 },
                 {
                   "at": 1,
@@ -8109,7 +8116,12 @@
                 },
                 {
                   "at": 1,
-                  "wait": 0.45
+                  "caption": "Lighthouse hill, 23:58",
+                  "time": 2.6
+                },
+                {
+                  "at": 1,
+                  "wait": 1.7
                 },
                 {
                   "at": 1,
@@ -8120,11 +8132,6 @@
                   "at": 1,
                   "fx": "colour",
                   "time": 2.4
-                },
-                {
-                  "at": 1,
-                  "caption": "Lighthouse hill, 23:58",
-                  "time": 4
                 },
                 {
                   "at": 1,
